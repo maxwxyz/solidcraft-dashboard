@@ -1,0 +1,280 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>SolidCraft · Arbeitsstand</title><style>:root{color-scheme:light dark;--color-fg:light-dark(#1f1e1d,#f0eee6);--color-fg-muted:light-dark(#6b6a66,#a8a69e);--color-bg:light-dark(#faf9f5,#1f1e1d);--color-panel:light-dark(#fff,#2a2927);
+--color-border-line:light-dark(#dedcd4,#45433f);--color-ok:light-dark(#2f7d4f,#5fb583);--color-warn:light-dark(#b7791f,#e0a84a);--color-bad:light-dark(#b3372f,#ea7a70);
+--cds-border:1px solid var(--color-border-line);--cds-radius:10px;--cds-surface-popover:var(--color-panel);--cds-shadow-popover:0 6px 24px rgb(0 0 0/.22);--cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:12px;--cds-gap-lg:16px;--cds-gap-xl:28px;
+--cds-pad-md:10px;--cds-pad-lg:16px;--cds-font-size-caption:12.5px;--cds-font-size-body:14px;--cds-font-size-heading:17px;--cds-font-size-title:28px;--cds-font-weight-medium:600;
+--font-anthropic-sans:-apple-system,system-ui,sans-serif;--font-anthropic-serif:ui-serif,Georgia,serif}
+body{margin:0;background:var(--color-bg);color:var(--color-fg);font:14px/1.5 -apple-system,system-ui,sans-serif}main{max-width:1500px;margin:0 auto;padding:28px 24px 60px}a{color:light-dark(#2c5fa8,#8ab4f0)}</style></head><body><main><meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.sb{position:relative;color:var(--color-fg);font-family:var(--font-anthropic-sans);display:flex;flex-direction:column;gap:var(--cds-gap-xl)}
+.sb *,.sb *::before{box-sizing:border-box}
+.sb h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0}
+.sb h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 var(--cds-gap-sm)}
+.sb p{margin:0}
+.sb-lead{margin-top:var(--cds-gap-xs)!important}
+.sb-mut{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.sb-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(122px,1fr));gap:var(--cds-gap-md)}
+.sb-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.sb-kpi{padding:var(--cds-pad-md)}
+.sb-kpi b{display:block;font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums}
+.sb-kpi span{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.sb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:var(--cds-gap-md)}
+.sb-topic{display:flex;flex-direction:column;gap:var(--cds-gap-sm);position:relative}
+.sb-topic h3{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:0}
+.sb-pct{display:flex;align-items:baseline;gap:var(--cds-gap-sm);flex-wrap:wrap}
+.sb-pct b{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums}
+.sb-bar{display:flex;gap:2px;height:12px;border-radius:4px;overflow:hidden}
+.sb-bar i{display:block;height:100%;min-width:3px}
+.sb-c1{background:var(--sb-hue)}
+.sb-c2{background:color-mix(in oklab,var(--sb-hue) 58%,var(--color-panel))}
+.sb-c3{background:color-mix(in oklab,var(--sb-hue) 34%,var(--color-panel))}
+.sb-c4{background:color-mix(in oklab,var(--color-fg-muted) 16%,var(--color-panel))}
+.sb-nums{display:grid;grid-template-columns:1fr 1fr;gap:2px var(--cds-gap-md);font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums}
+.sb-key{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px}
+.sb-legend{margin-top:var(--cds-gap-sm);display:flex;flex-wrap:wrap;gap:4px var(--cds-gap-lg);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-bottom:var(--cds-gap-md)}
+.sb-foot{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);border-top:1px solid var(--color-border-line);padding-top:var(--cds-gap-sm);margin-top:auto;display:flex;flex-direction:column;gap:3px}
+.sb a{color:inherit;text-decoration:underline;text-decoration-color:var(--color-border-line);text-underline-offset:2px}
+.sb a:hover{text-decoration-color:currentColor}
+.sb-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:4px 8px;font-size:var(--cds-font-size-caption);z-index:2;max-width:90%}
+.sb-scroll{overflow:auto;max-height:min(640px,85vh);padding:0}
+.sb-scroll table{border-collapse:separate;border-spacing:0;width:100%;font-size:var(--cds-font-size-caption)}
+.sb-scroll th{text-align:left;font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);white-space:nowrap}
+.sb-scroll thead{position:sticky;top:var(--kopf,0px);z-index:3}
+.sb-scroll thead th{background:var(--color-panel);vertical-align:bottom}
+.sb-scroll th,.sb-scroll td{padding:8px 12px;border-bottom:1px solid var(--color-border-line)}
+.sb-scroll td{vertical-align:top}
+.sb-scroll tr:last-child td{border-bottom:0}
+.sb-scroll .sb-r{text-align:right;font-variant-numeric:tabular-nums}
+.sb-w{min-width:200px}
+.sb-nw{white-space:nowrap}
+.sb-chip{display:inline-block;border:1px solid var(--color-border-line);border-radius:10px;padding:1px 8px;max-width:150px}
+.sb-prog{display:block;height:6px;width:84px;border-radius:3px;background:color-mix(in oklab,var(--color-fg-muted) 22%,var(--color-panel));margin-top:5px;overflow:hidden}
+.sb-prog i{display:block;height:100%;background:var(--sb-hue)}
+.sb-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:var(--cds-gap-md)}
+.sb ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.sb-cnt{font:inherit;color:inherit;background:none;border:0;padding:1px 0;margin:0;text-align:left;cursor:pointer}
+.sb-cnt u{text-decoration:underline;text-decoration-style:dotted;text-decoration-color:var(--color-fg-muted);text-underline-offset:3px}
+.sb-cnt:hover u,.sb-cnt[aria-expanded="true"] u{text-decoration-style:solid;text-decoration-color:currentColor}
+.sb button:focus-visible,.sb a:focus-visible,.sb input:focus-visible,.sb select:focus-visible{outline:2px solid var(--sb-hue);outline-offset:2px;border-radius:3px}
+.sb-bar i{cursor:pointer}
+.sb-pop{position:absolute;left:8px;right:8px;z-index:4;max-height:340px;overflow:auto;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);font-size:var(--cds-font-size-caption)}
+.sb-pop[hidden]{display:none}
+.sb-pop-kopf{position:sticky;top:0;background:var(--cds-surface-popover);display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:8px 12px;border-bottom:1px solid var(--color-border-line)}
+.sb-zu{font:inherit;color:var(--color-fg-muted);background:none;border:0;padding:2px 6px;cursor:pointer}
+.sb-zu:hover{color:var(--color-fg)}
+.sb .sb-pop ul{list-style:none;padding:8px 12px 12px;gap:10px}
+.sb-prz{padding-left:14px;color:var(--color-fg-muted);margin-top:2px}
+.sb-link{max-width:min(90%,380px);z-index:6}
+.sb-link:empty{display:none}
+.sb-refs a{white-space:nowrap}
+.sb-refs details{display:inline}
+.sb-refs summary{cursor:pointer;color:var(--color-fg-muted)}
+.sb-zeile{display:flex;flex-wrap:wrap;gap:4px var(--cds-gap-lg);align-items:baseline;justify-content:space-between;margin-bottom:var(--cds-gap-sm)}
+.sb-big thead tr:first-child th{border-bottom:0;padding-bottom:2px}
+.sb-big thead tr:last-child th{padding-top:2px;font-weight:400}
+.sb-big td:first-child,.sb-big th:first-child{position:sticky;left:0;z-index:1;background:var(--color-panel);white-space:nowrap}
+.sb-sort{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;white-space:nowrap}
+.sb-sort::after{content:" ↕";opacity:.45}
+[aria-sort="ascending"] .sb-sort::after{content:" ↑";opacity:1}
+[aria-sort="descending"] .sb-sort::after{content:" ↓";opacity:1}
+.sb-f{font:inherit;color:var(--color-fg);background-color:var(--color-bg);border:1px solid var(--color-border-line);border-radius:4px;padding:3px 6px;width:100%;min-width:74px;max-width:190px}
+.sb-titel{min-width:260px}
+.sb-big .sb-refs{min-width:120px}
+.sb-big .sb-refs div{display:inline-block;margin-right:8px}
+.sb-big td:first-child::before,.sb-big th:first-child::before{content:"";position:absolute;top:0;bottom:0;left:-4px;width:4px;background:var(--color-panel)}
+.sb-lab{display:flex;flex-wrap:wrap;gap:3px;min-width:220px}
+.sb-wir{background:color-mix(in oklab,var(--sb-hue) 20%,var(--color-panel));border-color:var(--sb-hue)}
+.sb-pkt{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;background:var(--color-fg-muted)}
+.sb-gut{background:var(--color-ok)}.sb-achtung{background:var(--color-warn)}.sb-schlecht{background:var(--color-bad)}
+@media print{.sb-scroll{overflow:visible;max-height:none}}
+</style>
+<div class="sb">
+  <header>
+    <h1 id="titel">SolidCraft · Arbeitsstand</h1>
+    <p class="sb-lead">Stand <b data-draw="zeit" data-source="stand" data-field="zeit" data-row="0">—</b>.</p>
+  </header>
+
+  <section class="sb-kpis" aria-label="Kennzahlen">
+    <div class="sb-card sb-kpi" id="kpi-issues" data-embeddable><b data-draw="k-issues" data-source="gesamt" data-field="issues" data-row="0">—</b><span>offene Issues</span></div>
+    <div class="sb-card sb-kpi" id="kpi-mitpr" data-embeddable><b data-draw="k-mitpr" data-source="gesamt" data-field="mit_pr" data-row="0">—</b><span>davon mit PR</span></div>
+    <div class="sb-card sb-kpi" id="kpi-meinpr" data-embeddable><b data-draw="k-meinpr" data-source="gesamt" data-field="mein_pr" data-row="0">—</b><span>davon mit eigenem PR</span></div>
+    <div class="sb-card sb-kpi" id="kpi-offen" data-embeddable><b data-draw="k-offen" data-source="gesamt" data-field="prs_offen" data-row="0">—</b><span>offene PRs</span></div>
+    <div class="sb-card sb-kpi" id="kpi-gelandet" data-embeddable><b data-draw="k-gelandet" data-source="gesamt" data-field="prs_gelandet" data-row="0">—</b><span>PRs gelandet</span></div>
+  </section>
+
+  <section>
+    <h2 id="themen">Themen</h2>
+    <p class="sb-mut">Ein Klick auf eine Zahl oder ein Balkenstück zeigt die PRs und Issues dahinter.</p>
+    <div class="sb-legend">
+      <span><span class="sb-key sb-c1"></span>umgesetzt (Issue geschlossen)</span>
+      <span><span class="sb-key sb-c2"></span>offener PR löst das Issue</span>
+      <span><span class="sb-key sb-c3"></span>PR für einen Teil</span>
+      <span><span class="sb-key sb-c4"></span>noch ohne PR</span>
+    </div>
+    <div class="sb-grid" data-draw="karten"></div>
+  </section>
+
+  <!--ZULETZT-->
+  <section>
+    <h2 id="repos">Issues und PRs je Repo</h2>
+    <div class="sb-card sb-scroll">
+      <table data-source="repos" data-row-key="repo">
+        <thead><tr><th data-field="repo">Repo</th><th class="sb-r" data-field="issues">Offene Issues</th><th class="sb-r" data-field="mit_pr">mit PR</th><th class="sb-r" data-field="mein_pr">mit eigenem PR</th><th class="sb-r" data-field="ohne_pr">ohne PR</th><th class="sb-r" data-field="prs_offen">Offene PRs</th><th class="sb-r" data-field="prs_ready">Ready</th><th class="sb-r" data-field="prs_entwurf">Entwurf</th><th class="sb-r" data-field="prs_gelandet">gelandet</th><th class="sb-r" data-field="prs_zurueck">zurückgezogen</th></tr></thead>
+        <tbody data-draw="t-repos"></tbody>
+      </table>
+    </div>
+  </section>
+
+
+
+  <section>
+    <h2 id="alle-prs">Alle PRs</h2>
+    <div class="sb-zeile">
+      <p class="sb-mut"><span data-draw="n-prliste">—</span> <button type="button" class="sb-cnt" data-reset="prliste"><u>Filter zurücksetzen</u></button></p></div>
+    <div class="sb-card sb-scroll sb-big">
+      <table data-source="prliste" data-row-key="id">
+        <thead><tr><th data-field="nr" data-spalte="nr"><button type="button" class="sb-sort" data-tab="prliste" data-spalte="nr">Nr.</button></th><th data-field="repo" data-spalte="repo"><button type="button" class="sb-sort" data-tab="prliste" data-spalte="repo">Repo</button></th><th data-field="titel" data-spalte="titel"><button type="button" class="sb-sort" data-tab="prliste" data-spalte="titel">Titel</button></th><th data-field="status" data-spalte="status"><button type="button" class="sb-sort" data-tab="prliste" data-spalte="status">Status</button></th><th data-field="thema" data-spalte="thema"><button type="button" class="sb-sort" data-tab="prliste" data-spalte="thema">Thema</button></th><th data-field="loest" data-spalte="loest"><button type="button" class="sb-sort" data-tab="prliste" data-spalte="loest">Löst</button></th><th data-field="teil" data-spalte="teil"><button type="button" class="sb-sort" data-tab="prliste" data-spalte="teil">Teil von</button></th><th data-field="prs" data-spalte="prs"><button type="button" class="sb-sort" data-tab="prliste" data-spalte="prs">Relevante PRs</button></th><th data-field="ci" data-spalte="ci"><button type="button" class="sb-sort" data-tab="prliste" data-spalte="ci">CI</button></th><th data-field="review" data-spalte="review"><button type="button" class="sb-sort" data-tab="prliste" data-spalte="review">Review</button></th><th data-field="konflikt" data-spalte="konflikt"><button type="button" class="sb-sort" data-tab="prliste" data-spalte="konflikt">Konflikt mit main</button></th><th data-field="labels" data-spalte="labels"><button type="button" class="sb-sort" data-tab="prliste" data-spalte="labels">Labels</button></th><th data-field="erstellt" data-spalte="erstellt"><button type="button" class="sb-sort" data-tab="prliste" data-spalte="erstellt">Erstellt</button></th><th data-field="push" data-spalte="push"><button type="button" class="sb-sort" data-tab="prliste" data-spalte="push">Letzter Push</button></th><th data-field="kommentar" data-spalte="kommentar"><button type="button" class="sb-sort" data-tab="prliste" data-spalte="kommentar">Letzter Kommentar</button></th><th data-field="letzte" data-spalte="letzte" aria-sort="descending"><button type="button" class="sb-sort" data-tab="prliste" data-spalte="letzte">Letzte Interaktion</button></th></tr><tr><th><input type="search" class="sb-f" data-tab="prliste" data-spalte="nr" placeholder="Filtern" aria-label="Nr. filtern"></th><th><select class="sb-f" data-draw="f-wahl" data-tab="prliste" data-spalte="repo" aria-label="Repo filtern"></select></th><th><input type="search" class="sb-f" data-tab="prliste" data-spalte="titel" placeholder="Filtern" aria-label="Titel filtern"></th><th><select class="sb-f" data-draw="f-wahl" data-tab="prliste" data-spalte="status" aria-label="Status filtern"></select></th><th><select class="sb-f" data-draw="f-wahl" data-tab="prliste" data-spalte="thema" aria-label="Thema filtern"></select></th><th><input type="search" class="sb-f" data-tab="prliste" data-spalte="loest" placeholder="Filtern" aria-label="Löst filtern"></th><th><input type="search" class="sb-f" data-tab="prliste" data-spalte="teil" placeholder="Filtern" aria-label="Teil von filtern"></th><th><input type="search" class="sb-f" data-tab="prliste" data-spalte="prs" placeholder="Filtern" aria-label="Relevante PRs filtern"></th><th><select class="sb-f" data-draw="f-wahl" data-tab="prliste" data-spalte="ci" aria-label="CI filtern"></select></th><th><select class="sb-f" data-draw="f-wahl" data-tab="prliste" data-spalte="review" aria-label="Review filtern"></select></th><th><select class="sb-f" data-draw="f-wahl" data-tab="prliste" data-spalte="konflikt" aria-label="Konflikt mit main filtern"></select></th><th><select class="sb-f" data-draw="f-wahl" data-tab="prliste" data-spalte="labels" aria-label="Labels filtern"></select></th><th><input type="search" class="sb-f" data-tab="prliste" data-spalte="erstellt" placeholder="Filtern" aria-label="Erstellt filtern"></th><th><input type="search" class="sb-f" data-tab="prliste" data-spalte="push" placeholder="Filtern" aria-label="Letzter Push filtern"></th><th><input type="search" class="sb-f" data-tab="prliste" data-spalte="kommentar" placeholder="Filtern" aria-label="Letzter Kommentar filtern"></th><th><input type="search" class="sb-f" data-tab="prliste" data-spalte="letzte" placeholder="Filtern" aria-label="Letzte Interaktion filtern"></th></tr></thead>
+        <tbody data-draw="t-prliste"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2 id="ui-review">Braucht ein UI-Review</h2>
+    <div class="sb-zeile"><p class="sb-mut"><b data-draw="u-alle" data-source="uisumme" data-field="alle" data-row="0">—</b> offene PRs und Issues in SolidCraft tragen „needs-ui-review“, <b data-draw="u-eigene" data-source="uisumme" data-field="eigene" data-row="0">—</b> davon von maxwxyz.</p>
+      <p class="sb-mut"><span data-draw="n-uireview">—</span> <button type="button" class="sb-cnt" data-reset="uireview"><u>Filter zurücksetzen</u></button></p></div>
+    <div class="sb-card sb-scroll sb-big">
+      <table data-source="uireview" data-row-key="id">
+        <thead><tr><th data-field="nr" data-spalte="nr"><button type="button" class="sb-sort" data-tab="uireview" data-spalte="nr">Nr.</button></th><th data-field="art" data-spalte="art"><button type="button" class="sb-sort" data-tab="uireview" data-spalte="art">Art</button></th><th data-field="titel" data-spalte="titel"><button type="button" class="sb-sort" data-tab="uireview" data-spalte="titel">Titel</button></th><th data-field="autor" data-spalte="autor"><button type="button" class="sb-sort" data-tab="uireview" data-spalte="autor">Von</button></th><th data-field="status" data-spalte="status"><button type="button" class="sb-sort" data-tab="uireview" data-spalte="status">Status</button></th><th data-field="ci" data-spalte="ci"><button type="button" class="sb-sort" data-tab="uireview" data-spalte="ci">CI</button></th><th data-field="konflikt" data-spalte="konflikt"><button type="button" class="sb-sort" data-tab="uireview" data-spalte="konflikt">Konflikt mit main</button></th><th data-field="labels" data-spalte="labels"><button type="button" class="sb-sort" data-tab="uireview" data-spalte="labels">Labels</button></th><th data-field="erstellt" data-spalte="erstellt"><button type="button" class="sb-sort" data-tab="uireview" data-spalte="erstellt">Erstellt</button></th><th data-field="push" data-spalte="push"><button type="button" class="sb-sort" data-tab="uireview" data-spalte="push">Letzter Push</button></th><th data-field="kommentar" data-spalte="kommentar"><button type="button" class="sb-sort" data-tab="uireview" data-spalte="kommentar">Letzter Kommentar</button></th><th data-field="letzte" data-spalte="letzte" aria-sort="descending"><button type="button" class="sb-sort" data-tab="uireview" data-spalte="letzte">Letzte Interaktion</button></th></tr><tr><th><input type="search" class="sb-f" data-tab="uireview" data-spalte="nr" placeholder="Filtern" aria-label="Nr. filtern"></th><th><select class="sb-f" data-draw="f-wahl" data-tab="uireview" data-spalte="art" aria-label="Art filtern"></select></th><th><input type="search" class="sb-f" data-tab="uireview" data-spalte="titel" placeholder="Filtern" aria-label="Titel filtern"></th><th><select class="sb-f" data-draw="f-wahl" data-tab="uireview" data-spalte="autor" aria-label="Von filtern"></select></th><th><select class="sb-f" data-draw="f-wahl" data-tab="uireview" data-spalte="status" aria-label="Status filtern"></select></th><th><select class="sb-f" data-draw="f-wahl" data-tab="uireview" data-spalte="ci" aria-label="CI filtern"></select></th><th><select class="sb-f" data-draw="f-wahl" data-tab="uireview" data-spalte="konflikt" aria-label="Konflikt mit main filtern"></select></th><th><select class="sb-f" data-draw="f-wahl" data-tab="uireview" data-spalte="labels" aria-label="Labels filtern"></select></th><th><input type="search" class="sb-f" data-tab="uireview" data-spalte="erstellt" placeholder="Filtern" aria-label="Erstellt filtern"></th><th><input type="search" class="sb-f" data-tab="uireview" data-spalte="push" placeholder="Filtern" aria-label="Letzter Push filtern"></th><th><input type="search" class="sb-f" data-tab="uireview" data-spalte="kommentar" placeholder="Filtern" aria-label="Letzter Kommentar filtern"></th><th><input type="search" class="sb-f" data-tab="uireview" data-spalte="letzte" placeholder="Filtern" aria-label="Letzte Interaktion filtern"></th></tr></thead>
+        <tbody data-draw="t-uireview"></tbody>
+      </table>
+    </div>
+  </section>
+
+
+  <details class="sb-mut"><summary>So wird gezählt</summary>
+    <p>Gezählt sind nur Issues, die maxwxyz angelegt hat, und PRs von maxwxyz. Ein PR gilt als verlinkt, wenn er das Issue im Titel nennt oder als gelöst oder als Teil davon angibt. Eine bloße Erwähnung zählt nicht. In den Prozenten fehlen die Sammelissues selbst und Issues, die nicht umgesetzt werden sollen. Jedes Issue und jeder PR steht in genau einem Thema, die Zuordnung ist von mir. In scx übernimmt der Maintainer PRs von Hand, dort zählt „Merged into main“ als gelandet. Fortschritt und Uhrzeiten sind Schätzungen.</p>
+  </details>
+  <div class="sb-tip sb-link" data-draw="tip" role="tooltip"></div>
+</div>
+<script>/*DATEN*/
+const dash=(()=>{const D=window.DATEN,R={},F={};return{colors:['#4a7fc1'],
+data:i=>i in F?{status:'ok',data:F[i].fn(...F[i].inputs.map(k=>D[k]))}:i in D?{status:'ok',data:D[i]}:{status:'error'},
+calc:(n,o)=>{F[n]=o},draw:(n,f)=>{if(f)R[n]=f;if(R[n])document.querySelectorAll('[data-draw="'+n+'"]').forEach(e=>R[n](e))}}})();
+</script>
+<script>
+const REPO={SC:['tangency-labs/solidcraft',''],SX:['tangency-labs/scx','scx '],FC:['tangency-labs/fieldcraft','FieldCraft '],CM:['cadmpeg/cadmpeg','cadmpeg ']};
+document.querySelectorAll('.sb').forEach(e=>e.style.setProperty('--sb-hue',dash.colors[0]));
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const ok=id=>{const g=dash.data(id);return g.status==='ok'&&g.data?g.data:null};
+let quelle=null,karte=new Map();
+const eintraege=()=>ok('eintraege')||[];
+const eintrag=x=>{const d=eintraege();if(d!==quelle){quelle=d;karte=new Map(d.map(r=>[r.id,r]))}return karte.get(x)};
+const merke=(a,x)=>{a.dataset.gh=x;const r=eintrag(x);if(r)a.setAttribute('aria-label',`${r.art} ${x.slice(3)}: ${r.titel}`)};
+const url=x=>{const [r,n]=x.split(':'),e=eintrag(x);return REPO[r]&&/^\d+$/.test(n)?`https://github.com/${REPO[r][0]}/${e&&e.art==='PR'?'pull':'issues'}/${n}`:null};
+const verweis=(x,text)=>{const u=url(x);if(!u)return document.createTextNode(text);const a=el('a',null,text);a.href=u;a.target='_blank';a.rel='noopener';return a};
+const links=(box,s)=>{String(s||'').split(' ').filter(Boolean).forEach((x,i)=>{const [r,n]=x.split(':');if(!REPO[r]||!/^\d+$/.test(n))return;
+  if(i)box.append(', ');const a=document.createElement('a');a.href=`https://github.com/${REPO[r][0]}/issues/${n}`;a.target='_blank';a.rel='noopener';a.textContent=REPO[r][1]+n;merke(a,x);box.append(a)})};
+dash.calc('gesamt',{inputs:['repos'],title:'Summen über alle Repos',description:'Zeilen der Repo-Tabelle addiert.',fn:(repos)=>{const s=k=>repos.reduce((a,r)=>a+Number(r[k]),0);return [{issues:s('issues'),mit_pr:s('mit_pr'),mein_pr:s('mein_pr'),prs_offen:s('prs_offen'),prs_entwurf:s('prs_entwurf'),prs_gelandet:s('prs_gelandet')}]}});
+const one=(name,id,f,s='')=>dash.draw(name,e=>{const d=ok(id);e.textContent=d&&d[0]?d[0][f]+s:'—'});
+one('k-issues','gesamt','issues');one('k-mitpr','gesamt','mit_pr');one('k-meinpr','gesamt','mein_pr');one('k-offen','gesamt','prs_offen');one('k-gelandet','gesamt','prs_gelandet');
+dash.draw('zeit',e=>{const d=ok('stand');if(!d){e.textContent='—';return}const m=/^(\d+)-(\d+)-(\d+) (.*)$/.exec(d[0].zeit);e.textContent=m?`${m[3]}.${m[2]}.${m[1]}, ${m[4]} Uhr`:d[0].zeit});
+let offen=null;
+const zu=()=>{offen=null;document.querySelectorAll('.sb-pop').forEach(p=>{p.hidden=true;p.replaceChildren()});document.querySelectorAll('.sb-cnt[aria-expanded]').forEach(b=>b.setAttribute('aria-expanded','false'))};
+document.addEventListener('click',e=>{if(offen&&e.target.closest&&!e.target.closest('.sb-pop,.sb-cnt,.sb-bar'))zu()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(offen){const b=document.querySelector('.sb-cnt[aria-expanded="true"]');zu();if(b)b.focus()}zeigeTitel(null)}});
+let ziel=null;
+const zeigeTitel=a=>{if(ziel===a)return;ziel=a;dash.draw('tip')};
+dash.draw('tip',e=>{const r=ziel&&ziel.isConnected?eintrag(ziel.dataset.gh):null,s=e.closest('.sb');e.replaceChildren();if(!r||!s)return;
+  e.append(el('div','sb-mut',`${r.art} ${r.id.slice(3)}, ${r.zustand}`),el('div',null,r.titel));
+  const b=s.getBoundingClientRect(),a=ziel.getBoundingClientRect();e.style.left=Math.max(0,Math.min(a.left-b.left,b.width-e.offsetWidth))+'px';e.style.top=(a.bottom-b.top+6)+'px'});
+document.querySelectorAll('.sb').forEach(s=>{const an=e=>zeigeTitel(e.target.closest?e.target.closest('a[data-gh]'):null);
+  s.addEventListener('pointerover',e=>{if(e.pointerType!=='touch')an(e)});s.addEventListener('pointerleave',()=>zeigeTitel(null));s.addEventListener('focusin',e=>{if(e.target.matches(':focus-visible'))an(e)});s.addEventListener('focusout',()=>zeigeTitel(null));s.addEventListener('scroll',()=>zeigeTitel(null),true)});
+dash.draw('karten',e=>{const d=ok('themen'),s=ok('sitzungen')||[];e.replaceChildren();if(!d)return;
+  d.forEach(t=>{const w='id='+encodeURIComponent(t.id),c=el('article','sb-card sb-topic');c.id='thema-'+t.id;c.setAttribute('data-embeddable','');
+    const m=(f,x)=>{const y=el('b',null,x==null?t[f]:x);y.dataset.source='themen';y.dataset.field=f;y.dataset.where=w;return y};
+    c.append(el('h3',null,t.thema));
+    const p=el('div','sb-pct');p.append(m('prozent_fertig',t.prozent_fertig+' %'),el('span','sb-mut','umgesetzt'));
+    const q=el('span','sb-mut');q.append('· mit offenen PRs ');const z=m('prozent_mit_pr',t.prozent_mit_pr+' %');z.style.font='inherit';q.append(z);p.append(q);c.append(p);
+    const S=[['fertig','sb-c1','umgesetzt'],['loest','sb-c2','PR löst es'],['teil','sb-c3','PR für einen Teil'],['ohne','sb-c4','ohne PR']];
+    const bar=el('div','sb-bar');bar.setAttribute('role','img');bar.setAttribute('aria-label',t.thema+': '+S.map(x=>t[x[0]]+' '+x[2]).join(', ')+' von '+t.issues+' Issues');bar.dataset.source='themen';
+    const tip=el('div','sb-tip');tip.hidden=true;const n=el('div','sb-nums');
+    const pop=el('div','sb-pop');pop.hidden=true;pop.id='liste-'+t.id;pop.dataset.source='eintraege';pop.setAttribute('role','dialog');
+    const knopf={},auf=(f,name)=>{if(offen&&offen.t===t.id&&offen.f===f){zu();return}zu();offen={t:t.id,f,y:0};zeige(f,name)};
+    const zeige=(f,name)=>{const b=knopf[f];if(!b)return;b.setAttribute('aria-expanded','true');tip.hidden=true;
+      const k=el('div','sb-pop-kopf'),x=el('button','sb-zu','Schließen');x.type='button';x.addEventListener('click',()=>{zu();b.focus()});k.append(el('b',null,`${t[f]} ${Number(t[f])===1?'Issue':'Issues'}: ${name}`),x);
+      const u=el('ul');eintraege().filter(r=>r.t===t.id&&r.stufe===f).sort((a,b)=>a.id.slice(0,2)===b.id.slice(0,2)?b.id.slice(3)-a.id.slice(3):a.id<b.id?-1:1).forEach(r=>{const l=el('li');const [q,n]=r.id.split(':');l.append(verweis(r.id,REPO[q][1]+n+' '+r.titel));
+        r.prs.split(' ').filter(Boolean).forEach(p=>{const e=eintrag(p),[pq,pn]=p.split(':'),z=el('div','sb-prz');z.append('PR ',verweis(p,REPO[pq][1]+pn+(e?' '+e.titel:'')),e?` (${e.zustand})`:'');l.append(z)});
+        if(!r.prs&&f==='fertig')l.append(el('div','sb-prz','ohne verlinkten PR geschlossen'));u.append(l)});
+      pop.setAttribute('aria-label',t.thema+': '+name);pop.replaceChildren(k,u);pop.style.top=(n.offsetTop+n.offsetHeight+6)+'px';pop.hidden=false;pop.scrollTop=offen.y;pop.onscroll=()=>{if(offen)offen.y=pop.scrollTop}};
+    S.forEach(([f,k,name])=>{if(!Number(t[f]))return;const i=el('i',k);i.style.flex=`${t[f]} 1 0`;
+      const show=()=>{tip.textContent=`${t[f]} von ${t.issues} Issues: ${name}`;tip.hidden=false;tip.style.top=(bar.offsetTop+18)+'px';tip.style.left=Math.max(8,Math.min(i.offsetLeft,c.clientWidth-tip.offsetWidth-8))+'px'};
+      i.addEventListener('pointerenter',show);i.addEventListener('click',()=>auf(f,name));i.addEventListener('pointerleave',()=>{tip.hidden=true});bar.append(i)});
+    c.append(bar,tip);
+    S.forEach(([f,k,x])=>{const r=el('span'),leer=!Number(t[f]),b=leer?r:el('button','sb-cnt');b.append(el('span','sb-key '+k),m(f),' ',el(leer?'span':'u',null,x));
+      if(!leer){b.type='button';b.setAttribute('aria-expanded','false');b.setAttribute('aria-controls',pop.id);b.addEventListener('click',()=>auf(f,x));knopf[f]=b;r.append(b)}n.append(r)});c.append(n,pop);
+    const f=el('div','sb-foot');
+    const pr=el('span');pr.append('PRs: ',m('prs'),', offen ',m('prs_offen'));if(Number(t.prs_entwurf))pr.append(' (',m('prs_entwurf'),' Entwurf)');pr.append(', gelandet ',m('prs_gelandet'));f.append(pr);
+    if(t.sammel){const g=el('span','','Sammelissue: ');links(g,t.sammel);f.append(g)}
+    const l=s.filter(x=>x.t===t.id);const a=el('span');
+    if(l.length){a.append('Läuft: ');links(a,l.map(x=>x.pr).filter(Boolean).join(' '));if(l.some(x=>!x.pr))a.append(l.some(x=>x.pr)?' und ein Testlauf':'ein Testlauf')}else a.hidden=true;
+    f.append(a);c.append(f);e.append(c);if(offen&&offen.t===t.id){const s=S.find(x=>x[0]===offen.f);if(s)zeige(s[0],s[2])}})});
+const table=(name,id,row)=>dash.draw(name,e=>{const d=ok(id);e.replaceChildren();if(d)d.forEach(r=>{const tr=el('tr');row(r).forEach(td=>tr.append(td));e.append(tr)})});
+table('t-repos','repos',r=>['repo','issues','mit_pr','mein_pr','ohne_pr','prs_offen','prs_ready','prs_entwurf','prs_gelandet','prs_zurueck'].map((k,i)=>el('td',i?'sb-r':'sb-nw',r[k])));
+const mit=(txt,pr,cls)=>{const t=el('td',cls);t.append(txt);if(pr){const s=el('div','sb-mut');links(s,pr);t.append(s)}return t};
+const spalte=s=>{const t=el('td','sb-refs');String(s||'').split(' ').filter(Boolean).forEach(x=>{const z=el('div');links(z,x);t.append(z)});return t};
+const thema=r=>{const t=el('td');t.append(el('span','sb-chip',r.thema));return t};
+const key=(tds,r)=>{tds.key=r.nr;return tds};
+const keyed=(name,id,row)=>dash.draw(name,e=>{const d=ok(id);e.replaceChildren();if(d)d.forEach(r=>{const tr=el('tr');tr.dataset.key=r.nr;row(r).forEach(td=>tr.append(td));e.append(tr)})});
+keyed('t-warte','warteschlange',r=>[thema(r),mit(r.was,r.pr,'sb-w'),el('td',null,r.wartet),el('td',null,r.wer)]);
+dash.calc('prsumme',{inputs:['prliste'],title:'Offene PRs und wer dran ist',description:'Offene PRs gezählt, getrennt danach, auf wen sie warten.',fn:(prliste)=>{const o=prliste.filter(r=>r.status==='Ready'||r.status==='Entwurf');return [{offen:o.length,wir:o.filter(r=>r.wartet==='Wir').length,maintainer:o.filter(r=>r.wartet==='Maintainer').length}]}});
+dash.calc('uisumme',{inputs:['uireview'],title:'UI-Reviews gezählt',description:'Alles mit „needs-ui-review“ und der Teil von maxwxyz.',fn:(uireview)=>[{alle:uireview.length,eigene:uireview.filter(r=>r.autor==='maxwxyz').length}]});
+one('u-alle','uisumme','alle');one('u-eigene','uisumme','eigene');one('p-offen','prsumme','offen');one('p-wir','prsumme','wir');one('p-maint','prsumme','maintainer');
+const START={prliste:()=>({status:'offen'}),uireview:()=>({})},TAB={};Object.keys(START).forEach(t=>{TAB[t]={k:'letzte',r:-1,f:START[t]()}});
+const DATUM=['erstellt','push','kommentar','letzte'],REFS=['loest','teil','prs'];
+const zeit=s=>{const d=new Date(s);return s&&!isNaN(d)?d.toLocaleString('de-DE',{day:'2-digit',month:'2-digit',year:'2-digit',hour:'2-digit',minute:'2-digit'}):''};
+const worte=(r,k)=>DATUM.includes(k)?zeit(r[k])+(k==='kommentar'?' '+r.kommentar_von:''):REFS.includes(k)?r[k].split(' ').filter(Boolean).map(x=>{const e=eintrag(x);return REPO[x.slice(0,2)][1]+x.slice(3)+' '+(e?e.titel:'')}).join(' '):String(r[k]??'');
+const passt=(r,k,v,wahl)=>{if(!v)return true;if(k==='status'&&v==='offen')return r.status==='Ready'||r.status==='Entwurf'||r.status==='offen';
+  if(k==='hinweise')return v==='mit'?Number(r.hinweise)>0:Number(r.hinweise)===0;if(k==='labels')return v==='ohne Label'?!r.labels:r.labels.split(', ').includes(v);
+  if(wahl)return String(r[k])===v;const w=worte(r,k).toLowerCase();return v.toLowerCase().split(/\s+/).filter(Boolean).every(x=>w.includes(x))};
+const WAHL=new Set(['art','autor','status','ci','konflikt','labels','repo','wartet','thema','review','hinweise']);
+const rang=(r,k)=>k==='nr'||k==='hinweise'?Number(r[k]):REFS.includes(k)?(r[k]?Number(r[k].split(' ')[0].slice(3)):''):String(r[k]??'');
+const zeilen=t=>{const s=TAB[t],d=ok(t);if(!d)return null;const f=Object.entries(s.f);
+  return d.filter(r=>f.every(([k,v])=>passt(r,k,v,WAHL.has(k)))).sort((a,b)=>{const x=rang(a,s.k),y=rang(b,s.k);if(x===''||y==='')return x===y?b.nr-a.nr:x===''?1:-1;
+    const c=typeof x==='number'?x-y:DATUM.includes(s.k)?(x<y?-1:x>y?1:0):x.localeCompare(y,'de');return c?c*s.r:b.nr-a.nr})};
+const neu=t=>{dash.draw('t-'+t);dash.draw('n-'+t)};
+const PUNKT={'grün':'sb-gut','rot':'sb-schlecht','läuft':'sb-achtung','ja':'sb-schlecht','nein':'sb-gut','angenommen':'sb-gut','angenommen, neuer Stand':'sb-achtung','Änderung verlangt':'sb-schlecht'};
+const zelle=(r,k)=>{const x=el('td');
+  if(k==='nr'){x.append(verweis(r.id,String(r.nr)));return x}
+  if(k==='titel'){x.className='sb-titel';x.append(verweis(r.id,r.titel));return x}
+  if(REFS.includes(k)){x.className='sb-refs';const l=r[k].split(' ').filter(Boolean),z=(b,q)=>q.forEach(y=>{const c=el('div');links(c,y);b.append(c)});z(x,l.slice(0,4));if(l.length>4){const m=el('details');m.append(el('summary',null,`${l.length-4} weitere`));z(m,l.slice(4));x.append(m)}return x}
+  if(k==='labels'){const b=el('div','sb-lab');r.labels.split(', ').filter(Boolean).forEach(y=>b.append(el('span','sb-chip',y)));x.append(b);return x}
+  if(k==='wartet'){if(r.wartet)x.append(el('span','sb-chip'+(r.wartet==='Wir'?' sb-wir':''),r.wartet));return x}
+  if(k==='ci'||k==='konflikt'||k==='review'){x.className='sb-nw';if(r[k]){if(PUNKT[r[k]])x.append(el('span','sb-pkt '+PUNKT[r[k]]));x.append(r[k])}return x}
+  if(DATUM.includes(k)){x.className='sb-nw';x.append(zeit(r[k]));if(k==='kommentar'&&r.kommentar_von)x.append(el('div','sb-mut',r.kommentar_von));return x}
+  if(k==='schritt')x.className='sb-w';if(k==='hinweise'){x.className='sb-r';x.textContent=r.status==='Ready'||r.status==='Entwurf'?r.hinweise:'';return x}
+  x.append(String(r[k]??''));return x};
+Object.keys(TAB).forEach(t=>{
+  dash.draw('t-'+t,e=>{const l=zeilen(t);e.replaceChildren();if(!l)return;const tab=e.closest('table'),K=[...tab.querySelectorAll('th[data-spalte]')].map(h=>h.dataset.spalte);
+    if(!l.length){const z=el('tr'),c=el('td',null,'Kein Eintrag passt zu diesen Filtern.');c.colSpan=K.length;z.append(c);e.append(z);return}
+    const b=document.createDocumentFragment();l.forEach(r=>{const z=el('tr');z.dataset.key=r.id;K.forEach(k=>z.append(zelle(r,k)));b.append(z)});e.append(b)});
+  dash.draw('n-'+t,e=>{const d=ok(t),l=zeilen(t);e.textContent=d?`${l.length} von ${d.length} angezeigt.`:'—'})});
+dash.draw('f-wahl',e=>{const {tab:t,spalte:k}=e.dataset,d=ok(t)||[],w=TAB[t].f[k]||'';let o;
+  if(k==='hinweise')o=['mit','ohne'];else if(k==='labels')o=[...new Set(d.flatMap(r=>r.labels.split(', ').filter(Boolean)))].sort().concat(['ohne Label']);
+  else o=[...new Set(d.map(r=>String(r[k])).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'de'));
+  if(k==='autor'&&o.includes('maxwxyz'))o=['maxwxyz',...o.filter(x=>x!=='maxwxyz')];
+  const q=o.map(x=>new Option(x,x));if(k==='status'&&t==='prliste')q.unshift(new Option('offen','offen'));
+  e.replaceChildren(new Option('alle',''),...q);e.value=w;e.onchange=()=>{TAB[t].f[k]=e.value;neu(t)}});
+let warte=0;
+document.querySelectorAll('input.sb-f').forEach(i=>i.addEventListener('input',()=>{clearTimeout(warte);warte=setTimeout(()=>{TAB[i.dataset.tab].f[i.dataset.spalte]=i.value.trim();neu(i.dataset.tab)},120)}));
+document.querySelectorAll('.sb-sort').forEach(b=>b.addEventListener('click',()=>{const s=TAB[b.dataset.tab],k=b.dataset.spalte;if(s.k===k)s.r=-s.r;else{s.k=k;s.r=DATUM.includes(k)||k==='nr'||k==='hinweise'?-1:1}
+  const h=b.closest('tr');if(h)h.querySelectorAll('th').forEach(x=>{if(x.dataset.spalte===s.k)x.setAttribute('aria-sort',s.r>0?'ascending':'descending');else x.removeAttribute('aria-sort')});neu(b.dataset.tab)}));
+document.querySelectorAll('[data-reset]').forEach(b=>b.addEventListener('click',()=>{const t=b.dataset.reset;TAB[t].f=START[t]();document.querySelectorAll(`input.sb-f[data-tab="${t}"]`).forEach(i=>{i.value=''});dash.draw('f-wahl');neu(t)}));
+let kopfruf=0;
+const koepfe=()=>{kopfruf=0;document.querySelectorAll('.sb-scroll').forEach(b=>{const h=b.querySelector('thead');if(!h)return;let o=0;
+  for(let p=b.parentElement;p&&p!==document.body;p=p.parentElement)if(/auto|scroll/.test(getComputedStyle(p).overflowY))o=Math.max(o,p.getBoundingClientRect().top);
+  const r=b.getBoundingClientRect();b.style.setProperty('--kopf',Math.max(0,Math.min(o-r.top,r.height-h.offsetHeight-40))+'px')})};
+const kopfplan=()=>{if(!kopfruf)kopfruf=requestAnimationFrame(koepfe)};
+document.addEventListener('scroll',kopfplan,{capture:true,passive:true});window.addEventListener('resize',kopfplan);
+</script>
+</main></body></html>

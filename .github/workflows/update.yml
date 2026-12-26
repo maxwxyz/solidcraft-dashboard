@@ -1,0 +1,38 @@
+name: Update the overview
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      TZ: Europe/Berlin
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read the public numbers and write the page
+        working-directory: build
+        run: |
+          mkdir -p out
+          printf '{"stand":[{"zeit":"%s"}],"sitzungen":[],"warteschlange":[],"termine":[],"naechste":[]}' "$(date '+%Y-%m-%d %H:%M')" > hand.json
+          for f in issues_holen prs_holen pr_details thema titel_holen stand pr_tabelle; do
+            python3 $f.py > $f.log 2>&1 || { tail -5 $f.log; exit 1; }
+            if grep -q ERR $f.log; then grep -m3 ERR $f.log; exit 1; fi
+          done
+          python3 seite.py ../index.html
+      - name: Publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Refresh the numbers"
+          git push -q
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent

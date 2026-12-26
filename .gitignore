@@ -1,0 +1,3 @@
+build/*.json
+build/out/
+__pycache__/

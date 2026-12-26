@@ -1,0 +1,100 @@
+import json,re,collections,subprocess
+def r(s):
+    o=set()
+    for p in s.replace(' ','').split(','):
+        if not p: continue
+        a,_,b=p.partition('-'); o|=set(range(int(a),int(b or a)+1))
+    return o
+T=collections.OrderedDict([
+('scx','scx, der neue Kernel'),('pmi','PMI und Zeichnungen'),('step','STEP AP242 und Austausch'),('move','Transform, Move und Align'),('insp','Inspect'),('tol','Toleranzrechnung'),('sign','Richtige Zeichen'),('norm','Standards'),('ds','UI: Design System, Eingabefelder und Ziehgriffe'),('re','Reverse Engineering'),('gsd','3D-Kurven und Flächen'),('eng','Engineering Review und Maschinenelemente'),('late','Späte Änderungen und Baugruppen'),('konst','Konstruktionsgeometrie und Schwerpunkt'),('view','Ansicht, Navigation und Farben'),('mod','Rippen, Rundungen und Formteile'),('skiz','Skizze'),('qual','Fehler aus der Code-Prüfung'),('fc','FieldCraft (läuft aus)')])
+SC='tangency-labs/solidcraft'; SX='tangency-labs/scx'; FC='tangency-labs/fieldcraft'; CM='cadmpeg/cadmpeg'
+IM={SC:{
+'step':r('36561,36562,36564,36565,36631-36637,36639-36644,36646-36648,37706,39239,39233-39236,38932-38934,40820-40826,39295,37879,36921,38195,39407,39408,37724'),
+'pmi':r('36548-36556,36558-36560,36566,36625-36630,36649,38801,39134,39544,39568,37702-37705,39424'),
+'tol':r('36583,36586-36588,36590-36593,36599-36601,36603-36606,36609-36612,36658,40190'),
+'norm':r('40773-40781'),
+ 'insp':r('41441,41443,41444,36392,36508,36510,36652,37678,37679,37691,37701,37717-37720,37731,37732,37734,37735,37739,37750,39276-39278,39280-39291,39150,39158,38920,40153,40154,40207,40895,40896,40930'),
+'move':r('37728,37736-37738,39475,39481,40872'),
+'re':r('36509,37754-37756,37825-37831,37833-37836,39293,39294,39296,39298'),
+'ds':r('39149,39151,39153-39157,39159,39161,39314-39321,40242,40243,40625,36466,38913,41195,41259-41270,41358,41397,41421,41422,41428'),
+'gsd':r('36473,36768,39396,40197-40206,40208'),
+'konst':r('36615,36618-36623'),
+'mod':r('36397,36419,36462,36490-36498,36512,36517,36518,36557,36666-36672,37693-37696,37699,37700,39109,39381'),
+'view':r('41450,36351,36375,36401,36854,36863,36879,37692,37715,37843-37846,37912,37935,38903-38905,40301,40987'),
+'skiz':r('41399,41400'),'sign':r('36515,40330-40335,41423'),'late':r('39267-39272,36919,37710'),
+'eng':r('36614,36650,36651,36653,36655-36657,36659,36661-36663'),
+'qual':r('39367-39377,39383-39395,39397-39406,39409-39416,40535')},
+SX:{'scx':r('417-436,521-526,560-562,610,635-658,669')},
+FC:{'fc':r('1647,1779-1792,1849')},CM:{'pmi':r('4949,4952,4953'),'step':r('4945-4948,4950,4951,4954-4962')}}
+PM={SC:{
+'step':r('38945,39072,39075,39524,39704,39705,40225,40226,40238,40249,40278,40279,38198,38944,38947,39575,40678,40761-40763,40769,40815,40829-40831,40860,40881,40894,40900,40949,40970,40971,40996,41008,41012,41224'),
+'pmi':r('38806,38946,38951,39047,39068,39140,39179,39513,39549,39563,39564,39701,39703,39430,40676,40677,40681,40933,40943,40964,40980,41024'),
+'tol':r('39603,40178,40179,40280,40281,40292,40295-40297,40357-40361'),
+'insp':r('36393,36514,37712,37892,39706,40157,40164,40166,40181,40194,40235,40421,40219,40227,40231,40282,40558,40559,36470,37752,40706,40727,40885,40926,40931,40948,40765,40997,41010'),
+'move':r('37748,37749,37751,37763,38893,39559,40139,40162,40498,40499,40874,40955'),
+'re':r('37894,39573,39574,40137,40138,40634,39571,39572,39576,41217'),
+'ds':r('41404-41408,41425,41426,41431,39172-39174,39683,39692,40135,40136,40141,40150,40220,40221,40475,40476,40626,38914,36471,36484,41157,41203'),
+'gsd':r('36475,36770,40232-40234'),'konst':r('36624,40308-40310'),
+'mod':r('36394,36396,36441,36465,36500-36502,36505,36580,36693-36697,36398,36400,36499,36503,36519,36563,39145'),
+'view':r('36352,36373,36379,36402,36893,36894,37711,37875,37910,37936,38907,40395,36892,37913'),
+'sign':r('36516,40339-40342,40366,41424'),'qual':r('40537')},
+SX:{},FC:{'fc':r('1793-1799')},CM:{}}
+ROOT={'norm':[(SC,40773)],'scx':[(SX,436),(SX,526),(SX,635)],'step':[(SC,13736),(CM,4950)],'pmi':[(SC,18275)],'tol':[(SC,36583)],'insp':[(SC,39276)],'move':[],'re':[(SC,37825)],'ds':[(SC,39161),(SC,39314),(SC,39319),(SC,41259)],'gsd':[(SC,40208)],'sign':[(SC,40330)],'late':[(SC,39267)],'eng':[(SC,36614)],'fc':[(FC,1792)]}
+SAMMEL={(SC,n) for n in(40773,36583,39276,37825,39161,40208,40330,39267,36614)}|{(SX,436),(SX,526),(SX,635),(FC,1792),(CM,4950)}
+def topic(M,repo,n,d=None):
+    h=[t for t,s in M[repo].items() if n in s]
+    assert len(h)<=1,(repo,n,h)
+    return h[0] if h else d
+KW=re.compile(r'(?i)\b(fix(?:e[sd])?|close[sd]?|resolve[sd]?|part of|implements?|step (?:\d+ )?(?:of|for)|towards|first part of|belongs to)\b[^\n]{0,160}')
+def link(repo,n,p):
+    """2 = löst das Issue, 1 = Teil davon, 0 = nur erwähnt"""
+    b=p.get('body') or ''; pr=p['repository']['nameWithOwner']; pat=re.compile((r'(?<![\w/])#%d\b|'%n if pr==repo else '')+re.escape(repo)+r'(?:#|/issues/)%d\b'%n)
+    best=0
+    if pat.search(p.get('title') or ''): best=1
+    for m in KW.finditer(b):
+        if pat.search(m.group(0)):
+            k=m.group(1).lower(); best=max(best,2 if k[:3] in('fix','clo','res') else 1)
+    return best
+if __name__=='__main__':
+    I=json.load(open('issues2.json')); P=json.load(open('prs.json'))
+    Q='{'+' '.join(f'r{i}:repository(owner:"{rp.split("/")[0]}",name:"{rp.split("/")[1]}"){{'+' '.join(f'i{n["number"]}:issue(number:{n["number"]}){{stateReason}}' for n in I[rp+'|closed'])+'}' for i,rp in enumerate((SC,SX,CM)))+'}'
+    sr=json.loads(subprocess.run(['gh','api','graphql','-f','query='+Q],capture_output=True,text=True).stdout)['data']
+    out=[]; GEL={(k.split('|')[0],p['number']):p['gelandet'] for k,v in P.items() for p in v}
+    for i,rp in enumerate((SC,SX,CM,FC)):
+        for s in('open','closed'):
+            for n in I[rp+'|'+s]:
+                t=topic(IM,rp,n['number']); 
+                if not t: print('OHNE THEMA',rp,n['number'],n['title'][:70]); t='qual'
+                prs={}
+                for x in n['timelineItems']['nodes']:
+                    p=x.get('source') or {}
+                    if p.get('__typename')!='PullRequest': continue
+                    l=link(rp,n['number'],p)
+                    prs[(p['repository']['nameWithOwner'],p['number'])]={'repo':p['repository']['nameWithOwner'],'n':p['number'],'state':p['state'],'draft':p['isDraft'],'me':(p['author'] or {}).get('login')=='maxwxyz','l':l}
+                for c in n['closedByPullRequestsReferences']['nodes']:
+                    q=prs.setdefault((rp,c['number']),{'repo':rp,'n':c['number'],'state':c['state'],'draft':False,'me':(c['author'] or {}).get('login')=='maxwxyz','l':2}); q['l']=2
+                # Eigene PRs auch über ihren eigenen Text zuordnen, GitHub zeigt nicht jeden Verweis.
+                for k,v in P.items():
+                    if k.split('|')[0]!=rp: continue
+                    for p in v:
+                        l=link(rp,n['number'],{**p,'repository':{'nameWithOwner':rp}})
+                        if l and (rp,p['number']) not in prs: prs[(rp,p['number'])]={'repo':rp,'n':p['number'],'state':'MERGED' if k.endswith('|merged') else p['state'],'draft':p['isDraft'],'me':True,'l':l}
+                for q in prs.values(): q['gelandet']=GEL.get((q['repo'],q['n']),q['state']=='MERGED')
+                out.append({'repo':rp,'n':n['number'],'title':n['title'],'state':s,'reason':sr[f'r{i}'][f'i{n["number"]}']['stateReason'] if s=='closed' else None,'t':t,'sammel':(rp,n['number']) in SAMMEL,'prs':list(prs.values())})
+    prs=[]
+    for k,v in P.items():
+        rp,s=k.split('|')
+        for p in v:
+            t=topic(PM,rp,p['number'],'scx' if rp==SX else None)
+            if not t: t=next((x['t'] for x in out if x['repo']==rp and not x['sammel'] and any(q['repo']==rp and q['n']==p['number'] for q in x['prs'])),None)   # sonst das Thema des Issues
+            if not t: print('PR OHNE THEMA',rp,p['number'],p['title'][:70]); t='qual'
+            prs.append({'repo':rp,'n':p['number'],'title':p['title'],'state':s,'gelandet':p['gelandet'],'draft':p['isDraft'],'t':t})
+    json.dump({'issues':out,'prs':prs},open('daten.json','w'))
+    ge=lambda s:{'reason':collections.Counter(x['reason'] for x in out if x['state']=='closed' and x['repo']==s)}
+    for s in(SC,SX,CM): print(s,ge(s))
+    for rp in(SC,SX,FC,CM):
+        o=[x for x in out if x['repo']==rp and x['state']=='open']
+        L=lambda f:len([x for x in o if any(f(p) for p in x['prs'])])
+        print(rp,len(o),'jede Erwähnung',L(lambda p:1),'verlinkt',L(lambda p:p['l']),'davon meine',L(lambda p:p['l'] and p['me']),'offen',L(lambda p:p['l'] and p['state']=='OPEN'),'meine offen',L(lambda p:p['l'] and p['me'] and p['state']=='OPEN'),'löst',L(lambda p:p['l']==2 and p['state']=='OPEN'))
+    print([ (x['n'],x['reason']) for x in out if x['state']=='closed' and x['reason']!='COMPLETED'])
+    print('nur erwähnt, eigener PR:',[(x['n'],[p['n'] for p in x['prs'] if p['me'] and not p['l']]) for x in out if x['state']=='open' and x['repo']==SC and not any(p['l'] for p in x['prs']) and any(p['me'] for p in x['prs'])])

@@ -1,0 +1,45 @@
+import json,collections,datetime,re
+from thema import T,SC,SX,FC,CM,ROOT
+d=json.load(open('daten.json')); K={SC:'SC',SX:'SX',FC:'FC',CM:'CM'}
+jetzt=datetime.datetime.now().astimezone()
+def gilt(p): return p['l'] and (p['state']=='OPEN' or p['gelandet'])   # gelandet: gemergt, in scx auch mit „Merged into main“ geschlossen
+def stufe(x):
+    if x['state']=='closed': return 'weg' if x['reason']=='NOT_PLANNED' else 'fertig'
+    l=[p for p in x['prs'] if gilt(p)]
+    if any(p['l']==2 and p['state']=='OPEN' for p in l): return 'loest'
+    return 'teil' if l else 'ohne'
+def prst(p):
+    if p['state']=='open': return 'entwurf' if p['draft'] else 'ready'
+    return 'gelandet' if p['gelandet'] else 'zurueck'
+themen=[]
+for t,name in T.items():
+    i=[x for x in d['issues'] if x['t']==t and not x['sammel']]; c=collections.Counter(stufe(x) for x in i)
+    p=collections.Counter(prst(x) for x in d['prs'] if x['t']==t); n=c['fertig']+c['loest']+c['teil']+c['ohne']
+    themen.append({'id':t,'thema':name,'issues':n,'fertig':c['fertig'],'loest':c['loest'],'teil':c['teil'],'ohne':c['ohne'],
+      'prozent_fertig':round(100*c['fertig']/n) if n else 0,'prozent_mit_pr':round(100*(c['fertig']+c['loest'])/n) if n else 0,
+      'prs':p['ready']+p['entwurf']+p['gelandet'],'prs_offen':p['ready']+p['entwurf'],'prs_entwurf':p['entwurf'],'prs_gelandet':p['gelandet'],
+      'sammel':' '.join(f'{K[r]}:{n}' for r,n in ROOT.get(t,[]))})
+repos=[]
+for r in(SC,SX,FC,CM):
+    o=[x for x in d['issues'] if x['repo']==r and x['state']=='open']; p=collections.Counter(prst(x) for x in d['prs'] if x['repo']==r)
+    L=lambda f:sum(any(gilt(p) and f(p) for p in x['prs']) for x in o)
+    repos.append({'repo':r.split('/')[1],'issues':len(o),'mit_pr':L(lambda p:1),'mein_pr':L(lambda p:p['me']),'ohne_pr':len(o)-L(lambda p:1),
+      'prs_offen':p['ready']+p['entwurf'],'prs_ready':p['ready'],'prs_entwurf':p['entwurf'],'prs_gelandet':p['gelandet'],'prs_zurueck':p['zurueck']})
+code=[{'label':'thema.py','value':open('thema.py').read(),'type':'code','lang':'python'},{'label':'stand.py','value':open('stand.py').read(),'type':'code','lang':'python'}]
+json.dump({'rows':themen,'meta':code},open('out/themen.json','w'),ensure_ascii=False)
+json.dump({'rows':repos,'meta':code},open('out/repos.json','w'),ensure_ascii=False)
+TI=json.load(open('titel.json')); art=lambda x:TI['titel'].get(x,{}).get('art')
+h=json.load(open('hand.json')); N={t:n for t,n in T.items()}
+for k in('sitzungen','warteschlange'):
+    for x in h[k]: assert x['t'] in N or x['t']=='-',x; x['thema']=N.get(x['t'],'Übergreifend')
+for x in h['sitzungen']:     # PR und Issue in eigenen Spalten; „issue“ in hand.json geht vor
+    r=x['pr'].split(); q=x.get('issue','').split() or [y for y in r if art(y)=='Issue']+[y for p in r for y in TI['issues'].get(p,[])]
+    x['pr']=' '.join(y for y in r if art(y)!='Issue'); x['issue']=' '.join(dict.fromkeys(q))
+for k in('sitzungen','warteschlange','termine','naechste','stand'): json.dump({'rows':h[k]},open(f'out/{k}.json','w'),ensure_ascii=False)
+if __name__=='__main__':
+    for x in d['issues']:
+        l=[p for p in x['prs'] if gilt(p) and p['me']]
+        if x['state']=='open' and not x['sammel'] and l and all(p['gelandet'] for p in l) and any(p['l']==2 for p in l):
+            print('PRÜFEN, OB FERTIG:',x['repo'],x['n'],x['title'][:80],'gelandet',[p['n'] for p in l])
+    for x in themen: print({k:v for k,v in x.items() if k not in('id',)})
+    for x in repos: print(x)
