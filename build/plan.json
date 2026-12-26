@@ -1,15 +1,6 @@
 {
- "stand": "26.12.2026, 23:09",
+ "stand": "26.12.2026, 23:33",
  "laeuft": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Rundung zwischen drei ebenen Flächen: korrigiert, letzter Prüflauf",
-   "pr": "SX:727",
-   "issue": "SX:669",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 93
-  },
   {
    "thema": "PMI und Zeichnungen",
    "text": "Gemessene Punkte gegen Formtoleranzen prüfen",
@@ -18,15 +9,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 90
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Kantenangaben in Zeichnungen: fertig, letzte Tests laufen",
-   "pr": "SC:40933",
-   "issue": "SC:37705",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 95
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -39,9 +21,9 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "PRs mit neuem main prüfen: zwei weitere fertig, vier laufen",
-   "pr": "SC:37875 SC:36697 SC:39075 SC:40220 SC:38914 SC:38951",
-   "issue": "SC:37846 SC:37845 SC:37844 SC:37843 SC:37715 SC:37692 SC:36670 SC:36562 SC:39314 SC:38913 SC:36554",
+   "text": "PRs mit neuem main prüfen: drei laufen noch",
+   "pr": "SC:40220 SC:38914 SC:38951",
+   "issue": "SC:39314 SC:38913 SC:36554",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 92
@@ -227,58 +209,31 @@
    "prozent": 90
   },
   {
-   "thema": "scx, der neue Kernel",
-   "text": "Scharfer Grat zwischen zwei Rundungen: korrigiert, letzter Prüflauf",
-   "pr": "SX:684",
-   "issue": "SX:610",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 92
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Muster im Modell drehen und schieben: Code steht, Tests laufen",
-   "pr": "SC:41534",
-   "issue": "SC:41262",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 50
-  },
-  {
    "thema": "Inspect",
-   "text": "Schnitt als Kasten um Teile: neues main ist drin, Tests laufen",
+   "text": "Schnitt als Kasten um Teile: letzte Tests laufen",
    "pr": "SC:41537",
    "issue": "SC:39286",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 93
+   "prozent": 94
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Rundungen zwischen Flächen: fertig, der Maintainer übernimmt",
-   "pr": "SX:664 SX:665 SX:667 SX:620",
+   "text": "Rundungen zwischen Flächen: fertig, landen der Reihe nach",
+   "pr": "SX:664 SX:665 SX:667 SX:684 SX:620",
    "issue": "SX:610",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 98
+   "prozent": 99
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP lesen: geprüft, wartet auf den Maintainer",
-   "pr": "SX:679",
-   "issue": "SX:424",
+   "text": "Toleranzen an Baugruppen und Punktwolken aus STEP: werden übernommen",
+   "pr": "SX:679 SX:681",
+   "issue": "SX:424 SX:427",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 98
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Körper nach Bauvorschrift aus STEP lesen: korrigiert, letzter Prüflauf",
-   "pr": "SX:715 SX:726 SX:730",
-   "issue": "SX:562",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 95
   },
   {
    "thema": "scx, der neue Kernel",
@@ -291,12 +246,12 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "Einzelprüfung: drei weitere fertig, sechs laufen",
-   "pr": "SC:38893 SC:39559 SC:40964 SC:39564 SC:40233 SC:39179 SC:40558 SC:40681 SC:37894",
-   "issue": "SC:29508 SC:39481 SC:37703 SC:36548 SC:40200 SC:39134 SC:39290 SC:36566 SC:36560 SC:36552 SC:37826",
+   "text": "Einzelprüfung: fünf laufen noch",
+   "pr": "SC:39564 SC:40233 SC:39179 SC:40558 SC:40681",
+   "issue": "SC:36548 SC:40200 SC:39134 SC:39290 SC:36566 SC:36560 SC:36552",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 80
+   "prozent": 85
   },
   {
    "thema": "scx, der neue Kernel",
@@ -309,9 +264,9 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Griffe zum Ziehen: 41532 fertig, Hole-Fenster in Arbeit",
-   "pr": "SC:41532 SC:41533 SC:41203",
-   "issue": "SC:41261 SC:41260 SC:41195 SC:33761",
+   "text": "Griffe für Löcher, Grundkörper und Muster: an neues main anpassen",
+   "pr": "SC:41533 SC:41203 SC:41534",
+   "issue": "SC:41261 SC:41262 SC:41195 SC:33761",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 45
@@ -324,15 +279,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 80
-  },
-  {
-   "thema": "Transform, Move und Align",
-   "text": "Undo nach bearbeitetem Move/Copy: Korrektur fertig, Bilder fehlen noch",
-   "pr": "SC:41666",
-   "issue": "SC:41665",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 75
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -377,16 +323,34 @@
    "issue": "SX:762",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 92
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Skizzenkurve mit kleiner Schleife ablehnen: geschrieben, CI prüft",
-   "pr": "SX:745",
-   "issue": "SX:738",
+   "text": "Sweep über zwei Gegenbögen: Korrektur gefunden, Tests folgen",
+   "pr": "SX:764",
+   "issue": "SX:753",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 88
+   "prozent": 45
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Körper nach Bauvorschrift aus STEP: neun Hinweise prüfen",
+   "pr": "SX:726 SX:730",
+   "issue": "SX:562",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Vier PRs auf neuem main bauen und testen",
+   "pr": "SC:40162 SC:36393 SC:40166 SC:36402 SC:39705",
+   "issue": "SC:39319 SC:39314 SC:36392 SC:40154 SC:36401 SC:36646 SC:36635",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 15
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -398,10 +362,28 @@
    "prozent": 70
   },
   {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Hole: clicking a hole in the History and editing it shows the hole again, with OK",
-   "pr": "SC:41636",
-   "issue": "SC:41634",
+   "thema": "Transform, Move und Align",
+   "text": "Move/Copy: Undo after editing a move puts the old distance back and keeps the features after it",
+   "pr": "SC:41666",
+   "issue": "SC:41665",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "scx-blend: a round between three flat faces that replaces the middle one",
+   "pr": "SX:727",
+   "issue": "SX:669",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "scx-planar: refuse a sketch curve that crosses itself in a small loop",
+   "pr": "SX:745",
+   "issue": "SX:738",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -583,9 +565,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 97,
+     "prozent": 98,
      "reset": "2026-12-29 18:00",
-     "stand": "2026-12-26 22:43"
+     "stand": "2026-12-26 23:31"
     }
    }
   },
