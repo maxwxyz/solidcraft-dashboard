@@ -1,5 +1,5 @@
 {
- "stand": "26.12.2026, 21:34",
+ "stand": "26.12.2026, 21:46",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -629,9 +629,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 28,
+     "prozent": 29,
      "reset": "2027-01-02 00:12",
-     "stand": "2026-12-26 21:16"
+     "stand": "2026-12-26 21:36"
     }
    },
    "anbieter": "OpenAI"
