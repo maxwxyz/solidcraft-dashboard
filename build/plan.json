@@ -1,14 +1,14 @@
 {
- "stand": "26.12.2026, 19:39",
+ "stand": "26.12.2026, 19:47",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Verrundung der ganzen Oberkante einer Linse",
+   "text": "Verrundung der ganzen Oberkante einer Linse: letzter Testfehler wird behoben",
    "pr": "SX:659",
    "issue": "SX:636",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 80
+   "prozent": 85
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -152,7 +152,7 @@
    "issue": "SC:36392 SC:40154",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 70
+   "prozent": 85
   },
   {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
@@ -273,111 +273,75 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Scharfer Grat zwischen zwei Runden an konischen Augen",
+   "text": "Rundung zwischen konischen Augen mit Grat: Code im Entwurf, die CI prüft ihn",
    "pr": "SX:684",
    "issue": "SX:610",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 45
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Shell, Dome und Bounding Solid im Modell ziehen",
-   "pr": "SC:41532",
-   "issue": "SC:41260",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 40
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Bohrungen im Modell ziehen",
-   "pr": "SC:41533",
-   "issue": "SC:41261",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 45
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Muster im Modell drehen und schieben",
-   "pr": "SC:41534",
-   "issue": "SC:41262",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 5
-  },
-  {
-   "thema": "Standards",
-   "text": "Schweißsymbole nach dem Zeichnungsprofil",
-   "pr": "SC:41535",
-   "issue": "SC:40775",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 75
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Toleranzgrenzen aus dem Zeichnungsmaß lesen",
-   "pr": "SC:41536",
-   "issue": "SC:36591",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 30
-  },
-  {
-   "thema": "Inspect",
-   "text": "Schnitt als Kasten um gewählte Teile",
-   "pr": "SC:41537",
-   "issue": "SC:39286",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 20
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Vier kleine Fehler beheben, drei Entwürfe stehen",
-   "pr": "SC:41585 SC:41586 SC:41587",
-   "issue": "SC:41582 SC:41583 SC:41584",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 65
   },
   {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Muster im Modell drehen und schieben: Code steht, Tests laufen",
+   "pr": "SC:41534",
+   "issue": "SC:41262",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 50
+  },
+  {
+   "thema": "Inspect",
+   "text": "Schnitt als Kasten um gewählte Teile: Code steht, Bilder und Text folgen",
+   "pr": "SC:41537",
+   "issue": "SC:39286",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 75
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Zylinder und Kegel auf einer gewählten runden Kante: Tests laufen",
+   "pr": "SC:41586",
+   "issue": "SC:41582",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 85
+  },
+  {
    "thema": "scx, der neue Kernel",
-   "text": "Rundungen zwischen Flächen: zehn Review-Hinweise beheben",
+   "text": "Rundungen zwischen Flächen: ein letzter Review-Hinweis",
    "pr": "SX:664 SX:665 SX:667 SX:620",
    "issue": "SX:610",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 92
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP lesen: vier Review-Hinweise beheben",
-   "pr": "SX:679 SX:680 SX:681",
-   "issue": "SX:424 SX:423 SX:427",
+   "text": "STEP lesen: drei Review-Hinweise beheben",
+   "pr": "SX:679 SX:681",
+   "issue": "SX:424 SX:427",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 40
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP lesen: CSG-Baum mit einem Grundkörper",
+   "text": "STEP lesen: CSG-Baum, vier Review-Hinweise, dann die Operationen",
    "pr": "SX:715",
    "issue": "SX:562",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 15
+   "prozent": 70
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP-Grundkörper: Hinweise behoben, CI läuft",
+   "text": "STEP-Grundkörper: ein letzter Review-Hinweis",
    "pr": "SX:683",
    "issue": "SX:562",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 95
+   "prozent": 92
   },
   {
    "thema": "Inspect",
@@ -399,21 +363,84 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Sweeps mit Bögen: letzter Testfehler",
+   "text": "Kernel: acht Fehler zu Rundungen, Netzen und IGES",
+   "pr": "SX:706 SX:707 SX:708 SX:709 SX:710 SX:711 SX:712 SX:713",
+   "issue": "SX:704 SX:703 SX:700 SX:698 SX:701 SX:702 SX:35 SX:694 SX:287",
+   "wer": "Codex",
+   "wo": "nicht gemeldet",
+   "prozent": 30
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Mehrfach gebogene Sweeps: korrigiert, letzter Prüflauf",
    "pr": "SX:661",
    "issue": "SX:638",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 85
+   "prozent": 95
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Bohrung aus der History bearbeiten: Korrektur wird geprüft",
+   "pr": "SC:41636",
+   "issue": "SC:41634",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 60
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Bohrung im Modell ziehen: sechs Review-Hinweise",
+   "pr": "SC:41533",
+   "issue": "SC:41261",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 20
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Schweißsymbole im Profil und Grenzen aus der Zeichnung: sechs Review-Hinweise",
+   "pr": "SC:41535 SC:41536",
+   "issue": "SC:40775 SC:36591",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 20
+  },
+  {
+   "thema": "Übergreifend",
+   "text": "STEP: complete AP242 Edition 1 and add Editions 2, 3 and 4, after the pipeline merge (follow-up to #2577)",
+   "pr": "",
+   "issue": "SC:13736",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Deleting a placement no longer hands its contacts, named selections and hidden state to another placement",
+   "pr": "SC:41585",
+   "issue": "SC:41584 SC:41583 SC:41582",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 70
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP import: a part that only serves as a template no longer comes in as an extra body",
+   "pr": "SC:41587",
+   "issue": "SC:41584 SC:41583 SC:41582",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 70
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Mesh rounded junctions between cylinders of slightly different radii",
-   "pr": "SX:710",
-   "issue": "SX:704 SX:702",
-   "wer": "Codex",
+   "text": "scx-step: types for the newest tolerance modifiers, and the filter named at the tolerance",
+   "pr": "SX:680",
+   "issue": "SX:423",
+   "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 0
   }
  ],
  "warteschlange": [
@@ -549,6 +576,34 @@
    "pr": "SX:540",
    "wartet": "vorherige Schritte",
    "wer": "Claude"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Verrundung: Newton-Verfahren hört einen Schritt zu früh auf",
+   "pr": "SX:718",
+   "wartet": "vorherige Schritte",
+   "wer": "Claude"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Glatte Pfade, die sich kreuzen: Namen der geteilten Wände prüfen",
+   "pr": "SX:661",
+   "wartet": "vorherige Schritte",
+   "wer": "Claude"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "G2-Rundung mit veränderlichem Radius an sich kreuzenden Zylindern nachmessen",
+   "pr": "SX:684",
+   "wartet": "vorherige Schritte",
+   "wer": "Claude"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Gewählte Schnittfläche bei verschobener Schnittebene nachstellen",
+   "pr": "SC:41537",
+   "wartet": "vorherige Schritte",
+   "wer": "Claude"
   }
  ],
  "kontingente": [
@@ -557,9 +612,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 92,
+     "prozent": 93,
      "reset": "2026-12-29 18:00",
-     "stand": "2026-12-26 19:11"
+     "stand": "2026-12-26 19:46"
     }
    }
   },
