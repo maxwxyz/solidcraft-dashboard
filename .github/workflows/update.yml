@@ -6,8 +6,10 @@ on:
 permissions:
   contents: write
   pages: write
+# A newer run has newer numbers, so it replaces one that is still going.
 concurrency:
   group: update
+  cancel-in-progress: true
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -31,8 +33,17 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html
-          git diff --cached --quiet && exit 0
-          git commit -q -m "Refresh the numbers"
-          git push -q
+          cp index.html "$RUNNER_TEMP/index.html"
+          # Another upload may land while the numbers are read: start again from it, a few times.
+          for try in 1 2 3 4 5; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            cp "$RUNNER_TEMP/index.html" index.html
+            git add index.html
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Refresh the numbers"
+            if git push -q origin HEAD:main; then done=yes; break; fi
+            sleep $((try * 2))
+          done
+          [ "${done:-}" = yes ] || { echo "The page could not be pushed."; exit 1; }
           gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
