@@ -1,5 +1,5 @@
 {
- "stand": "26.12.2026, 17:04",
+ "stand": "26.12.2026, 17:42",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -84,15 +84,6 @@
   },
   {
    "thema": "Inspect",
-   "text": "Fenster für Interference",
-   "pr": "SC:40997",
-   "issue": "SC:39281",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 70
-  },
-  {
-   "thema": "Inspect",
    "text": "Fenster für Check Body",
    "pr": "SC:41010 SC:40766",
    "issue": "SC:39289",
@@ -107,15 +98,6 @@
    "issue": "",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 92
-  },
-  {
-   "thema": "Standards",
-   "text": "Fenster für Normen (Standards)",
-   "pr": "SC:40832",
-   "issue": "SC:40774",
-   "wer": "Claude",
-   "wo": "Intel-MacBook",
    "prozent": 92
   },
   {
@@ -162,24 +144,6 @@
    "wer": "Claude",
    "wo": "Intel-MacBook",
    "prozent": 5
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Zwei Zeichnungsblätter vergleichen",
-   "pr": "SC:40806",
-   "issue": "SC:39285",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 40
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Fillet zwischen Flächen ohne gemeinsame Kante",
-   "pr": "SC:41205",
-   "issue": "SC:36419",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 40
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -318,20 +282,20 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
-   "text": "Vier kleine Fehler prüfen und beheben",
-   "pr": "",
-   "issue": "",
+   "text": "Vier kleine Fehler beheben, drei Entwürfe stehen",
+   "pr": "SC:41585 SC:41586 SC:41587",
+   "issue": "SC:41582 SC:41583 SC:41584",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 65
   },
   {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Bisherige Recherchen sammeln und für alle Agenten ablegen",
-   "pr": "",
-   "issue": "",
+   "thema": "scx, der neue Kernel",
+   "text": "QIF lesen: acht Review-Hinweise prüfen",
+   "pr": "SX:475",
+   "issue": "SX:434",
    "wer": "Claude",
-   "wo": "lokal",
+   "wo": "Cloud",
    "prozent": 5
   },
   {
@@ -390,6 +354,78 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Edge cases found by building small bodies with known results",
+   "pr": "",
+   "issue": "SX:635",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 70
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "scx-make: a sweep whose path crosses itself gives the united body",
+   "pr": "SX:661",
+   "issue": "SX:638",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "scx-blend: a round between two walls that touch in a line",
+   "pr": "SX:664",
+   "issue": "SX:610",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "scx-blend: a round between two walls can end on a slanting or curved face",
+   "pr": "SX:665",
+   "issue": "SX:610",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "scx-blend: a round between two tapered bosses",
+   "pr": "SX:667",
+   "issue": "SX:610",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "scx-step: read a dimension between two placed parts",
+   "pr": "SX:679",
+   "issue": "SX:424",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "scx-step: types for the newest tolerance modifiers, and the filter named at the tolerance",
+   "pr": "SX:680",
+   "issue": "SX:423",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "scx-step: read point clouds, and properties without a general property",
+   "pr": "SX:681",
+   "issue": "SX:427",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "scx-step: read solids given as primitives and as swept faces",
    "pr": "SX:683",
    "issue": "SX:562",
@@ -408,13 +444,6 @@
   }
  ],
  "warteschlange": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Kern für Toleranzketten, vier PRs",
-   "pr": "SX:532 SX:534 SX:540 SX:543",
-   "wartet": "Übernahme in scx",
-   "wer": "Maintainer"
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Rundung zwischen drei Flächen",
@@ -540,6 +569,13 @@
    "pr": "",
    "wartet": "679 gelandet",
    "wer": "Claude"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Hinweise zu den nächsten Stellen nach der Landung prüfen",
+   "pr": "SX:540",
+   "wartet": "vorherige Schritte",
+   "wer": "Claude"
   }
  ],
  "kontingente": [
@@ -548,9 +584,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 87,
+     "prozent": 90,
      "reset": "2026-12-29 18:00",
-     "stand": "2026-12-26 16:48"
+     "stand": "2026-12-26 17:41"
     }
    }
   },
@@ -558,9 +594,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 17,
+     "prozent": 19,
      "reset": "2027-01-02 00:12",
-     "stand": "2026-12-26 16:53"
+     "stand": "2026-12-26 17:41"
     }
    },
    "anbieter": "OpenAI"
