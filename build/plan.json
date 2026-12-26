@@ -1,5 +1,5 @@
 {
- "stand": "26.12.2026, 19:07",
+ "stand": "26.12.2026, 19:10",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -270,15 +270,6 @@
    "wer": "Codex",
    "wo": "nicht gemeldet",
    "prozent": 90
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "QIF lesen: acht Review-Hinweise prüfen",
-   "pr": "SX:475",
-   "issue": "SX:434",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 5
   },
   {
    "thema": "Inspect",
@@ -622,7 +613,7 @@
     "Woche": {
      "prozent": 92,
      "reset": "2026-12-29 18:00",
-     "stand": "2026-12-26 19:05"
+     "stand": "2026-12-26 19:09"
     }
    }
   },
