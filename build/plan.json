@@ -1,5 +1,5 @@
 {
- "stand": "26.12.2026, 23:54",
+ "stand": "27.12.2026, 00:02",
  "laeuft": [
   {
    "thema": "PMI und Zeichnungen",
@@ -575,9 +575,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 29,
-     "reset": "2027-01-02 00:12",
-     "stand": "2026-12-26 23:09"
+     "prozent": 0,
+     "reset": "2027-01-02 23:52",
+     "stand": "2026-12-26 23:55"
     }
    },
    "anbieter": "OpenAI"
