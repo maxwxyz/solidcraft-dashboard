@@ -1,5 +1,5 @@
 {
- "stand": "26.12.2026, 18:30",
+ "stand": "26.12.2026, 19:07",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -8,7 +8,7 @@
    "issue": "SX:636",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 80
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -17,7 +17,7 @@
    "issue": "SC:36630",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 55
+   "prozent": 90
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -26,7 +26,7 @@
    "issue": "SC:37705",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 82
+   "prozent": 88
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -44,7 +44,7 @@
    "issue": "SC:36642",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 90
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -62,7 +62,7 @@
    "issue": "SC:37719 SC:37701 SC:37718",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 70
   },
   {
    "thema": "Inspect",
@@ -80,7 +80,7 @@
    "issue": "SC:39289",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 50
+   "prozent": 75
   },
   {
    "thema": "Inspect",
@@ -116,16 +116,16 @@
    "issue": "SC:39291",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 88
+   "prozent": 95
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
    "text": "Verrundungen mit weicherem Übergang",
-   "pr": "SC:36770",
-   "issue": "SC:36768",
+   "pr": "SC:36580 SC:36770",
+   "issue": "SC:11150 SC:36768",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 95
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -152,7 +152,7 @@
    "issue": "SC:36392 SC:40154",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 70
   },
   {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
@@ -161,7 +161,7 @@
    "issue": "SC:36623",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 40
+   "prozent": 80
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -281,24 +281,6 @@
    "prozent": 5
   },
   {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP lesen: Körper aus Booleschen Bäumen",
-   "pr": "SX:715",
-   "issue": "SX:562",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 5
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP-Grundkörper: Review-Hinweise beheben",
-   "pr": "SX:683",
-   "issue": "SX:562",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 5
-  },
-  {
    "thema": "Inspect",
    "text": "Abstand zweier Flächen: Mittelwert berichtigen",
    "pr": "SC:40421 SC:40727",
@@ -310,11 +292,20 @@
   {
    "thema": "PMI und Zeichnungen",
    "text": "Sechs PRs auf neuen Stand bringen",
-   "pr": "SC:40235 SC:40558 SC:40233 SC:40964 SC:39564 SC:39075",
-   "issue": "SC:40207 SC:39290 SC:40200 SC:37703 SC:36548 SC:36562",
+   "pr": "SC:40235 SC:40558 SC:40233 SC:40964 SC:39564 SC:39075 SC:39145 SC:36396 SC:37894 SC:38893",
+   "issue": "SC:40207 SC:39290 SC:40200 SC:37703 SC:36548 SC:36562 SC:39109 SC:35949 SC:37826 SC:29508",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 20
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Sweeps mit Bögen: letzter Testfehler",
+   "pr": "SX:661",
+   "issue": "SX:638",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 85
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -453,6 +444,15 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "scx-step: read solids given as primitives and as swept faces",
+   "pr": "SX:683",
+   "issue": "SX:562",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "scx-blend: two rounds that cross between tapered bosses meet in a ridge",
    "pr": "SX:684",
    "issue": "SX:610",
@@ -462,57 +462,21 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Validate fillets that come to a flat stop at zero radius (#700)",
-   "pr": "SX:707",
-   "issue": "SX:700",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 45
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Keep both crossings when a cylinder seam just dips inside another cylinder",
-   "pr": "SX:708",
-   "issue": "SX:704 SX:698",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Mesh a tapered round in either direction (#701)",
-   "pr": "SX:709",
-   "issue": "SX:701",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 30
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Mesh rounded cylinder junctions with unequal radii (#702)",
    "pr": "SX:710",
    "issue": "SX:702",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 30
+   "prozent": 75
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Check an elliptical shell just below its curvature limit (#35)",
-   "pr": "SX:711",
-   "issue": "SX:35",
-   "wer": "Codex",
+   "text": "scx-step: read a CSG_SOLID whose tree is a single primitive",
+   "pr": "SX:715",
+   "issue": "SX:562",
+   "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 35
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Check continuity jumps on trimmed patch seams (#694)",
-   "pr": "SX:712",
-   "issue": "SX:694",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 25
+   "prozent": 0
   }
  ],
  "warteschlange": [
@@ -656,9 +620,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 91,
+     "prozent": 92,
      "reset": "2026-12-29 18:00",
-     "stand": "2026-12-26 18:26"
+     "stand": "2026-12-26 19:05"
     }
    }
   },
@@ -666,9 +630,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 22,
+     "prozent": 24,
      "reset": "2027-01-02 00:12",
-     "stand": "2026-12-26 18:19"
+     "stand": "2026-12-26 18:46"
     }
    },
    "anbieter": "OpenAI"
