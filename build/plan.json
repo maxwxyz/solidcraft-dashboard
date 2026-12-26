@@ -1,14 +1,14 @@
 {
- "stand": "26.12.2026, 19:52",
+ "stand": "26.12.2026, 20:33",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Verrundung der ganzen Oberkante einer Linse: letzter Testfehler wird behoben",
-   "pr": "SX:659",
-   "issue": "SX:636",
+   "text": "Rundung zwischen drei ebenen Flächen, der Radius ergibt sich von selbst",
+   "pr": "SX:727",
+   "issue": "SX:669",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 85
+   "prozent": 5
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -62,16 +62,16 @@
    "issue": "SC:37719 SC:37701 SC:37718",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 70
+   "prozent": 80
   },
   {
    "thema": "Inspect",
-   "text": "Section Analysis: Verbesserungen am Schnitt",
+   "text": "Schnitt-PRs: der erste ist freigegeben",
    "pr": "SC:40164 SC:40157",
    "issue": "SC:17996 SC:40153",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 85
+   "prozent": 92
   },
   {
    "thema": "Inspect",
@@ -273,12 +273,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Rundung zwischen konischen Augen mit Grat: Code im Entwurf, die CI prüft ihn",
+   "text": "Scharfer Grat zwischen zwei konischen Augen: fertig geschrieben, letzter Prüflauf",
    "pr": "SX:684",
    "issue": "SX:610",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 65
+   "prozent": 90
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -300,48 +300,48 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
-   "text": "Zylinder und Kegel auf einer gewählten runden Kante: Tests laufen",
+   "text": "Zylinder und Kegel auf einer vorher gewählten runden Kante: bereit zum Review",
    "pr": "SC:41586",
-   "issue": "SC:41582",
+   "issue": "SC:41582 SC:41584 SC:41583",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 85
+   "prozent": 95
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Rundungen zwischen Flächen: ein letzter Review-Hinweis",
+   "text": "Rundungen zwischen Flächen: letzte kleine Korrektur",
    "pr": "SX:664 SX:665 SX:667 SX:620",
    "issue": "SX:610",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 92
+   "prozent": 95
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP lesen: drei Review-Hinweise beheben",
-   "pr": "SX:679 SX:681",
-   "issue": "SX:424 SX:427",
+   "text": "STEP lesen: Hinweis behoben, letzter Prüflauf",
+   "pr": "SX:679",
+   "issue": "SX:424",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 40
+   "prozent": 95
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP lesen: CSG-Baum, vier Review-Hinweise, dann die Operationen",
-   "pr": "SX:715",
+   "text": "CSG-Bäume aus STEP lesen: Bäume mit Vereinigung, Abzug und Schnitt in Prüfung",
+   "pr": "SX:715 SX:726",
    "issue": "SX:562",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 70
+   "prozent": 80
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP-Grundkörper: ein letzter Review-Hinweis",
+   "text": "STEP-Grundkörper: ein letzter Vergleich",
    "pr": "SX:683",
    "issue": "SX:562",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 92
+   "prozent": 97
   },
   {
    "thema": "Inspect",
@@ -407,48 +407,75 @@
    "prozent": 20
   },
   {
+   "thema": "scx, der neue Kernel",
+   "text": "Genauere Fußpunkte bei Rundungen: letzter Prüflauf",
+   "pr": "SX:725",
+   "issue": "SX:718",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 90
+  },
+  {
+   "thema": "Transform, Move und Align",
+   "text": "Undo nach dem Bearbeiten von Move/Copy lässt die History stehen",
+   "pr": "SC:41666",
+   "issue": "SC:41665",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
    "thema": "Übergreifend",
    "text": "STEP: complete AP242 Edition 1 and add Editions 2, 3 and 4, after the pipeline merge (follow-up to #2577)",
    "pr": "",
    "issue": "SC:13736",
    "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Deleting a placement no longer hands its contacts, named selections and hidden state to another placement",
-   "pr": "SC:41585",
-   "issue": "SC:41584 SC:41583 SC:41582",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 70
+   "wo": "Intel-MacBook",
+   "prozent": 94
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP import: a part that only serves as a template no longer comes in as an extra body",
-   "pr": "SC:41587",
-   "issue": "SC:41584 SC:41583 SC:41582",
-   "wer": "Claude",
+   "text": "STEP export: offer AP242 Edition 2 for a receiver that requires the 2020 schema",
+   "pr": "",
+   "issue": "SC:41641",
+   "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 70
+   "prozent": 80
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP XML: keep the bore, its size and its position tolerance linked across two occurrences",
+   "pr": "",
+   "issue": "SC:41642",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 8
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP: open the structure of a large linked assembly before loading all its shapes",
+   "pr": "",
+   "issue": "SC:41643",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 8
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "scx-step: types for the newest tolerance modifiers, and the filter named at the tolerance",
-   "pr": "SX:680",
-   "issue": "SX:423",
-   "wer": "Claude",
+   "text": "Track SCX robustness across solid modeling, surface checks, meshing and CAD exchange",
+   "pr": "",
+   "issue": "SX:704",
+   "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 90
   }
  ],
  "warteschlange": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Rundung zwischen drei Flächen",
+   "text": "Vollrundung bei Keil und Ring",
    "pr": "SX:669",
-   "wartet": "Antwort der Maintainer",
+   "wartet": "vorherige Schritte",
    "wer": "Claude"
   },
   {
@@ -579,13 +606,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Verrundung: Newton-Verfahren hört einen Schritt zu früh auf",
-   "pr": "SX:718",
-   "wartet": "vorherige Schritte",
-   "wer": "Claude"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Glatte Pfade, die sich kreuzen: Namen der geteilten Wände prüfen",
    "pr": "SX:661",
    "wartet": "vorherige Schritte",
@@ -612,9 +632,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 93,
+     "prozent": 94,
      "reset": "2026-12-29 18:00",
-     "stand": "2026-12-26 19:46"
+     "stand": "2026-12-26 20:31"
     }
    }
   },
@@ -622,9 +642,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 24,
+     "prozent": 27,
      "reset": "2027-01-02 00:12",
-     "stand": "2026-12-26 19:12"
+     "stand": "2026-12-26 20:30"
     }
    },
    "anbieter": "OpenAI"
