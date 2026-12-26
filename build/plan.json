@@ -1,0 +1,516 @@
+{
+ "stand": "26.12.2026, 15:10",
+ "laeuft": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Verrundung der ganzen Oberkante einer Linse",
+   "pr": "SX:659",
+   "issue": "SX:636",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 75
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Austragung, deren Pfad sich selbst kreuzt",
+   "pr": "SX:661",
+   "issue": "SX:638",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 65
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Rundung zwischen zwei konischen Augen",
+   "pr": "SX:667",
+   "issue": "SX:610",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 65
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Gemessene Punkte gegen Formtoleranzen prüfen",
+   "pr": "SC:40812",
+   "issue": "SC:36630",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 50
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Schnittansichten in Zeichnungen",
+   "pr": "SC:40676",
+   "issue": "SC:37702",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Kantenangaben in Zeichnungen",
+   "pr": "SC:40933",
+   "issue": "SC:37705",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 80
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Gezeichnete Toleranzen aus STEP lesen und anzeigen",
+   "pr": "SC:40770 SC:41024",
+   "issue": "SC:36564",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Sicherheitsklassen und Signaturen einer STEP-Datei anzeigen",
+   "pr": "SC:40860",
+   "issue": "SC:40825",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP: Lage nach dem Wiederöffnen und Attribute erhalten",
+   "pr": "SC:40829 SC:41012",
+   "issue": "SC:40820 SC:36637",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 20
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Bohrungen in STEP lesen und schreiben",
+   "pr": "SC:40815 SC:40996",
+   "issue": "SC:36642",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Dauerhafte Kennungen eines Designs auflisten",
+   "pr": "SC:41224",
+   "issue": "SC:36632",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Mehrere PRs auf den neuesten Stand bringen und prüfen",
+   "pr": "SC:36465 SC:40366 SC:37875 SC:40339 SC:40233 SC:39704 SC:40727 SC:40162 SC:40498 SC:40499",
+   "issue": "SC:36462 SC:40332 SC:37846 SC:37845 SC:37844 SC:37843 SC:37715 SC:37692 SC:40331 SC:40200 SC:36646 SC:36635 SC:39284 SC:39319 SC:39314",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 60
+  },
+  {
+   "thema": "Inspect",
+   "text": "Measure: Auswahl und Werte erweitern",
+   "pr": "SC:40948 SC:40717 SC:40810 SC:40811",
+   "issue": "SC:39287 SC:37719 SC:37701 SC:37718",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 40
+  },
+  {
+   "thema": "Inspect",
+   "text": "Section Analysis: Verbesserungen am Schnitt",
+   "pr": "SC:40164",
+   "issue": "SC:17996",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 85
+  },
+  {
+   "thema": "Inspect",
+   "text": "Fenster für Interference",
+   "pr": "SC:40997 SC:40765",
+   "issue": "SC:39281",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "Inspect",
+   "text": "Fenster für Check Body",
+   "pr": "SC:41010",
+   "issue": "SC:39289",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "Inspect",
+   "text": "Reparaturvorschau für Netze, Abweichung sichtbarer Punkte",
+   "pr": "SC:41217 SC:41216",
+   "issue": "SC:39298",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 20
+  },
+  {
+   "thema": "Standards",
+   "text": "Fenster für Normen (Standards)",
+   "pr": "SC:40832",
+   "issue": "SC:40774",
+   "wer": "Claude",
+   "wo": "Intel-MacBook",
+   "prozent": 92
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Acht PRs zu STEP, Befehlen und Netzen testen",
+   "pr": "SC:38945 SC:39072 SC:40225 SC:40763 SC:40980 SC:40226 SC:40138 SC:39573",
+   "issue": "SC:38934 SC:36561 SC:2814 SC:36632 SC:37829 SC:37835 SC:37756",
+   "wer": "Claude",
+   "wo": "Intel-MacBook",
+   "prozent": 20
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Toleranzketten: elf PRs testen",
+   "pr": "SC:40361 SC:40297 SC:40280 SC:40281 SC:40292 SC:40295 SC:40296 SC:40357 SC:40358 SC:40359 SC:40360",
+   "issue": "SC:36609 SC:36601 SC:36586 SC:36610 SC:36588 SC:36593 SC:36587 SC:36599 SC:36592",
+   "wer": "Claude",
+   "wo": "Intel-MacBook",
+   "prozent": 60
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Auswahlfelder und Glanzlinie",
+   "pr": "SC:40221 SC:40885",
+   "issue": "SC:39314 SC:39291",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 85
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Verrundungen mit weicherem Übergang",
+   "pr": "SC:36770",
+   "issue": "SC:36768",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 50
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "CAD-Import: Hinweis auf versteckte Formen",
+   "pr": "SC:40279",
+   "issue": "SC:26600",
+   "wer": "Claude",
+   "wo": "Intel-MacBook",
+   "prozent": 5
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Zwei Zeichnungsblätter vergleichen",
+   "pr": "SC:40806",
+   "issue": "SC:39285",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Fillet zwischen Flächen ohne gemeinsame Kante",
+   "pr": "SC:41205",
+   "issue": "SC:36419",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Verknüpfungen bleiben, wenn eine Nut die Zielfläche teilt",
+   "pr": "SC:36475",
+   "issue": "SC:36473",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "Inspect",
+   "text": "Section Analysis: Konflikte lösen",
+   "pr": "SC:36393 SC:40166",
+   "issue": "SC:36392 SC:40154",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "Konstruktionsgeometrie und Schwerpunkt",
+   "text": "Hauptachsen platzierter Körper",
+   "pr": "SC:40309 SC:40310",
+   "issue": "SC:36623",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Feldnamen in Extrude einheitlich schreiben",
+   "pr": "SC:41407",
+   "issue": "SC:33802",
+   "wer": "Codex",
+   "wo": "nicht gemeldet",
+   "prozent": 80
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Thread und Offset Plane sagen, was noch zu wählen ist",
+   "pr": "SC:41406",
+   "issue": "SC:26605",
+   "wer": "Codex",
+   "wo": "nicht gemeldet",
+   "prozent": 5
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Maße in Zeichnungen über die gemeinsame Werkzeugkarte",
+   "pr": "SC:41405",
+   "issue": "SC:39153",
+   "wer": "Codex",
+   "wo": "nicht gemeldet",
+   "prozent": 80
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Teilebibliothek bei Schrift von rechts nach links",
+   "pr": "SC:41404",
+   "issue": "SC:39156",
+   "wer": "Codex",
+   "wo": "nicht gemeldet",
+   "prozent": 5
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Schreibregeln für Texte der Oberfläche",
+   "pr": "SC:41408",
+   "issue": "SC:41397",
+   "wer": "Codex",
+   "wo": "nicht gemeldet",
+   "prozent": 80
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Optionen in Extrude beim Überfahren erklären",
+   "pr": "SC:41425",
+   "issue": "SC:41421",
+   "wer": "Codex",
+   "wo": "nicht gemeldet",
+   "prozent": 5
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Schreibweise der Meldungen in Sheet Metal",
+   "pr": "SC:41426",
+   "issue": "SC:41422",
+   "wer": "Codex",
+   "wo": "nicht gemeldet",
+   "prozent": 80
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Weld: eigene Farben in der gewählten Sprache erklären",
+   "pr": "SC:41431",
+   "issue": "SC:41428",
+   "wer": "Codex",
+   "wo": "nicht gemeldet",
+   "prozent": 30
+  },
+  {
+   "thema": "Übergreifend",
+   "text": "Move and Rotate",
+   "pr": "",
+   "issue": "SC:36162",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 20
+  },
+  {
+   "thema": "Fehler aus der Code-Prüfung",
+   "text": "Move/Copy: move along an axis or edge to a point or flat face (#36162)",
+   "pr": "SC:41478",
+   "issue": "SC:36162",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Fehler aus der Code-Prüfung",
+   "text": "Move/Copy: turn about a chosen axis to match two edge directions (#36162)",
+   "pr": "SC:41479",
+   "issue": "SC:36162",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  }
+ ],
+ "warteschlange": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kern für Toleranzketten, vier PRs",
+   "pr": "SX:532 SX:534 SX:540 SX:543",
+   "wartet": "Übernahme in scx",
+   "wer": "Maintainer"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Rundung zwischen drei Flächen",
+   "pr": "SX:669",
+   "wartet": "Antwort der Maintainer",
+   "wer": "Claude"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Verknüpfte Zeichnungsblätter aus Modellansichten",
+   "pr": "SC:36566",
+   "wartet": "28672",
+   "wer": "Claude"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Bezug umbenennen, Toleranzen ziehen mit",
+   "pr": "SC:36551",
+   "wartet": "Antwort der Maintainer",
+   "wer": "Claude"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "AP242: Tabelle der unterstützten Datensätze, Schritt 2",
+   "pr": "SC:40821",
+   "wartet": "40678 gelandet",
+   "wer": "Claude"
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Punktfang bei zwei Teilen an derselben Stelle",
+   "pr": "SC:40141",
+   "wartet": "40141 gelandet",
+   "wer": "Claude"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Schnitt als Kasten um Teile",
+   "pr": "SC:39286",
+   "wartet": "40194 gelandet",
+   "wer": "Claude"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Griff der Schnittebene bleibt am Modell",
+   "pr": "SC:40895",
+   "wartet": "Antwort der Maintainer",
+   "wer": "Claude"
+  },
+  {
+   "thema": "Standards",
+   "text": "Zeichnungsprofil mit eigenem Feld für Schweißsymbole",
+   "pr": "SC:40775",
+   "wartet": "offene Entwürfe zuerst",
+   "wer": "Claude"
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Streupunkte in Punktwolken finden",
+   "pr": "SC:39298",
+   "wartet": "PMI, STEP und Inspect zuerst",
+   "wer": "Claude"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rundung zwischen Flächen mit dem neuen Kernel prüfen",
+   "pr": "SC:41205",
+   "wartet": "neuer Kernel in SolidCraft",
+   "wer": "Claude"
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Ziehgriffe für weitere Werkzeuge, Schritt 1",
+   "pr": "SC:41259 SC:41260 SC:41261 SC:41262",
+   "wartet": "offene Entwürfe zuerst",
+   "wer": "Claude"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Zeile „Holes“ im STEP-Exportfenster",
+   "pr": "SC:36642",
+   "wartet": "40996 gelandet",
+   "wer": "Claude"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Toleranzketten: Konflikt mit main lösen",
+   "pr": "SC:40357 SC:40358",
+   "wartet": "Testlauf",
+   "wer": "Claude"
+  },
+  {
+   "thema": "Skizze",
+   "text": "Linie mit wählbarem nächsten Segment, letzte Ecke runden",
+   "pr": "SC:41399 SC:41400",
+   "wartet": "PR von Codex",
+   "wer": "Codex"
+  },
+  {
+   "thema": "Richtige Zeichen",
+   "text": "Richtige Zeichen in den letzten Menütexten",
+   "pr": "SC:40334",
+   "wartet": "offene Entwürfe zuerst",
+   "wer": "Claude"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Measure: Fläche aus zwei Kanten, die eine Schleife schließen",
+   "pr": "SC:40771",
+   "wartet": "40948 gelandet",
+   "wer": "Claude"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Measure: Abstand zweier Kreise, mehrere Teile gegen einen Bezug",
+   "pr": "SC:41441 SC:41443 SC:41444",
+   "wartet": "Plan von Codex",
+   "wer": "Codex"
+  }
+ ],
+ "kontingente": [
+  {
+   "agent": "Claude",
+   "anbieter": "Anthropic",
+   "fenster": {
+    "Woche": {
+     "prozent": 84,
+     "reset": "2026-12-29 18:00",
+     "stand": "2026-12-26 15:08"
+    }
+   }
+  },
+  {
+   "agent": "Codex",
+   "anbieter": "",
+   "fenster": {}
+  }
+ ],
+ "geplant": [
+  {
+   "issue": "SC:36627",
+   "text": "Nur gezeichnete Toleranzen prüfen und als echte übernehmen, nach 41024"
+  },
+  {
+   "issue": "SC:37704",
+   "text": "Zeichnungssymbole für gefaltete, gepresste und geklebte Verbindungen, nach 40933"
+  },
+  {
+   "issue": "SC:40823",
+   "text": "Teil in mehreren Zuständen, Schritt 2, nach 40971"
+  }
+ ]
+}
