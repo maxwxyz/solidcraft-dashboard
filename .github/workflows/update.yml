@@ -34,6 +34,7 @@ jobs:
           left() { gh api rate_limit --jq .resources.graphql.remaining 2>/dev/null || echo 0; }
           cd build
           before=$(left); echo "Quota before: $before"
+          gh api rate_limit --jq '.resources.graphql|"Quota: \(.used) of \(.limit) used, new at \(.reset|todate)"' || true
           [ "$before" -ge 200 ] || keep "only $before points of the hourly quota are left"
           mkdir -p out
           printf '{"stand":[{"zeit":"%s"}],"sitzungen":[],"warteschlange":[],"termine":[],"naechste":[]}' "$(date '+%Y-%m-%d %H:%M')" > hand.json
