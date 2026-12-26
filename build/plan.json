@@ -1,5 +1,5 @@
 {
- "stand": "26.12.2026, 15:34",
+ "stand": "26.12.2026, 16:02",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -11,31 +11,13 @@
    "prozent": 75
   },
   {
-   "thema": "scx, der neue Kernel",
-   "text": "Austragung, deren Pfad sich selbst kreuzt",
-   "pr": "SX:661",
-   "issue": "SX:638",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 65
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Rundung zwischen zwei konischen Augen",
-   "pr": "SX:667",
-   "issue": "SX:610",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 65
-  },
-  {
    "thema": "PMI und Zeichnungen",
    "text": "Gemessene Punkte gegen Formtoleranzen prüfen",
    "pr": "SC:40812",
    "issue": "SC:36630",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 50
+   "prozent": 55
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -44,7 +26,7 @@
    "issue": "SC:37702",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 75
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -62,25 +44,7 @@
    "issue": "SC:36564",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Sicherheitsklassen und Signaturen einer STEP-Datei anzeigen",
-   "pr": "SC:40860",
-   "issue": "SC:40825",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 5
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP: Lage nach dem Wiederöffnen und Attribute erhalten",
-   "pr": "SC:40829 SC:41012",
-   "issue": "SC:40820 SC:36637",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 20
+   "prozent": 40
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -89,16 +53,7 @@
    "issue": "SC:36642",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Dauerhafte Kennungen eines Designs auflisten",
-   "pr": "SC:41224",
-   "issue": "SC:36632",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
+   "prozent": 60
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -112,11 +67,11 @@
   {
    "thema": "Inspect",
    "text": "Measure: Auswahl und Werte erweitern",
-   "pr": "SC:40771 SC:40948 SC:40717 SC:40810 SC:40811",
+   "pr": "SC:40948 SC:40771 SC:40717 SC:40810 SC:40811",
    "issue": "SC:39287 SC:37719 SC:37701 SC:37718",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 40
+   "prozent": 60
   },
   {
    "thema": "Inspect",
@@ -125,16 +80,16 @@
    "issue": "SC:17996 SC:40153",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 80
+   "prozent": 85
   },
   {
    "thema": "Inspect",
    "text": "Fenster für Interference",
-   "pr": "SC:40997 SC:40765",
+   "pr": "SC:40997",
    "issue": "SC:39281",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 70
   },
   {
    "thema": "Inspect",
@@ -143,13 +98,13 @@
    "issue": "SC:39289",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 30
+   "prozent": 50
   },
   {
    "thema": "Inspect",
    "text": "Reparaturvorschau für Netze, Abweichung sichtbarer Punkte",
-   "pr": "SC:41217 SC:41216",
-   "issue": "SC:39298",
+   "pr": "SC:41217",
+   "issue": "",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 92
@@ -184,11 +139,11 @@
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Auswahlfelder und Glanzlinie",
-   "pr": "SC:40221 SC:40885 SC:40706",
+   "pr": "SC:40221 SC:40885",
    "issue": "SC:39314 SC:39291",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 80
+   "prozent": 85
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -197,7 +152,7 @@
    "issue": "SC:36768",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 50
+   "prozent": 60
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -215,7 +170,7 @@
    "issue": "SC:39285",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 40
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -224,7 +179,7 @@
    "issue": "SC:36419",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 40
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -233,7 +188,7 @@
    "issue": "SC:36473",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 75
   },
   {
    "thema": "Inspect",
@@ -242,7 +197,7 @@
    "issue": "SC:36392 SC:40154",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 30
+   "prozent": 60
   },
   {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
@@ -251,7 +206,7 @@
    "issue": "SC:36623",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 40
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -296,7 +251,7 @@
    "issue": "SC:41397",
    "wer": "Codex",
    "wo": "nicht gemeldet",
-   "prozent": 80
+   "prozent": 90
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -362,31 +317,31 @@
    "prozent": 90
   },
   {
-   "thema": "Übergreifend",
-   "text": "Move and Rotate",
-   "pr": "",
-   "issue": "SC:36162",
-   "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 65
+   "thema": "scx, der neue Kernel",
+   "text": "scx-step: read a dimension between two placed parts",
+   "pr": "SX:679",
+   "issue": "SX:424",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
   },
   {
-   "thema": "Transform, Move und Align",
-   "text": "Move/Copy: move along an axis or edge to a point or flat face",
-   "pr": "SC:41478",
-   "issue": "SC:36162",
-   "wer": "Codex",
+   "thema": "scx, der neue Kernel",
+   "text": "scx-step: types for the newest tolerance modifiers, and the filter named at the tolerance",
+   "pr": "SX:680",
+   "issue": "SX:423",
+   "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 65
+   "prozent": 0
   },
   {
-   "thema": "Transform, Move und Align",
-   "text": "Move/Copy: turn about a chosen axis to match two edge directions",
-   "pr": "SC:41479",
-   "issue": "SC:36162",
-   "wer": "Codex",
+   "thema": "scx, der neue Kernel",
+   "text": "scx-step: read point clouds, and properties without a general property",
+   "pr": "SX:681",
+   "issue": "SX:427",
+   "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 65
+   "prozent": 0
   }
  ],
  "warteschlange": [
@@ -515,6 +470,27 @@
    "pr": "SC:41441 SC:41443 SC:41444",
    "wartet": "Plan von Codex",
    "wer": "Codex"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Scharfer Grat zwischen zwei Runden an konischen Augen",
+   "pr": "SX:610",
+   "wartet": "scx 620 und 667 gelandet",
+   "wer": "Claude"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Ungenaue Kugellage bei fernem Startwert",
+   "pr": "",
+   "wartet": "vorherige Schritte",
+   "wer": "Claude"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Grenzmaße von Passungen wie H7 anzeigen",
+   "pr": "SC:36550",
+   "wartet": "vorherige Schritte",
+   "wer": "Claude"
   }
  ],
  "kontingente": [
@@ -523,9 +499,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 84,
+     "prozent": 85,
      "reset": "2026-12-29 18:00",
-     "stand": "2026-12-26 15:16"
+     "stand": "2026-12-26 16:00"
     }
    }
   },
