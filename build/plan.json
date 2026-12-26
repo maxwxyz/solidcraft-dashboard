@@ -1,14 +1,14 @@
 {
- "stand": "26.12.2026, 21:13",
+ "stand": "26.12.2026, 21:16",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Rundung zwischen drei ebenen Flächen, der Radius ergibt sich von selbst",
+   "text": "Rundung zwischen drei ebenen Flächen: geschrieben, letzter Prüflauf",
    "pr": "SX:727",
    "issue": "SX:669",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 85
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -30,12 +30,12 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "Gezeichnete Toleranzen aus STEP lesen und anzeigen",
+   "text": "Gezeichnete Toleranzen lesen: 12 von 13 Hinweisen erledigt",
    "pr": "SC:40770 SC:41024",
    "issue": "SC:36564",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 40
+   "prozent": 88
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -75,15 +75,6 @@
   },
   {
    "thema": "Inspect",
-   "text": "Fenster für Check Body",
-   "pr": "SC:41010 SC:40766",
-   "issue": "SC:39289",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 75
-  },
-  {
-   "thema": "Inspect",
    "text": "Reparaturvorschau für Netze, Abweichung sichtbarer Punkte",
    "pr": "SC:41217",
    "issue": "",
@@ -102,12 +93,12 @@
   },
   {
    "thema": "Toleranzrechnung",
-   "text": "Toleranzketten: elf PRs testen",
+   "text": "Toleranzkette: erster großer Testlauf bestanden, zwei folgen",
    "pr": "SC:40361 SC:40297 SC:40280 SC:40281 SC:40292 SC:40295 SC:40296 SC:40357 SC:40358 SC:40359 SC:40360",
    "issue": "SC:36609 SC:36601 SC:36586 SC:36610 SC:36588 SC:36593 SC:36587 SC:36599 SC:36592",
    "wer": "Claude",
    "wo": "Intel-MacBook",
-   "prozent": 60
+   "prozent": 65
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -156,7 +147,7 @@
   },
   {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
-   "text": "Hauptachsen platzierter Körper",
+   "text": "Hauptachse bei platzierten Körpern: neun rote Tests werden geklärt",
    "pr": "SC:40309 SC:40310",
    "issue": "SC:36623",
    "wer": "Claude",
@@ -299,17 +290,8 @@
    "prozent": 75
   },
   {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Zylinder und Kegel auf einer vorher gewählten runden Kante: bereit zum Review",
-   "pr": "SC:41586",
-   "issue": "SC:41582 SC:41584 SC:41583",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 95
-  },
-  {
    "thema": "scx, der neue Kernel",
-   "text": "Rundungen zwischen Flächen: letzte kleine Korrektur",
+   "text": "Rundungen zwischen Flächen: letzte Korrektur drin, Prüflauf",
    "pr": "SX:664 SX:665 SX:667 SX:620",
    "issue": "SX:610",
    "wer": "Claude",
@@ -318,21 +300,21 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP lesen: Hinweis behoben, letzter Prüflauf",
+   "text": "STEP lesen: geprüft, wartet auf den Maintainer",
    "pr": "SX:679",
    "issue": "SX:424",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 95
+   "prozent": 98
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "CSG-Bäume aus STEP lesen: Bäume mit Vereinigung, Abzug und Schnitt in Prüfung",
-   "pr": "SX:715 SX:726",
+   "text": "Körper nach Bauvorschrift aus STEP lesen: Bäume in Prüfung, Drähte und Rohre folgen",
+   "pr": "SX:715 SX:726 SX:730",
    "issue": "SX:562",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 80
+   "prozent": 85
   },
   {
    "thema": "scx, der neue Kernel",
@@ -344,22 +326,13 @@
    "prozent": 97
   },
   {
-   "thema": "Inspect",
-   "text": "Abstand zweier Flächen: Mittelwert berichtigen",
-   "pr": "SC:40421 SC:40727",
-   "issue": "SC:40207 SC:39284",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 80
-  },
-  {
    "thema": "PMI und Zeichnungen",
    "text": "Sechs PRs auf neuen Stand bringen",
    "pr": "SC:40235 SC:40558 SC:40233 SC:40964 SC:39564 SC:39075 SC:39145 SC:36396 SC:37894 SC:38893",
    "issue": "SC:40207 SC:39290 SC:40200 SC:37703 SC:36548 SC:36562 SC:39109 SC:35949 SC:37826 SC:29508",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 20
+   "prozent": 30
   },
   {
    "thema": "scx, der neue Kernel",
@@ -371,22 +344,13 @@
    "prozent": 30
   },
   {
-   "thema": "scx, der neue Kernel",
-   "text": "Mehrfach gebogene Sweeps: korrigiert, letzter Prüflauf",
-   "pr": "SX:661",
-   "issue": "SX:638",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 95
-  },
-  {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Bohrung aus der History bearbeiten: Korrektur wird geprüft",
    "pr": "SC:41636",
    "issue": "SC:41634",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 75
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -425,22 +389,22 @@
    "prozent": 10
   },
   {
-   "thema": "Übergreifend",
-   "text": "STEP: complete AP242 Edition 1 and add Editions 2, 3 and 4, after the pipeline merge (follow-up to #2577)",
+   "thema": "scx, der neue Kernel",
+   "text": "Rundung mit wechselndem Radius wird zu Unrecht abgelehnt: Ursache suchen",
    "pr": "",
-   "issue": "SC:13736",
-   "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 94
+   "issue": "SX:635",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP export: offer AP242 Edition 2 for a receiver that requires the 2020 schema",
-   "pr": "",
-   "issue": "SC:41641",
-   "wer": "Codex",
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Cylinder and Cone: a round edge selected first places the body there",
+   "pr": "SC:41586",
+   "issue": "SC:41584 SC:41583 SC:41582",
+   "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 80
+   "prozent": 70
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -462,9 +426,18 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Track SCX robustness across solid modeling, surface checks, meshing and CAD exchange",
+   "text": "STEP: track the displacement and identity of a repaired edge across repeated exchanges",
    "pr": "",
-   "issue": "SX:704",
+   "issue": "SX:721",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 90
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP: keep an occurrence colour separate from the shared part on read and write",
+   "pr": "",
+   "issue": "SX:722",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 90
@@ -624,6 +597,20 @@
    "pr": "SC:41537",
    "wartet": "vorherige Schritte",
    "wer": "Claude"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "AP242 Edition 2 beim Export wählbar",
+   "pr": "SC:41646 SC:41641",
+   "wartet": "vorherige Schritte",
+   "wer": "Codex"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Grenzfälle dünner Wände, Nähte und Rundungen im Case Lab",
+   "pr": "SX:723 SX:704",
+   "wartet": "Antwort der Maintainer",
+   "wer": "Codex"
   }
  ],
  "kontingente": [
@@ -632,9 +619,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 94,
+     "prozent": 95,
      "reset": "2026-12-29 18:00",
-     "stand": "2026-12-26 20:31"
+     "stand": "2026-12-26 21:14"
     }
    }
   },
@@ -642,9 +629,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 27,
+     "prozent": 28,
      "reset": "2027-01-02 00:12",
-     "stand": "2026-12-26 20:44"
+     "stand": "2026-12-26 21:16"
     }
    },
    "anbieter": "OpenAI"
