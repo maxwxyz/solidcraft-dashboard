@@ -1,14 +1,14 @@
 {
- "stand": "26.12.2026, 22:29",
+ "stand": "26.12.2026, 22:45",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Rundung zwischen drei ebenen Flächen: geschrieben, letzter Prüflauf",
+   "text": "Rundung zwischen drei ebenen Flächen: korrigiert, letzter Prüflauf",
    "pr": "SX:727",
    "issue": "SX:669",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 85
+   "prozent": 93
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -21,21 +21,12 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "Kantenangaben in Zeichnungen",
+   "text": "Kantenangaben in Zeichnungen: fertig, letzte Tests laufen",
    "pr": "SC:40933",
    "issue": "SC:37705",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 88
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Gezeichnete Toleranzen lesen und anzeigen: letzter Hinweis in Arbeit",
-   "pr": "SC:40770 SC:41024",
-   "issue": "SC:36564",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
+   "prozent": 95
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -48,21 +39,12 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "PRs mit neuem main prüfen: drei weitere fertig",
-   "pr": "SC:37752 SC:37875 SC:36697 SC:40162 SC:40499",
-   "issue": "SC:37739 SC:37846 SC:37845 SC:37844 SC:37843 SC:37715 SC:37692 SC:36670 SC:39319 SC:39314",
+   "text": "PRs mit neuem main prüfen: zwei weitere fertig, vier laufen",
+   "pr": "SC:37875 SC:36697 SC:39075 SC:40220 SC:38914 SC:38951",
+   "issue": "SC:37846 SC:37845 SC:37844 SC:37843 SC:37715 SC:37692 SC:36670 SC:36562 SC:39314 SC:38913 SC:36554",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 85
-  },
-  {
-   "thema": "Inspect",
-   "text": "Measure: Konflikte gelöst, Tests bestanden",
-   "pr": "SC:40810 SC:40811",
-   "issue": "SC:37701 SC:37718",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 93
+   "prozent": 92
   },
   {
    "thema": "Inspect",
@@ -135,24 +117,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 75
-  },
-  {
-   "thema": "Inspect",
-   "text": "Schnitt und Messen: Konflikt gelöst, Fenstertests laufen",
-   "pr": "SC:40166 SC:36393",
-   "issue": "SC:40154 SC:36392",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 92
-  },
-  {
-   "thema": "Konstruktionsgeometrie und Schwerpunkt",
-   "text": "Hauptachse bei platzierten Körpern: neun rote Tests im Vergleich mit main",
-   "pr": "SC:40309 SC:40310",
-   "issue": "SC:36623",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 85
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -264,12 +228,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Scharfer Grat zwischen zwei Rundungen: vier rote Tests werden behoben",
+   "text": "Scharfer Grat zwischen zwei Rundungen: korrigiert, letzter Prüflauf",
    "pr": "SX:684",
    "issue": "SX:610",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 80
+   "prozent": 92
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -282,21 +246,21 @@
   },
   {
    "thema": "Inspect",
-   "text": "Schnitt als Kasten um Teile: fertig geschrieben, neues main kommt dazu",
+   "text": "Schnitt als Kasten um Teile: neues main ist drin, Tests laufen",
    "pr": "SC:41537",
    "issue": "SC:39286",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 88
+   "prozent": 93
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Rundungen zwischen Flächen: letzte Korrektur drin, Prüflauf",
+   "text": "Rundungen zwischen Flächen: fertig, der Maintainer übernimmt",
    "pr": "SX:664 SX:665 SX:667 SX:620",
    "issue": "SX:610",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 95
+   "prozent": 98
   },
   {
    "thema": "scx, der neue Kernel",
@@ -309,12 +273,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Körper nach Bauvorschrift aus STEP lesen: letzte Testkorrektur, CI läuft",
+   "text": "Körper nach Bauvorschrift aus STEP lesen: korrigiert, letzter Prüflauf",
    "pr": "SX:715 SX:726 SX:730",
    "issue": "SX:562",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 92
+   "prozent": 95
   },
   {
    "thema": "scx, der neue Kernel",
@@ -327,12 +291,12 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "Einzelprüfung: vier ohne Fund, eine Korrektur, der Rest läuft",
-   "pr": "SC:38893 SC:40235 SC:40141 SC:39145 SC:36396 SC:40558 SC:40681 SC:40233 SC:39179 SC:40964 SC:39564 SC:39075 SC:37894",
-   "issue": "SC:29508 SC:40207 SC:39314 SC:39109 SC:35949 SC:39290 SC:36566 SC:36560 SC:36552 SC:40200 SC:39134 SC:37703 SC:36548 SC:36562 SC:37826",
+   "text": "Einzelprüfung: drei weitere fertig, sechs laufen",
+   "pr": "SC:38893 SC:39559 SC:40964 SC:39564 SC:40233 SC:39179 SC:40558 SC:40681 SC:37894",
+   "issue": "SC:29508 SC:39481 SC:37703 SC:36548 SC:40200 SC:39134 SC:39290 SC:36566 SC:36560 SC:36552 SC:37826",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 65
+   "prozent": 80
   },
   {
    "thema": "scx, der neue Kernel",
@@ -345,15 +309,6 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Bohrung aus der History bearbeiten: Korrektur wird geprüft",
-   "pr": "SC:41636",
-   "issue": "SC:41634",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 75
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Griffe zum Ziehen: 41532 fertig, Hole-Fenster in Arbeit",
    "pr": "SC:41532 SC:41533 SC:41203",
    "issue": "SC:41261 SC:41260 SC:41195 SC:33761",
@@ -363,21 +318,21 @@
   },
   {
    "thema": "Toleranzrechnung",
-   "text": "Schweißsymbole fertig, Grenzen aus der Zeichnung mit neuem main",
-   "pr": "SC:41535 SC:41536",
-   "issue": "SC:40775 SC:36591",
+   "text": "Toleranzkette mit neuem main: zehn Stände bereit, Tests laufen",
+   "pr": "SC:41536 SC:40280 SC:40281 SC:40292 SC:40295 SC:40296 SC:40297 SC:40359 SC:40360 SC:40361",
+   "issue": "SC:36591 SC:36586 SC:36610 SC:36588 SC:36593 SC:36601 SC:36599 SC:36592 SC:36609",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 80
   },
   {
    "thema": "Transform, Move und Align",
-   "text": "Undo nach dem Bearbeiten von Move/Copy lässt die History stehen",
+   "text": "Undo nach bearbeitetem Move/Copy: Korrektur fertig, Bilder fehlen noch",
    "pr": "SC:41666",
    "issue": "SC:41665",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 20
+   "prozent": 75
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -417,21 +372,21 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Rundung mit wechselndem Radius wird zu Unrecht abgelehnt: Ursache suchen",
-   "pr": "",
-   "issue": "SX:635",
+   "text": "Halbes T-Stück mit wechselndem Radius: korrigiert, CI prüft",
+   "pr": "SX:763",
+   "issue": "SX:762",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 90
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Skizzenkurve mit kleiner Schleife ablehnen statt falschen Körper bauen",
+   "text": "Skizzenkurve mit kleiner Schleife ablehnen: geschrieben, CI prüft",
    "pr": "SX:745",
    "issue": "SX:738",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 88
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -441,6 +396,15 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 70
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Hole: clicking a hole in the History and editing it shows the hole again, with OK",
+   "pr": "SC:41636",
+   "issue": "SC:41634",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
   }
  ],
  "warteschlange": [
@@ -619,9 +583,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 96,
+     "prozent": 97,
      "reset": "2026-12-29 18:00",
-     "stand": "2026-12-26 21:59"
+     "stand": "2026-12-26 22:43"
     }
    }
   },
