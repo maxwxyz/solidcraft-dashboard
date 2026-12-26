@@ -1,5 +1,5 @@
 {
- "stand": "26.12.2026, 19:10",
+ "stand": "26.12.2026, 19:12",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -272,6 +272,114 @@
    "prozent": 90
   },
   {
+   "thema": "scx, der neue Kernel",
+   "text": "Scharfer Grat zwischen zwei Runden an konischen Augen",
+   "pr": "SX:684",
+   "issue": "SX:610",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 45
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Shell, Dome und Bounding Solid im Modell ziehen",
+   "pr": "SC:41532",
+   "issue": "SC:41260",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 40
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Bohrungen im Modell ziehen",
+   "pr": "SC:41533",
+   "issue": "SC:41261",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 45
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Muster im Modell drehen und schieben",
+   "pr": "SC:41534",
+   "issue": "SC:41262",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "Standards",
+   "text": "Schweißsymbole nach dem Zeichnungsprofil",
+   "pr": "SC:41535",
+   "issue": "SC:40775",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 75
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Toleranzgrenzen aus dem Zeichnungsmaß lesen",
+   "pr": "SC:41536",
+   "issue": "SC:36591",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 30
+  },
+  {
+   "thema": "Inspect",
+   "text": "Schnitt als Kasten um gewählte Teile",
+   "pr": "SC:41537",
+   "issue": "SC:39286",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 20
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Vier kleine Fehler beheben, drei Entwürfe stehen",
+   "pr": "SC:41585 SC:41586 SC:41587",
+   "issue": "SC:41582 SC:41583 SC:41584",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 65
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Rundungen zwischen Flächen: zehn Review-Hinweise beheben",
+   "pr": "SX:664 SX:665 SX:667 SX:620",
+   "issue": "SX:610",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 90
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP lesen: vier Review-Hinweise beheben",
+   "pr": "SX:679 SX:680 SX:681",
+   "issue": "SX:424 SX:423 SX:427",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP lesen: CSG-Baum mit einem Grundkörper",
+   "pr": "SX:715",
+   "issue": "SX:562",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 15
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP-Grundkörper: Hinweise behoben, CI läuft",
+   "pr": "SX:683",
+   "issue": "SX:562",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 95
+  },
+  {
    "thema": "Inspect",
    "text": "Abstand zweier Flächen: Mittelwert berichtigen",
    "pr": "SC:40421 SC:40727",
@@ -299,175 +407,13 @@
    "prozent": 85
   },
   {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Shell, Dome and Bounding Solid: pull the main size with an arrow in the model",
-   "pr": "SC:41532",
-   "issue": "SC:41260",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Hole: pull the diameter, the counterbore and the countersink in the model",
-   "pr": "SC:41533",
-   "issue": "SC:41261",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Patterns: turn the total angle and slide the spacing in the model",
-   "pr": "SC:41534",
-   "issue": "SC:41262",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Standards",
-   "text": "Drawings: a number profile says itself which weld symbols it uses",
-   "pr": "SC:41535",
-   "issue": "SC:40775",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Tolerance studies: read the limits of a row from its drawing dimension",
-   "pr": "SC:41536",
-   "issue": "SC:36591",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Inspect",
-   "text": "Section Analysis: cut to a box around selected parts",
-   "pr": "SC:41537",
-   "issue": "SC:39286",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Deleting a placement no longer hands its contacts, named selections and hidden state to another placement",
-   "pr": "SC:41585",
-   "issue": "SC:41583",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 70
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Cylinder and Cone: a round edge selected first places the body there",
-   "pr": "SC:41586",
-   "issue": "SC:41582",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 70
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP import: a part that only serves as a template no longer comes in as an extra body",
-   "pr": "SC:41587",
-   "issue": "SC:41584",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 70
-  },
-  {
    "thema": "scx, der neue Kernel",
-   "text": "scx-blend: a round between two walls that touch in a line",
-   "pr": "SX:664",
-   "issue": "SX:610",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "scx-blend: a round between two walls can end on a slanting or curved face",
-   "pr": "SX:665",
-   "issue": "SX:610",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "scx-blend: a round between two tapered bosses",
-   "pr": "SX:667",
-   "issue": "SX:610",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "scx-step: read a dimension between two placed parts",
-   "pr": "SX:679",
-   "issue": "SX:424",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "scx-step: types for the newest tolerance modifiers, and the filter named at the tolerance",
-   "pr": "SX:680",
-   "issue": "SX:423",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "scx-step: read point clouds, and properties without a general property",
-   "pr": "SX:681",
-   "issue": "SX:427",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "scx-step: read solids given as primitives and as swept faces",
-   "pr": "SX:683",
-   "issue": "SX:562",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "scx-blend: two rounds that cross between tapered bosses meet in a ridge",
-   "pr": "SX:684",
-   "issue": "SX:610",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Mesh rounded cylinder junctions with unequal radii (#702)",
+   "text": "Mesh rounded junctions between cylinders of slightly different radii",
    "pr": "SX:710",
-   "issue": "SX:702",
+   "issue": "SX:704 SX:702",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 75
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "scx-step: read a CSG_SOLID whose tree is a single primitive",
-   "pr": "SX:715",
-   "issue": "SX:562",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
+   "prozent": 90
   }
  ],
  "warteschlange": [
@@ -613,7 +559,7 @@
     "Woche": {
      "prozent": 92,
      "reset": "2026-12-29 18:00",
-     "stand": "2026-12-26 19:09"
+     "stand": "2026-12-26 19:11"
     }
    }
   },
@@ -623,7 +569,7 @@
     "Woche": {
      "prozent": 24,
      "reset": "2027-01-02 00:12",
-     "stand": "2026-12-26 18:46"
+     "stand": "2026-12-26 19:12"
     }
    },
    "anbieter": "OpenAI"
