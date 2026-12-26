@@ -18,18 +18,40 @@ jobs:
       TZ: Europe/Berlin
       GH_TOKEN: ${{ github.token }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Read the public numbers and write the page
-        working-directory: build
+        id: read
         run: |
+          # GitHub out of quota or not answering: keep the page that is there, the next run tries again.
+          # Only a page older than twelve hours or an error in a script turns the run red.
+          keep() {
+            written=$(grep -o 'page-time:[0-9]*' "$GITHUB_WORKSPACE/index.html" | tail -1 | cut -d: -f2)
+            age=$(( ($(date +%s) - ${written:-0}) / 3600 ))
+            echo "::notice::Kept the present page ($age h old): $1"
+            if [ "$age" -ge 12 ]; then echo "::error::The page has not been refreshed for $age h."; exit 1; fi
+            exit 0
+          }
+          left() { gh api rate_limit --jq .resources.graphql.remaining 2>/dev/null || echo 0; }
+          cd build
+          before=$(left); echo "Quota before: $before"
+          [ "$before" -ge 200 ] || keep "only $before points of the hourly quota are left"
           mkdir -p out
           printf '{"stand":[{"zeit":"%s"}],"sitzungen":[],"warteschlange":[],"termine":[],"naechste":[]}' "$(date '+%Y-%m-%d %H:%M')" > hand.json
           for f in issues_holen prs_holen pr_details thema titel_holen stand pr_tabelle; do
-            python3 $f.py > $f.log 2>&1 || { tail -5 $f.log; exit 1; }
-            if grep -q ERR $f.log; then grep -m3 ERR $f.log; exit 1; fi
+            for try in 1 2; do
+              code=0; python3 $f.py > $f.log 2>&1 || code=$?
+              grep -q ERR $f.log || break
+              grep -qi 'rate limit' $f.log && break
+              sleep 20
+            done
+            if grep -q ERR $f.log; then keep "$f: $(grep -m1 ERR $f.log | cut -c1-200)"; fi
+            [ $code = 0 ] || { tail -5 $f.log; exit 1; }
           done
+          echo "Quota after: $(left)"
           python3 seite.py ../index.html
+          echo "fresh=yes" >> "$GITHUB_OUTPUT"
       - name: Publish
+        if: steps.read.outputs.fresh == 'yes'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -45,4 +45,5 @@ if os.path.exists("plan.json"):
 js = json.dumps(daten, ensure_ascii=False).replace("</", "<\\/").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
 s = open("vorlage.html").read()
 for a, b in (("<!--ZULETZT-->", zuletzt), ("/*DATEN*/", f"window.DATEN={js};")): assert s.count(a) == 1, a; s = s.replace(a, b)
+s = s.replace("</body>", f"<!-- page-time:{int(os.path.getmtime('out/stand.json'))} --></body>")   # age of the numbers
 open(ZIEL, "w").write(s); print("geschrieben:", len(s) // 1024, "KB, gelandet:", len(G))
