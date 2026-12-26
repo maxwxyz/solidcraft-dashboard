@@ -1,5 +1,5 @@
 {
- "stand": "27.12.2026, 00:02",
+ "stand": "27.12.2026, 00:15",
  "laeuft": [
   {
    "thema": "PMI und Zeichnungen",
@@ -219,12 +219,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Rundungen zwischen Flächen: fertig, landen der Reihe nach",
+   "text": "Rundungen zwischen Flächen: 665 im letzten Testlauf",
    "pr": "SX:664 SX:665 SX:667 SX:684 SX:620",
    "issue": "SX:610",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 99
+   "prozent": 95
   },
   {
    "thema": "scx, der neue Kernel",
@@ -254,31 +254,22 @@
    "prozent": 85
   },
   {
-   "thema": "scx, der neue Kernel",
-   "text": "Kernel: acht Fehler zu Rundungen, Netzen und IGES",
-   "pr": "SX:706 SX:707 SX:708 SX:709 SX:710 SX:711 SX:712 SX:713",
-   "issue": "SX:704 SX:703 SX:700 SX:698 SX:701 SX:702 SX:35 SX:694 SX:287",
-   "wer": "Codex",
-   "wo": "nicht gemeldet",
-   "prozent": 30
-  },
-  {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Griffe für Löcher, Grundkörper und Muster: an neues main anpassen",
+   "text": "Griffe für Löcher, Grundkörper und Muster: Tests bauen",
    "pr": "SC:41533 SC:41203 SC:41534",
    "issue": "SC:41261 SC:41262 SC:41195 SC:33761",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 45
+   "prozent": 60
   },
   {
    "thema": "Toleranzrechnung",
-   "text": "Toleranzkette mit neuem main: zehn Stände bereit, Tests laufen",
+   "text": "Toleranzkette mit neuem main: fünf Bauprüfungen fehlen",
    "pr": "SC:41536 SC:40280 SC:40281 SC:40292 SC:40295 SC:40296 SC:40297 SC:40359 SC:40360 SC:40361",
    "issue": "SC:36591 SC:36586 SC:36610 SC:36588 SC:36593 SC:36601 SC:36599 SC:36592 SC:36609",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 80
+   "prozent": 88
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -300,25 +291,16 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP: Verschiebung reparierter Kanten melden",
+   "text": "STEP: Verschiebung reparierter Kanten, wird übernommen",
    "pr": "SX:729",
    "issue": "SX:721",
    "wer": "Codex",
    "wo": "nicht gemeldet",
-   "prozent": 45
+   "prozent": 80
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP: Farbe eines platzierten Teils getrennt halten",
-   "pr": "SX:728",
-   "issue": "SX:722",
-   "wer": "Codex",
-   "wo": "nicht gemeldet",
-   "prozent": 45
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Halbes T-Stück mit wechselndem Radius: korrigiert, CI prüft",
+   "text": "Rundung am halben T-Stück: korrigiert, CI prüft",
    "pr": "SX:763",
    "issue": "SX:762",
    "wer": "Claude",
@@ -327,30 +309,48 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Sweep über zwei Gegenbögen: Korrektur gefunden, Tests folgen",
+   "text": "Sweep über zwei Gegenbögen: korrigiert, CI prüft",
    "pr": "SX:764",
    "issue": "SX:753",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 45
+   "prozent": 90
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Körper nach Bauvorschrift aus STEP: neun Hinweise prüfen",
+   "text": "Körper nach Bauvorschrift aus STEP: vier neue Hinweise",
    "pr": "SX:726 SX:730",
    "issue": "SX:562",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 88
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "Vier PRs auf neuem main bauen und testen",
+   "text": "PRs auf neuem main: ein Fehler am Drehring gefunden",
    "pr": "SC:40162 SC:36393 SC:40166 SC:36402 SC:39705",
    "issue": "SC:39319 SC:39314 SC:36392 SC:40154 SC:36401 SC:36646 SC:36635",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 15
+   "prozent": 35
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Skizzenkurve mit Schleife: Änderungswunsch umsetzen",
+   "pr": "SX:745 SX:727",
+   "issue": "SX:738 SX:669",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 60
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Acht Hinweise zu Hinweislinien",
+   "pr": "SC:40933",
+   "issue": "SC:37705",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 70
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -362,31 +362,22 @@
    "prozent": 70
   },
   {
-   "thema": "Transform, Move und Align",
-   "text": "Move/Copy: Undo after editing a move puts the old distance back and keeps the features after it",
-   "pr": "SC:41666",
-   "issue": "SC:41665",
-   "wer": "Claude",
+   "thema": "scx, der neue Kernel",
+   "text": "Mesh a fillet with a small positive end radius in either direction",
+   "pr": "SX:709",
+   "issue": "SX:704 SX:701",
+   "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 15
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "scx-blend: a round between three flat faces that replaces the middle one",
-   "pr": "SX:727",
-   "issue": "SX:669",
-   "wer": "Claude",
+   "text": "STEP: keep a placed part’s colour separate from its definition",
+   "pr": "SX:728",
+   "issue": "SX:722",
+   "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "scx-planar: refuse a sketch curve that crosses itself in a small loop",
-   "pr": "SX:745",
-   "issue": "SX:738",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
+   "prozent": 15
   }
  ],
  "warteschlange": [
@@ -567,7 +558,7 @@
     "Woche": {
      "prozent": 98,
      "reset": "2026-12-29 18:00",
-     "stand": "2026-12-26 23:31"
+     "stand": "2026-12-27 00:13"
     }
    }
   },
