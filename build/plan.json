@@ -1,5 +1,5 @@
 {
- "stand": "26.12.2026, 15:10",
+ "stand": "26.12.2026, 15:17",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -112,7 +112,7 @@
   {
    "thema": "Inspect",
    "text": "Measure: Auswahl und Werte erweitern",
-   "pr": "SC:40948 SC:40717 SC:40810 SC:40811",
+   "pr": "SC:40771 SC:40948 SC:40717 SC:40810 SC:40811",
    "issue": "SC:39287 SC:37719 SC:37701 SC:37718",
    "wer": "Claude",
    "wo": "Cloud",
@@ -121,11 +121,11 @@
   {
    "thema": "Inspect",
    "text": "Section Analysis: Verbesserungen am Schnitt",
-   "pr": "SC:40164",
-   "issue": "SC:17996",
+   "pr": "SC:40164 SC:40157",
+   "issue": "SC:17996 SC:40153",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 85
+   "prozent": 80
   },
   {
    "thema": "Inspect",
@@ -139,11 +139,11 @@
   {
    "thema": "Inspect",
    "text": "Fenster für Check Body",
-   "pr": "SC:41010",
+   "pr": "SC:41010 SC:40766",
    "issue": "SC:39289",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 30
   },
   {
    "thema": "Inspect",
@@ -152,7 +152,7 @@
    "issue": "SC:39298",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 20
+   "prozent": 92
   },
   {
    "thema": "Standards",
@@ -184,11 +184,11 @@
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Auswahlfelder und Glanzlinie",
-   "pr": "SC:40221 SC:40885",
+   "pr": "SC:40221 SC:40885 SC:40706",
    "issue": "SC:39314 SC:39291",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 85
+   "prozent": 80
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -233,7 +233,7 @@
    "issue": "SC:36473",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 60
   },
   {
    "thema": "Inspect",
@@ -242,7 +242,7 @@
    "issue": "SC:36392 SC:40154",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 30
   },
   {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
@@ -260,7 +260,7 @@
    "issue": "SC:33802",
    "wer": "Codex",
    "wo": "nicht gemeldet",
-   "prozent": 80
+   "prozent": 90
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -278,7 +278,7 @@
    "issue": "SC:39153",
    "wer": "Codex",
    "wo": "nicht gemeldet",
-   "prozent": 80
+   "prozent": 85
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -314,7 +314,7 @@
    "issue": "SC:41422",
    "wer": "Codex",
    "wo": "nicht gemeldet",
-   "prozent": 80
+   "prozent": 85
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -326,31 +326,67 @@
    "prozent": 30
   },
   {
+   "thema": "Konstruktionsgeometrie und Schwerpunkt",
+   "text": "Sketch: Schnitt folgt der Blickseite",
+   "pr": "SC:41453",
+   "issue": "SC:41452",
+   "wer": "Codex",
+   "wo": "nicht gemeldet",
+   "prozent": 60
+  },
+  {
+   "thema": "Transform, Move und Align",
+   "text": "Free Move: Werte auf null, Vorschau bleibt",
+   "pr": "SC:41466",
+   "issue": "SC:41464",
+   "wer": "Codex",
+   "wo": "nicht gemeldet",
+   "prozent": 80
+  },
+  {
+   "thema": "Transform, Move und Align",
+   "text": "Move/Copy: Ziel vom aktuellen Drehpunkt aus wählen",
+   "pr": "SC:41467",
+   "issue": "SC:41465",
+   "wer": "Codex",
+   "wo": "nicht gemeldet",
+   "prozent": 90
+  },
+  {
+   "thema": "Ansicht, Navigation und Farben",
+   "text": "Navigation: am Fensterrand rollen",
+   "pr": "SC:41451",
+   "issue": "SC:41450 SC:37935",
+   "wer": "Codex",
+   "wo": "nicht gemeldet",
+   "prozent": 90
+  },
+  {
    "thema": "Übergreifend",
    "text": "Move and Rotate",
    "pr": "",
    "issue": "SC:36162",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 20
+   "prozent": 65
   },
   {
-   "thema": "Fehler aus der Code-Prüfung",
-   "text": "Move/Copy: move along an axis or edge to a point or flat face (#36162)",
+   "thema": "Transform, Move und Align",
+   "text": "Move/Copy: move along an axis or edge to a point or flat face",
    "pr": "SC:41478",
    "issue": "SC:36162",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 65
   },
   {
-   "thema": "Fehler aus der Code-Prüfung",
-   "text": "Move/Copy: turn about a chosen axis to match two edge directions (#36162)",
+   "thema": "Transform, Move und Align",
+   "text": "Move/Copy: turn about a chosen axis to match two edge directions",
    "pr": "SC:41479",
    "issue": "SC:36162",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 65
   }
  ],
  "warteschlange": [
@@ -489,7 +525,7 @@
     "Woche": {
      "prozent": 84,
      "reset": "2026-12-29 18:00",
-     "stand": "2026-12-26 15:08"
+     "stand": "2026-12-26 15:16"
     }
    }
   },
