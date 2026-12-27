@@ -1,5 +1,5 @@
 {
- "stand": "27.12.2026, 21:00",
+ "stand": "27.12.2026, 21:21",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -92,15 +92,6 @@
    "prozent": 75
   },
   {
-   "thema": "scx, der neue Kernel",
-   "text": "Regel für exakte Kegelschnitte nach Maintainer-Freigabe umsetzen",
-   "pr": "SX:945",
-   "issue": "SX:743",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 25
-  },
-  {
    "thema": "PMI und Zeichnungen",
    "text": "Recherche · MBE · Fertigung und Messwerte",
    "pr": "",
@@ -150,15 +141,6 @@
    "text": "Recherche · Inspect · offene Befunde",
    "pr": "",
    "issue": "SC:39276",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Recherche · UI · Nachweise und Restbefunde",
-   "pr": "",
-   "issue": "SC:39161",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
@@ -271,25 +253,17 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Kontaktpunkt am Plattenrand erhalten",
+   "text": "Doppeltes Element am Plattenrand bei 179,999° Nahtwinkel beheben",
    "pr": "SX:964",
-   "wartet": "CI für 9e3c1e51 auswerten, dann Ready prüfen",
+   "wartet": "Nach #741 · Fehler im Funktionstest",
    "wer": "Codex",
    "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Schräg geschnittenen Kegel beidseitig vernetzen",
-   "pr": "SX:966",
-   "wartet": "CI für e00a27a1 auswerten, dann Ready prüfen",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Kegel und Stützebene an der Spitze prüfen",
+   "text": "Kegel an der Stützebene prüfen und PR abschließen",
    "pr": "SX:968",
-   "wartet": "CI grün · Abschluss nach #655",
+   "wartet": "Sieben Jobs grün · Änderung des PR-Texts noch unbestätigt",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -311,9 +285,9 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Vorzeichen beim langen Gewinde prüfen",
+   "text": "Gewinde mit vielen Umdrehungen · Integration nachprüfen",
    "pr": "SX:951",
-   "wartet": "Fehlerprotokoll übergeben · nach #657",
+   "wartet": "Korrektur auf dem Integrationszweig gemeldet",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -362,6 +336,14 @@
    "text": "Alle eigenen offenen SCX-Issues nach Claims und vorhandenen PRs abarbeiten",
    "pr": "",
    "wartet": "Nach der bereits geplanten Arbeit · vor jedem Fix Claim prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kleinsten Radius exakter Kegelschnitte mit der Körperauflösung vergleichen",
+   "pr": "SX:945",
+   "wartet": "Nach #640 · Maintainer hat die Regel bestätigt",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -489,7 +471,7 @@
    "thema": "STEP AP242 und Austausch",
    "text": "STEP Edition 2 · Abbildungen der Exportauswahl sichern",
    "pr": "SC:41646",
-   "wartet": "Ready, CI grün · vorhandene Bilder aus der Cloud abholen",
+   "wartet": "Integration und Konflikt bei den Maintainern · Bilder abholen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -633,7 +615,7 @@
    "thema": "Ansicht, Navigation und Farben",
    "text": "Look At · Zylindersegment, Vollzylinder und Bohrung dokumentieren",
    "pr": "SC:42090",
-   "wartet": "Ready, CI grün · Vergleichsbilder am neuen Stand ergänzen",
+   "wartet": "Konflikt bei den Maintainern · Vergleichsbilder ergänzen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -734,9 +716,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 62,
+     "prozent": 63,
      "reset": "2027-01-02 23:52",
-     "stand": "2026-12-27 21:00"
+     "stand": "2026-12-27 21:17"
     }
    },
    "anbieter": "OpenAI"
