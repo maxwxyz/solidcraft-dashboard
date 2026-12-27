@@ -1,5 +1,5 @@
 {
- "stand": "27.12.2026, 11:47",
+ "stand": "27.12.2026, 12:03",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -44,7 +44,7 @@
    "issue": "SC:36626",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 80
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -53,7 +53,7 @@
    "issue": "SC:36649",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 52
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -62,7 +62,7 @@
    "issue": "SC:36629",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 80
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -71,7 +71,7 @@
    "issue": "SC:36558",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 80
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -107,7 +107,7 @@
    "issue": "SC:42209",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 60
   },
   {
    "thema": "Ansicht, Navigation und Farben",
@@ -116,7 +116,7 @@
    "issue": "SC:38904",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 68
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
@@ -135,33 +135,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 15
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "Lastkombinationen · Dokumentation und Review prüfen",
-   "pr": "FC:1793",
-   "issue": "FC:1779",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "Masse und Trägheit · Review und CI prüfen",
-   "pr": "FC:1794",
-   "issue": "FC:1782",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "Presssitz · Review und CI prüfen",
-   "pr": "FC:1799",
-   "issue": "FC:1780",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
@@ -491,15 +464,15 @@
  "geplant": [
   {
    "issue": "SC:36627",
-   "text": "Nach Freigabe für SolidCraft · Nur gezeichnete Toleranzen prüfen und als echte übernehmen, nach 41024"
+   "text": "Nur gezeichnete Toleranzen prüfen und als echte übernehmen, nach 41024"
   },
   {
    "issue": "SC:37704",
-   "text": "Nach Freigabe für SolidCraft · Zeichnungssymbole für gefaltete, gepresste und geklebte Verbindungen, nach 40933"
+   "text": "Zeichnungssymbole für gefaltete, gepresste und geklebte Verbindungen, nach 40933"
   },
   {
    "issue": "SC:40823",
-   "text": "Nach Freigabe für SolidCraft · Teil in mehreren Zuständen, Schritt 2, nach 40971"
+   "text": "Teil in mehreren Zuständen, Schritt 2, nach 40971"
   }
  ]
 }
