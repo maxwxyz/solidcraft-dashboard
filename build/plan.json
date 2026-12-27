@@ -1,5 +1,5 @@
 {
- "stand": "27.12.2026, 09:56",
+ "stand": "27.12.2026, 10:10",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -9,6 +9,15 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 18
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · gerichtete und orientierte Zonen, Rundlaufzonen und Projektionsversatz",
+   "pr": "SX:855",
+   "issue": "SX:423",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
   },
   {
    "thema": "scx, der neue Kernel",
@@ -48,6 +57,15 @@
   },
   {
    "thema": "PMI und Zeichnungen",
+   "text": "Recherche · MBD · Normregeln, Merkmalsmodell, Bedienung und Konformitätsprüfungen",
+   "pr": "",
+   "issue": "SC:18275",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "PMI und Zeichnungen",
    "text": "Längen aus einer Maßkette nachweisen, Codepush offen",
    "pr": "SC:42073",
    "issue": "SC:36649",
@@ -57,7 +75,7 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "Recherche · MBE, MBD, OMI, STEP AP242 und QIF 3.0 · Architektur und Fit-Gap",
+   "text": "Recherche · MBE und OMI · STEP AP242, QIF 3.0, Fertigung und Messdaten",
    "pr": "",
    "issue": "SC:36631 SX:434",
    "wer": "Codex",
@@ -105,14 +123,6 @@
    "text": "Ungenaue Kugellage bei fernem Startwert",
    "pr": "",
    "wartet": "vorherige Schritte",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Offene Toleranzzonen beim STEP-Austausch prüfen",
-   "pr": "SX:423",
-   "wartet": "Nach #831",
    "wer": "Codex",
    "wo": "Cloud"
   },
