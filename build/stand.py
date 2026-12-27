@@ -30,6 +30,12 @@ json.dump({'rows':themen,'meta':code},open('out/themen.json','w'),ensure_ascii=F
 json.dump({'rows':repos,'meta':code},open('out/repos.json','w'),ensure_ascii=False)
 TI=json.load(open('titel.json')); art=lambda x:TI['titel'].get(x,{}).get('art')
 h=json.load(open('hand.json')); N={t:n for t,n in T.items()}
+active={p for x in h['sitzungen'] for p in x['pr'].split()}
+for x in h['warteschlange']:
+    x.setdefault('ort', 'Cloud' if 'Cloud' in x['wer'] else 'offen')
+    if x['wer']=='Codex' and not x.get('fest'): x['wer']=h['stand'][0].get('fuehrung',x['wer'])
+    if x['pr'] and set(x['pr'].split()) <= active: x['aktiv']=True
+h['warteschlange']=[x for x in h['warteschlange'] if not x.get('aktiv')]
 for k in('sitzungen','warteschlange'):
     for x in h[k]: assert x['t'] in N or x['t']=='-',x; x['thema']=N.get(x['t'],'Übergreifend')
 for x in h['sitzungen']:     # PR und Issue in eigenen Spalten; „issue“ in hand.json geht vor

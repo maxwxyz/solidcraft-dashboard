@@ -39,7 +39,7 @@ if os.path.exists("plan.json"):
         return tab(["Agent", "Anbieter", "Zeitraum", "Verbraucht", "Frei", "Beginnt neu", "Gemeldet"], Z)
     balk = lambda p: f'<span class="sb-prog"><i style="width:{max(0, min(100, int(p)))}%"></i></span>{int(p)} %'
     zuletzt = f'''  <section><h2 id="laeuft">Läuft gerade</h2><p class="sb-mut">{len(P["laeuft"])} Aufgaben, {", ".join(f"{n} bei {a}" for a, n in O.most_common())}. Aufgabenliste vom {P["stand"]} Uhr, der Fortschritt ist geschätzt.</p>{tab(["Thema", "Aufgabe", "PR", "Issue", "Wer", "Wo", "Fortschritt"], [[td(e(x["thema"])), td(e(x["text"]), "sb-w"), td(ln(x["pr"]), "sb-refs"), td(ln(x["issue"]), "sb-refs"), td(e(x["wer"]), "sb-nw"), td(e(x["wo"]), "sb-nw"), td(balk(x["prozent"]), "sb-nw")] for x in P["laeuft"]])}</section>
-  <section><h2 id="warteschlange">Warteschlange</h2>{tab(["Thema", "Aufgabe", "Issue oder PR", "Wartet auf", "Wer"], [[td(e(x["thema"])), td(e(x["text"]), "sb-w"), td(ln(x["pr"]), "sb-refs"), td(e(x["wartet"])), td(e(x["wer"]), "sb-nw")] for x in P["warteschlange"]])}</section>
+  <section><h2 id="warteschlange">Warteschlange</h2>{tab(["Thema", "Aufgabe", "Issue oder PR", "Wartet auf", "Wer", "Wo geplant"], [[td(e(x["thema"])), td(e(x["text"]), "sb-w"), td(ln(x["pr"]), "sb-refs"), td(e(x["wartet"])), td(e(x["wer"]), "sb-nw"), td(e(x.get("wo","offen")), "sb-nw")] for x in P["warteschlange"]])}</section>
   <section><h2 id="kontingente">Kontingente</h2>{kont()}</section>
   <section><h2 id="geplant">Als Nächstes geplant</h2><div class="sb-card"><ul>{"".join(f"<li>{ln(x['issue'])} {e(x['text'])}</li>" for x in P["geplant"])}</ul></div></section>''' + zuletzt
 js = json.dumps(daten, ensure_ascii=False).replace("</", "<\\/").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")

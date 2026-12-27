@@ -226,7 +226,7 @@ const spalte=s=>{const t=el('td','sb-refs');String(s||'').split(' ').filter(Bool
 const thema=r=>{const t=el('td');t.append(el('span','sb-chip',r.thema));return t};
 const key=(tds,r)=>{tds.key=r.nr;return tds};
 const keyed=(name,id,row)=>dash.draw(name,e=>{const d=ok(id);e.replaceChildren();if(d)d.forEach(r=>{const tr=el('tr');tr.dataset.key=r.nr;row(r).forEach(td=>tr.append(td));e.append(tr)})});
-keyed('t-warte','warteschlange',r=>[thema(r),mit(r.was,r.pr,'sb-w'),el('td',null,r.wartet),el('td',null,r.wer)]);
+keyed('t-warte','warteschlange',r=>[thema(r),mit(r.was,r.pr,'sb-w'),el('td',null,r.wartet),el('td',null,r.wer),el('td',null,r.ort)]);
 dash.calc('prsumme',{inputs:['prliste'],title:'Offene PRs und wer dran ist',description:'Offene PRs gezählt, getrennt danach, auf wen sie warten.',fn:(prliste)=>{const o=prliste.filter(r=>r.status==='Ready'||r.status==='Entwurf');return [{offen:o.length,wir:o.filter(r=>r.wartet==='Wir').length,maintainer:o.filter(r=>r.wartet==='Maintainer').length}]}});
 dash.calc('uisumme',{inputs:['uireview'],title:'UI-Reviews gezählt',description:'Alles mit „needs-ui-review“ und der Teil von maxwxyz.',fn:(uireview)=>[{alle:uireview.length,eigene:uireview.filter(r=>r.autor==='maxwxyz').length}]});
 one('u-alle','uisumme','alle');one('u-eigene','uisumme','eigene');one('p-offen','prsumme','offen');one('p-wir','prsumme','wir');one('p-maint','prsumme','maintainer');

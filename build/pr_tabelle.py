@@ -10,7 +10,7 @@ wer=lambda a:(a or {}).get('login') or 'gelöschtes Konto'
 bot=lambda a:(a or {}).get('__typename')=='Bot' or wer(a) in('coderabbitai','chatgpt-codex-connector','github-actions')
 CI={'SUCCESS':'grün','FAILURE':'rot','ERROR':'rot','PENDING':'läuft','EXPECTED':'läuft'}
 sitz={}
-for x in h['sitzungen']:
+for x in json.load(open('out/sitzungen.json'))['rows']:
     for p in x['pr'].split(): sitz.setdefault(p,x['ort'])
 koerper={}
 for k,v in P.items():
