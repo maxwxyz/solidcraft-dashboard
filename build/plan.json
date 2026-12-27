@@ -1,14 +1,14 @@
 {
- "stand": "27.12.2026, 18:42",
+ "stand": "27.12.2026, 18:55",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
    "text": "Recherche · SCX B4 · Prototypen und Feldmodelle",
    "pr": "",
-   "issue": "",
+   "issue": "SX:969 SX:971",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 55
   },
   {
    "thema": "scx, der neue Kernel",
@@ -48,12 +48,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Joining or cutting two equal blocks fails when one is tilted by a tiny angle about their shared edge",
-   "pr": "",
+   "text": "Zwei um eine gemeinsame Kante gekippte Quader schneiden",
+   "pr": "SX:967",
    "issue": "SX:640",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 68
   },
   {
    "thema": "scx, der neue Kernel",
@@ -98,7 +98,16 @@
    "issue": "SX:655",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 35
+   "prozent": 75
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kegel und Stützebene an der Spitze prüfen",
+   "pr": "SX:968",
+   "issue": "SX:656",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 40
   },
   {
    "thema": "scx, der neue Kernel",
@@ -107,7 +116,7 @@
    "issue": "SX:700",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 75
+   "prozent": 80
   },
   {
    "thema": "scx, der neue Kernel",
@@ -152,7 +161,7 @@
    "issue": "",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 36
+   "prozent": 70
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -239,7 +248,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "FieldCraft · Minus, technische Zeichen und Zahlenanzeigen",
    "pr": "",
-   "issue": "",
+   "issue": "FC:1916 FC:1917 FC:1919 FC:1920 FC:1921",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
@@ -248,7 +257,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "FieldCraft · UI-Texte, Hilfe und Regeln für Agenten",
    "pr": "",
-   "issue": "",
+   "issue": "FC:1915 FC:1918",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
@@ -322,8 +331,8 @@
   {
    "thema": "scx, der neue Kernel",
    "text": "Fast parallele Quader und innere Tangentialkontakte",
-   "pr": "SX:640 SX:651 SX:658",
-   "wartet": "Nach SCX #825 und Prüfung freier Zuständigkeit",
+   "pr": "SX:651 SX:658",
+   "wartet": "Nach #640 und Prüfung der Zuständigkeit",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -346,8 +355,8 @@
   {
    "thema": "scx, der neue Kernel",
    "text": "Dünne Spalte, Berührlinien und auslaufende Nuten prüfen",
-   "pr": "SX:656 SX:742",
-   "wartet": "Nach #655 und erneuter Prüfung der Zuständigkeit",
+   "pr": "SX:742",
+   "wartet": "Nach #656 und Prüfung der Zuständigkeit",
    "wer": "Codex",
    "wo": "Cloud"
   },
