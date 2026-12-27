@@ -1,11 +1,38 @@
 {
- "stand": "27.12.2026, 17:54",
+ "stand": "27.12.2026, 18:42",
  "laeuft": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Recherche · SCX B4 · Prototypen und Feldmodelle",
+   "pr": "",
+   "issue": "",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Recherche · SCX B2 · Austausch und Fertigung",
    "pr": "",
    "issue": "SX:175",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Recherche · SCX B3 · Prüfinfrastruktur und Werkzeuge",
+   "pr": "",
+   "issue": "",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Archivabgleich · SCX · bisherige Kernel- und Geometriestudien",
+   "pr": "",
+   "issue": "",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
@@ -21,21 +48,30 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Joining or cutting two equal blocks fails when one is tilted by a tiny angle about their shared edge",
+   "pr": "",
+   "issue": "SX:640",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Berührpunkt einer Kugel mit einer Platte beim Vernetzen erhalten",
    "pr": "SX:944",
    "issue": "SX:643",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 65
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Vernetzung · Berührpunkt der Fußkante auf der Platte, Draft prüfen",
-   "pr": "",
+   "text": "Kontaktpunkt beim Vernetzen der Platte erhalten",
+   "pr": "SX:964",
    "issue": "SX:644",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
@@ -44,7 +80,7 @@
    "issue": "SX:646",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 40
+   "prozent": 75
   },
   {
    "thema": "scx, der neue Kernel",
@@ -53,16 +89,34 @@
    "issue": "SX:652",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 20
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Dünne Torusrohre vernetzen",
-   "pr": "SX:957",
-   "issue": "SX:657",
+   "text": "Schmale Spalte in kreisförmigen Begrenzungen prüfen",
+   "pr": "SX:963",
+   "issue": "SX:655",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 55
+   "prozent": 35
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Auslaufende Verrundung mit Endradius null vernetzen",
+   "pr": "SX:943",
+   "issue": "SX:700",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 75
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "No display mesh for a cone that is cut at a slant, depending on the cone's seam and the chord",
+   "pr": "",
+   "issue": "SX:740",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
@@ -84,12 +138,21 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Volumen und Fehlergrenzen bei starren Bewegungen",
-   "pr": "SX:913",
-   "issue": "SX:825",
+   "text": "Schraubenkörper · Gültigkeit bei umgekehrter Achse prüfen",
+   "pr": "SX:914",
+   "issue": "SX:805",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 81
+   "prozent": 60
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Archivabgleich · PMI, Zeichnungen, MBD und Toleranzen",
+   "pr": "",
+   "issue": "",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 36
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -102,12 +165,30 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
+   "text": "Archivabgleich · STEP, Austausch und Dateiformate",
+   "pr": "",
+   "issue": "",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
    "text": "STEP Edition 2 · Abbildungen der Exportauswahl sichern",
    "pr": "SC:41646",
    "issue": "SC:41641",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 99
+  },
+  {
+   "thema": "Transform, Move und Align",
+   "text": "Archivabgleich · Navigation, Transform und Referenzen",
+   "pr": "",
+   "issue": "",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
   },
   {
    "thema": "Transform, Move und Align",
@@ -119,6 +200,33 @@
    "prozent": 95
   },
   {
+   "thema": "Inspect",
+   "text": "Archivabgleich · Inspect, Schnitt, Messung und Engineering Review",
+   "pr": "",
+   "issue": "",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Archivabgleich · Oberfläche, Texte und Auswahl",
+   "pr": "",
+   "issue": "",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 65
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Archivabgleich · Modellierung, 3D-Kurven und Reverse Engineering",
+   "pr": "",
+   "issue": "",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
    "thema": "Ansicht, Navigation und Farben",
    "text": "Look At · CI zur Geometrieschicht und Bildnachtrag",
    "pr": "SC:42090",
@@ -126,6 +234,24 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 90
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "FieldCraft · Minus, technische Zeichen und Zahlenanzeigen",
+   "pr": "",
+   "issue": "",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "FieldCraft · UI-Texte, Hilfe und Regeln für Agenten",
+   "pr": "",
+   "issue": "",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
   }
  ],
  "warteschlange": [
@@ -195,22 +321,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Recherche · SCX B3 · Prüfinfrastruktur und Werkzeuge",
-   "pr": "",
-   "wartet": "Nach Austausch und Fertigung",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Recherche · SCX B4 · Prototypen",
-   "pr": "",
-   "wartet": "Nach der Prüfinfrastruktur",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Fast parallele Quader und innere Tangentialkontakte",
    "pr": "SX:640 SX:651 SX:658",
    "wartet": "Nach SCX #825 und Prüfung freier Zuständigkeit",
@@ -235,17 +345,9 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Schräg geschnittenen Kegel vernetzen",
-   "pr": "SX:740",
-   "wartet": "Nach #644 und erneuter Prüfung der Zuständigkeit",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Dünne Spalte, Berührlinien und auslaufende Nuten prüfen",
-   "pr": "SX:655 SX:656 SX:742",
-   "wartet": "Nach SCX #744 und Prüfung freier Zuständigkeit",
+   "pr": "SX:656 SX:742",
+   "wartet": "Nach #655 und erneuter Prüfung der Zuständigkeit",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -254,22 +356,6 @@
    "text": "Kreuzung fern vom Ursprung prüfen",
    "pr": "SX:653",
    "wartet": "Nach #652 und erneuter Prüfung der Zuständigkeit",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Schraubenkörper · unentschiedene Prüfergebnisse im Test abfangen",
-   "pr": "SX:914",
-   "wartet": "Nach #657 · neuer Review",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Vernetzung der auslaufenden Verrundung · CI, Review und Rückmeldung",
-   "pr": "SX:943",
-   "wartet": "Funktionsnachweis für #700",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -514,9 +600,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 49,
+     "prozent": 52,
      "reset": "2027-01-02 23:52",
-     "stand": "2026-12-27 17:44"
+     "stand": "2026-12-27 18:40"
     }
    },
    "anbieter": "OpenAI"
