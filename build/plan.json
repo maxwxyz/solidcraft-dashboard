@@ -1,5 +1,5 @@
 {
- "stand": "27.12.2026, 10:10",
+ "stand": "27.12.2026, 10:26",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -21,16 +21,16 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Keil und Ring, Cloud-Fortschritt am Fork prüfen",
+   "text": "Vollrundung an Keil und Ring · Korrektur der Nut überprüfen",
    "pr": "SX:839",
    "issue": "SX:669",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 50
+   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP-Importherkunft je Körper, Cloud-Ergebnis ausstehend",
+   "text": "STEP · Herkunft je importiertem Körper erhalten",
    "pr": "SX:841",
    "issue": "SX:705",
    "wer": "Codex",
@@ -39,7 +39,7 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Rundung an geteilten Wänden, Tests für den neuen Stand",
+   "text": "Vollrundung · gekrümmte und geteilte Wände prüfen",
    "pr": "SX:840",
    "issue": "SX:669",
    "wer": "Codex",
@@ -48,12 +48,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Case Lab · Bézier-Nocken mit wanderndem Schlitz",
+   "text": "Case Lab · geprüften Nockenschlitz mit sechs Vergleichswerten veröffentlichen",
    "pr": "SX:846",
    "issue": "SX:845",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 12
+   "prozent": 80
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -62,16 +62,7 @@
    "issue": "SC:18275",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Längen aus einer Maßkette nachweisen, Codepush offen",
-   "pr": "SC:42073",
-   "issue": "SC:36649",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 12
+   "prozent": 10
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -84,21 +75,21 @@
   },
   {
    "thema": "Inspect",
-   "text": "Schnittauswahl prüfen und in der CLI abbilden",
+   "text": "Messwertliste · früheren Prüflauf auswerten, aktueller Stand weicht ab",
+   "pr": "SC:40948",
+   "issue": "SC:39287",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 90
+  },
+  {
+   "thema": "Inspect",
+   "text": "Schnittauswahl · laufende Prüfung abschließen",
    "pr": "SC:42012",
    "issue": "SC:41997",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 75
-  },
-  {
-   "thema": "Standards",
-   "text": "Document Settings: a Standards window shows which standards a design and its drawings read by",
-   "pr": "SC:40832",
-   "issue": "SC:40774",
-   "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 60
   }
  ],
  "warteschlange": [
@@ -186,7 +177,7 @@
    "thema": "PMI und Zeichnungen",
    "text": "Änderungslisten auf Zeichnungen prüfen",
    "pr": "SC:40806",
-   "wartet": "Nach 40948",
+   "wartet": "Pausiert bis zur Freigabe für SolidCraft · Nach 40948",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -194,7 +185,15 @@
    "thema": "PMI und Zeichnungen",
    "text": "Hinweise für Ebenen und Bohrungen prüfen",
    "pr": "SC:42075",
-   "wartet": "Test und Bildnachweis",
+   "wartet": "Pausiert bis zur Freigabe für SolidCraft · Test und Bildnachweis",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Gesamtlänge mit der Maßkette aus einer Vorlage vergleichen",
+   "pr": "SC:42073",
+   "wartet": "Pausiert bis zur Freigabe für SolidCraft · Entwurf reserviert",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -202,7 +201,7 @@
    "thema": "PMI und Zeichnungen",
    "text": "Vorschau der Toleranzzone mit dem Modell prüfen",
    "pr": "SC:42072",
-   "wartet": "Bildnachweis und gezielter Test",
+   "wartet": "Pausiert bis zur Freigabe für SolidCraft · Bildnachweis und gezielter Test",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -210,7 +209,7 @@
    "thema": "PMI und Zeichnungen",
    "text": "Verknüpfte Zeichnungsblätter aus Modellansichten",
    "pr": "SC:36566",
-   "wartet": "28672",
+   "wartet": "Pausiert bis zur Freigabe für SolidCraft",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -218,7 +217,7 @@
    "thema": "PMI und Zeichnungen",
    "text": "Bezug umbenennen, Toleranzen ziehen mit",
    "pr": "SC:36551",
-   "wartet": "Antwort der Maintainer",
+   "wartet": "Pausiert bis zur Freigabe für SolidCraft",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -226,7 +225,7 @@
    "thema": "PMI und Zeichnungen",
    "text": "Grenzmaße von Passungen wie H7 anzeigen",
    "pr": "SC:36550",
-   "wartet": "vorherige Schritte",
+   "wartet": "Pausiert bis zur Freigabe für SolidCraft",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -234,7 +233,7 @@
    "thema": "PMI und Zeichnungen",
    "text": "Vergleich von Blatt- und Modellmaßen prüfen",
    "pr": "SC:42074",
-   "wartet": "Mit passendem Engine-Cache und CLI-Nachweis bündeln",
+   "wartet": "Pausiert bis zur Freigabe für SolidCraft · Mit passendem Engine-Cache und CLI-Nachweis bündeln",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -242,7 +241,7 @@
    "thema": "STEP AP242 und Austausch",
    "text": "Bohrungen beim STEP-Export prüfen",
    "pr": "SC:40996",
-   "wartet": "Nach 40806 und Abgleich mit 40815",
+   "wartet": "Pausiert bis zur Freigabe für SolidCraft · Nach 40806 und Abgleich mit 40815",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -250,7 +249,7 @@
    "thema": "STEP AP242 und Austausch",
    "text": "Import versteckter Formen prüfen",
    "pr": "SC:40279",
-   "wartet": "Nach den Engine-Tests",
+   "wartet": "Pausiert bis zur Freigabe für SolidCraft · Nach den Engine-Tests",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -258,7 +257,7 @@
    "thema": "STEP AP242 und Austausch",
    "text": "STEP-Edition 2 im Exportdialog zeigen",
    "pr": "SC:41646",
-   "wartet": "Bilder und PR-Beschreibung",
+   "wartet": "Pausiert bis zur Freigabe für SolidCraft · Bilder und PR-Beschreibung",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -266,7 +265,7 @@
    "thema": "STEP AP242 und Austausch",
    "text": "Ausstehende Dokument- und Netztests bündeln",
    "pr": "SC:40763 SC:40980 SC:40226 SC:40138 SC:39573",
-   "wartet": "Nach den vorrangigen Tests",
+   "wartet": "Pausiert bis zur Freigabe für SolidCraft · Nach den vorrangigen Tests",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -274,7 +273,7 @@
    "thema": "STEP AP242 und Austausch",
    "text": "AP242: Tabelle der unterstützten Datensätze, Schritt 2",
    "pr": "SC:40821",
-   "wartet": "40678 gelandet",
+   "wartet": "Pausiert bis zur Freigabe für SolidCraft",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -282,7 +281,7 @@
    "thema": "STEP AP242 und Austausch",
    "text": "Zeile „Holes“ im STEP-Exportfenster",
    "pr": "SC:36642",
-   "wartet": "40996 gelandet",
+   "wartet": "Pausiert bis zur Freigabe für SolidCraft",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -290,15 +289,7 @@
    "thema": "STEP AP242 und Austausch",
    "text": "STEP-Tests mit gleichem Kernel bündeln",
    "pr": "SC:40829 SC:41012 SC:40860 SC:40970 SC:40762 SC:40971 SC:40678",
-   "wartet": "Nach den Dokument- und Netztests",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Gespeicherte Messwerte und Liste im Fenster prüfen",
-   "pr": "SC:40948",
-   "wartet": "Nach Cloud-Rückgabe und #40771",
+   "wartet": "Pausiert bis zur Freigabe für SolidCraft · Nach den Dokument- und Netztests",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -306,7 +297,7 @@
    "thema": "Inspect",
    "text": "Griff der Schnittebene bleibt am Modell",
    "pr": "SC:40895",
-   "wartet": "Antwort der Maintainer",
+   "wartet": "Pausiert bis zur Freigabe für SolidCraft",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -314,7 +305,7 @@
    "thema": "Inspect",
    "text": "Measure: Fläche aus zwei Kanten, die eine Schleife schließen",
    "pr": "SC:40771",
-   "wartet": "40948 gelandet",
+   "wartet": "Pausiert bis zur Freigabe für SolidCraft",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -322,15 +313,7 @@
    "thema": "Inspect",
    "text": "Measure: Abstand zweier Kreise, mehrere Teile gegen einen Bezug",
    "pr": "SC:41441 SC:41443 SC:41444",
-   "wartet": "Plan von Codex",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Beschriftungen gespeicherter Messungen integrieren",
-   "pr": "SC:39287",
-   "wartet": "Nach #40771 und #40948, Folgepatch vorbereitet",
+   "wartet": "Pausiert bis zur Freigabe für SolidCraft",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -338,7 +321,7 @@
    "thema": "Inspect",
    "text": "Messwert als Parameter oder Prüfkriterium verwenden",
    "pr": "SC:14145 SC:36183",
-   "wartet": "Abhängigkeiten und Zyklenschutz vorab abstimmen",
+   "wartet": "Pausiert bis zur Freigabe für SolidCraft · Abhängigkeiten und Zyklenschutz vorab abstimmen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -346,7 +329,7 @@
    "thema": "Inspect",
    "text": "Trägheit in einem gewählten Koordinatensystem integrieren",
    "pr": "SC:10998",
-   "wartet": "Nach #31372 und #40231, Folgepatch vorbereitet",
+   "wartet": "Pausiert bis zur Freigabe für SolidCraft · Nach #31372 und #40231, Folgepatch vorbereitet",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -354,7 +337,7 @@
    "thema": "Toleranzrechnung",
    "text": "Toleranzkette mit main abgleichen und die Messwerte prüfen",
    "pr": "SC:40281 SC:40292 SC:40297 SC:40295 SC:40296 SC:40359 SC:40360 SC:40361 SC:41536",
-   "wartet": "In Abhängigkeitsreihenfolge ab 40280",
+   "wartet": "Pausiert bis zur Freigabe für SolidCraft · In Abhängigkeitsreihenfolge ab 40280",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -362,7 +345,7 @@
    "thema": "Richtige Zeichen",
    "text": "Richtige Zeichen in den letzten Menütexten",
    "pr": "SC:40334",
-   "wartet": "offene Entwürfe zuerst",
+   "wartet": "Pausiert bis zur Freigabe für SolidCraft",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -370,7 +353,7 @@
    "thema": "Standards",
    "text": "Mittellinien folgen der Norm der Zeichnung",
    "pr": "SC:40775",
-   "wartet": "vorherige Schritte",
+   "wartet": "Pausiert bis zur Freigabe für SolidCraft",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -378,7 +361,7 @@
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Englische Schreibregeln abgleichen",
    "pr": "SC:41408",
-   "wartet": "Entscheidung der Maintainer",
+   "wartet": "Pausiert bis zur Freigabe für SolidCraft · Entscheidung der Maintainer",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -386,7 +369,7 @@
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Punktfang bei zwei Teilen an derselben Stelle",
    "pr": "SC:40141",
-   "wartet": "40141 gelandet",
+   "wartet": "Pausiert bis zur Freigabe für SolidCraft",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -394,7 +377,7 @@
    "thema": "Reverse Engineering",
    "text": "Streupunkte in Punktwolken finden",
    "pr": "SC:39298",
-   "wartet": "PMI, STEP und Inspect zuerst",
+   "wartet": "Pausiert bis zur Freigabe für SolidCraft",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -402,7 +385,7 @@
    "thema": "Ansicht, Navigation und Farben",
    "text": "Look At an Zylinder, Bohrung und Kegel prüfen",
    "pr": "SC:42090",
-   "wartet": "Testfälle und Bildnachweis",
+   "wartet": "Pausiert bis zur Freigabe für SolidCraft · Testfälle und Bildnachweis",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -410,7 +393,7 @@
    "thema": "Rippen, Rundungen und Formteile",
    "text": "Verrundungen mit weicherem Übergang weiterführen",
    "pr": "SC:36580 SC:36770",
-   "wartet": "Freigabe nach 36465",
+   "wartet": "Pausiert bis zur Freigabe für SolidCraft · Freigabe nach 36465",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -418,7 +401,7 @@
    "thema": "Skizze",
    "text": "Linie mit wählbarem nächsten Segment, letzte Ecke runden",
    "pr": "SC:41399 SC:41400",
-   "wartet": "PR von Codex",
+   "wartet": "Pausiert bis zur Freigabe für SolidCraft",
    "wer": "Codex",
    "wo": "Cloud"
   }
@@ -439,9 +422,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 11,
+     "prozent": 20,
      "reset": "2027-01-02 23:52",
-     "stand": "2026-12-27 07:46"
+     "stand": "2026-12-27 10:17"
     }
    },
    "anbieter": "OpenAI"
@@ -450,15 +433,15 @@
  "geplant": [
   {
    "issue": "SC:36627",
-   "text": "Nur gezeichnete Toleranzen prüfen und als echte übernehmen, nach 41024"
+   "text": "Nach Freigabe für SolidCraft · Nur gezeichnete Toleranzen prüfen und als echte übernehmen, nach 41024"
   },
   {
    "issue": "SC:37704",
-   "text": "Zeichnungssymbole für gefaltete, gepresste und geklebte Verbindungen, nach 40933"
+   "text": "Nach Freigabe für SolidCraft · Zeichnungssymbole für gefaltete, gepresste und geklebte Verbindungen, nach 40933"
   },
   {
    "issue": "SC:40823",
-   "text": "Teil in mehreren Zuständen, Schritt 2, nach 40971"
+   "text": "Nach Freigabe für SolidCraft · Teil in mehreren Zuständen, Schritt 2, nach 40971"
   }
  ]
 }
