@@ -1,5 +1,5 @@
 {
- "stand": "27.12.2026, 10:31",
+ "stand": "27.12.2026, 10:43",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -68,19 +68,11 @@
  "warteschlange": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Case Lab · Prüffall für Nockenschlitz zur Prüfung geben",
-   "pr": "SX:846",
-   "wartet": "Nach den Labortests",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "STEP · Importherkunft je Körper zur Prüfung geben",
    "pr": "SX:841",
-   "wartet": "Nach erfolgreicher CI",
+   "wartet": "Automatische Freigabe nach grüner CI",
    "wer": "Codex",
-   "wo": "Cloud"
+   "wo": "Intel-MacBook"
   },
   {
    "thema": "scx, der neue Kernel",
