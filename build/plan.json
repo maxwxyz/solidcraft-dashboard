@@ -1,5 +1,5 @@
 {
- "stand": "27.12.2026, 19:04",
+ "stand": "27.12.2026, 19:52",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -12,21 +12,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Recherche · SCX B2 · Austausch und Fertigung",
-   "pr": "",
-   "issue": "SX:175",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Recherche · SCX B3 · Prüfinfrastruktur und Werkzeuge",
+   "text": "Recherche · SCX B3 · Prüfinfrastruktur und Falllabor",
    "pr": "",
    "issue": "",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 38
   },
   {
    "thema": "scx, der neue Kernel",
@@ -53,16 +44,7 @@
    "issue": "SX:640",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 68
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Berührpunkt einer Kugel mit einer Platte beim Vernetzen erhalten",
-   "pr": "SX:944",
-   "issue": "SX:643",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 65
+   "prozent": 81
   },
   {
    "thema": "scx, der neue Kernel",
@@ -71,7 +53,7 @@
    "issue": "SX:644",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 65
   },
   {
    "thema": "scx, der neue Kernel",
@@ -80,7 +62,7 @@
    "issue": "SX:647",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 45
+   "prozent": 75
   },
   {
    "thema": "scx, der neue Kernel",
@@ -93,7 +75,7 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Schmale Spalte in kreisförmigen Begrenzungen prüfen",
+   "text": "Prüfaufwand beim eng sitzenden Stift verringern",
    "pr": "SX:963",
    "issue": "SX:655",
    "wer": "Codex",
@@ -111,25 +93,16 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Schräg geschnittenen Kegel beidseitig vernetzen",
-   "pr": "SX:966",
-   "issue": "SX:740",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Schraubflächen bei engen Toleranzen prüfen",
    "pr": "SX:972",
    "issue": "SX:742",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 75
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Radiusregel für schlanke Ellipsen und flache Kuppeln klären",
+   "text": "Regel für exakte Kegelschnitte nach Maintainer-Freigabe umsetzen",
    "pr": "SX:945",
    "issue": "SX:743",
    "wer": "Codex",
@@ -138,39 +111,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Taschenboden mit Kreisbögen über alle Maßstäbe verrunden",
+   "text": "Gedrehte Taschenradien bei tausendfacher Skalierung prüfen",
    "pr": "SX:858",
    "issue": "SX:798",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 85
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Schraubenkörper · Gültigkeit bei umgekehrter Achse prüfen",
-   "pr": "SX:914",
-   "issue": "SX:805",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 80
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Blattvergleich · Projektion auf die richtige Kopie prüfen",
-   "pr": "SC:42074",
-   "issue": "SC:36629",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Archivabgleich · STEP, Austausch und Dateiformate",
-   "pr": "",
-   "issue": "",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -191,15 +137,6 @@
    "prozent": 99
   },
   {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Archivabgleich · Oberfläche, Texte und Auswahl",
-   "pr": "",
-   "issue": "",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 65
-  },
-  {
    "thema": "Reverse Engineering",
    "text": "Archivabgleich · Modellierung, 3D-Kurven und Reverse Engineering",
    "pr": "",
@@ -216,24 +153,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 90
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "FieldCraft · Minus, technische Zeichen und Zahlenanzeigen",
-   "pr": "",
-   "issue": "FC:1916 FC:1917 FC:1919 FC:1920 FC:1921",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "FieldCraft · UI-Texte, Hilfe und Regeln für Agenten",
-   "pr": "",
-   "issue": "FC:1915 FC:1918",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
   }
  ],
  "warteschlange": [
@@ -327,9 +246,25 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Schräg geschnittenen Kegel vernetzen",
+   "pr": "SX:740",
+   "wartet": "Nach #644 und erneuter Prüfung der Zuständigkeit",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Kreuzung fern vom Ursprung prüfen",
    "pr": "SX:653",
    "wartet": "Nach #652 und erneuter Prüfung der Zuständigkeit",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Gültigkeit von Schraubenkörpern bei umgekehrter Achse",
+   "pr": "SX:914",
+   "wartet": "Maintainer integrieren den Zweig",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -340,6 +275,22 @@
    "wartet": "CI-Funktionstest am geänderten Stand",
    "wer": "Codex",
    "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP-Toleranzzonen · zwei Reviewhinweise prüfen",
+   "pr": "SX:855",
+   "wartet": "Nach #967 in der zuständigen Cloud",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "B2 · CADIR-Diagnose, Herkunft und Gewinde prüfen",
+   "pr": "SX:175",
+   "wartet": "Abgleich mit Dokumentation, #951 und #972",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -458,6 +409,14 @@
    "text": "STEP-Import prüfen · Nicht übernommene Datensätze",
    "pr": "SC:40678",
    "wartet": "Automatisch nach #40860 und Kopfprüfung",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP-Sammler und übertragene Verweise abgleichen",
+   "pr": "SC:13736",
+   "wartet": "Nach Abgleich der fachübergreifenden Entwürfe",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -620,6 +579,78 @@
    "wartet": "PR von Codex",
    "wer": "Codex",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Beim Ändern einer Legendengrenze die andere in Millimetern erhalten",
+   "pr": "FC:1917",
+   "wartet": "Antwort der Maintainer",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "In Add Node das Minuszeichen aus Eigenschaften auch im Exponenten lesen",
+   "pr": "FC:1920",
+   "wartet": "Antwort der Maintainer",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Kleine Legendengrenzen unterscheidbar anzeigen",
+   "pr": "FC:1919",
+   "wartet": "Antwort der Maintainer",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Mathematisches Minus in Ergebnisanzeigen und Tabellen",
+   "pr": "FC:1916",
+   "wartet": "Antwort der Maintainer",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Regeln für UI-Texte und Feldhilfe dokumentieren",
+   "pr": "FC:1915",
+   "wartet": "Antwort der Maintainer",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Temperatur und Druck bei der Berechnung des spezifischen Volumens erklären",
+   "pr": "FC:1918",
+   "wartet": "Antwort der Maintainer",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Durchmesserzeichen im Feature Graph mit lesbarer Ersatzdarstellung",
+   "pr": "FC:1921",
+   "wartet": "Antwort der Maintainer",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "FieldCraft · Querverweise zu den Zeichen und Legendengrenzen ergänzen",
+   "pr": "FC:1916 FC:1917 FC:1919 FC:1920 FC:1921",
+   "wartet": "GitHub-Änderung noch unbestätigt",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "FieldCraft · Anleitung und Feldhilfe verknüpfen",
+   "pr": "FC:1915 FC:1918",
+   "wartet": "GitHub-Änderung noch unbestätigt",
+   "wer": "Codex",
+   "wo": "Cloud"
   }
  ],
  "kontingente": [
@@ -638,9 +669,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 55,
+     "prozent": 57,
      "reset": "2027-01-02 23:52",
-     "stand": "2026-12-27 18:58"
+     "stand": "2026-12-27 19:41"
     }
    },
    "anbieter": "OpenAI"
