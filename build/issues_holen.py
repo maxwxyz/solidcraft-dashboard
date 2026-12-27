@@ -11,7 +11,7 @@ def g(q):
         out+=[n for n in d['nodes'] if n]
         if not d['pageInfo']['hasNextPage']: return out
         c=d['pageInfo']['endCursor']
-repos=['tangency-labs/solidcraft','tangency-labs/scx','tangency-labs/fieldcraft','cadmpeg/cadmpeg']
+repos=['tangency-labs/solidcraft','tangency-labs/scx','tangency-labs/fieldcraft']
 jobs={(r,s):f'repo:{r} is:issue author:maxwxyz is:{s}' for r in repos for s in ('open','closed')}
 with ThreadPoolExecutor(8) as ex: res=dict(zip(jobs,ex.map(g,jobs.values())))
 json.dump({f'{r}|{s}':v for (r,s),v in res.items()},open('issues2.json','w'))

@@ -13,7 +13,7 @@ IM={SC:{
 'pmi':r('36548-36556,36558-36560,36566,36625-36630,36649,38801,39134,39544,39568,37702-37705,39424'),
 'tol':r('36583,36586-36588,36590-36593,36599-36601,36603-36606,36609-36612,36658,40190'),
 'norm':r('40773-40781'),
- 'insp':r('41441,41443,41444,36392,36508,36510,36652,37678,37679,37691,37701,37717-37720,37731,37732,37734,37735,37739,37750,39276-39278,39280-39291,39150,39158,38920,40153,40154,40207,40895,40896,40930'),
+ 'insp':r('41997,41441,41443,41444,36392,36508,36510,36652,37678,37679,37691,37701,37717-37720,37731,37732,37734,37735,37739,37750,39276-39278,39280-39291,39150,39158,38920,40153,40154,40207,40895,40896,40930'),
 'move':r('41665,36162,41464,41465,37728,37736-37738,39475,39481,40872'),
 're':r('36509,37754-37756,37825-37831,37833-37836,39293,39294,39296,39298'),
 'ds':r('34966,33802,26605,41423,39149,39151,39153-39157,39159,39161,39314-39321,40242,40243,40625,36466,38913,41195,41259-41270,41358,41397,41421,41422,41428'),
@@ -39,8 +39,8 @@ PM={SC:{
 'view':r('36352,36373,36379,36402,36893,36894,37711,37875,37910,37936,38907,40395,36892,37913'),
 'late':r('41585'),'sign':r('36516,40339-40342,40366'),'qual':r('40537')},
 SX:{},FC:{'fc':r('1793-1799')},CM:{}}
-ROOT={'norm':[(SC,40773)],'scx':[(SX,436),(SX,526),(SX,635)],'step':[(SC,13736),(CM,4950)],'pmi':[(SC,18275)],'tol':[(SC,36583)],'insp':[(SC,39276)],'move':[],'re':[(SC,37825)],'ds':[(SC,39161),(SC,39314),(SC,39319),(SC,41259)],'gsd':[(SC,40208)],'sign':[(SC,40330)],'late':[(SC,39267)],'eng':[(SC,36614)],'fc':[(FC,1792)]}
-SAMMEL={(SC,n) for n in(40773,36583,39276,37825,39161,40208,40330,39267,36614)}|{(SX,436),(SX,526),(SX,635),(FC,1792),(CM,4950)}
+ROOT={'norm':[(SC,40773)],'scx':[(SX,436),(SX,526),(SX,635)],'step':[(SC,13736)],'pmi':[(SC,18275)],'tol':[(SC,36583)],'insp':[(SC,39276)],'move':[],'re':[(SC,37825)],'ds':[(SC,39161),(SC,39314),(SC,39319),(SC,41259)],'gsd':[(SC,40208)],'sign':[(SC,40330)],'late':[(SC,39267)],'eng':[(SC,36614)],'fc':[(FC,1792)]}
+SAMMEL={(SC,n) for n in(40773,36583,39276,37825,39161,40208,40330,39267,36614)}|{(SX,436),(SX,526),(SX,635),(FC,1792)}
 def topic(M,repo,n,d=None):
     h=[t for t,s in M[repo].items() if n in s]
     assert len(h)<=1,(repo,n,h)
@@ -57,10 +57,10 @@ def link(repo,n,p):
     return best
 if __name__=='__main__':
     I=json.load(open('issues2.json')); P=json.load(open('prs.json'))
-    Q='{'+' '.join(f'r{i}:repository(owner:"{rp.split("/")[0]}",name:"{rp.split("/")[1]}"){{'+' '.join(f'i{n["number"]}:issue(number:{n["number"]}){{stateReason}}' for n in I[rp+'|closed'])+'}' for i,rp in enumerate((SC,SX,CM)))+'}'
+    Q='{'+' '.join(f'r{i}:repository(owner:"{rp.split("/")[0]}",name:"{rp.split("/")[1]}"){{'+' '.join(f'i{n["number"]}:issue(number:{n["number"]}){{stateReason}}' for n in I[rp+'|closed'])+'}' for i,rp in enumerate((SC,SX)))+'}'
     sr=json.loads(subprocess.run(['gh','api','graphql','-f','query='+Q],capture_output=True,text=True).stdout)['data']
     out=[]; GEL={(k.split('|')[0],p['number']):p['gelandet'] for k,v in P.items() for p in v}
-    for i,rp in enumerate((SC,SX,CM,FC)):
+    for i,rp in enumerate((SC,SX,FC)):
         for s in('open','closed'):
             for n in I[rp+'|'+s]:
                 t=topic(IM,rp,n['number']); 
@@ -84,6 +84,7 @@ if __name__=='__main__':
     prs=[]
     for k,v in P.items():
         rp,s=k.split('|')
+        if rp == CM: continue
         for p in v:
             t=topic(PM,rp,p['number'],'scx' if rp==SX else None)
             if not t: t=next((x['t'] for x in out if x['repo']==rp and not x['sammel'] and any(q['repo']==rp and q['n']==p['number'] for q in x['prs'])),None)   # sonst das Thema des Issues
@@ -91,8 +92,8 @@ if __name__=='__main__':
             prs.append({'repo':rp,'n':p['number'],'title':p['title'],'state':s,'gelandet':p['gelandet'],'draft':p['isDraft'],'t':t})
     json.dump({'issues':out,'prs':prs},open('daten.json','w'))
     ge=lambda s:{'reason':collections.Counter(x['reason'] for x in out if x['state']=='closed' and x['repo']==s)}
-    for s in(SC,SX,CM): print(s,ge(s))
-    for rp in(SC,SX,FC,CM):
+    for s in(SC,SX): print(s,ge(s))
+    for rp in(SC,SX,FC):
         o=[x for x in out if x['repo']==rp and x['state']=='open']
         L=lambda f:len([x for x in o if any(f(p) for p in x['prs'])])
         print(rp,len(o),'jede Erwähnung',L(lambda p:1),'verlinkt',L(lambda p:p['l']),'davon meine',L(lambda p:p['l'] and p['me']),'offen',L(lambda p:p['l'] and p['state']=='OPEN'),'meine offen',L(lambda p:p['l'] and p['me'] and p['state']=='OPEN'),'löst',L(lambda p:p['l']==2 and p['state']=='OPEN'))

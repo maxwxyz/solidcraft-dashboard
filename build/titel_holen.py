@@ -43,7 +43,7 @@ for k in('sitzungen','warteschlange','naechste'):
             for y in (x.get(f) or '').split(): such.add(y); such|=set(Z.get(y,[]))
 for l in Z.values(): such|=set(l)
 for x in d['issues']: such|={ref(p['repo'],p['n']) for p in x['prs'] if p['l'] and p['repo'] in K}
-fehlt=sorted(such-set(T))
+fehlt=sorted(x for x in such-set(T) if not x.startswith('CM:'))
 if fehlt:
     g={}
     for x in fehlt: g.setdefault(x[:2],[]).append(x[3:])

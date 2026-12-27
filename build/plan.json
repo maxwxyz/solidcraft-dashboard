@@ -1,11 +1,65 @@
 {
- "stand": "27.12.2026, 05:58",
+ "stand": "27.12.2026, 06:21",
  "laeuft": [
   {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Dialogs: fields for a face place, a round face and a joint origin share one definition each",
-   "pr": "SC:40220",
-   "issue": "SC:39314",
+   "thema": "scx, der neue Kernel",
+   "text": "STEP-Modifikator eines gemeinsamen Bezugs erhalten",
+   "pr": "SX:831",
+   "issue": "SX:423",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 75
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "scx-blend: a round between three flat faces that replaces the middle one",
+   "pr": "SX:727",
+   "issue": "SX:669",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 90
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "ISO GPS und ASME GD&T für 3D-PMI, Zeichnungen und Toleranzberatung untersuchen",
+   "pr": "",
+   "issue": "SC:18275",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Transform, Move und Align",
+   "text": "Move/Copy: move along an axis or edge to a point or flat face",
+   "pr": "SC:41478",
+   "issue": "SC:36162",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Inspect",
+   "text": "Interference: keep decisions on clashes and show what changed since the last check",
+   "pr": "SC:40765",
+   "issue": "SC:39281",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 95
+  },
+  {
+   "thema": "Inspect",
+   "text": "Auswahl nach Verschieben der Schnittebene prüfen",
+   "pr": "",
+   "issue": "SC:41997",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance studies: save a study with the design and see which sizes lost their source",
+   "pr": "SC:40357",
+   "issue": "SC:36587",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
@@ -18,86 +72,13 @@
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "scx-blend: a round between three flat faces that replaces the middle one",
-   "pr": "SX:727",
-   "issue": "SX:669",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
   }
  ],
  "warteschlange": [
   {
-   "thema": "PMI und Zeichnungen",
-   "text": "Testergebnisse dem jeweils geprüften Commit zuordnen",
-   "pr": "SC:38951 SC:39564 SC:40220 SC:41534 SC:36393 SC:40166 SC:36402 SC:40357 SC:40358 SC:40225",
-   "wartet": "Nach Prüfung der Testberichte",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Messwerte und STEP-Daten in Engine und Oberfläche prüfen",
-   "pr": "SC:40948",
-   "wartet": "Nach dem laufenden Test",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Änderungslisten auf Zeichnungen prüfen",
-   "pr": "SC:40806",
-   "wartet": "Nach 40948",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Bohrungen beim STEP-Export prüfen",
-   "pr": "SC:40996",
-   "wartet": "Nach 40806 und Abgleich mit 40815",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Import versteckter Formen prüfen",
-   "pr": "SC:40279",
-   "wartet": "Nach den Engine-Tests",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Konflikte bei Körperauswahl und Darstellung auflösen",
-   "pr": "SC:36393 SC:36402",
-   "wartet": "Nach den laufenden Konflikten",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Toleranzkette mit main abgleichen und die Messwerte prüfen",
-   "pr": "SC:40281 SC:40292 SC:40297 SC:40295 SC:40296 SC:40359 SC:40360 SC:40361 SC:41536",
-   "wartet": "In Abhängigkeitsreihenfolge ab 40280",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP-XML und große Baugruppen prüfen",
-   "pr": "SX:665 SX:667 SX:683 SX:684 SX:726 SX:730",
-   "wartet": "Strukturleser und Nachweise",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
    "thema": "scx, der neue Kernel",
    "text": "Übernahme der Rundungen und STEP-Operationen verfolgen",
-   "pr": "SX:665 SX:667 SX:683 SX:684 SX:726 SX:730 SX:727",
+   "pr": "SX:665 SX:667 SX:683 SX:684 SX:726 SX:730",
    "wartet": "Integration durch die Maintainer",
    "wer": "Codex",
    "wo": "Cloud"
@@ -111,30 +92,6 @@
    "wo": "Cloud"
   },
   {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Englische Schreibregeln abgleichen",
-   "pr": "SC:41408",
-   "wartet": "Entscheidung der Maintainer",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Verrundungen mit weicherem Übergang weiterführen",
-   "pr": "SC:36580 SC:36770",
-   "wartet": "Freigabe nach 36465",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Ausstehende Dokument- und Netztests bündeln",
-   "pr": "SC:40763 SC:40980 SC:40226 SC:40138 SC:39573",
-   "wartet": "Nach den vorrangigen Tests",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
    "thema": "scx, der neue Kernel",
    "text": "Vollrundung bei Keil und Ring",
    "pr": "SX:669",
@@ -143,130 +100,10 @@
    "wo": "Cloud"
   },
   {
-   "thema": "PMI und Zeichnungen",
-   "text": "Verknüpfte Zeichnungsblätter aus Modellansichten",
-   "pr": "SC:36566",
-   "wartet": "28672",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Bezug umbenennen, Toleranzen ziehen mit",
-   "pr": "SC:36551",
-   "wartet": "Antwort der Maintainer",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "AP242: Tabelle der unterstützten Datensätze, Schritt 2",
-   "pr": "SC:40821",
-   "wartet": "40678 gelandet",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Punktfang bei zwei Teilen an derselben Stelle",
-   "pr": "SC:40141",
-   "wartet": "40141 gelandet",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Griff der Schnittebene bleibt am Modell",
-   "pr": "SC:40895",
-   "wartet": "Antwort der Maintainer",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Reverse Engineering",
-   "text": "Streupunkte in Punktwolken finden",
-   "pr": "SC:39298",
-   "wartet": "PMI, STEP und Inspect zuerst",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Zeile „Holes“ im STEP-Exportfenster",
-   "pr": "SC:36642",
-   "wartet": "40996 gelandet",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Toleranzketten: Konflikt mit main lösen",
-   "pr": "SC:40357 SC:40358",
-   "wartet": "Nach den Vorstufen der Toleranzkette",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Skizze",
-   "text": "Linie mit wählbarem nächsten Segment, letzte Ecke runden",
-   "pr": "SC:41399 SC:41400",
-   "wartet": "PR von Codex",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Richtige Zeichen",
-   "text": "Richtige Zeichen in den letzten Menütexten",
-   "pr": "SC:40334",
-   "wartet": "offene Entwürfe zuerst",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Measure: Fläche aus zwei Kanten, die eine Schleife schließen",
-   "pr": "SC:40771",
-   "wartet": "40948 gelandet",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Measure: Abstand zweier Kreise, mehrere Teile gegen einen Bezug",
-   "pr": "SC:41441 SC:41443 SC:41444",
-   "wartet": "Plan von Codex",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
    "thema": "scx, der neue Kernel",
    "text": "Ungenaue Kugellage bei fernem Startwert",
    "pr": "",
    "wartet": "vorherige Schritte",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Grenzmaße von Passungen wie H7 anzeigen",
-   "pr": "SC:36550",
-   "wartet": "vorherige Schritte",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Standards",
-   "text": "Mittellinien folgen der Norm der Zeichnung",
-   "pr": "SC:40775",
-   "wartet": "vorherige Schritte",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "PMI an Teilen einer Baugruppe vollständig lesen und schreiben",
-   "pr": "SX:423",
-   "wartet": "Nach den laufenden Übergaben",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -287,10 +124,98 @@
    "wo": "Cloud"
   },
   {
-   "thema": "Inspect",
-   "text": "Gewählte Schnittfläche bei verschobener Schnittebene nachstellen",
-   "pr": "SC:41537",
-   "wartet": "Duplikate und Reproduktion prüfen",
+   "thema": "scx, der neue Kernel",
+   "text": "Grenzfälle dünner Wände, Nähte und Rundungen im Case Lab",
+   "pr": "SX:723 SX:704",
+   "wartet": "Antwort der Maintainer",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Änderungslisten auf Zeichnungen prüfen",
+   "pr": "SC:40806",
+   "wartet": "Nach 40948",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Verknüpfte Zeichnungsblätter aus Modellansichten",
+   "pr": "SC:36566",
+   "wartet": "28672",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Bezug umbenennen, Toleranzen ziehen mit",
+   "pr": "SC:36551",
+   "wartet": "Antwort der Maintainer",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Grenzmaße von Passungen wie H7 anzeigen",
+   "pr": "SC:36550",
+   "wartet": "vorherige Schritte",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Messwerte und STEP-Daten in Engine und Oberfläche prüfen",
+   "pr": "SC:40948",
+   "wartet": "Nach dem laufenden Test",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Bohrungen beim STEP-Export prüfen",
+   "pr": "SC:40996",
+   "wartet": "Nach 40806 und Abgleich mit 40815",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Import versteckter Formen prüfen",
+   "pr": "SC:40279",
+   "wartet": "Nach den Engine-Tests",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP-XML und große Baugruppen prüfen",
+   "pr": "SX:665 SX:667 SX:683 SX:684 SX:726 SX:730",
+   "wartet": "Strukturleser und Nachweise",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Ausstehende Dokument- und Netztests bündeln",
+   "pr": "SC:40763 SC:40980 SC:40226 SC:40138 SC:39573",
+   "wartet": "Nach den vorrangigen Tests",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "AP242: Tabelle der unterstützten Datensätze, Schritt 2",
+   "pr": "SC:40821",
+   "wartet": "40678 gelandet",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Zeile „Holes“ im STEP-Exportfenster",
+   "pr": "SC:36642",
+   "wartet": "40996 gelandet",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -303,20 +228,108 @@
    "wo": "Cloud"
   },
   {
-   "thema": "scx, der neue Kernel",
-   "text": "Grenzfälle dünner Wände, Nähte und Rundungen im Case Lab",
-   "pr": "SX:723 SX:704",
-   "wartet": "Antwort der Maintainer",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
    "thema": "STEP AP242 und Austausch",
    "text": "STEP-Tests mit gleichem Kernel bündeln",
    "pr": "SC:40829 SC:41012 SC:40860 SC:40970 SC:40762 SC:40971 SC:40678",
    "wartet": "Nach den Dokument- und Netztests",
    "wer": "Codex",
    "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Griff der Schnittebene bleibt am Modell",
+   "pr": "SC:40895",
+   "wartet": "Antwort der Maintainer",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Measure: Fläche aus zwei Kanten, die eine Schleife schließen",
+   "pr": "SC:40771",
+   "wartet": "40948 gelandet",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Measure: Abstand zweier Kreise, mehrere Teile gegen einen Bezug",
+   "pr": "SC:41441 SC:41443 SC:41444",
+   "wartet": "Plan von Codex",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Toleranzkette mit main abgleichen und die Messwerte prüfen",
+   "pr": "SC:40281 SC:40292 SC:40297 SC:40295 SC:40296 SC:40359 SC:40360 SC:40361 SC:41536",
+   "wartet": "In Abhängigkeitsreihenfolge ab 40280",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Toleranzstudien mit den aktuellen Testfällen abgleichen",
+   "pr": "SC:40358",
+   "wartet": "Nach #40357",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Richtige Zeichen",
+   "text": "Richtige Zeichen in den letzten Menütexten",
+   "pr": "SC:40334",
+   "wartet": "offene Entwürfe zuerst",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Standards",
+   "text": "Mittellinien folgen der Norm der Zeichnung",
+   "pr": "SC:40775",
+   "wartet": "vorherige Schritte",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Englische Schreibregeln abgleichen",
+   "pr": "SC:41408",
+   "wartet": "Entscheidung der Maintainer",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Punktfang bei zwei Teilen an derselben Stelle",
+   "pr": "SC:40141",
+   "wartet": "40141 gelandet",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Streupunkte in Punktwolken finden",
+   "pr": "SC:39298",
+   "wartet": "PMI, STEP und Inspect zuerst",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Verrundungen mit weicherem Übergang weiterführen",
+   "pr": "SC:36580 SC:36770",
+   "wartet": "Freigabe nach 36465",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Skizze",
+   "text": "Linie mit wählbarem nächsten Segment, letzte Ecke runden",
+   "pr": "SC:41399 SC:41400",
+   "wartet": "PR von Codex",
+   "wer": "Codex",
+   "wo": "Cloud"
   }
  ],
  "kontingente": [
@@ -335,9 +348,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 6,
+     "prozent": 8,
      "reset": "2027-01-02 23:52",
-     "stand": "2026-12-27 05:20"
+     "stand": "2026-12-27 06:16"
     }
    },
    "anbieter": "OpenAI"

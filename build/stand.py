@@ -20,7 +20,7 @@ for t,name in T.items():
       'prs':p['ready']+p['entwurf']+p['gelandet'],'prs_offen':p['ready']+p['entwurf'],'prs_entwurf':p['entwurf'],'prs_gelandet':p['gelandet'],
       'sammel':' '.join(f'{K[r]}:{n}' for r,n in ROOT.get(t,[]))})
 repos=[]
-for r in(SC,SX,FC,CM):
+for r in(SC,SX,FC):
     o=[x for x in d['issues'] if x['repo']==r and x['state']=='open']; p=collections.Counter(prst(x) for x in d['prs'] if x['repo']==r)
     L=lambda f:sum(any(gilt(p) and f(p) for p in x['prs']) for x in o)
     repos.append({'repo':r.split('/')[1],'issues':len(o),'mit_pr':L(lambda p:1),'mein_pr':L(lambda p:p['me']),'ohne_pr':len(o)-L(lambda p:1),
@@ -30,13 +30,15 @@ json.dump({'rows':themen,'meta':code},open('out/themen.json','w'),ensure_ascii=F
 json.dump({'rows':repos,'meta':code},open('out/repos.json','w'),ensure_ascii=False)
 TI=json.load(open('titel.json')); art=lambda x:TI['titel'].get(x,{}).get('art')
 h=json.load(open('hand.json')); N={t:n for t,n in T.items()}
-active={p for x in h['sitzungen'] for p in x['pr'].split()}
+active={p for x in h['sitzungen'] for p in (x['pr']+' '+x.get('issue','')).split()}
 for x in h['warteschlange']:
     x.setdefault('ort', 'Cloud' if 'Cloud' in x['wer'] else 'offen')
     if x['wer']=='Codex' and not x.get('fest'): x['wer']=h['stand'][0].get('fuehrung',x['wer'])
     if x['pr'] and set(x['pr'].split()) <= active: x['aktiv']=True
 h['warteschlange']=[x for x in h['warteschlange'] if not x.get('aktiv')]
 for k in('sitzungen','warteschlange'):
+    h[k].sort(key=lambda row: list(N).index(row["t"]) if row["t"] in N else len(N))
+    for i,x in enumerate(h[k],1): x["nr"]=i
     for x in h[k]: assert x['t'] in N or x['t']=='-',x; x['thema']=N.get(x['t'],'Übergreifend')
 for x in h['sitzungen']:     # PR und Issue in eigenen Spalten; „issue“ in hand.json geht vor
     r=x['pr'].split(); q=x.get('issue','').split() or [y for y in r if art(y)=='Issue']+[y for p in r for y in TI['issues'].get(p,[])]

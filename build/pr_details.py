@@ -34,6 +34,7 @@ if __name__=='__main__':
         auf={};zu={}
         for k,v in P.items():
             rp=k.split('|')[0]
+            if rp == 'cadmpeg/cadmpeg': continue
             for p in v: (auf if p['state']=='OPEN' else zu).setdefault(rp,set()).add(p['number'])
         for x in ui: auf.setdefault(x['repository']['nameWithOwner'],set()).add(x['number'])
         J=[(rp,OFFEN,sorted(s)[i:i+12]) for rp,s in auf.items() for i in range(0,len(s),12)]+[(rp,ZU,sorted(s)[i:i+40]) for rp,s in zu.items() for i in range(0,len(s),40)]
