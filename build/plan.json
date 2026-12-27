@@ -1,23 +1,14 @@
 {
- "stand": "27.12.2026, 22:55",
+ "stand": "27.12.2026, 23:41",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Recherche · SCX B4 · Prototypen und Feldmodelle",
+   "text": "Recherche · SCX B4 · zwei Befunde bestätigt, Rückgabe der Feld- und Motorprüfung ausstehend",
    "pr": "",
    "issue": "SX:969 SX:971",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 55
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Recherche · SCX B3 · Prüfinfrastruktur und Falllabor",
-   "pr": "",
-   "issue": "SX:995 SX:996 SX:1004 SX:1005",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 79
   },
   {
    "thema": "scx, der neue Kernel",
@@ -30,12 +21,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Kontakt zweier Fußrundungen · Draft-Zuordnung prüfen",
-   "pr": "",
+   "text": "Kontakt zweier Fußrundungen bei deckungsgleichen Nähten",
+   "pr": "SX:1031",
    "issue": "SX:641",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 90
   },
   {
    "thema": "scx, der neue Kernel",
@@ -44,20 +35,29 @@
    "issue": "SX:642",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 8
+   "prozent": 65
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Kontaktpunkt beim Vernetzen der Platte erhalten",
+   "text": "Vernetzung · Korrektur im Fork, Abgleich des PR-Texts ausstehend",
    "pr": "SX:964",
    "issue": "SX:644",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 78
+   "prozent": 95
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Tangentialkontakte fern vom Ursprung",
+   "text": "Fußrundung bei knappem Überstand über den Plattenrand",
+   "pr": "SX:1041",
+   "issue": "SX:645",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Tangentialkontakt · vier Testfehler übermittelt, Rückmeldung ausstehend",
    "pr": "SX:959",
    "issue": "SX:652",
    "wer": "Codex",
@@ -66,12 +66,39 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Geneigtes Ende beim Drehen und Entformen an der Grundfläche schließen",
-   "pr": "SX:982",
-   "issue": "SX:741",
+   "text": "Exakte Schnittkurve von Kugel und Zylinder bei großem Maßstab",
+   "pr": "SX:1042",
+   "issue": "SX:658",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 85
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Auslaufende Verrundung mit Endradius null vernetzen",
+   "pr": "SX:943",
+   "issue": "SX:700",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 80
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Schraubflächen · sechs Fehler bei Auslauf, Spule und Verrundung beheben",
+   "pr": "SX:972",
+   "issue": "SX:742",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 75
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kegelschnitte · Dateien wiederhergestellt, Grenztests und Lint",
+   "pr": "SX:945",
+   "issue": "SX:743",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 25
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -121,22 +148,6 @@
    "text": "G2-Rundung mit veränderlichem Radius an sich kreuzenden Zylindern nachmessen",
    "pr": "SX:684",
    "wartet": "Nach Leistungskorrektur und Integration durch die Maintainer",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Innenberührung von Kugel und Zylinder · Ergebnis und Rechenzeit prüfen",
-   "pr": "SX:651 SX:658",
-   "wartet": "#640 ist Ready · Abgrenzung zu #959 und laufenden Arbeiten prüfen",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Kreuzung fern vom Ursprung prüfen",
-   "pr": "SX:653",
-   "wartet": "Nach #652 und erneuter Prüfung der Zuständigkeit",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -230,38 +241,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Enge Ringspalte und dünne Stege · Ergebnis prüfen",
-   "pr": "SX:963",
-   "wartet": "Testlauf auf dem neuen Stand",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Schraubflächen mit Auslauf · Ergebnis prüfen",
-   "pr": "SX:972",
-   "wartet": "Testlauf auf dem neuen Stand",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Kegelschnitte · Radiusvergleich und Grenztests fortsetzen",
-   "pr": "SX:945",
-   "wartet": "Cloud-Arbeitsdateien nach Unterbrechung wiederherstellen",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Fußrundung am Plattenrand · Kontakt prüfen",
-   "pr": "SX:645",
-   "wartet": "Nach #798 und Abgrenzung zur Vernetzung in #964",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "PMI · zylindrische und sphärische Einheitsflächen und untypisierte Angaben",
    "pr": "SX:423",
    "wartet": "Nach #855 weitere freie Teilaufgaben prüfen",
@@ -278,9 +257,49 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Auslaufende Verrundung · Abbruch bei der Netzbildung eingrenzen",
-   "pr": "SX:943",
-   "wartet": "Cloud-Ausfall · gesicherten Stand übernehmen",
+   "text": "Ergebnisse zu Innenberührung und Kreuzung fern vom Ursprung abgleichen",
+   "pr": "SX:651 SX:653",
+   "wartet": "Nach Integration · beide Korrekturen bei den Maintainern",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Geneigtes Ende · ursprüngliche Grenzfälle abgleichen",
+   "pr": "SX:982",
+   "wartet": "Nach Integration durch die Maintainer",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Rollen und Herkunft aufgezeichneter Testdaten absichern",
+   "pr": "SX:995 SX:996",
+   "wartet": "Nach laufenden Korrekturen · getrennte Claims prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vergleich von Schwerpunkt und widersprüchlichen Referenzwerten",
+   "pr": "SX:1004 SX:1005",
+   "wartet": "Gemeinsames Verzeichnis · Änderungen abstimmen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Reduzierte Fälle erhalten und Schalen ohne Flächen richtig einordnen",
+   "pr": "SX:1034 SX:1036",
+   "wartet": "Nach laufenden Korrekturen · getrennte Claims prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Abhängigkeiten und Vergleichbarkeit der Durchsatzwerte prüfen",
+   "pr": "SX:1037 SX:1038",
+   "wartet": "Nach laufenden Korrekturen · getrennte Claims prüfen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -613,9 +632,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 66,
+     "prozent": 67,
      "reset": "2027-01-02 23:52",
-     "stand": "2026-12-27 22:41"
+     "stand": "2026-12-27 23:28"
     }
    },
    "anbieter": "OpenAI"
