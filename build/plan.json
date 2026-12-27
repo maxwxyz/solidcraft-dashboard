@@ -74,6 +74,15 @@
    "prozent": 81
   },
   {
+   "thema": "scx, der neue Kernel",
+   "text": "Schraubenkörper · Gültigkeit bei umgekehrter Achse prüfen",
+   "pr": "SX:914",
+   "issue": "SX:805",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 65
+  },
+  {
    "thema": "PMI und Zeichnungen",
    "text": "Blattvergleich · Projektion auf die richtige Kopie prüfen",
    "pr": "SC:42074",
@@ -107,7 +116,7 @@
    "issue": "SC:42209",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 70
+   "prozent": 84
   },
   {
    "thema": "Ansicht, Navigation und Farben",
@@ -278,14 +287,6 @@
    "text": "Dünne Ringe vernetzen",
    "pr": "SX:657",
    "wartet": "Nach #914",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Schraubenkörper bei umgekehrter Achse prüfen",
-   "pr": "SX:914",
-   "wartet": "Nach Übergabe von #951",
    "wer": "Codex",
    "wo": "Cloud"
   },
