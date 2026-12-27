@@ -1,5 +1,5 @@
 {
- "stand": "27.12.2026, 00:54",
+ "stand": "27.12.2026, 01:03",
  "laeuft": [
   {
    "thema": "PMI und Zeichnungen",
@@ -53,16 +53,16 @@
    "issue": "SC:2814 SC:36561 SC:38934 SC:36632 SC:37829 SC:37835 SC:37756",
    "wer": "Claude",
    "wo": "Intel-MacBook",
-   "prozent": 30
+   "prozent": 35
   },
   {
    "thema": "Toleranzrechnung",
-   "text": "Toleranzkette: erster großer Testlauf bestanden, zwei folgen",
+   "text": "Toleranzkette: 40358 bestanden, 40297 läuft",
    "pr": "SC:40361 SC:40297 SC:40280 SC:40281 SC:40292 SC:40295 SC:40296 SC:40357 SC:40358 SC:40359 SC:40360",
    "issue": "SC:36609 SC:36601 SC:36586 SC:36610 SC:36588 SC:36593 SC:36587 SC:36599 SC:36592",
    "wer": "Claude",
    "wo": "Intel-MacBook",
-   "prozent": 65
+   "prozent": 85
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -116,7 +116,7 @@
    "issue": "SC:26605",
    "wer": "Codex",
    "wo": "nicht gemeldet",
-   "prozent": 5
+   "prozent": 95
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -219,7 +219,7 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Rundungen zwischen Flächen: 665 im letzten Testlauf",
+   "text": "Rundungen zwischen Flächen: 620 gelandet, 665 im letzten Test",
    "pr": "SX:664 SX:665 SX:667 SX:684 SX:620",
    "issue": "SX:610",
    "wer": "Claude",
@@ -260,7 +260,7 @@
    "issue": "SC:41261 SC:41262 SC:41195 SC:33761",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 75
   },
   {
    "thema": "Toleranzrechnung",
@@ -269,22 +269,13 @@
    "issue": "SC:36591 SC:36586 SC:36610 SC:36588 SC:36593 SC:36601 SC:36599 SC:36592 SC:36609",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 88
+   "prozent": 97
   },
   {
    "thema": "STEP AP242 und Austausch",
    "text": "STEP-XML: Bohrung, Maß und Toleranz bleiben verknüpft",
    "pr": "SC:41647",
    "issue": "SC:41642",
-   "wer": "Codex",
-   "wo": "nicht gemeldet",
-   "prozent": 8
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Große STEP-Baugruppen: erst die Struktur, dann die Formen",
-   "pr": "SC:41648",
-   "issue": "SC:41643",
    "wer": "Codex",
    "wo": "nicht gemeldet",
    "prozent": 8
@@ -300,30 +291,30 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Rundung am halben T-Stück: korrigiert, CI prüft",
+   "text": "Rundung mit wechselndem Radius: Tests grün, Ready",
    "pr": "SX:763",
    "issue": "SX:762",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 92
+   "prozent": 98
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Sweep über zwei Gegenbögen: korrigiert, CI prüft",
+   "text": "Sweep über zwei Gegenbögen: ein Test hängt noch",
    "pr": "SX:764",
    "issue": "SX:753",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 75
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Körper nach Bauvorschrift aus STEP: vier neue Hinweise",
+   "text": "Körper aus STEP nach Bauvorschrift: zwei neue Hinweise in Arbeit",
    "pr": "SX:726 SX:730",
    "issue": "SX:562",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 88
+   "prozent": 92
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -332,16 +323,16 @@
    "issue": "SC:39319 SC:39314 SC:36392 SC:40154 SC:36401 SC:36646 SC:36635",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 35
+   "prozent": 70
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Skizzenkurve mit Schleife: Änderungswunsch umsetzen",
-   "pr": "SX:745 SX:727",
+   "text": "Skizzenkurve mit Schleife geliefert, Nacharbeit zu 540 läuft",
+   "pr": "SX:769 SX:745 SX:727",
    "issue": "SX:738 SX:669",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 80
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -350,7 +341,7 @@
    "issue": "SC:37705",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 70
+   "prozent": 85
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -362,19 +353,19 @@
    "prozent": 70
   },
   {
-   "thema": "scx, der neue Kernel",
-   "text": "Mesh a fillet with a small positive end radius in either direction",
-   "pr": "SX:709",
-   "issue": "SX:704 SX:701",
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP import: inspect a linked assembly before loading its shapes (#41643)",
+   "pr": "SC:41648",
+   "issue": "SC:41643",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 15
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP: keep a placed part’s colour separate from its definition",
-   "pr": "SX:728",
-   "issue": "SX:722",
+   "text": "Mesh a fillet with a small positive end radius in either direction",
+   "pr": "SX:709",
+   "issue": "SX:704 SX:701",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 15
@@ -556,9 +547,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 98,
+     "prozent": 99,
      "reset": "2026-12-29 18:00",
-     "stand": "2026-12-27 00:13"
+     "stand": "2026-12-27 01:02"
     }
    }
   },
