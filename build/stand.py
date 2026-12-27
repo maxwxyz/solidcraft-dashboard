@@ -4,7 +4,7 @@ d=json.load(open('daten.json')); K={SC:'SC',SX:'SX',FC:'FC',CA:'CA',PC:'PC',CM:'
 jetzt=datetime.datetime.now().astimezone()
 def gilt(p): return p['l'] and (p['state']=='OPEN' or p['gelandet'])   # gelandet: gemergt, in scx auch mit „Merged into main“ geschlossen
 def stufe(x):
-    if x['state']=='closed': return 'weg' if x['reason']=='NOT_PLANNED' else 'fertig'
+    if x['state']=='closed': return 'fertig' if x['reason']=='COMPLETED' else 'weg'
     l=[p for p in x['prs'] if gilt(p)]
     if any(p['l']==2 and p['state']=='OPEN' for p in l): return 'loest'
     return 'teil' if l else 'ohne'

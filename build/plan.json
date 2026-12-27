@@ -1,5 +1,5 @@
 {
- "stand": "27.12.2026, 16:31",
+ "stand": "27.12.2026, 16:40",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -75,15 +75,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Schraubenkörper mit mindestens drei überlappenden Windungen",
-   "pr": "SX:914",
-   "issue": "SX:805",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 85
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Volumen und Fehlergrenzen bei starren Bewegungen",
    "pr": "SX:913",
    "issue": "SX:825",
@@ -135,6 +126,33 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 90
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "GitHub-Abgleich · CAx und CAE vom Entwurf zum Nachweis",
+   "pr": "",
+   "issue": "FC:1792",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 90
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "GitHub-Abgleich · Betriebsfestigkeit, Rainflow und Lebensdauer",
+   "pr": "",
+   "issue": "FC:1879",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 78
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "GitHub-Abgleich · ParaView, META und externe Solver",
+   "pr": "",
+   "issue": "FC:1884",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 78
   }
  ],
  "warteschlange": [
@@ -516,33 +534,9 @@
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
-   "text": "Recherche · ParaView, META unter Linux und Solver im Vergleich",
-   "pr": "",
-   "wartet": "Befunde mit offenen Issues abgleichen",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "Recherche · Rainflow, Lastkollektive und Lebensdauer",
-   "pr": "",
-   "wartet": "Befunde mit offenen Issues abgleichen",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "Recherche · Gekoppelte Physik und Datenaustausch mit SolidCraft",
-   "pr": "",
-   "wartet": "Studie auswerten und mit den vorhandenen Issues abgleichen",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "Recherche · CAx und CAE · Vorschläge aus dem Bericht abgleichen",
-   "pr": "",
-   "wartet": "Abgleich mit #1792",
+   "text": "GitHub-Abgleich · Gekoppelte Physik und CAD-Übergabe",
+   "pr": "FC:1789",
+   "wartet": "Bericht gesichert, GitHub-Abgleich offen",
    "wer": "Codex",
    "wo": "Cloud"
   }
@@ -563,9 +557,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 43,
+     "prozent": 44,
      "reset": "2027-01-02 23:52",
-     "stand": "2026-12-27 16:30"
+     "stand": "2026-12-27 16:38"
     }
    },
    "anbieter": "OpenAI"
