@@ -1,5 +1,5 @@
 {
- "stand": "27.12.2026, 16:40",
+ "stand": "27.12.2026, 16:52",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -21,6 +21,15 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Rounding the rim of a half ball with half its radius is refused, although a whole ball is the answer",
+   "pr": "",
+   "issue": "SX:648",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 12
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Auslaufende Verrundung mit Endradius null vernetzen",
    "pr": "SX:943",
    "issue": "SX:700",
@@ -30,12 +39,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Schlechteste Zelle und verbleibenden Netzfehler melden",
-   "pr": "SX:934",
-   "issue": "SX:702",
+   "text": "The result contract cannot be proved for a thread of 16 turns or more when its root is flat",
+   "pr": "",
+   "issue": "SX:739",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 12
+   "prozent": 55
   },
   {
    "thema": "scx, der neue Kernel",
@@ -135,15 +144,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 90
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "GitHub-Abgleich · Betriebsfestigkeit, Rainflow und Lebensdauer",
-   "pr": "",
-   "issue": "FC:1879",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 78
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
@@ -326,17 +326,17 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "Hinweise für Ebenen und Bohrungen prüfen",
+   "text": "PMI-Hinweise für Ebenen und Bohrungen · Bilder ergänzen",
    "pr": "SC:42075",
-   "wartet": "Cloud-Bildanhänge übertragen",
+   "wartet": "Ready · Aufnahmen übernehmen und Darstellung im PR prüfen",
    "wer": "Codex",
    "wo": "Cloud"
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "Vorschau der Toleranzzone mit dem Modell prüfen",
+   "text": "Vorschau der Toleranzzone · Bilder ergänzen",
    "pr": "SC:42072",
-   "wartet": "Cloud-Bildanhänge übertragen",
+   "wartet": "Ready · Aufnahmen übernehmen und Darstellung im PR prüfen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -462,11 +462,19 @@
   },
   {
    "thema": "Inspect",
-   "text": "Messungen im Modellbaum · PR abschließen",
+   "text": "Messungen im Modellbaum · Bilder ergänzen",
    "pr": "SC:42213",
-   "wartet": "Bildnachweise, #40771 und #40948",
+   "wartet": "Ready · Aufnahmen übernehmen und Darstellung im PR prüfen",
    "wer": "Codex",
    "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Schnittauswahl nach Verschieben der Ebene · Bilder ergänzen",
+   "pr": "SC:42012",
+   "wartet": "Ready · Aufnahmen übernehmen und Darstellung im PR prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
   },
   {
    "thema": "Toleranzrechnung",

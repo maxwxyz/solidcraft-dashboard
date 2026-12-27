@@ -36,6 +36,16 @@ for x in h['warteschlange']:
     if x['wer']=='Codex' and not x.get('fest'): x['wer']=h['stand'][0].get('fuehrung',x['wer'])
     if x['pr'] and set(x['pr'].split()) <= active: x['aktiv']=True
 h['warteschlange']=[x for x in h['warteschlange'] if not x.get('aktiv')]
+# Show outstanding drafts even after a session returned its reservation.
+listed=active|{key for x in h['warteschlange'] for key in x['pr'].split()}
+for item in d['prs']:
+    if item['repo']!=SC or item['state']!='open' or not item['draft']: continue
+    key=f"SC:{item['n']}"
+    if key in listed: continue
+    label=item['title']
+    reason='Zuständigkeit und nächsten Schritt prüfen'
+    h['warteschlange'].append(dict(pr=key,t=item.get('t') or '-',kurz=label,was=label,aufgabe=label,wartet=reason,wartet_kurz=reason,wer='offen',ort='offen'))
+    listed.add(key)
 for k in('sitzungen','warteschlange'):
     h[k].sort(key=lambda row: list(N).index(row["t"]) if row["t"] in N else len(N))
     for i,x in enumerate(h[k],1): x["nr"]=i

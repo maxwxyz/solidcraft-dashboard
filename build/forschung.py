@@ -14,7 +14,8 @@ Codeprüfung|Fehler bei Befehlen, Dateiverarbeitung, Werkzeugen und Dokumentatio
 Engineering Review|Baugruppen, Lieferantendaten, Vergleich und Übergabe von Befunden|36614|36650-36653 36919 36921 36854
 Farben und Darstellung|Flächenfarben bei Modelländerungen, Markierungen und gemischte Darstellung||36375 36401 36863 36879 37692 37715 37843-37846
 FCStd-Import|Verborgene Zwischenformen und Ladezeit großer Modelle||
-Fieldcraft|Kontakte, Lastfälle, Festigkeit, Nachweise und Ergebnisvergleich|FC:1792|FC:1779-1791 FC:1849 FC:1876-1891 37879
+Fieldcraft|Kontakte, Lastfälle, Festigkeit, Nachweise und Ergebnisvergleich|FC:1792|FC:1779-1791 FC:1849 FC:1876-1885 FC:1887-1891 37879
+Fieldcraft · Betriebsfestigkeit|Rainflow, Miner, Weibull und Mehrkanallasten|FC:1792|FC:1886 FC:1900-1902
 3D-Kurven und Flächen|Kurven erzeugen und prüfen, Flächen aufbauen und verbinden|40208|40197-40207 36473
 Linienzüge in Skizzen|Geraden, Tangentialbögen und Übergänge im fortlaufenden Zeichnen||41399 41400
 JT, PRC, QIF und STEP-XML|Modell- und Messdatenaustausch, Struktur und Prüfung|36614 13736|36631 36646-36648 37706 39235 39236
