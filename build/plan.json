@@ -1,5 +1,5 @@
 {
- "stand": "27.12.2026, 20:55",
+ "stand": "27.12.2026, 21:00",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -26,7 +26,7 @@
    "issue": "",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 72
+   "prozent": 79
   },
   {
    "thema": "scx, der neue Kernel",
@@ -102,15 +102,6 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "Recherche · PMI · Semantik und Zeichnungen",
-   "pr": "",
-   "issue": "SC:18275",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "PMI und Zeichnungen",
    "text": "Recherche · MBE · Fertigung und Messwerte",
    "pr": "",
    "issue": "SC:36631",
@@ -138,7 +129,7 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "Recherche · STEP · Archiv, Rechte und Nachweis",
+   "text": "Recherche · STEP-Archiv und Rechte, danach PMI und Zeichnungen",
    "pr": "",
    "issue": "SC:42371",
    "wer": "Codex",
@@ -427,6 +418,14 @@
    "text": "SolidCraft und Solidcore · PMI, Zeichnungen und Toleranzregeln umsetzen",
    "pr": "",
    "wartet": "Nach den bearbeitbaren SCX-Aufgaben",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "PMI und Zeichnungen · 48 Editionsfälle und sieben Zustandsvarianten prüfen",
+   "pr": "SC:18275",
+   "wartet": "Nach der Archivprüfung in derselben Cloud-Sitzung",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -735,9 +734,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 60,
+     "prozent": 62,
      "reset": "2027-01-02 23:52",
-     "stand": "2026-12-27 20:54"
+     "stand": "2026-12-27 21:00"
     }
    },
    "anbieter": "OpenAI"
