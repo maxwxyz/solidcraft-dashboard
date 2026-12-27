@@ -14,12 +14,12 @@ Codeprüfung|Fehler bei Befehlen, Dateiverarbeitung, Werkzeugen und Dokumentatio
 Engineering Review|Baugruppen, Lieferantendaten, Vergleich und Übergabe von Befunden|36614|36650-36653 36919 36921 36854
 Farben und Darstellung|Flächenfarben bei Modelländerungen, Markierungen und gemischte Darstellung||36375 36401 36863 36879 37692 37715 37843-37846
 FCStd-Import|Verborgene Zwischenformen und Ladezeit großer Modelle||
-Fieldcraft|Kontakte, Lastfälle, Festigkeit, Nachweise und Ergebnisvergleich|FC:1792|FC:1779-1791 FC:1849 37879
+Fieldcraft|Kontakte, Lastfälle, Festigkeit, Nachweise und Ergebnisvergleich|FC:1792|FC:1779-1791 FC:1849 FC:1876-1891 37879
 3D-Kurven und Flächen|Kurven erzeugen und prüfen, Flächen aufbauen und verbinden|40208|40197-40207 36473
 Linienzüge in Skizzen|Geraden, Tangentialbögen und Übergänge im fortlaufenden Zeichnen||41399 41400
 JT, PRC, QIF und STEP-XML|Modell- und Messdatenaustausch, Struktur und Prüfung|36614 13736|36631 36646-36648 37706 39235 39236
 Inspect|Modelle prüfen und vergleichen, Abweichungen und Analyseergebnisse nutzen|39276|39277 39278 39280-39291 36508-36510 37710 37750 38920 40930
-Messen|Einzelobjekte und Bezugsgruppen, Fangpunkte, abgeleitete Geometrie und Messanzeigen|39276|41441 41443 41444 37717-37720 37731 37732 37739 37701
+Messen|Einzelobjekte und Bezugsgruppen, Fangpunkte, abgeleitete Geometrie und Messanzeigen|39276|42209 41441 41443 41444 37717-37720 37731 37732 37739 37701
 Konstruktionsgeometrie|Bezugselemente und parametrierbare Grundkörper||36615 36618-36622
 Maschinenelemente|Mechanische Bauteile auslegen und prüfen|36614|36655-36659 36661-36663 37696
 Normen je Dokument|Standards, Einheiten, Zeichnungen und Toleranzvorgaben|40773|40774-40781
