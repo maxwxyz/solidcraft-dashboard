@@ -1,15 +1,6 @@
 {
- "stand": "27.12.2026, 06:31",
+ "stand": "27.12.2026, 07:14",
  "laeuft": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "scx-blend: a round between three flat faces that replaces the middle one",
-   "pr": "SX:727",
-   "issue": "SX:669",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 90
-  },
   {
    "thema": "PMI und Zeichnungen",
    "text": "ISO GPS und ASME GD&T für 3D-PMI, Zeichnungen und Toleranzberatung untersuchen",
@@ -17,7 +8,7 @@
    "issue": "SC:18275",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 20
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -47,31 +38,13 @@
    "prozent": 60
   },
   {
-   "thema": "Transform, Move und Align",
-   "text": "Move/Copy: move along an axis or edge to a point or flat face",
-   "pr": "SC:41478",
-   "issue": "SC:36162",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Inspect",
-   "text": "Interference: keep decisions on clashes and show what changed since the last check",
-   "pr": "SC:40765",
-   "issue": "SC:39281",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 95
-  },
-  {
    "thema": "Inspect",
    "text": "Auswahl nach Verschieben der Schnittebene prüfen",
    "pr": "SC:42012",
    "issue": "SC:41997",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 15
+   "prozent": 65
   },
   {
    "thema": "Standards",
@@ -80,7 +53,7 @@
    "issue": "SC:40774",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 10
+   "prozent": 45
   }
  ],
  "warteschlange": [
@@ -203,14 +176,6 @@
    "wartet": "Nach den Engine-Tests",
    "wer": "Codex",
    "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP-XML und große Baugruppen prüfen",
-   "pr": "SX:665 SX:667 SX:683 SX:684 SX:726 SX:730",
-   "wartet": "Strukturleser und Nachweise",
-   "wer": "Codex",
-   "wo": "Cloud"
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -349,9 +314,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 9,
+     "prozent": 10,
      "reset": "2027-01-02 23:52",
-     "stand": "2026-12-27 06:30"
+     "stand": "2026-12-27 07:11"
     }
    },
    "anbieter": "OpenAI"
