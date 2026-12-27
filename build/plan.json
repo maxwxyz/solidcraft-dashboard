@@ -1,5 +1,5 @@
 {
- "stand": "27.12.2026, 14:12",
+ "stand": "27.12.2026, 14:19",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -38,13 +38,22 @@
    "prozent": 94
   },
   {
+   "thema": "scx, der neue Kernel",
+   "text": "QIF · Einbaupfad am Sollmerkmal bei wiederholten Komponenten erhalten",
+   "pr": "SX:895",
+   "issue": "SX:889",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
    "thema": "STEP AP242 und Austausch",
    "text": "STEP Edition 2 · Abbildungen der geprüften Auswahl ergänzen",
    "pr": "SC:41646",
    "issue": "SC:41641",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 97
+   "prozent": 99
   },
   {
    "thema": "Transform, Move und Align",
@@ -63,24 +72,6 @@
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 94
-  },
-  {
-   "thema": "Inspect",
-   "text": "Schnittbox · Konflikt nach der Schnittkantenmessung auflösen",
-   "pr": "SC:41537",
-   "issue": "SC:39286",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Inspect",
-   "text": "Messungen · Umbenennung nach Undo und Löschen bei ausgeblendeter Auswahl prüfen",
-   "pr": "SC:42213",
-   "issue": "SC:42209",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 84
   },
   {
    "thema": "Ansicht, Navigation und Farben",
@@ -324,6 +315,22 @@
    "wartet": "Nach #31372 und #40231, Folgepatch vorbereitet",
    "wer": "Codex",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Schnittbox · Integration und Nachweise abgleichen",
+   "pr": "SC:41537",
+   "wartet": "UI-Review und separater Befund zum Abstand null",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Messungen im Modellbaum · PR abschließen",
+   "pr": "SC:42213",
+   "wartet": "Bildnachweise, #40771 und #40948",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
   },
   {
    "thema": "Toleranzrechnung",
