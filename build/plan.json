@@ -1,5 +1,5 @@
 {
- "stand": "27.12.2026, 06:29",
+ "stand": "27.12.2026, 06:31",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -72,15 +72,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 15
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Tolerance studies: check one study in other configurations, poses and sizes",
-   "pr": "SC:40358",
-   "issue": "SC:36587",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
   },
   {
    "thema": "Standards",
@@ -358,9 +349,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 8,
+     "prozent": 9,
      "reset": "2027-01-02 23:52",
-     "stand": "2026-12-27 06:16"
+     "stand": "2026-12-27 06:30"
     }
    },
    "anbieter": "OpenAI"
