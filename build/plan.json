@@ -1,5 +1,5 @@
 {
- "stand": "27.12.2026, 10:26",
+ "stand": "27.12.2026, 10:31",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -21,39 +21,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Vollrundung an Keil und Ring · Korrektur der Nut überprüfen",
-   "pr": "SX:839",
-   "issue": "SX:669",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Herkunft je importiertem Körper erhalten",
-   "pr": "SX:841",
-   "issue": "SX:705",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 6
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Vollrundung · gekrümmte und geteilte Wände prüfen",
+   "text": "Vollrundung · Hüllfläche und Beschnitt an gekrümmten Wänden",
    "pr": "SX:840",
    "issue": "SX:669",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 57
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Case Lab · geprüften Nockenschlitz mit sechs Vergleichswerten veröffentlichen",
-   "pr": "SX:846",
-   "issue": "SX:845",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 80
+   "prozent": 63
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -93,6 +66,30 @@
   }
  ],
  "warteschlange": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Case Lab · Prüffall für Nockenschlitz zur Prüfung geben",
+   "pr": "SX:846",
+   "wartet": "Nach den Labortests",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Importherkunft je Körper zur Prüfung geben",
+   "pr": "SX:841",
+   "wartet": "Nach erfolgreicher CI",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vollrundung an Keil und Ring in die gemeinsame Funktion einbinden",
+   "pr": "SX:839",
+   "wartet": "Nach #727",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Übernahme der Rundungen und STEP-Operationen verfolgen",
