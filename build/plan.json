@@ -1,6 +1,51 @@
 {
- "stand": "27.12.2026, 15:35",
+ "stand": "27.12.2026, 16:31",
  "laeuft": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "SCX · 30 Grenzfälle und Abnahme der Originalbeispiele koordinieren",
+   "pr": "",
+   "issue": "SX:635",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 20
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Berührpunkt einer Kugel mit einer Platte beim Vernetzen erhalten",
+   "pr": "SX:944",
+   "issue": "SX:643",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Auslaufende Verrundung mit Endradius null vernetzen",
+   "pr": "SX:943",
+   "issue": "SX:700",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Schlechteste Zelle und verbleibenden Netzfehler melden",
+   "pr": "SX:934",
+   "issue": "SX:702",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 12
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Radiusregel für schlanke Ellipsen und flache Kuppeln klären",
+   "pr": "SX:945",
+   "issue": "SX:743",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Hohe Kugelkappen in der vollständigen Geometrieprüfung",
@@ -35,7 +80,7 @@
    "issue": "SX:805",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 70
+   "prozent": 85
   },
   {
    "thema": "scx, der neue Kernel",
@@ -44,7 +89,7 @@
    "issue": "SX:825",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 66
+   "prozent": 81
   },
   {
    "thema": "scx, der neue Kernel",
@@ -53,7 +98,7 @@
    "issue": "SX:889",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 95
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -186,6 +231,70 @@
    "text": "SCX B1 · Sechs Testvorschläge zu Modelloperationen und Topologie",
    "pr": "",
    "wartet": "Abgleich mit bestehenden Diskussionen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Fast parallele Quader und innere Tangentialkontakte",
+   "pr": "SX:640 SX:651 SX:658",
+   "wartet": "Nach SCX #825 und Prüfung freier Zuständigkeit",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Verrundungen an geschlossenen Kanten und Nähten",
+   "pr": "SX:642 SX:641 SX:645",
+   "wartet": "Nach SCX #798 und Prüfung freier Zuständigkeit",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Formschrägen bis zur Spitze, Rundung oder Gegenkante",
+   "pr": "SX:646 SX:647 SX:741",
+   "wartet": "Nach SCX #788 und Prüfung freier Zuständigkeit",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Berührpunkte und schräg geschnittene Kegel vernetzen",
+   "pr": "SX:644 SX:740",
+   "wartet": "Nach SCX #643 und Prüfung freier Zuständigkeit",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Dünne Spalte, Berührlinien und auslaufende Nuten prüfen",
+   "pr": "SX:655 SX:656 SX:742",
+   "wartet": "Nach SCX #744 und Prüfung freier Zuständigkeit",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Überlappende Verrundungen und schließende Bohrung",
+   "pr": "SX:648 SX:649 SX:650",
+   "wartet": "Nach SCX #702 und Prüfung freier Zuständigkeit",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kontakt und Kreuzung fern vom Ursprung",
+   "pr": "SX:652 SX:653",
+   "wartet": "Nach SCX #889 und Prüfung freier Zuständigkeit",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Lange Gewinde prüfen und dünne Ringe vernetzen",
+   "pr": "SX:739 SX:657",
+   "wartet": "Nach SCX #805 und Prüfung freier Zuständigkeit",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -454,9 +563,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 40,
+     "prozent": 43,
      "reset": "2027-01-02 23:52",
-     "stand": "2026-12-27 15:30"
+     "stand": "2026-12-27 16:30"
     }
    },
    "anbieter": "OpenAI"
