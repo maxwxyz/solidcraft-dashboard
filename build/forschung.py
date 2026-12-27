@@ -15,6 +15,7 @@ Engineering Review|Baugruppen, Lieferantendaten, Vergleich und Übergabe von Bef
 Farben und Darstellung|Flächenfarben bei Modelländerungen, Markierungen und gemischte Darstellung||36375 36401 36863 36879 37692 37715 37843-37846
 FCStd-Import|Verborgene Zwischenformen und Ladezeit großer Modelle||
 Fieldcraft|Kontakte, Lastfälle, Festigkeit, Nachweise und Ergebnisvergleich|FC:1792|FC:1779-1791 FC:1849 FC:1876-1885 FC:1887 FC:1889-1891 37879
+Fieldcraft · Solver und Ergebnisaustausch|Zeitachsen in PVD, ungültige VTU-Werte, OpenFOAM-Einheiten, Partitionen und Netzstand|FC:1792|FC:1910-1913
 Fieldcraft · Gekoppelte Physik|Wandleistung, Lastübertragung, Eigenmoden, Wärme und Elektromagnetik|FC:1792|FC:1888 FC:1904-1905
 Fieldcraft · Betriebsfestigkeit|Rainflow, Miner, Weibull und Mehrkanallasten|FC:1792|FC:1886 FC:1900-1902
 3D-Kurven und Flächen|Kurven erzeugen und prüfen, Flächen aufbauen und verbinden|40208|40197-40207 36473
@@ -39,6 +40,7 @@ Rippen und Stege|Endbedingungen, Wandaufbau und Ecken||36490-36498 36517 36518 3
 Verrundung und Formteile|Übergänge, Formschrägen und Fertigungsgeometrie||36397 36419 36462 36557 36768 37693-37695
 Schnittanalyse|Schnittebenen, Ausrichtung, Bearbeitung und Schnittdarstellung|39276|36392 37678 37679 37734 40153 40154 40895 40896
 Schwerpunkt und Trägheit|Trägheit, Masse und Querschnittswerte|39276|36623 37691 37735
+SCX · Numerik und Topologie|Sechs Prüffälle zu Nullstellen, Orientierung, Differenz, Verschweißen, Offset und Masseneigenschaften|SX:175 SX:704|
 SCX · Grenzmodelle|2.148 Prüfungen der ersten Runde und sieben weitere Ursachen der zweiten Runde|SX:635|SX:636-658 SX:738-744
 SCX · Austausch und PMI|Geometrie, Kennungen, Toleranzen und Austauschformate|SX:436|SX:417-435 SX:560-562
 SCX · Robustheit und Austausch|166 Parameterkombinationen und drei IGES-Proben zu Maßstab, Naht und Netz|SX:704|SX:694 SX:698 SX:700-703
@@ -101,6 +103,8 @@ def forschungsabschnitt():
             raise ValueError('Doppelt erfasst in ' + thema)
         alle.update(keys)
         links = ' · '.join(link(k) for k in index) or '–'
+        if thema == "SCX · Numerik und Topologie":
+            links += ' · <a href="https://github.com/tangency-labs/scx/issues/175#issuecomment-8125410297">Wurzeln und Schalen</a> · <a href="https://github.com/tangency-labs/scx/issues/704#issuecomment-8125413756">Modelloperationen</a> · <a href="https://github.com/tangency-labs/scx/pull/913">Platte</a>'
         if thema.startswith("MBE und OMI ·"):
             belege = [
                 ("SCX · Messsatz und Einbaupfad", "https://github.com/tangency-labs/scx/issues/436#issuecomment-8121010193"),

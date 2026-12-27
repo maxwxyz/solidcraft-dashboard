@@ -1,6 +1,15 @@
 {
- "stand": "27.12.2026, 17:15",
+ "stand": "27.12.2026, 17:54",
  "laeuft": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Recherche · SCX B2 · Austausch und Fertigung",
+   "pr": "",
+   "issue": "SX:175",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "SCX · 30 Grenzfälle und Abnahme der Originalbeispiele koordinieren",
@@ -17,25 +26,43 @@
    "issue": "SX:643",
    "wer": "Codex",
    "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vernetzung · Berührpunkt der Fußkante auf der Platte, Draft prüfen",
+   "pr": "",
+   "issue": "SX:644",
+   "wer": "Codex",
+   "wo": "Cloud",
    "prozent": 0
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Flächenversatz · geschlossene Bohrungen und Zapfen prüfen",
-   "pr": "SX:955",
-   "issue": "SX:650",
+   "text": "Formschrägen bis zur Spitze oder Firstkante",
+   "pr": "SX:961",
+   "issue": "SX:646",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 12
+   "prozent": 40
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Auslaufende Verrundung mit Endradius null vernetzen",
-   "pr": "SX:943",
-   "issue": "SX:700",
+   "text": "Tangentialkontakte fern vom Ursprung",
+   "pr": "SX:959",
+   "issue": "SX:652",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 5
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Dünne Torusrohre vernetzen",
+   "pr": "SX:957",
+   "issue": "SX:657",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 55
   },
   {
    "thema": "scx, der neue Kernel",
@@ -44,16 +71,7 @@
    "issue": "SX:743",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Hohe Kugelkappen in der vollständigen Geometrieprüfung",
-   "pr": "SX:915",
-   "issue": "SX:744",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 75
+   "prozent": 25
   },
   {
    "thema": "scx, der neue Kernel",
@@ -74,22 +92,13 @@
    "prozent": 81
   },
   {
-   "thema": "scx, der neue Kernel",
-   "text": "Schraubenkörper · Gültigkeit bei umgekehrter Achse prüfen",
-   "pr": "SX:914",
-   "issue": "SX:805",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 65
-  },
-  {
    "thema": "PMI und Zeichnungen",
    "text": "Blattvergleich · Projektion auf die richtige Kopie prüfen",
    "pr": "SC:42074",
    "issue": "SC:36629",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 90
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -110,15 +119,6 @@
    "prozent": 95
   },
   {
-   "thema": "Inspect",
-   "text": "Messungen im Browser · Review zu gespeicherten Referenzen und Undo",
-   "pr": "SC:42213",
-   "issue": "SC:42209",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 84
-  },
-  {
    "thema": "Ansicht, Navigation und Farben",
    "text": "Look At · CI zur Geometrieschicht und Bildnachtrag",
    "pr": "SC:42090",
@@ -126,15 +126,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 90
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "GitHub-Abgleich · ParaView, META und externe Solver",
-   "pr": "",
-   "issue": "FC:1884",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 78
   }
  ],
  "warteschlange": [
@@ -204,14 +195,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Recherche · SCX B2 · Austausch und Fertigung",
-   "pr": "",
-   "wartet": "Nach den Grundverfahren",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Recherche · SCX B3 · Prüfinfrastruktur und Werkzeuge",
    "pr": "",
    "wartet": "Nach Austausch und Fertigung",
@@ -223,14 +206,6 @@
    "text": "Recherche · SCX B4 · Prototypen",
    "pr": "",
    "wartet": "Nach der Prüfinfrastruktur",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "SCX B1 · Sechs Testvorschläge zu Modelloperationen und Topologie",
-   "pr": "",
-   "wartet": "Abgleich mit bestehenden Diskussionen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -252,17 +227,17 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Formschrägen bis zur Spitze, Rundung oder Gegenkante",
-   "pr": "SX:646 SX:647 SX:741",
-   "wartet": "Nach SCX #788 und Prüfung freier Zuständigkeit",
+   "text": "Formschrägen an Rundung und Gegenkante prüfen",
+   "pr": "SX:647 SX:741",
+   "wartet": "Nach #646 und erneuter Prüfung der Zuständigkeit",
    "wer": "Codex",
    "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Berührpunkte und schräg geschnittene Kegel vernetzen",
-   "pr": "SX:644 SX:740",
-   "wartet": "Nach SCX #643 und Prüfung freier Zuständigkeit",
+   "text": "Schräg geschnittenen Kegel vernetzen",
+   "pr": "SX:740",
+   "wartet": "Nach #644 und erneuter Prüfung der Zuständigkeit",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -276,17 +251,25 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Kontakt und Kreuzung fern vom Ursprung",
-   "pr": "SX:652 SX:653",
-   "wartet": "Nach SCX #889 und Prüfung freier Zuständigkeit",
+   "text": "Kreuzung fern vom Ursprung prüfen",
+   "pr": "SX:653",
+   "wartet": "Nach #652 und erneuter Prüfung der Zuständigkeit",
    "wer": "Codex",
    "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Dünne Ringe vernetzen",
-   "pr": "SX:657",
-   "wartet": "Nach #914",
+   "text": "Schraubenkörper · unentschiedene Prüfergebnisse im Test abfangen",
+   "pr": "SX:914",
+   "wartet": "Nach #657 · neuer Review",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vernetzung der auslaufenden Verrundung · CI, Review und Rückmeldung",
+   "pr": "SX:943",
+   "wartet": "Funktionsnachweis für #700",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -436,6 +419,14 @@
   },
   {
    "thema": "Inspect",
+   "text": "Messungen im Modellbaum · Bilder ergänzen",
+   "pr": "SC:42213",
+   "wartet": "Ready · Aufnahmen übernehmen und Darstellung im PR prüfen",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "Inspect",
    "text": "Schnittauswahl nach Verschieben der Ebene · Bilder ergänzen",
    "pr": "SC:42012",
    "wartet": "Ready · Aufnahmen übernehmen und Darstellung im PR prüfen",
@@ -505,14 +496,6 @@
    "wartet": "PR von Codex",
    "wer": "Codex",
    "wo": "Cloud"
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "GitHub-Abgleich · CAx und CAE vom Entwurf zum Nachweis",
-   "pr": "FC:1792",
-   "wartet": "Nach #1884",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
   }
  ],
  "kontingente": [
@@ -531,9 +514,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 46,
+     "prozent": 49,
      "reset": "2027-01-02 23:52",
-     "stand": "2026-12-27 16:59"
+     "stand": "2026-12-27 17:44"
     }
    },
    "anbieter": "OpenAI"
