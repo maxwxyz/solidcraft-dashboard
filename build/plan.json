@@ -1,5 +1,5 @@
 {
- "stand": "27.12.2026, 08:59",
+ "stand": "27.12.2026, 09:25",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -17,7 +17,7 @@
    "issue": "SX:669",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 24
+   "prozent": 50
   },
   {
    "thema": "scx, der neue Kernel",
@@ -48,24 +48,6 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "Modellhinweise zu Toleranzen, Codepush offen",
-   "pr": "SC:42075",
-   "issue": "SC:36558",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 12
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Toleranzzone im Modell prüfen",
-   "pr": "SC:42072",
-   "issue": "SC:36626",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 65
-  },
-  {
-   "thema": "PMI und Zeichnungen",
    "text": "Längen aus einer Maßkette nachweisen, Codepush offen",
    "pr": "SC:42073",
    "issue": "SC:36649",
@@ -74,13 +56,22 @@
    "prozent": 12
   },
   {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Edition 2, Testfix übertragen, Dialognachweis offen",
-   "pr": "SC:41646",
-   "issue": "SC:41641",
+   "thema": "Inspect",
+   "text": "Trägheit in einem gewählten Koordinatensystem",
+   "pr": "SC:40231",
+   "issue": "SC:10998",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 84
+   "prozent": 75
+  },
+  {
+   "thema": "Inspect",
+   "text": "Messwerte behalten und im Modell anzeigen",
+   "pr": "SC:40948",
+   "issue": "SC:39287",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 85
   },
   {
    "thema": "Inspect",
@@ -99,15 +90,6 @@
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 60
-  },
-  {
-   "thema": "Ansicht, Navigation und Farben",
-   "text": "Look At am Trefferpunkt, Cloud-Vorschlag in den Fork integrieren",
-   "pr": "SC:42090",
-   "issue": "SC:38904",
-   "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 20
   }
  ],
  "warteschlange": [
@@ -177,6 +159,22 @@
   },
   {
    "thema": "PMI und Zeichnungen",
+   "text": "Hinweise für Ebenen und Bohrungen prüfen",
+   "pr": "SC:42075",
+   "wartet": "Test und Bildnachweis",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Vorschau der Toleranzzone mit dem Modell prüfen",
+   "pr": "SC:42072",
+   "wartet": "Bildnachweis und gezielter Test",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
    "text": "Verknüpfte Zeichnungsblätter aus Modellansichten",
    "pr": "SC:36566",
    "wartet": "28672",
@@ -209,14 +207,6 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "Messwerte und STEP-Daten in Engine und Oberfläche prüfen",
-   "pr": "SC:40948",
-   "wartet": "Nach dem laufenden Test",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "Bohrungen beim STEP-Export prüfen",
    "pr": "SC:40996",
    "wartet": "Nach 40806 und Abgleich mit 40815",
@@ -230,6 +220,14 @@
    "wartet": "Nach den Engine-Tests",
    "wer": "Codex",
    "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP-Edition 2 im Exportdialog zeigen",
+   "pr": "SC:41646",
+   "wartet": "Bilder und PR-Beschreibung",
+   "wer": "Codex",
+   "wo": "Cloud"
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -289,14 +287,6 @@
   },
   {
    "thema": "Inspect",
-   "text": "Einzelmaß nach Schließen im Modell sichtbar halten",
-   "pr": "SC:39287",
-   "wartet": "Nach #40771 und #40948, Speicherentscheidung offen",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
    "text": "Messwert als Parameter oder Prüfkriterium verwenden",
    "pr": "SC:14145 SC:36183",
    "wartet": "Abhängigkeiten und Zyklenschutz vorab abstimmen",
@@ -348,6 +338,14 @@
    "text": "Streupunkte in Punktwolken finden",
    "pr": "SC:39298",
    "wartet": "PMI, STEP und Inspect zuerst",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Ansicht, Navigation und Farben",
+   "text": "Look At an Zylinder, Bohrung und Kegel prüfen",
+   "pr": "SC:42090",
+   "wartet": "Testfälle und Bildnachweis",
    "wer": "Codex",
    "wo": "Cloud"
   },
