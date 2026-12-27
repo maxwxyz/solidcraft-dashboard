@@ -1,14 +1,41 @@
 {
- "stand": "27.12.2026, 23:41",
+ "stand": "28.12.2026, 00:20",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Recherche · SCX B4 · zwei Befunde bestätigt, Rückgabe der Feld- und Motorprüfung ausstehend",
-   "pr": "",
-   "issue": "SX:969 SX:971",
+   "text": "Ungültige Schwerpunktkoordinaten erkennen",
+   "pr": "SX:1048",
+   "issue": "SX:1004",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 55
+   "prozent": 15
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Schalen ohne Flächen im Testhelfer unterscheiden",
+   "pr": "SX:1049",
+   "issue": "SX:1036",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 15
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Umbenannte Pakete bei der Schichtprüfung erkennen",
+   "pr": "",
+   "issue": "SX:1037",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Unterschiedliche Eingabegrößen vor dem Leistungstest erkennen",
+   "pr": "",
+   "issue": "SX:1038",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
   },
   {
    "thema": "scx, der neue Kernel",
@@ -21,15 +48,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Kontakt zweier Fußrundungen bei deckungsgleichen Nähten",
-   "pr": "SX:1031",
-   "issue": "SX:641",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Rohrende bei versetzten Nähten an beiden Zylinderwänden verrunden",
    "pr": "SX:1028",
    "issue": "SX:642",
@@ -39,48 +57,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Vernetzung · Korrektur im Fork, Abgleich des PR-Texts ausstehend",
-   "pr": "SX:964",
-   "issue": "SX:644",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 95
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Fußrundung bei knappem Überstand über den Plattenrand",
+   "text": "Schnitt schmaler Streifen bei unveränderter Ringnaht",
    "pr": "SX:1041",
    "issue": "SX:645",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Tangentialkontakt · vier Testfehler übermittelt, Rückmeldung ausstehend",
-   "pr": "SX:959",
-   "issue": "SX:652",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 70
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Exakte Schnittkurve von Kugel und Zylinder bei großem Maßstab",
-   "pr": "SX:1042",
-   "issue": "SX:658",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Auslaufende Verrundung mit Endradius null vernetzen",
-   "pr": "SX:943",
-   "issue": "SX:700",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 80
+   "prozent": 40
   },
   {
    "thema": "scx, der neue Kernel",
@@ -89,7 +71,7 @@
    "issue": "SX:742",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 75
+   "prozent": 85
   },
   {
    "thema": "scx, der neue Kernel",
@@ -98,16 +80,25 @@
    "issue": "SX:743",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 25
+   "prozent": 80
   },
   {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP-Import prüfen · Nicht übernommene Datensätze",
-   "pr": "SC:40678",
-   "issue": "SC:39233",
+   "thema": "scx, der neue Kernel",
+   "text": "Aufgezeichnete Aufrufe mit doppelten Rollen ablehnen",
+   "pr": "SX:1046",
+   "issue": "SX:995",
    "wer": "Codex",
-   "wo": "Intel-MacBook",
+   "wo": "Cloud",
    "prozent": 15
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Letzte gültige Aufzeichnung bei Schreibfehlern erhalten",
+   "pr": "SX:1047",
+   "issue": "SX:996",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
   }
  ],
  "warteschlange": [
@@ -273,33 +264,73 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Rollen und Herkunft aufgezeichneter Testdaten absichern",
-   "pr": "SX:995 SX:996",
-   "wartet": "Nach laufenden Korrekturen · getrennte Claims prüfen",
+   "text": "Versuchsmodelle · Zwischenspeicher und obere Abstandsschranke",
+   "pr": "SX:969 SX:971",
+   "wartet": "Laut Maintainer erst nach produktivem Code",
    "wer": "Codex",
    "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Vergleich von Schwerpunkt und widersprüchlichen Referenzwerten",
-   "pr": "SX:1004 SX:1005",
-   "wartet": "Gemeinsames Verzeichnis · Änderungen abstimmen",
+   "text": "Doppelte Fallnamen beim Aufzeichnen von Vergleichsdaten",
+   "pr": "SX:1005",
+   "wartet": "Mit #1004 im gemeinsamen Verzeichnis abstimmen",
    "wer": "Codex",
    "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Reduzierte Fälle erhalten und Schalen ohne Flächen richtig einordnen",
-   "pr": "SX:1034 SX:1036",
-   "wartet": "Nach laufenden Korrekturen · getrennte Claims prüfen",
+   "text": "Letzten gültigen Testfall beim Reduzieren erhalten",
+   "pr": "SX:1034",
+   "wartet": "Nach den laufenden Korrekturen · Claim prüfen",
    "wer": "Codex",
    "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Abhängigkeiten und Vergleichbarkeit der Durchsatzwerte prüfen",
-   "pr": "SX:1037 SX:1038",
-   "wartet": "Nach laufenden Korrekturen · getrennte Claims prüfen",
+   "text": "Nullradius an der Spitze · Nachweis für R20 und R30 abholen",
+   "pr": "SX:943",
+   "wartet": "Funktionstest läuft · vor Ready prüfen",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Tangentialkontakt · vier Befunde fern vom Ursprung beheben",
+   "pr": "SX:959",
+   "wartet": "Fehlerprotokoll übermittelt · Rückmeldung ausstehend",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Netz bei 179,999° · doppelte Fläche im Testfall nachprüfen",
+   "pr": "SX:964",
+   "wartet": "Fehler gemeldet · Maintainer haben die Integration übernommen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kontakt zweier Fußrundungen · Prüfung beim passenden Radius abgleichen",
+   "pr": "SX:1031",
+   "wartet": "Nach Integration durch die Maintainer",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Viviani-Kurve · Schranken und Laufzeiten am größten Fall prüfen",
+   "pr": "SX:1042",
+   "wartet": "Nach Messung und Integration durch die Maintainer",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Recherche · Feldmodelle und Rotor · Veröffentlichungen abschließend prüfen",
+   "pr": "SX:969 SX:971 SX:172",
+   "wartet": "GitHub-Aufruf blockiert · Rückgabe und Doppelprüfung ausstehend",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -307,7 +338,7 @@
    "thema": "PMI und Zeichnungen",
    "text": "Änderungslisten auf Zeichnungen prüfen",
    "pr": "SC:40806",
-   "wartet": "Entscheidung der Projektleitung zu Plugin-Befehlen",
+   "wartet": "Konflikt mit main und Entscheidung zu Plugin-Befehlen",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -363,7 +394,7 @@
    "thema": "STEP AP242 und Austausch",
    "text": "Bohrungen beim STEP-Export prüfen",
    "pr": "SC:40996",
-   "wartet": "Erst nach #40815 und Abgleich mit #40831 und #40949",
+   "wartet": "Konflikt mit main und Abhängigkeit von #40815",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -475,7 +506,7 @@
    "thema": "Inspect",
    "text": "Messungen im Modellbaum · Bilder ergänzen",
    "pr": "SC:42213",
-   "wartet": "Ready · Aufnahmen übernehmen und Darstellung im PR prüfen",
+   "wartet": "Konflikt mit main · Vergleichsbilder ausstehend",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -632,9 +663,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 67,
+     "prozent": 70,
      "reset": "2027-01-02 23:52",
-     "stand": "2026-12-27 23:28"
+     "stand": "2026-12-28 00:13"
     }
    },
    "anbieter": "OpenAI"
