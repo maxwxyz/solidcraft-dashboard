@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 00:20",
+ "stand": "28.12.2026, 00:21",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -22,11 +22,11 @@
   {
    "thema": "scx, der neue Kernel",
    "text": "Umbenannte Pakete bei der Schichtprüfung erkennen",
-   "pr": "",
+   "pr": "SX:1050",
    "issue": "SX:1037",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 15
   },
   {
    "thema": "scx, der neue Kernel",
@@ -89,7 +89,7 @@
    "issue": "SX:995",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 15
+   "prozent": 80
   },
   {
    "thema": "scx, der neue Kernel",
