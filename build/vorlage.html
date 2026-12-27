@@ -104,6 +104,7 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font:14px/1.5 -ap
 
   <section>
     <h2 id="themen">Themen</h2>
+    <p class="sb-mut"><a href="#recherchen">Abgeschlossene Recherchen</a> · <a href="#fachrepos">Fieldcraft, Camcraft und PCBcraft</a></p>
     <p class="sb-mut">Ein Klick auf eine Zahl oder ein Balkenstück zeigt die PRs und Issues dahinter.</p>
     <div class="sb-legend">
       <span><span class="sb-key sb-c1"></span>umgesetzt (Issue geschlossen)</span>
@@ -163,7 +164,7 @@ data:i=>i in F?{status:'ok',data:F[i].fn(...F[i].inputs.map(k=>D[k]))}:i in D?{s
 calc:(n,o)=>{F[n]=o},draw:(n,f)=>{if(f)R[n]=f;if(R[n])document.querySelectorAll('[data-draw="'+n+'"]').forEach(e=>R[n](e))}}})();
 </script>
 <script>
-const REPO={SC:['tangency-labs/solidcraft',''],SX:['tangency-labs/scx','scx '],FC:['tangency-labs/fieldcraft','FieldCraft '],CM:['cadmpeg/cadmpeg','cadmpeg ']};
+const REPO={SC:['tangency-labs/solidcraft',''],SX:['tangency-labs/scx','scx '],FC:['tangency-labs/fieldcraft','FieldCraft '],CA:['NeoTech/Camcraft','Camcraft '],PC:['tangency-labs/pcbcraft','PCBcraft '],CM:['cadmpeg/cadmpeg','cadmpeg ']};
 document.querySelectorAll('.sb').forEach(e=>e.style.setProperty('--sb-hue',dash.colors[0]));
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 const ok=id=>{const g=dash.data(id);return g.status==='ok'&&g.data?g.data:null};

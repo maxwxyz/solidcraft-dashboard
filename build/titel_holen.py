@@ -1,7 +1,7 @@
 """Titel und Zustand aller Issues und PRs, die das Dashboard verlinkt, und die Issues hinter den PRs. Schreibt titel.json."""
 import json,re,subprocess,sys
-from thema import SC,SX,FC,CM,ROOT
-K={SC:'SC',SX:'SX',FC:'FC',CM:'CM'}; R={v:k for k,v in K.items()}
+from thema import SC,SX,FC,CA,PC,CM,ROOT
+K={SC:'SC',SX:'SX',FC:'FC',CA:'CA',PC:'PC',CM:'CM'}; R={v:k for k,v in K.items()}
 d=json.load(open('daten.json')); P=json.load(open('prs.json')); I=json.load(open('issues2.json')); h=json.load(open('hand.json'))
 ref=lambda r,n:f'{K[r]}:{n}'
 T={}

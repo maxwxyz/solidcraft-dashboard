@@ -6,8 +6,10 @@ def r(s):
         a,_,b=p.partition('-'); o|=set(range(int(a),int(b or a)+1))
     return o
 T=collections.OrderedDict([
-('scx','scx, der neue Kernel'),('pmi','PMI und Zeichnungen'),('step','STEP AP242 und Austausch'),('move','Transform, Move und Align'),('insp','Inspect'),('tol','Toleranzrechnung'),('sign','Richtige Zeichen'),('norm','Standards'),('ds','UI: Design System, Eingabefelder und Ziehgriffe'),('re','Reverse Engineering'),('gsd','3D-Kurven und Flächen'),('eng','Engineering Review und Maschinenelemente'),('late','Späte Änderungen und Baugruppen'),('konst','Konstruktionsgeometrie und Schwerpunkt'),('view','Ansicht, Navigation und Farben'),('mod','Rippen, Rundungen und Formteile'),('skiz','Skizze'),('qual','Fehler aus der Code-Prüfung'),('fc','FieldCraft (läuft aus)')])
+('scx','scx, der neue Kernel'),('pmi','PMI und Zeichnungen'),('step','STEP AP242 und Austausch'),('move','Transform, Move und Align'),('insp','Inspect'),('tol','Toleranzrechnung'),('sign','Richtige Zeichen'),('norm','Standards'),('ds','UI: Design System, Eingabefelder und Ziehgriffe'),('re','Reverse Engineering'),('gsd','3D-Kurven und Flächen'),('eng','Engineering Review und Maschinenelemente'),('late','Späte Änderungen und Baugruppen'),('konst','Konstruktionsgeometrie und Schwerpunkt'),('view','Ansicht, Navigation und Farben'),('mod','Rippen, Rundungen und Formteile'),('skiz','Skizze'),('qual','Fehler aus der Code-Prüfung'),('fc','Fieldcraft · CAE und CAx'),('ca','Camcraft · CAM'),('pc','PCBcraft · Elektronik')])
 SC='tangency-labs/solidcraft'; SX='tangency-labs/scx'; FC='tangency-labs/fieldcraft'; CM='cadmpeg/cadmpeg'
+CA='NeoTech/Camcraft'; PC='tangency-labs/pcbcraft'
+ANALYSE={FC:'fc',CA:'ca',PC:'pc'}
 IM={SC:{
 'scx':r('35378'),
 'step':r('41641-41643,41584,36561,36562,36564,36565,36631-36637,36639-36644,36646-36648,37706,39239,39233-39236,38932-38934,40820-40826,39295,37879,36921,38195,39407,39408,37724'),
@@ -43,6 +45,7 @@ SX:{},FC:{'fc':r('1793-1799')},CM:{}}
 ROOT={'norm':[(SC,40773)],'scx':[(SX,436),(SX,526),(SX,635)],'step':[(SC,13736)],'pmi':[(SC,18275)],'tol':[(SC,36583)],'insp':[(SC,39276)],'move':[],'re':[(SC,37825)],'ds':[(SC,39161),(SC,39314),(SC,39319),(SC,41259)],'gsd':[(SC,40208)],'sign':[(SC,40330)],'late':[(SC,39267)],'eng':[(SC,36614)],'fc':[(FC,1792)]}
 SAMMEL={(SC,n) for n in(40773,36583,39276,37825,39161,40208,40330,39267,36614)}|{(SX,436),(SX,526),(SX,635),(FC,1792)}
 def topic(M,repo,n,d=None):
+    if repo in ANALYSE: return ANALYSE[repo]
     h=[t for t,s in M[repo].items() if n in s]
     assert len(h)<=1,(repo,n,h)
     return h[0] if h else d
@@ -58,10 +61,8 @@ def link(repo,n,p):
     return best
 if __name__=='__main__':
     I=json.load(open('issues2.json')); P=json.load(open('prs.json'))
-    Q='{'+' '.join(f'r{i}:repository(owner:"{rp.split("/")[0]}",name:"{rp.split("/")[1]}"){{'+' '.join(f'i{n["number"]}:issue(number:{n["number"]}){{stateReason}}' for n in I[rp+'|closed'])+'}' for i,rp in enumerate((SC,SX)))+'}'
-    sr=json.loads(subprocess.run(['gh','api','graphql','-f','query='+Q],capture_output=True,text=True).stdout)['data']
     out=[]; GEL={(k.split('|')[0],p['number']):p['gelandet'] for k,v in P.items() for p in v}
-    for i,rp in enumerate((SC,SX,FC)):
+    for rp in (SC,SX,FC,CA,PC):
         for s in('open','closed'):
             for n in I[rp+'|'+s]:
                 t=topic(IM,rp,n['number']); 
@@ -81,7 +82,7 @@ if __name__=='__main__':
                         l=link(rp,n['number'],{**p,'repository':{'nameWithOwner':rp}})
                         if l and (rp,p['number']) not in prs: prs[(rp,p['number'])]={'repo':rp,'n':p['number'],'state':'MERGED' if k.endswith('|merged') else p['state'],'draft':p['isDraft'],'me':True,'l':l}
                 for q in prs.values(): q['gelandet']=GEL.get((q['repo'],q['n']),q['state']=='MERGED')
-                out.append({'repo':rp,'n':n['number'],'title':n['title'],'state':s,'reason':sr[f'r{i}'][f'i{n["number"]}']['stateReason'] if s=='closed' else None,'t':t,'sammel':(rp,n['number']) in SAMMEL,'prs':list(prs.values())})
+                out.append({'repo':rp,'n':n['number'],'title':n['title'],'state':s,'reason':n.get('stateReason'),'t':t,'sammel':(rp,n['number']) in SAMMEL,'prs':list(prs.values())})
     prs=[]
     for k,v in P.items():
         rp,s=k.split('|')
@@ -94,7 +95,7 @@ if __name__=='__main__':
     json.dump({'issues':out,'prs':prs},open('daten.json','w'))
     ge=lambda s:{'reason':collections.Counter(x['reason'] for x in out if x['state']=='closed' and x['repo']==s)}
     for s in(SC,SX): print(s,ge(s))
-    for rp in(SC,SX,FC):
+    for rp in(SC,SX,FC,CA,PC):
         o=[x for x in out if x['repo']==rp and x['state']=='open']
         L=lambda f:len([x for x in o if any(f(p) for p in x['prs'])])
         print(rp,len(o),'jede Erwähnung',L(lambda p:1),'verlinkt',L(lambda p:p['l']),'davon meine',L(lambda p:p['l'] and p['me']),'offen',L(lambda p:p['l'] and p['state']=='OPEN'),'meine offen',L(lambda p:p['l'] and p['me'] and p['state']=='OPEN'),'löst',L(lambda p:p['l']==2 and p['state']=='OPEN'))

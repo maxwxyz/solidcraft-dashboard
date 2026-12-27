@@ -1,14 +1,14 @@
 {
- "stand": "27.12.2026, 09:25",
+ "stand": "27.12.2026, 09:56",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Grenzen bei Splines, Zahnformen und Feldern untersuchen",
+   "text": "Recherche · NURBS, Kurven, Flächen, Verzahnungen und SDF-Felder",
    "pr": "",
-   "issue": "SX:506",
+   "issue": "SX:175 SX:506 SX:798",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 65
+   "prozent": 18
   },
   {
    "thema": "scx, der neue Kernel",
@@ -30,16 +30,16 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Geteilte Wände, Cloud-Ergebnis ausstehend",
+   "text": "Rundung an geteilten Wänden, Tests für den neuen Stand",
    "pr": "SX:840",
    "issue": "SX:669",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 14
+   "prozent": 57
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Bézier-Nocken, Testdatei und belegten Viewer abgleichen",
+   "text": "Case Lab · Bézier-Nocken mit wanderndem Schlitz",
    "pr": "SX:846",
    "issue": "SX:845",
    "wer": "Codex",
@@ -56,22 +56,13 @@
    "prozent": 12
   },
   {
-   "thema": "Inspect",
-   "text": "Trägheit in einem gewählten Koordinatensystem",
-   "pr": "SC:40231",
-   "issue": "SC:10998",
+   "thema": "STEP AP242 und Austausch",
+   "text": "Recherche · MBE, MBD, OMI, STEP AP242 und QIF 3.0 · Architektur und Fit-Gap",
+   "pr": "",
+   "issue": "SC:36631 SX:434",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 75
-  },
-  {
-   "thema": "Inspect",
-   "text": "Messwerte behalten und im Modell anzeigen",
-   "pr": "SC:40948",
-   "issue": "SC:39287",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 85
+   "prozent": 0
   },
   {
    "thema": "Inspect",
@@ -146,6 +137,38 @@
    "text": "Grenzfälle dünner Wände, Nähte und Rundungen im Case Lab",
    "pr": "SX:723 SX:704",
    "wartet": "Antwort der Maintainer",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Recherche · SCX B1 · Grundverfahren, Konstruktion und Topologie",
+   "pr": "",
+   "wartet": "Nach Freiform, Verzahnungen und Feldern",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Recherche · SCX B2 · Austausch und Fertigung",
+   "pr": "",
+   "wartet": "Nach den Grundverfahren",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Recherche · SCX B3 · Prüfinfrastruktur und Werkzeuge",
+   "pr": "",
+   "wartet": "Nach Austausch und Fertigung",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Recherche · SCX B4 · Prototypen",
+   "pr": "",
+   "wartet": "Nach der Prüfinfrastruktur",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -263,6 +286,14 @@
   },
   {
    "thema": "Inspect",
+   "text": "Gespeicherte Messwerte und Liste im Fenster prüfen",
+   "pr": "SC:40948",
+   "wartet": "Nach Cloud-Rückgabe und #40771",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "Inspect",
    "text": "Griff der Schnittebene bleibt am Modell",
    "pr": "SC:40895",
    "wartet": "Antwort der Maintainer",
@@ -287,9 +318,25 @@
   },
   {
    "thema": "Inspect",
+   "text": "Beschriftungen gespeicherter Messungen integrieren",
+   "pr": "SC:39287",
+   "wartet": "Nach #40771 und #40948, Folgepatch vorbereitet",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
    "text": "Messwert als Parameter oder Prüfkriterium verwenden",
    "pr": "SC:14145 SC:36183",
    "wartet": "Abhängigkeiten und Zyklenschutz vorab abstimmen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Trägheit in einem gewählten Koordinatensystem integrieren",
+   "pr": "SC:10998",
+   "wartet": "Nach #31372 und #40231, Folgepatch vorbereitet",
    "wer": "Codex",
    "wo": "Cloud"
   },

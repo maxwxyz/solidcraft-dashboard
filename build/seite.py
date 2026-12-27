@@ -20,7 +20,7 @@ balken = "".join(f'<div class="zl-t" title="{t:%d.%m.}: {n[t]} gelandet"><b>{n[t
 liste = "".join(f'<li><span class="sb-mut">{ort(z):%d.%m. %H:%M}</span> <a href="https://github.com/{r}/pull/{k}" target="_blank" rel="noopener">{r.split("/")[1]} {k}</a> {html.escape(t)}</li>' for z, r, k, t in G[:12])
 zuletzt = f'''<style>.zl{{display:grid;grid-template-columns:minmax(280px,2fr) 3fr;gap:var(--cds-gap-md)}}@media(max-width:900px){{.zl{{grid-template-columns:1fr}}}}.zl-b{{display:flex;align-items:flex-end;gap:4px;margin-top:var(--cds-gap-sm)}}.zl-t{{flex:1;text-align:center;font-size:11px;min-width:0}}.zl-t b{{display:block;font-weight:600}}.zl-t i{{display:block;background:var(--sb-hue);border-radius:4px 4px 0 0}}.zl-t span{{display:block;color:var(--color-fg-muted);border-top:1px solid var(--color-border-line);padding-top:3px;white-space:nowrap}}.zl-t:nth-child(even) span{{color:transparent}}.zl ul{{margin:0;padding:0;list-style:none;display:grid;gap:5px}}</style>
   <section><h2 id="zuletzt">Zuletzt gelandet</h2><div class="zl"><div class="sb-card"><p class="sb-mut">PRs je Tag, letzte 14 Tage, zusammen {sum(n[t] for t in T)}</p><div class="zl-b">{balken}</div></div><div class="sb-card"><ul>{liste}</ul></div></div></section>'''
-K = {"SC": ("tangency-labs/solidcraft", ""), "SX": ("tangency-labs/scx", "scx "), "FC": ("tangency-labs/fieldcraft", "FieldCraft "), "CM": ("cadmpeg/cadmpeg", "cadmpeg ")}
+K = {"SC": ("tangency-labs/solidcraft", ""), "SX": ("tangency-labs/scx", "scx "), "FC": ("tangency-labs/fieldcraft", "FieldCraft "), "CA": ("NeoTech/Camcraft", "Camcraft "), "PC": ("tangency-labs/pcbcraft", "PCBcraft "), "CM": ("cadmpeg/cadmpeg", "cadmpeg ")}
 E = {r["id"]: r for r in daten["eintraege"]}; e = html.escape
 def ln(s):
     A = [x.split(":") for x in (s or "").split()]; B = [f'<a href="https://github.com/{K[r][0]}/{"pull" if E.get(r + ":" + k, {}).get("art") == "PR" else "issues"}/{k}" data-gh="{r}:{k}" target="_blank" rel="noopener">{K[r][1]}{k}</a>' for r, k in A if r in K and k.isdigit()]
@@ -42,6 +42,8 @@ if os.path.exists("plan.json"):
   <section><h2 id="warteschlange">Warteschlange</h2>{tab(["Thema", "Aufgabe", "Issue oder PR", "Wartet auf", "Wer", "Wo geplant"], [[td(e(x["thema"])), td(e(x["text"]), "sb-w"), td(ln(x["pr"]), "sb-refs"), td(e(x["wartet"])), td(e(x["wer"]), "sb-nw"), td(e(x.get("wo","offen")), "sb-nw")] for x in P["warteschlange"]])}</section>
   <section><h2 id="kontingente">Kontingente</h2>{kont()}</section>
   <section><h2 id="geplant">Als Nächstes geplant</h2><div class="sb-card"><ul>{"".join(f"<li>{ln(x['issue'])} {e(x['text'])}</li>" for x in P["geplant"])}</ul></div></section>''' + zuletzt
+from forschung import forschungsabschnitt
+zuletzt += forschungsabschnitt()
 js = json.dumps(daten, ensure_ascii=False).replace("</", "<\\/").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
 s = open("vorlage.html").read()
 for a, b in (("<!--ZULETZT-->", zuletzt), ("/*DATEN*/", f"window.DATEN={js};")): assert s.count(a) == 1, a; s = s.replace(a, b)

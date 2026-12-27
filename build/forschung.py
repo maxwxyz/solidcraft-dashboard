@@ -1,0 +1,128 @@
+"""Öffentliches Themenregister. Nummern ohne Präfix gehören zu SolidCraft."""
+from html import escape
+import json
+
+REPOS = {'SC': 'tangency-labs/solidcraft', 'SX': 'tangency-labs/scx',
+         'FC': 'tangency-labs/fieldcraft', 'CA': 'NeoTech/Camcraft',
+         'PC': 'tangency-labs/pcbcraft'}
+
+# Thema | öffentlicher Inhalt | Sammelissues | eigene Einzelissues
+STUDIEN = """3D-Ansicht und Navigation|Licht, Drehpunkt, Rollbewegung, Look At und Skizzenschnitt||36351 37912 37935 38903-38905 40301 41450 41452
+Auswahlfelder|Einheitliche Bezugstypen, Vorauswahl, Punkte und Kanten|39314|39315-39321 40242 40243
+CAD-Vergleich und späte Änderungen|Verweise bei Dateitausch und Mustern, Zeichnungsstände und Ausgabe je Bauteil|39267|39268-39272
+Codeprüfung|Fehler bei Befehlen, Dateiverarbeitung, Werkzeugen und Dokumentation||39367-39377 39381 39383-39391 39393-39414 39416
+Engineering Review|Baugruppen, Lieferantendaten, Vergleich und Übergabe von Befunden|36614|36650-36653 36919 36921 36854
+Farben und Darstellung|Flächenfarben bei Modelländerungen, Markierungen und gemischte Darstellung||36375 36401 36863 36879 37692 37715 37843-37846
+FCStd-Import|Verborgene Zwischenformen und Ladezeit großer Modelle||
+Fieldcraft|Kontakte, Lastfälle, Festigkeit, Nachweise und Ergebnisvergleich|FC:1792|FC:1779-1791 FC:1849 37879
+3D-Kurven und Flächen|Kurven erzeugen und prüfen, Flächen aufbauen und verbinden|40208|40197-40207 36473
+Linienzüge in Skizzen|Geraden, Tangentialbögen und Übergänge im fortlaufenden Zeichnen||41399 41400
+JT, PRC, QIF und STEP-XML|Modell- und Messdatenaustausch, Struktur und Prüfung|36614 13736|36631 36646-36648 37706 39235 39236
+Inspect|Modelle prüfen und vergleichen, Abweichungen und Analyseergebnisse nutzen|39276|39277 39278 39280-39291 36508-36510 37710 37750 38920 40930
+Messen|Einzelobjekte und Bezugsgruppen, Fangpunkte, abgeleitete Geometrie und Messanzeigen|39276|41441 41443 41444 37717-37720 37731 37732 37739 37701
+Konstruktionsgeometrie|Bezugselemente und parametrierbare Grundkörper||36615 36618-36622
+Maschinenelemente|Mechanische Bauteile auslegen und prüfen|36614|36655-36659 36661-36663 37696
+Normen je Dokument|Standards, Einheiten, Zeichnungen und Toleranzvorgaben|40773|40774-40781
+Benutzeroberfläche|Bedienelemente, Rückmeldungen, Kontrast und Tastaturbedienung|39161|39149-39151 39153-39159
+UI-Texte und Hilfen|Großschreibung, verständliche Hinweise und konsistente englische Begriffe|39161|41358 41397 41421 41422 41428 38913 36466 38195
+PMI · Darstellung|Ansichten, Anmerkungen, Hinweislinien und Zeichnungsableitung|18275|36554 36559 36560 36566 39544 39568
+PMI · Benennung|PMI als Oberbegriff für Modellanmerkungen|18275|38801
+PMI · Prüfabläufe|Einzelstudien zu Prüfmerkmalen, Maßketten und Auswertung|18275|36627-36630 36649
+PMI · Regeln und Beratung|Toleranzzonen, Bezüge, Normprofile und Rückmeldungen|18275|36548-36553 36555 36556 36558 36625 36626
+PMI · STEP|Toleranzen, Bezug und Bauteilzuordnung beim Austausch|18275 13736|36561 36562 36564 36565 38932-38934
+Reverse Engineering|Aus STEP und Netzen wieder editierbare Geometrie und Historie ableiten|37825|37754-37756 37826-37831 37833-37836 39293-39296 39298
+Rippen und Stege|Endbedingungen, Wandaufbau und Ecken||36490-36498 36517 36518 36666-36672
+Verrundung und Formteile|Übergänge, Formschrägen und Fertigungsgeometrie||36397 36419 36462 36557 36768 37693-37695
+Schnittanalyse|Schnittebenen, Ausrichtung, Bearbeitung und Schnittdarstellung|39276|36392 37678 37679 37734 40153 40154 40895 40896
+Schwerpunkt und Trägheit|Trägheit, Masse und Querschnittswerte|39276|36623 37691 37735
+SCX · Grenzmodelle|2.148 kleine Körper mit unabhängig berechneten Vergleichswerten|SX:635|SX:636-658
+SCX · Austausch und PMI|Geometrie, Kennungen, Toleranzen und Austauschformate|SX:436|SX:417-435 SX:560-562
+SCX · Robustheit und Austausch|166 Parameterkombinationen und drei IGES-Proben zu Maßstab, Naht und Netz|SX:704|SX:694 SX:698 SX:700-703
+SCX · Flächenverrundung|Zwei oder drei Flächen ohne gemeinsame Kante||SX:610 SX:669
+SCX · Toleranzrechnung|Toleranzketten, Geometrie und Rechenverfahren|SX:526|SX:521-525
+STEP AP242 · Editionen 1–4|Schemaabdeckung, Dokumente, Baugruppen und Vorkommen|13736 SX:436|40821 41641-41643 SX:721 SX:722
+STEP · Export|Ausgabeedition, Exportumfang und Verlustbericht|13736|36633 36642 39234 40822 40826
+STEP · Import|Verluste an 18 Beispieldateien und Rückmeldung beim Einlesen|13736|39233 39239 40820 40823-40825
+STEP · Kennungen und Struktur|Bauteile, Revisionen, dauerhafte IDs und Modellhistorie|13736|36632 36634-36637 36639-36641 36643 36644
+Maßtoleranzen|Toleranzen an Maßen erfassen und darstellen|18275|39134
+Toleranzanalyse · Bedienung|Ketten zusammenstellen, Einflüsse prüfen und Ergebnisse erklären|36583|36587 36590 36603-36606 36611 36612 40190
+Toleranzanalyse · Rechenverfahren|Grenzfälle, statistische Annahmen und erforderliche Verstellwege|36583|36586 36588 36591-36593 36599-36601 36609 36610
+Verschieben und Ausrichten|Bezugssysteme, Drehung, Fangverhalten und Platzierung||37728 37736-37738 39475 39481 40625 40872 41464 41465 40987
+Zeichen und Begriffe|Minus, Multiplikation, Maße und einheitliche Schreibweise|40330|36515 40331-40335 41423
+Zeichnungen|Ansichten und Bemaßung auf dem Blatt||37702-37705
+Ziehgriffe|Maße, Muster und Bearbeitung direkt am Modell|41259|41195 41260-41270"""
+
+
+def ids(feld):
+    for token in feld.split():
+        prefix, _, n = token.rpartition(':')
+        start, _, end = n.partition('-')
+        for nr in range(int(start), int(end or start) + 1):
+            yield (prefix or 'SC', nr)
+
+
+def link(key, titel=''):
+    p, nr = key
+    text = ('' if p == 'SC' else p + ' ') + '#' + str(nr)
+    return f'<a href="https://github.com/{REPOS[p]}/issues/{nr}">{text}</a>' + (' ' + escape(titel) if titel else '')
+
+
+def erledigt(issue):
+    return issue.get('state') == 'CLOSED' and issue.get('stateReason') == 'COMPLETED'
+
+
+def quote(keys, daten):
+    if not keys:
+        return '–'
+    if any(k not in daten or (daten[k]['state'] == 'CLOSED' and not daten[k].get('stateReason')) for k in keys):
+        return 'Stand fehlt'
+    n = sum(erledigt(daten[k]) for k in keys)
+    pct = round(100 * n / len(keys), 1)
+    zahl = f'{pct:g}'.replace('.', ',')
+    return f'<b>{zahl} %</b> ({n}/{len(keys)})<span class="sb-prog"><i style="width:{pct}%"></i></span>'
+
+
+def forschungsabschnitt():
+    stand = json.load(open('issues2.json'))
+    daten = {(p, i['number']): i for p, repo in REPOS.items()
+             for status in ('open', 'closed') for i in stand.get(repo + '|' + status, [])}
+    alle, sammler, zeilen = set(), set(), []
+    for zeile in sorted(STUDIEN.splitlines(), key=str.casefold):
+        thema, inhalt, haupt, einzel = zeile.split('|')
+        keys = list(ids(einzel))
+        index = list(ids(haupt))
+        sammler.update(index)
+        if alle.intersection(keys) or len(set(keys)) != len(keys):
+            raise ValueError('Doppelt erfasst in ' + thema)
+        alle.update(keys)
+        links = ' · '.join(link(k) for k in index) or '–'
+        liste = []
+        for k in keys:
+            i = daten.get(k, {})
+            status = ('behoben' if erledigt(i) else 'offen' if i.get('state') == 'OPEN'
+                      else 'anderweitig geschlossen' if i.get('stateReason') else 'Stand fehlt')
+            liste.append(f'<li>{link(k, i.get("title",""))} · {status}</li>')
+        details = (f'<details><summary style="cursor:pointer">{len(keys)} anzeigen</summary>'
+                   f'<ul style="padding-left:16px;min-width:16em">{"".join(liste)}</ul></details>') if keys else '0'
+        zeilen.append(f'<tr><td><strong>{escape(thema)}</strong></td><td>{escape(inhalt)}</td>'
+                      f'<td>{details}</td><td>{links}</td><td style="white-space:nowrap">{quote(keys,daten)}</td></tr>')
+    if alle & sammler:
+        raise ValueError('Sammelissue als Einzelissue gezählt')
+    kategorien = []
+    for p, name in [('FC','Fieldcraft'),('CA','Camcraft'),('PC','PCBcraft')]:
+        url = 'https://github.com/' + REPOS[p] + '/issues'
+        keys = sorted((k for k in daten if k[0] == p), reverse=True)
+        offen = sum(daten[k]['state'] == 'OPEN' for k in keys)
+        items = ''.join('<li>' + link(k,daten[k]['title']) + (' · offen' if daten[k]['state']=='OPEN' else ' · geschlossen') + '</li>' for k in keys)
+        kategorien.append(f'<details class="sb-card"><summary style="cursor:pointer"><b>{name}</b> · {len(keys)} eigene Issues, {offen} offen</summary>'
+                          f'<p><a href="{url}">Alle Upstream-Issues</a> · <a href="{url}?q=is%3Aissue+commenter%3Amaxwxyz+-author%3Amaxwxyz">Von maxwxyz kommentierte fremde Issues</a></p>'
+                          + (f'<ul>{items}</ul>' if items else '') + '</details>')
+    return f"""<section aria-labelledby="recherchen"><h2 id="recherchen">Abgeschlossene Recherchen</h2>
+<p>{len(zeilen)} Themen · {len(alle)} zugeordnete Einzelissues · behoben {quote(alle,daten)}</p>
+<p class="sb-mut">Abgeschlossene Untersuchungsstände. Vertiefungen erscheinen unter „Läuft gerade“. Die Zuordnung zu den Studien folgt den dokumentierten Issue-Reihen von maxwxyz. Jede Nummer zählt einmal. Sammelissues, PRs und reine Verweise zählen separat. Nur auf GitHub als erledigt geschlossene Issues zählen als behoben. Die Quote misst den Issue-Stand, keine Normabdeckung. Ein Strich bedeutet, dass kein Sammler oder keine Berechnungsgrundlage vorliegt.</p>
+<div class="sb-card sb-scroll" tabindex="0" role="region" aria-label="Recherchethemen"><table><thead><tr>
+<th>Thema</th><th>Inhalt</th><th>Erzeugte Issues</th><th>Sammelissue</th><th>Behoben</th>
+</tr></thead><tbody>{''.join(zeilen)}</tbody></table></div></section>
+<section aria-labelledby="fachrepos"><h2 id="fachrepos">Fieldcraft, Camcraft und PCBcraft</h2>
+<p class="sb-mut">Eigene Issues einschließlich Sammelissues und Links zu den Diskussionen im jeweiligen Projekt.</p>
+{''.join(kategorien)}</section>"""

@@ -1,6 +1,6 @@
 import json,collections,datetime,re
-from thema import T,SC,SX,FC,CM,ROOT
-d=json.load(open('daten.json')); K={SC:'SC',SX:'SX',FC:'FC',CM:'CM'}
+from thema import T,SC,SX,FC,CA,PC,CM,ROOT
+d=json.load(open('daten.json')); K={SC:'SC',SX:'SX',FC:'FC',CA:'CA',PC:'PC',CM:'CM'}
 jetzt=datetime.datetime.now().astimezone()
 def gilt(p): return p['l'] and (p['state']=='OPEN' or p['gelandet'])   # gelandet: gemergt, in scx auch mit „Merged into main“ geschlossen
 def stufe(x):
@@ -20,7 +20,7 @@ for t,name in T.items():
       'prs':p['ready']+p['entwurf']+p['gelandet'],'prs_offen':p['ready']+p['entwurf'],'prs_entwurf':p['entwurf'],'prs_gelandet':p['gelandet'],
       'sammel':' '.join(f'{K[r]}:{n}' for r,n in ROOT.get(t,[]))})
 repos=[]
-for r in(SC,SX,FC):
+for r in(SC,SX,FC,CA,PC):
     o=[x for x in d['issues'] if x['repo']==r and x['state']=='open']; p=collections.Counter(prst(x) for x in d['prs'] if x['repo']==r)
     L=lambda f:sum(any(gilt(p) and f(p) for p in x['prs']) for x in o)
     repos.append({'repo':r.split('/')[1],'issues':len(o),'mit_pr':L(lambda p:1),'mein_pr':L(lambda p:p['me']),'ohne_pr':len(o)-L(lambda p:1),
