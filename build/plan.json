@@ -1,5 +1,5 @@
 {
- "stand": "27.12.2026, 19:52",
+ "stand": "27.12.2026, 20:44",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -21,15 +21,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Archivabgleich · SCX · bisherige Kernel- und Geometriestudien",
-   "pr": "",
-   "issue": "",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "SCX · 30 Grenzfälle und Abnahme der Originalbeispiele koordinieren",
    "pr": "",
    "issue": "SX:635",
@@ -45,24 +36,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 81
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Kontaktpunkt beim Vernetzen der Platte erhalten",
-   "pr": "SX:964",
-   "issue": "SX:644",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 65
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Seite neben einer aufrechten Rundung anschrägen",
-   "pr": "SX:973",
-   "issue": "SX:647",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 75
   },
   {
    "thema": "scx, der neue Kernel",
@@ -84,21 +57,21 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Kegel und Stützebene an der Spitze prüfen",
-   "pr": "SX:968",
-   "issue": "SX:656",
+   "text": "Auslaufende Verrundung mit Endradius null vernetzen",
+   "pr": "SX:943",
+   "issue": "SX:700",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 75
+   "prozent": 80
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Schraubflächen bei engen Toleranzen prüfen",
-   "pr": "SX:972",
-   "issue": "SX:742",
+   "text": "Geneigtes Ende beim Drehen und Entformen an der Grundfläche schließen",
+   "pr": "SX:982",
+   "issue": "SX:741",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 75
+   "prozent": 15
   },
   {
    "thema": "scx, der neue Kernel",
@@ -110,49 +83,13 @@
    "prozent": 25
   },
   {
-   "thema": "scx, der neue Kernel",
-   "text": "Gedrehte Taschenradien bei tausendfacher Skalierung prüfen",
-   "pr": "SX:858",
-   "issue": "SX:798",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 85
-  },
-  {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP-Import prüfen · Baugruppen und Platzierungen",
-   "pr": "SC:40829",
-   "issue": "SC:40820",
+   "text": "STEP-Import prüfen · Attribute und Teilenummern",
+   "pr": "SC:41012",
+   "issue": "SC:36637",
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 15
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP Edition 2 · Abbildungen der Exportauswahl sichern",
-   "pr": "SC:41646",
-   "issue": "SC:41641",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 99
-  },
-  {
-   "thema": "Reverse Engineering",
-   "text": "Archivabgleich · Modellierung, 3D-Kurven und Reverse Engineering",
-   "pr": "",
-   "issue": "",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Ansicht, Navigation und Farben",
-   "text": "Look At · CI zur Geometrieschicht und Bildnachtrag",
-   "pr": "SC:42090",
-   "issue": "SC:38904",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 90
   }
  ],
  "warteschlange": [
@@ -238,22 +175,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Formschrägen an Rundung und Gegenkante prüfen",
-   "pr": "SX:741",
-   "wartet": "Nach #647 und Prüfung der Zuständigkeit",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Schräg geschnittenen Kegel vernetzen",
-   "pr": "SX:740",
-   "wartet": "Nach #644 und erneuter Prüfung der Zuständigkeit",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Kreuzung fern vom Ursprung prüfen",
    "pr": "SX:653",
    "wartet": "Nach #652 und erneuter Prüfung der Zuständigkeit",
@@ -265,14 +186,6 @@
    "text": "Gültigkeit von Schraubenkörpern bei umgekehrter Achse",
    "pr": "SX:914",
    "wartet": "Maintainer integrieren den Zweig",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Vernetzung bei auslaufenden Verrundungen prüfen",
-   "pr": "SX:943",
-   "wartet": "CI-Funktionstest am geänderten Stand",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -291,6 +204,94 @@
    "wartet": "Abgleich mit Dokumentation, #951 und #972",
    "wer": "Codex",
    "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kontaktpunkt am Plattenrand erhalten",
+   "pr": "SX:964",
+   "wartet": "CI für 9e3c1e51 auswerten, dann Ready prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Schräg geschnittenen Kegel beidseitig vernetzen",
+   "pr": "SX:966",
+   "wartet": "CI für e00a27a1 auswerten, dann Ready prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kegel und Stützebene an der Spitze prüfen",
+   "pr": "SX:968",
+   "wartet": "CI grün · Abschluss nach #655",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Schraubflächen bei engen Toleranzen prüfen",
+   "pr": "SX:972",
+   "wartet": "Zwei Tangentialfehler · nach #655 in derselben Sitzung prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Gedrehte Taschenradien bei tausendfacher Skalierung prüfen",
+   "pr": "SX:858",
+   "wartet": "Fehlerprotokoll übergeben · Rückmeldung aus der Cloud ausstehend",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vorzeichen beim langen Gewinde prüfen",
+   "pr": "SX:951",
+   "wartet": "Fehlerprotokoll übergeben · nach #657",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kreiswände bis zur Spitze oder zum Grat",
+   "pr": "SX:961",
+   "wartet": "Zwei Reviewhinweise am aktuellen Stand prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kleine Volumina bei starrer Bewegung",
+   "pr": "SX:913",
+   "wartet": "Reviewhinweis am aktuellen Stand prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Geschlossene Bohrungen und Aufsätze beim Versatz",
+   "pr": "SX:955",
+   "wartet": "Zwei Reviewhinweise am aktuellen Stand prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "QIF · Plan und Berichtsnummer erhalten",
+   "pr": "SX:879",
+   "wartet": "Review und Integrationszweig prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Verrundung zwischen drei Ebenen",
+   "pr": "SX:727",
+   "wartet": "Konflikt und Review mit Integrationszweig abgleichen",
+   "wer": "Codex",
+   "wo": "Cloud"
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -390,14 +391,6 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP-Import prüfen · Attribute und Teilenummern",
-   "pr": "SC:41012",
-   "wartet": "Automatisch nach #40829 und Kopfprüfung",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "STEP-Import prüfen · Sicherheitsklassen und Signaturhinweise",
    "pr": "SC:40860",
    "wartet": "Automatisch nach #41012 und Kopfprüfung",
@@ -419,6 +412,14 @@
    "wartet": "Nach Abgleich der fachübergreifenden Entwürfe",
    "wer": "Codex",
    "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP Edition 2 · Abbildungen der Exportauswahl sichern",
+   "pr": "SC:41646",
+   "wartet": "Ready, CI grün · vorhandene Bilder aus der Cloud abholen",
+   "wer": "Codex",
+   "wo": "Cloud"
   },
   {
    "thema": "Transform, Move und Align",
@@ -565,6 +566,14 @@
    "wo": "Cloud"
   },
   {
+   "thema": "Ansicht, Navigation und Farben",
+   "text": "Look At · Zylindersegment, Vollzylinder und Bohrung dokumentieren",
+   "pr": "SC:42090",
+   "wartet": "Ready, CI grün · Vergleichsbilder am neuen Stand ergänzen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
    "thema": "Rippen, Rundungen und Formteile",
    "text": "Verrundungen mit weicherem Übergang weiterführen",
    "pr": "SC:36580 SC:36770",
@@ -584,7 +593,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "Beim Ändern einer Legendengrenze die andere in Millimetern erhalten",
    "pr": "FC:1917",
-   "wartet": "Antwort der Maintainer",
+   "wartet": "Maintainer-Entscheidung · nur Analyse und Issues",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -592,7 +601,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "In Add Node das Minuszeichen aus Eigenschaften auch im Exponenten lesen",
    "pr": "FC:1920",
-   "wartet": "Antwort der Maintainer",
+   "wartet": "Maintainer-Entscheidung · nur Analyse und Issues",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -600,7 +609,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "Kleine Legendengrenzen unterscheidbar anzeigen",
    "pr": "FC:1919",
-   "wartet": "Antwort der Maintainer",
+   "wartet": "Maintainer-Entscheidung · nur Analyse und Issues",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -608,7 +617,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "Mathematisches Minus in Ergebnisanzeigen und Tabellen",
    "pr": "FC:1916",
-   "wartet": "Antwort der Maintainer",
+   "wartet": "Maintainer-Entscheidung · nur Analyse und Issues",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -616,7 +625,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "Regeln für UI-Texte und Feldhilfe dokumentieren",
    "pr": "FC:1915",
-   "wartet": "Antwort der Maintainer",
+   "wartet": "Maintainer-Entscheidung · nur Analyse und Issues",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -624,7 +633,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "Temperatur und Druck bei der Berechnung des spezifischen Volumens erklären",
    "pr": "FC:1918",
-   "wartet": "Antwort der Maintainer",
+   "wartet": "Maintainer-Entscheidung · nur Analyse und Issues",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -632,7 +641,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "Durchmesserzeichen im Feature Graph mit lesbarer Ersatzdarstellung",
    "pr": "FC:1921",
-   "wartet": "Antwort der Maintainer",
+   "wartet": "Maintainer-Entscheidung · nur Analyse und Issues",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -640,15 +649,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "FieldCraft · Querverweise zu den Zeichen und Legendengrenzen ergänzen",
    "pr": "FC:1916 FC:1917 FC:1919 FC:1920 FC:1921",
-   "wartet": "GitHub-Änderung noch unbestätigt",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "FieldCraft · Anleitung und Feldhilfe verknüpfen",
-   "pr": "FC:1915 FC:1918",
-   "wartet": "GitHub-Änderung noch unbestätigt",
+   "wartet": "Fünf Issues geprüft · Rückverweise im Überblick noch bestätigen",
    "wer": "Codex",
    "wo": "Cloud"
   }
@@ -669,9 +670,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 57,
+     "prozent": 59,
      "reset": "2027-01-02 23:52",
-     "stand": "2026-12-27 19:41"
+     "stand": "2026-12-27 20:26"
     }
    },
    "anbieter": "OpenAI"
