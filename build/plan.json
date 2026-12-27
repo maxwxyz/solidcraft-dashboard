@@ -1,15 +1,6 @@
 {
- "stand": "27.12.2026, 12:07",
+ "stand": "27.12.2026, 12:42",
  "laeuft": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · gerichtete und orientierte Zonen, Rundlaufzonen und Projektionsversatz",
-   "pr": "SX:855",
-   "issue": "SX:423",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 65
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "G2-Taschenboden verrunden und Volumen prüfen",
@@ -17,7 +8,7 @@
    "issue": "SX:506",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 45
+   "prozent": 62
   },
   {
    "thema": "scx, der neue Kernel",
@@ -26,16 +17,16 @@
    "issue": "SX:798",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 66
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "Recherche · MBD · Normregeln, Merkmalsmodell, Bedienung und Konformitätsprüfungen",
+   "text": "Recherche · MBD · Normregeln, Merkmalsmodell, Bedienung und Konformitätsprüfungen · 1 neues Issue, 2 Kommentare",
    "pr": "",
-   "issue": "SC:18275",
+   "issue": "SC:18275 SC:42237 SC:36628 CA:7730",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 45
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -44,7 +35,7 @@
    "issue": "SC:36626",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 80
+   "prozent": 83
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -75,12 +66,12 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "Recherche · MBE und OMI · STEP AP242, QIF 3.0, Fertigung und Messdaten",
+   "text": "Recherche · MBE und OMI · STEP AP242, QIF 3.0, Fertigung und Messdaten · 1 neues Issue, 3 Kommentare",
    "pr": "",
-   "issue": "SC:36631 SX:434",
+   "issue": "SC:36631 SX:876 FC:1786 CA:7728",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 40
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -90,6 +81,15 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 75
+  },
+  {
+   "thema": "Transform, Move und Align",
+   "text": "Move/Copy · Meldungen für die Richtungsachse",
+   "pr": "SC:41478",
+   "issue": "SC:36162",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 30
   },
   {
    "thema": "Inspect",
@@ -107,7 +107,7 @@
    "issue": "SC:42209",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 61
   },
   {
    "thema": "Ansicht, Navigation und Farben",
@@ -116,16 +116,7 @@
    "issue": "SC:38904",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 68
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "Recherche · Gekoppelte Physik und Datenaustausch mit SolidCraft",
-   "pr": "",
-   "issue": "FC:1789",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
+   "prozent": 90
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
@@ -135,24 +126,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 15
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "Recherche · Rainflow, Lastkollektive und Lebensdauer",
-   "pr": "",
-   "issue": "FC:1879",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "Recherche · ParaView, META unter Linux und Solver im Vergleich",
-   "pr": "",
-   "issue": "FC:1884",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
   }
  ],
  "warteschlange": [
@@ -253,6 +226,14 @@
    "wo": "Cloud"
   },
   {
+   "thema": "scx, der neue Kernel",
+   "text": "Toleranzzonen · Freigabe nach erfolgreicher CI",
+   "pr": "SX:855",
+   "wartet": "GitHub-Tests",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
    "thema": "PMI und Zeichnungen",
    "text": "Änderungslisten auf Zeichnungen prüfen",
    "pr": "SC:40806",
@@ -329,6 +310,22 @@
    "text": "STEP-Tests mit gleichem Kernel bündeln",
    "pr": "SC:40829 SC:41012 SC:40860 SC:40970 SC:40762 SC:40971 SC:40678",
    "wartet": "Nach den Dokument- und Netztests",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP · XML und PMI vergleichen",
+   "pr": "SC:41647",
+   "wartet": "Antwort an Maintainer prüfen",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP · Originaldaten und Referenzen erhalten",
+   "pr": "SC:41648",
+   "wartet": "Antwort an Maintainer prüfen",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -435,6 +432,30 @@
    "wartet": "PR von Codex",
    "wer": "Codex",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Recherche · ParaView, META unter Linux und Solver im Vergleich",
+   "pr": "",
+   "wartet": "Befunde mit offenen Issues abgleichen",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Recherche · Rainflow, Lastkollektive und Lebensdauer",
+   "pr": "",
+   "wartet": "Befunde mit offenen Issues abgleichen",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Recherche · Gekoppelte Physik und Datenaustausch mit SolidCraft",
+   "pr": "",
+   "wartet": "Cloud-Zuordnung prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
   }
  ],
  "kontingente": [
@@ -453,9 +474,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 20,
+     "prozent": 28,
      "reset": "2027-01-02 23:52",
-     "stand": "2026-12-27 10:17"
+     "stand": "2026-12-27 12:19"
     }
    },
    "anbieter": "OpenAI"
