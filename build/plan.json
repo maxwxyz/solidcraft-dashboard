@@ -1,14 +1,14 @@
 {
- "stand": "27.12.2026, 07:14",
+ "stand": "27.12.2026, 07:59",
  "laeuft": [
   {
    "thema": "PMI und Zeichnungen",
-   "text": "ISO GPS und ASME GD&T für 3D-PMI, Zeichnungen und Toleranzberatung untersuchen",
+   "text": "Hinweise zur Toleranzwahl an einer Modellfläche vorbereiten",
    "pr": "",
-   "issue": "SC:18275",
+   "issue": "SC:36558",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 20
+   "prozent": 5
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -17,25 +17,7 @@
    "issue": "SC:41641",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 80
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP XML: keep a hole and its tolerance together in an assembly (#41642)",
-   "pr": "SC:41647",
-   "issue": "SC:41642",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 45
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP import: inspect a linked assembly before loading its shapes (#41643)",
-   "pr": "SC:41648",
-   "issue": "SC:41643",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 60
+   "prozent": 85
   },
   {
    "thema": "Inspect",
@@ -44,7 +26,7 @@
    "issue": "SC:41997",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 65
+   "prozent": 75
   },
   {
    "thema": "Standards",
@@ -53,7 +35,16 @@
    "issue": "SC:40774",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 45
+   "prozent": 60
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
+   "text": "Project To Surface can project sketches, profiles, edges and faces onto several faces (#36473)",
+   "pr": "SC:36475",
+   "issue": "SC:36473",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 20
   }
  ],
  "warteschlange": [
@@ -314,9 +305,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 10,
+     "prozent": 11,
      "reset": "2027-01-02 23:52",
-     "stand": "2026-12-27 07:11"
+     "stand": "2026-12-27 07:46"
     }
    },
    "anbieter": "OpenAI"
