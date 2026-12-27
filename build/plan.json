@@ -1,5 +1,5 @@
 {
- "stand": "27.12.2026, 20:44",
+ "stand": "27.12.2026, 20:55",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -12,12 +12,30 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Recherche · SCX B2 · Diagnose und Gewinde",
+   "pr": "",
+   "issue": "SX:175",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Recherche · SCX B3 · Prüfinfrastruktur und Falllabor",
    "pr": "",
    "issue": "",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 38
+   "prozent": 72
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Recherche · SCX · AP242 Geometrie",
+   "pr": "",
+   "issue": "SX:436",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
   },
   {
    "thema": "scx, der neue Kernel",
@@ -71,7 +89,7 @@
    "issue": "SX:741",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 15
+   "prozent": 75
   },
   {
    "thema": "scx, der neue Kernel",
@@ -83,6 +101,33 @@
    "prozent": 25
   },
   {
+   "thema": "PMI und Zeichnungen",
+   "text": "Recherche · PMI · Semantik und Zeichnungen",
+   "pr": "",
+   "issue": "SC:18275",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Recherche · MBE · Fertigung und Messwerte",
+   "pr": "",
+   "issue": "SC:36631",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Recherche · STEP AP242 · Struktur und Pakete",
+   "pr": "",
+   "issue": "SC:13736",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
    "thema": "STEP AP242 und Austausch",
    "text": "STEP-Import prüfen · Attribute und Teilenummern",
    "pr": "SC:41012",
@@ -90,6 +135,42 @@
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 15
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Recherche · STEP · Archiv, Rechte und Nachweis",
+   "pr": "",
+   "issue": "SC:42371",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Transform, Move und Align",
+   "text": "Recherche · Move · offene Befunde",
+   "pr": "",
+   "issue": "SC:11336",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Inspect",
+   "text": "Recherche · Inspect · offene Befunde",
+   "pr": "",
+   "issue": "SC:39276",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Recherche · UI · Nachweise und Restbefunde",
+   "pr": "",
+   "issue": "SC:39161",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
   }
  ],
  "warteschlange": [
@@ -199,14 +280,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "B2 · CADIR-Diagnose, Herkunft und Gewinde prüfen",
-   "pr": "SX:175",
-   "wartet": "Abgleich mit Dokumentation, #951 und #972",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Kontaktpunkt am Plattenrand erhalten",
    "pr": "SX:964",
    "wartet": "CI für 9e3c1e51 auswerten, dann Ready prüfen",
@@ -294,6 +367,14 @@
    "wo": "Cloud"
   },
   {
+   "thema": "scx, der neue Kernel",
+   "text": "Alle eigenen offenen SCX-Issues nach Claims und vorhandenen PRs abarbeiten",
+   "pr": "",
+   "wartet": "Nach der bereits geplanten Arbeit · vor jedem Fix Claim prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
    "thema": "PMI und Zeichnungen",
    "text": "Änderungslisten auf Zeichnungen prüfen",
    "pr": "SC:40806",
@@ -343,11 +424,11 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "Acht fachübergreifende PMI-Vorschläge zuordnen",
-   "pr": "SC:18275",
-   "wartet": "Abgleich mit den anderen Fachgruppen vor Veröffentlichung",
+   "text": "SolidCraft und Solidcore · PMI, Zeichnungen und Toleranzregeln umsetzen",
+   "pr": "",
+   "wartet": "Nach den bearbeitbaren SCX-Aufgaben",
    "wer": "Codex",
-   "wo": "Intel-MacBook"
+   "wo": "Cloud"
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -407,17 +488,17 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP-Sammler und übertragene Verweise abgleichen",
-   "pr": "SC:13736",
-   "wartet": "Nach Abgleich der fachübergreifenden Entwürfe",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "STEP Edition 2 · Abbildungen der Exportauswahl sichern",
    "pr": "SC:41646",
    "wartet": "Ready, CI grün · vorhandene Bilder aus der Cloud abholen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP AP242 E1–4 · Import, Bearbeitung, Export und erneutes Lesen",
+   "pr": "",
+   "wartet": "Nach PMI in der Reihenfolge des Dashboards",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -428,14 +509,6 @@
    "wartet": "Linux-Testpaket für den aktuellen Stand fehlt",
    "wer": "Codex",
    "wo": "Cloud"
-  },
-  {
-   "thema": "Transform, Move und Align",
-   "text": "Drei Fälle zu Export, Verweisen und Messung abgleichen",
-   "pr": "SC:11336",
-   "wartet": "Abgleich mit den anderen Fachgruppen vor Veröffentlichung",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
   },
   {
    "thema": "Inspect",
@@ -508,14 +581,6 @@
    "wartet": "Ready · Aufnahmen übernehmen und Darstellung im PR prüfen",
    "wer": "Codex",
    "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Nahtprofile, gespeicherte Analysen und abgeleitete Linien abgleichen",
-   "pr": "SC:39276",
-   "wartet": "Abgleich mit den anderen Fachgruppen vor Veröffentlichung",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
   },
   {
    "thema": "Toleranzrechnung",
@@ -670,9 +735,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 59,
+     "prozent": 60,
      "reset": "2027-01-02 23:52",
-     "stand": "2026-12-27 20:26"
+     "stand": "2026-12-27 20:54"
     }
    },
    "anbieter": "OpenAI"
