@@ -1,5 +1,5 @@
 {
- "stand": "27.12.2026, 18:55",
+ "stand": "27.12.2026, 19:04",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -75,12 +75,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Formschrägen bis zur Spitze oder Firstkante",
-   "pr": "SX:961",
-   "issue": "SX:646",
+   "text": "Seite neben einer aufrechten Rundung anschrägen",
+   "pr": "SX:973",
+   "issue": "SX:647",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 75
+   "prozent": 45
   },
   {
    "thema": "scx, der neue Kernel",
@@ -89,7 +89,7 @@
    "issue": "SX:652",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 20
+   "prozent": 25
   },
   {
    "thema": "scx, der neue Kernel",
@@ -107,25 +107,25 @@
    "issue": "SX:656",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 40
+   "prozent": 75
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Auslaufende Verrundung mit Endradius null vernetzen",
-   "pr": "SX:943",
-   "issue": "SX:700",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 80
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "No display mesh for a cone that is cut at a slant, depending on the cone's seam and the chord",
-   "pr": "",
+   "text": "Schräg geschnittenen Kegel beidseitig vernetzen",
+   "pr": "SX:966",
    "issue": "SX:740",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Schraubflächen bei engen Toleranzen prüfen",
+   "pr": "SX:972",
+   "issue": "SX:742",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
   },
   {
    "thema": "scx, der neue Kernel",
@@ -152,16 +152,7 @@
    "issue": "SX:805",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Archivabgleich · PMI, Zeichnungen, MBD und Toleranzen",
-   "pr": "",
-   "issue": "",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 70
+   "prozent": 80
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -183,39 +174,21 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
+   "text": "STEP-Import prüfen · Baugruppen und Platzierungen",
+   "pr": "SC:40829",
+   "issue": "SC:40820",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 15
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
    "text": "STEP Edition 2 · Abbildungen der Exportauswahl sichern",
    "pr": "SC:41646",
    "issue": "SC:41641",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 99
-  },
-  {
-   "thema": "Transform, Move und Align",
-   "text": "Archivabgleich · Navigation, Transform und Referenzen",
-   "pr": "",
-   "issue": "",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Transform, Move und Align",
-   "text": "Align · Dialogtests für zwei Bohrungen und Sitzfläche",
-   "pr": "SC:39559",
-   "issue": "SC:39481",
-   "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 95
-  },
-  {
-   "thema": "Inspect",
-   "text": "Archivabgleich · Inspect, Schnitt, Messung und Engineering Review",
-   "pr": "",
-   "issue": "",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -347,16 +320,8 @@
   {
    "thema": "scx, der neue Kernel",
    "text": "Formschrägen an Rundung und Gegenkante prüfen",
-   "pr": "SX:647 SX:741",
-   "wartet": "Nach #646 und erneuter Prüfung der Zuständigkeit",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Dünne Spalte, Berührlinien und auslaufende Nuten prüfen",
-   "pr": "SX:742",
-   "wartet": "Nach #656 und Prüfung der Zuständigkeit",
+   "pr": "SX:741",
+   "wartet": "Nach #647 und Prüfung der Zuständigkeit",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -365,6 +330,14 @@
    "text": "Kreuzung fern vom Ursprung prüfen",
    "pr": "SX:653",
    "wartet": "Nach #652 und erneuter Prüfung der Zuständigkeit",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vernetzung bei auslaufenden Verrundungen prüfen",
+   "pr": "SX:943",
+   "wartet": "CI-Funktionstest am geänderten Stand",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -417,6 +390,14 @@
    "wo": "Cloud"
   },
   {
+   "thema": "PMI und Zeichnungen",
+   "text": "Acht fachübergreifende PMI-Vorschläge zuordnen",
+   "pr": "SC:18275",
+   "wartet": "Abgleich mit den anderen Fachgruppen vor Veröffentlichung",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
    "thema": "STEP AP242 und Austausch",
    "text": "Bohrungen beim STEP-Export prüfen",
    "pr": "SC:40996",
@@ -451,8 +432,48 @@
   {
    "thema": "STEP AP242 und Austausch",
    "text": "STEP-Tests mit gleichem Kernel bündeln",
-   "pr": "SC:40829 SC:41012 SC:40860 SC:40970 SC:40762 SC:40971 SC:40678",
-   "wartet": "Nach den Dokument- und Netztests",
+   "pr": "SC:40970 SC:40762 SC:40971",
+   "wartet": "Konflikte mit main zuerst klären",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP-Import prüfen · Attribute und Teilenummern",
+   "pr": "SC:41012",
+   "wartet": "Automatisch nach #40829 und Kopfprüfung",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP-Import prüfen · Sicherheitsklassen und Signaturhinweise",
+   "pr": "SC:40860",
+   "wartet": "Automatisch nach #41012 und Kopfprüfung",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP-Import prüfen · Nicht übernommene Datensätze",
+   "pr": "SC:40678",
+   "wartet": "Automatisch nach #40860 und Kopfprüfung",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "Transform, Move und Align",
+   "text": "Align · Platten mit der Maus ausrichten",
+   "pr": "SC:39559",
+   "wartet": "Linux-Testpaket für den aktuellen Stand fehlt",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Transform, Move und Align",
+   "text": "Drei Fälle zu Export, Verweisen und Messung abgleichen",
+   "pr": "SC:11336",
+   "wartet": "Abgleich mit den anderen Fachgruppen vor Veröffentlichung",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -527,6 +548,14 @@
    "wartet": "Ready · Aufnahmen übernehmen und Darstellung im PR prüfen",
    "wer": "Codex",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Nahtprofile, gespeicherte Analysen und abgeleitete Linien abgleichen",
+   "pr": "SC:39276",
+   "wartet": "Abgleich mit den anderen Fachgruppen vor Veröffentlichung",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
   },
   {
    "thema": "Toleranzrechnung",
@@ -609,9 +638,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 52,
+     "prozent": 55,
      "reset": "2027-01-02 23:52",
-     "stand": "2026-12-27 18:40"
+     "stand": "2026-12-27 18:58"
     }
    },
    "anbieter": "OpenAI"
