@@ -1,5 +1,5 @@
 {
- "stand": "27.12.2026, 12:46",
+ "stand": "27.12.2026, 12:51",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -18,15 +18,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 66
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Recherche · MBD · Cloud-Studie abgeschlossen, GitHub-Abgleich läuft · 30 Regelkarten, 1 neues Issue, 2 Kommentare",
-   "pr": "",
-   "issue": "SC:18275 SC:42237 SC:36628 CA:7730",
-   "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 70
   },
   {
    "thema": "PMI und Zeichnungen",
