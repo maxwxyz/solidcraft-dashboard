@@ -42,13 +42,15 @@ Rippen und Stege|Endbedingungen, Wandaufbau und Ecken||36490-36498 36517 36518 3
 Verrundung und Formteile|Übergänge, Formschrägen und Fertigungsgeometrie||36397 36419 36462 36557 36768 37693-37695
 Schnittanalyse|Schnittebenen, Ausrichtung, Bearbeitung und Schnittdarstellung|39276|36392 37678 37679 37734 40153 40154 40895 40896
 Schwerpunkt und Trägheit|Trägheit, Masse und Querschnittswerte|39276|36623 37691 37735
+SCX · Diagnose und Modellhistorie|Fehlerort im CADIR-Modell und Herkunft geteilter Flächen nach dem Zusammenführen|SX:175|SX:1021 SX:1022
+SCX · Zahnradparameter|Zuständigkeit für gespeicherte Zahnradparameter und erneute Erzeugung beim Ändern der Bohrung||SX:1025
 SCX · Numerik und Topologie|Sechs Prüffälle zu Nullstellen, Orientierung, Differenz, Verschweißen, Offset und Masseneigenschaften|SX:175 SX:704|
 SCX · Grenzmodelle|2.148 Prüfungen der ersten Runde und sieben weitere Ursachen der zweiten Runde|SX:635|SX:636-658 SX:738-744
 SCX · Austausch und PMI|Geometrie, Kennungen, Toleranzen und Austauschformate|SX:436|SX:417-435 SX:560-562
 SCX · Robustheit und Austausch|166 Parameterkombinationen und drei IGES-Proben zu Maßstab, Naht und Netz|SX:704|SX:694 SX:698 SX:700-703
 SCX · Flächenverrundung|Zwei oder drei Flächen ohne gemeinsame Kante||SX:610 SX:669
 SCX · Toleranzrechnung|Toleranzketten, Geometrie und Rechenverfahren|SX:526|SX:521-525
-STEP AP242 · Austausch mit SCX|Editionen 1–4, Geometrie, PMI, XML, Lieferpakete und QIF nach Bearbeitung und erneutem Einlesen|13736 SX:436|42346 42351 42353 42355 42357-42362 42366-42371 42373 SX:929 SX:931-933 SX:935-941
+STEP AP242 · Austausch mit SCX|Editionen 1–4, Geometrie, PMI, XML, Lieferpakete und QIF nach Bearbeitung und erneutem Einlesen|13736 SX:436|42346 42351 42353 42355 42357-42362 42366-42371 42373 SX:929 SX:931-933 SX:935-941 SX:1023 SX:1024
 STEP AP242 · Editionen 1–4|Schemaabdeckung, Dokumente, Baugruppen und Vorkommen|13736 SX:436|40821 41641-41643 SX:721 SX:722
 STEP · Export|Ausgabeedition, Exportumfang und Verlustbericht|13736|36633 36642 39234 40822 40826
 STEP · Import|Verluste an 18 Beispieldateien und Rückmeldung beim Einlesen|13736|39233 39239 40820 40823-40825

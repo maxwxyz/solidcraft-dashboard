@@ -1,5 +1,5 @@
 {
- "stand": "27.12.2026, 21:21",
+ "stand": "27.12.2026, 22:21",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -12,30 +12,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Recherche · SCX B2 · Diagnose und Gewinde",
-   "pr": "",
-   "issue": "SX:175",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Recherche · SCX B3 · Prüfinfrastruktur und Falllabor",
    "pr": "",
-   "issue": "",
+   "issue": "SX:995 SX:996 SX:1004 SX:1005",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 79
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Recherche · SCX · AP242 Geometrie",
-   "pr": "",
-   "issue": "SX:436",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
   },
   {
    "thema": "scx, der neue Kernel",
@@ -48,12 +30,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Zwei um eine gemeinsame Kante gekippte Quader schneiden",
-   "pr": "SX:967",
-   "issue": "SX:640",
+   "text": "Kontaktpunkt beim Vernetzen der Platte erhalten",
+   "pr": "SX:964",
+   "issue": "SX:644",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 81
+   "prozent": 78
   },
   {
    "thema": "scx, der neue Kernel",
@@ -62,7 +44,7 @@
    "issue": "SX:652",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 25
+   "prozent": 70
   },
   {
    "thema": "scx, der neue Kernel",
@@ -89,61 +71,34 @@
    "issue": "SX:741",
    "wer": "Codex",
    "wo": "Cloud",
+   "prozent": 85
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Schraubflächen bei engen Toleranzen prüfen",
+   "pr": "SX:972",
+   "issue": "SX:742",
+   "wer": "Codex",
+   "wo": "Cloud",
    "prozent": 75
   },
   {
-   "thema": "PMI und Zeichnungen",
-   "text": "Recherche · MBE · Fertigung und Messwerte",
-   "pr": "",
-   "issue": "SC:36631",
+   "thema": "scx, der neue Kernel",
+   "text": "Exakte Kegelschnitte · Änderung und Grenztests am Quelltext prüfen",
+   "pr": "SX:945",
+   "issue": "SX:743",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 25
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "Recherche · STEP AP242 · Struktur und Pakete",
-   "pr": "",
-   "issue": "SC:13736",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP-Import prüfen · Attribute und Teilenummern",
-   "pr": "SC:41012",
-   "issue": "SC:36637",
+   "text": "STEP-Import prüfen · Sicherheitsklassen und Signaturhinweise",
+   "pr": "SC:40860",
+   "issue": "SC:40825",
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 15
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Recherche · STEP-Archiv und Rechte, danach PMI und Zeichnungen",
-   "pr": "",
-   "issue": "SC:42371",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Transform, Move und Align",
-   "text": "Recherche · Move · offene Befunde",
-   "pr": "",
-   "issue": "SC:11336",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Inspect",
-   "text": "Recherche · Inspect · offene Befunde",
-   "pr": "",
-   "issue": "SC:39276",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
   }
  ],
  "warteschlange": [
@@ -247,31 +202,7 @@
    "thema": "scx, der neue Kernel",
    "text": "STEP-Toleranzzonen · zwei Reviewhinweise prüfen",
    "pr": "SX:855",
-   "wartet": "Nach #967 in der zuständigen Cloud",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Doppeltes Element am Plattenrand bei 179,999° Nahtwinkel beheben",
-   "pr": "SX:964",
-   "wartet": "Nach #741 · Fehler im Funktionstest",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Kegel an der Stützebene prüfen und PR abschließen",
-   "pr": "SX:968",
-   "wartet": "Sieben Jobs grün · Änderung des PR-Texts noch unbestätigt",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Schraubflächen bei engen Toleranzen prüfen",
-   "pr": "SX:972",
-   "wartet": "Zwei Tangentialfehler · nach #655 in derselben Sitzung prüfen",
+   "wartet": "Nach #945 · zwei Rückmeldungen prüfen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -279,7 +210,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Gedrehte Taschenradien bei tausendfacher Skalierung prüfen",
    "pr": "SX:858",
-   "wartet": "Fehlerprotokoll übergeben · Rückmeldung aus der Cloud ausstehend",
+   "wartet": "CI-Protokoll zugestellt · Cloud-Zugriff gestört",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -341,9 +272,41 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Kleinsten Radius exakter Kegelschnitte mit der Körperauflösung vergleichen",
-   "pr": "SX:945",
-   "wartet": "Nach #640 · Maintainer hat die Regel bestätigt",
+   "text": "Gekippte Quader · abschließenden Funktionstest prüfen",
+   "pr": "SX:967",
+   "wartet": "Cloud hat zurückgegeben · CI läuft",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vernetzung · Arbeitsschranke und Abbruch prüfen",
+   "pr": "SX:966",
+   "wartet": "Nach Integration durch die Maintainer",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "CADIR-Fehlerort und Dokumentation der Flächenherkunft",
+   "pr": "SX:1021 SX:1022",
+   "wartet": "Nach bisherigen SCX-Aufträgen · getrennte Claims prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Faserlagen und Rohre entlang freier Leitkurven",
+   "pr": "SX:1023 SX:1024",
+   "wartet": "Nach bisherigen SCX-Aufträgen · getrennte Claims prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Editierbare Zahnradparameter · Zuordnung zum Kernel",
+   "pr": "SX:1025",
+   "wartet": "Schnittstellenentscheidung vor Implementierung",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -404,14 +367,6 @@
    "wo": "Cloud"
   },
   {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI und Zeichnungen · 48 Editionsfälle und sieben Zustandsvarianten prüfen",
-   "pr": "SC:18275",
-   "wartet": "Nach der Archivprüfung in derselben Cloud-Sitzung",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
    "thema": "STEP AP242 und Austausch",
    "text": "Bohrungen beim STEP-Export prüfen",
    "pr": "SC:40996",
@@ -453,17 +408,9 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP-Import prüfen · Sicherheitsklassen und Signaturhinweise",
-   "pr": "SC:40860",
-   "wartet": "Automatisch nach #41012 und Kopfprüfung",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "STEP-Import prüfen · Nicht übernommene Datensätze",
    "pr": "SC:40678",
-   "wartet": "Automatisch nach #40860 und Kopfprüfung",
+   "wartet": "Nach #40860 und Prüfung des freien Speichers",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -615,7 +562,7 @@
    "thema": "Ansicht, Navigation und Farben",
    "text": "Look At · Zylindersegment, Vollzylinder und Bohrung dokumentieren",
    "pr": "SC:42090",
-   "wartet": "Konflikt bei den Maintainern · Vergleichsbilder ergänzen",
+   "wartet": "Maintainer hat main integriert · Vergleichsbilder ergänzen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -690,14 +637,6 @@
    "wartet": "Maintainer-Entscheidung · nur Analyse und Issues",
    "wer": "Codex",
    "wo": "Cloud"
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "FieldCraft · Querverweise zu den Zeichen und Legendengrenzen ergänzen",
-   "pr": "FC:1916 FC:1917 FC:1919 FC:1920 FC:1921",
-   "wartet": "Fünf Issues geprüft · Rückverweise im Überblick noch bestätigen",
-   "wer": "Codex",
-   "wo": "Cloud"
   }
  ],
  "kontingente": [
@@ -716,9 +655,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 63,
+     "prozent": 65,
      "reset": "2027-01-02 23:52",
-     "stand": "2026-12-27 21:17"
+     "stand": "2026-12-27 22:06"
     }
    },
    "anbieter": "OpenAI"
