@@ -1,6 +1,15 @@
 {
- "stand": "27.12.2026, 12:51",
+ "stand": "27.12.2026, 13:53",
  "laeuft": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Recherche · SCX B1 · Grundverfahren, Konstruktion und Topologie",
+   "pr": "",
+   "issue": "SX:175",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "G2-Taschenboden verrunden und Volumen prüfen",
@@ -8,7 +17,7 @@
    "issue": "SX:506",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 62
+   "prozent": 63
   },
   {
    "thema": "scx, der neue Kernel",
@@ -20,67 +29,40 @@
    "prozent": 66
   },
   {
-   "thema": "PMI und Zeichnungen",
-   "text": "Toleranzzone auf der Fläche prüfen",
-   "pr": "SC:42072",
-   "issue": "SC:36626",
+   "thema": "scx, der neue Kernel",
+   "text": "QIF · Zuordnung von Prüfplan und Bericht zum Messsatz",
+   "pr": "SX:879",
+   "issue": "SX:876",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 83
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Gesamtlänge mit der Maßkette aus einer Vorlage vergleichen",
-   "pr": "SC:42073",
-   "issue": "SC:36649",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 72
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Blattmaße mit Modellanforderungen vergleichen",
-   "pr": "SC:42074",
-   "issue": "SC:36629",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 82
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Hinweise für Ebenen und Zylinder prüfen",
-   "pr": "SC:42075",
-   "issue": "SC:36558",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 80
+   "prozent": 94
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "Recherche · MBE und OMI · STEP AP242, QIF 3.0, Fertigung und Messdaten · 1 neues Issue, 3 Kommentare",
-   "pr": "",
-   "issue": "SC:36631 SX:876 FC:1786 CA:7728",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 40
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP Edition 2 im Exportdialog prüfen",
+   "text": "STEP Edition 2 · Ready, Bilder des Exportdialogs nachreichen",
    "pr": "SC:41646",
    "issue": "SC:41641",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 75
+   "prozent": 95
   },
   {
    "thema": "Transform, Move und Align",
-   "text": "Move/Copy · Meldungen für die Richtungsachse",
-   "pr": "SC:41478",
-   "issue": "SC:36162",
+   "text": "Align · Klickfolge an zwei Platten in Version 0.74 prüfen",
+   "pr": "",
+   "issue": "SC:37728",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 30
+   "prozent": 32
+  },
+  {
+   "thema": "Transform, Move und Align",
+   "text": "Align · zwei Bohrungen und Sitzfläche, Dialogtests nach dem laufenden Build",
+   "pr": "SC:39559",
+   "issue": "SC:39481",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 90
   },
   {
    "thema": "Inspect",
@@ -93,12 +75,12 @@
   },
   {
    "thema": "Inspect",
-   "text": "Gespeicherte Messungen im Modellbaum anzeigen",
+   "text": "Messungen im Modellbaum · Spaltmaß und zweite Instanz prüfen",
    "pr": "SC:42213",
    "issue": "SC:42209",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 61
+   "prozent": 84
   },
   {
    "thema": "Ansicht, Navigation und Farben",
@@ -186,14 +168,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Recherche · SCX B1 · Grundverfahren, Konstruktion und Topologie",
-   "pr": "",
-   "wartet": "Nach Freiform, Verzahnungen und Feldern",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Recherche · SCX B2 · Austausch und Fertigung",
    "pr": "",
    "wartet": "Nach den Grundverfahren",
@@ -217,20 +191,28 @@
    "wo": "Cloud"
   },
   {
-   "thema": "scx, der neue Kernel",
-   "text": "Toleranzzonen · Freigabe nach erfolgreicher CI",
-   "pr": "SX:855",
-   "wartet": "GitHub-Tests",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
    "thema": "PMI und Zeichnungen",
    "text": "Änderungslisten auf Zeichnungen prüfen",
    "pr": "SC:40806",
    "wartet": "Nach 40948",
    "wer": "Codex",
    "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Hinweise für Ebenen und Bohrungen prüfen",
+   "pr": "SC:42075",
+   "wartet": "Cloud-Bildanhänge übertragen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Vorschau der Toleranzzone mit dem Modell prüfen",
+   "pr": "SC:42072",
+   "wartet": "Cloud-Bildanhänge übertragen",
+   "wer": "Codex",
+   "wo": "Cloud"
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -306,19 +288,11 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP · XML und PMI vergleichen",
-   "pr": "SC:41647",
-   "wartet": "Antwort an Maintainer prüfen",
+   "text": "Recherche · MBE und OMI · Restliche GitHub-Zuordnung",
+   "pr": "",
+   "wartet": "MBE- und OMI-Bericht mit MBD und GitHub abgleichen",
    "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP · Originaldaten und Referenzen erhalten",
-   "pr": "SC:41648",
-   "wartet": "Antwort an Maintainer prüfen",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
+   "wo": "Cloud"
   },
   {
    "thema": "Inspect",
@@ -357,6 +331,14 @@
    "text": "Trägheit in einem gewählten Koordinatensystem integrieren",
    "pr": "SC:10998",
    "wartet": "Nach #31372 und #40231, Folgepatch vorbereitet",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Schnittkanten messen · Konflikt beheben",
+   "pr": "SC:40194",
+   "wartet": "Konflikt erneut zuordnen, noch kein neuer Push",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -444,7 +426,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "Recherche · Gekoppelte Physik und Datenaustausch mit SolidCraft",
    "pr": "",
-   "wartet": "Cloud-Zuordnung prüfen",
+   "wartet": "Studie auswerten und mit den vorhandenen Issues abgleichen",
    "wer": "Codex",
    "wo": "Cloud"
   }
@@ -465,9 +447,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 28,
+     "prozent": 31,
      "reset": "2027-01-02 23:52",
-     "stand": "2026-12-27 12:19"
+     "stand": "2026-12-27 13:04"
     }
    },
    "anbieter": "OpenAI"
