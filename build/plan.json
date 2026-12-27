@@ -1,23 +1,23 @@
 {
- "stand": "27.12.2026, 14:19",
+ "stand": "27.12.2026, 15:06",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Recherche · SCX B1 · Grundverfahren, Konstruktion und Topologie",
-   "pr": "",
-   "issue": "SX:175",
+   "text": "Hohe Kugelkappen in der vollständigen Geometrieprüfung",
+   "pr": "SX:915",
+   "issue": "SX:744",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 20
+   "prozent": 50
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "G2-Taschenboden verrunden und Volumen prüfen",
-   "pr": "SX:859",
-   "issue": "SX:506",
+   "text": "Kegelstumpf aus zwei Kreisen nach innen und außen verdicken",
+   "pr": "SX:912",
+   "issue": "SX:788",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 80
+   "prozent": 25
   },
   {
    "thema": "scx, der neue Kernel",
@@ -26,7 +26,25 @@
    "issue": "SX:798",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 66
+   "prozent": 85
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Schraubenkörper mit mindestens drei überlappenden Windungen",
+   "pr": "SX:914",
+   "issue": "SX:805",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 30
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Volumen und Fehlergrenzen bei starren Bewegungen",
+   "pr": "SX:913",
+   "issue": "SX:825",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 28
   },
   {
    "thema": "scx, der neue Kernel",
@@ -44,7 +62,16 @@
    "issue": "SX:889",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 80
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Recherche · MBE und OMI · Fünf Beiträge zu QIF, Einbaupositionen und Messdaten abgleichen",
+   "pr": "",
+   "issue": "SC:36631",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 82
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -54,6 +81,15 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 99
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Recherche · STEP AP242, PMI und MBE in SCX und SolidCraft",
+   "pr": "",
+   "issue": "SX:436 SC:13736",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "Transform, Move und Align",
@@ -173,6 +209,14 @@
    "wo": "Cloud"
   },
   {
+   "thema": "scx, der neue Kernel",
+   "text": "SCX B1 · Sechs Testvorschläge zu Modelloperationen und Topologie",
+   "pr": "",
+   "wartet": "Abgleich mit bestehenden Diskussionen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
    "thema": "PMI und Zeichnungen",
    "text": "Änderungslisten auf Zeichnungen prüfen",
    "pr": "SC:40806",
@@ -259,14 +303,6 @@
    "wartet": "Nach den Dokument- und Netztests",
    "wer": "Codex",
    "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Recherche · MBE und OMI · Restliche GitHub-Zuordnung",
-   "pr": "",
-   "wartet": "Übrige Beiträge abgleichen",
-   "wer": "Codex",
-   "wo": "Cloud"
   },
   {
    "thema": "Inspect",
