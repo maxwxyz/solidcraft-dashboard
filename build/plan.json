@@ -1,5 +1,5 @@
 {
- "stand": "27.12.2026, 12:03",
+ "stand": "27.12.2026, 12:07",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -53,7 +53,7 @@
    "issue": "SC:36649",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 52
+   "prozent": 72
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -62,7 +62,7 @@
    "issue": "SC:36629",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 80
+   "prozent": 82
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -89,7 +89,7 @@
    "issue": "SC:41641",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 75
   },
   {
    "thema": "Inspect",
@@ -111,7 +111,7 @@
   },
   {
    "thema": "Ansicht, Navigation und Farben",
-   "text": "Look At · Konflikt mit main lösen und Blickrichtung prüfen",
+   "text": "Look At · Blickrichtung am gewählten Punkt und am Rand prüfen",
    "pr": "SC:42090",
    "issue": "SC:38904",
    "wer": "Codex",
