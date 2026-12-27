@@ -1,5 +1,5 @@
 {
- "stand": "27.12.2026, 22:21",
+ "stand": "27.12.2026, 22:55",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -30,6 +30,24 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Kontakt zweier Fußrundungen · Draft-Zuordnung prüfen",
+   "pr": "",
+   "issue": "SX:641",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Rohrende bei versetzten Nähten an beiden Zylinderwänden verrunden",
+   "pr": "SX:1028",
+   "issue": "SX:642",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 8
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Kontaktpunkt beim Vernetzen der Platte erhalten",
    "pr": "SX:964",
    "issue": "SX:644",
@@ -48,24 +66,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Prüfaufwand beim eng sitzenden Stift verringern",
-   "pr": "SX:963",
-   "issue": "SX:655",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 75
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Auslaufende Verrundung mit Endradius null vernetzen",
-   "pr": "SX:943",
-   "issue": "SX:700",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 80
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Geneigtes Ende beim Drehen und Entformen an der Grundfläche schließen",
    "pr": "SX:982",
    "issue": "SX:741",
@@ -74,28 +74,10 @@
    "prozent": 85
   },
   {
-   "thema": "scx, der neue Kernel",
-   "text": "Schraubflächen bei engen Toleranzen prüfen",
-   "pr": "SX:972",
-   "issue": "SX:742",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 75
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Exakte Kegelschnitte · Änderung und Grenztests am Quelltext prüfen",
-   "pr": "SX:945",
-   "issue": "SX:743",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 25
-  },
-  {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP-Import prüfen · Sicherheitsklassen und Signaturhinweise",
-   "pr": "SC:40860",
-   "issue": "SC:40825",
+   "text": "STEP-Import prüfen · Nicht übernommene Datensätze",
+   "pr": "SC:40678",
+   "issue": "SC:39233",
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 15
@@ -106,7 +88,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Vollrundung an Keil und Ring in die gemeinsame Funktion einbinden",
    "pr": "SX:839",
-   "wartet": "Nach #727",
+   "wartet": "#727 ist integriert · Konflikt mit main",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -114,23 +96,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Vollrundung an gekrümmten Wänden abschließen",
    "pr": "SX:840",
-   "wartet": "Nach #727 und #839",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Übernahme der Rundungen und STEP-Operationen verfolgen",
-   "pr": "SX:665 SX:667 SX:684 SX:726 SX:730",
-   "wartet": "Integration durch die Maintainer",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Offene Hinweise mit den Änderungen der Maintainer abgleichen",
-   "pr": "SX:728 SX:763 SX:764",
-   "wartet": "Integration durch die Maintainer",
+   "wartet": "Nach #839 · Konflikt mit main",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -146,7 +112,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Glatte Pfade, die sich kreuzen: Namen der geteilten Wände prüfen",
    "pr": "SX:661",
-   "wartet": "vorherige Schritte",
+   "wartet": "#661 ist integriert · verbleibenden Sonderfall abgrenzen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -154,31 +120,15 @@
    "thema": "scx, der neue Kernel",
    "text": "G2-Rundung mit veränderlichem Radius an sich kreuzenden Zylindern nachmessen",
    "pr": "SX:684",
-   "wartet": "vorherige Schritte",
+   "wartet": "Nach Leistungskorrektur und Integration durch die Maintainer",
    "wer": "Codex",
    "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Grenzfälle dünner Wände, Nähte und Rundungen im Case Lab",
-   "pr": "SX:723 SX:704",
-   "wartet": "Antwort der Maintainer",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Fast parallele Quader und innere Tangentialkontakte",
+   "text": "Innenberührung von Kugel und Zylinder · Ergebnis und Rechenzeit prüfen",
    "pr": "SX:651 SX:658",
-   "wartet": "Nach #640 und Prüfung der Zuständigkeit",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Verrundungen an geschlossenen Kanten und Nähten",
-   "pr": "SX:642 SX:641 SX:645",
-   "wartet": "Nach SCX #798 und Prüfung freier Zuständigkeit",
+   "wartet": "#640 ist Ready · Abgrenzung zu #959 und laufenden Arbeiten prüfen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -195,14 +145,6 @@
    "text": "Gültigkeit von Schraubenkörpern bei umgekehrter Achse",
    "pr": "SX:914",
    "wartet": "Maintainer integrieren den Zweig",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP-Toleranzzonen · zwei Reviewhinweise prüfen",
-   "pr": "SX:855",
-   "wartet": "Nach #945 · zwei Rückmeldungen prüfen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -226,7 +168,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Kreiswände bis zur Spitze oder zum Grat",
    "pr": "SX:961",
-   "wartet": "Zwei Reviewhinweise am aktuellen Stand prüfen",
+   "wartet": "Nach Integration durch die Maintainer",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -234,7 +176,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Kleine Volumina bei starrer Bewegung",
    "pr": "SX:913",
-   "wartet": "Reviewhinweis am aktuellen Stand prüfen",
+   "wartet": "Nach Integration durch die Maintainer",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -242,23 +184,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Geschlossene Bohrungen und Aufsätze beim Versatz",
    "pr": "SX:955",
-   "wartet": "Zwei Reviewhinweise am aktuellen Stand prüfen",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "QIF · Plan und Berichtsnummer erhalten",
-   "pr": "SX:879",
-   "wartet": "Review und Integrationszweig prüfen",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Verrundung zwischen drei Ebenen",
-   "pr": "SX:727",
-   "wartet": "Konflikt und Review mit Integrationszweig abgleichen",
+   "wartet": "Nach Integration durch die Maintainer",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -269,14 +195,6 @@
    "wartet": "Nach der bereits geplanten Arbeit · vor jedem Fix Claim prüfen",
    "wer": "Codex",
    "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Gekippte Quader · abschließenden Funktionstest prüfen",
-   "pr": "SX:967",
-   "wartet": "Cloud hat zurückgegeben · CI läuft",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
   },
   {
    "thema": "scx, der neue Kernel",
@@ -307,6 +225,62 @@
    "text": "Editierbare Zahnradparameter · Zuordnung zum Kernel",
    "pr": "SX:1025",
    "wartet": "Schnittstellenentscheidung vor Implementierung",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Enge Ringspalte und dünne Stege · Ergebnis prüfen",
+   "pr": "SX:963",
+   "wartet": "Testlauf auf dem neuen Stand",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Schraubflächen mit Auslauf · Ergebnis prüfen",
+   "pr": "SX:972",
+   "wartet": "Testlauf auf dem neuen Stand",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kegelschnitte · Radiusvergleich und Grenztests fortsetzen",
+   "pr": "SX:945",
+   "wartet": "Cloud-Arbeitsdateien nach Unterbrechung wiederherstellen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Fußrundung am Plattenrand · Kontakt prüfen",
+   "pr": "SX:645",
+   "wartet": "Nach #798 und Abgrenzung zur Vernetzung in #964",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "PMI · zylindrische und sphärische Einheitsflächen und untypisierte Angaben",
+   "pr": "SX:423",
+   "wartet": "Nach #855 weitere freie Teilaufgaben prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Verbleibende Fälle des Kernel-Sammlers abgleichen",
+   "pr": "SX:704",
+   "wartet": "#723 integriert · offene Einzelaufgaben prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Auslaufende Verrundung · Abbruch bei der Netzbildung eingrenzen",
+   "pr": "SX:943",
+   "wartet": "Cloud-Ausfall · gesicherten Stand übernehmen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -376,14 +350,6 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "Ausstehende Dokument- und Netztests bündeln",
-   "pr": "SC:40763 SC:40980 SC:40226 SC:40138 SC:39573",
-   "wartet": "Nach den vorrangigen Tests",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "AP242: Tabelle der unterstützten Datensätze, Schritt 2",
    "pr": "SC:40821",
    "wartet": "40678 gelandet",
@@ -403,14 +369,6 @@
    "text": "STEP-Tests mit gleichem Kernel bündeln",
    "pr": "SC:40970 SC:40762 SC:40971",
    "wartet": "Konflikte mit main zuerst klären",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP-Import prüfen · Nicht übernommene Datensätze",
-   "pr": "SC:40678",
-   "wartet": "Nach #40860 und Prüfung des freien Speichers",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -655,9 +613,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 65,
+     "prozent": 66,
      "reset": "2027-01-02 23:52",
-     "stand": "2026-12-27 22:06"
+     "stand": "2026-12-27 22:41"
     }
    },
    "anbieter": "OpenAI"
