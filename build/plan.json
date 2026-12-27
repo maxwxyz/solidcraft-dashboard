@@ -1,15 +1,6 @@
 {
- "stand": "27.12.2026, 06:21",
+ "stand": "27.12.2026, 06:29",
  "laeuft": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP-Modifikator eines gemeinsamen Bezugs erhalten",
-   "pr": "SX:831",
-   "issue": "SX:423",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 75
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "scx-blend: a round between three flat faces that replaces the middle one",
@@ -27,6 +18,33 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP export: let a receiver ask for AP242 Edition 2 (#41641)",
+   "pr": "SC:41646",
+   "issue": "SC:41641",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 80
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP XML: keep a hole and its tolerance together in an assembly (#41642)",
+   "pr": "SC:41647",
+   "issue": "SC:41642",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 45
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP import: inspect a linked assembly before loading its shapes (#41643)",
+   "pr": "SC:41648",
+   "issue": "SC:41643",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 60
   },
   {
    "thema": "Transform, Move und Align",
@@ -49,16 +67,16 @@
   {
    "thema": "Inspect",
    "text": "Auswahl nach Verschieben der Schnittebene prüfen",
-   "pr": "",
+   "pr": "SC:42012",
    "issue": "SC:41997",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 15
   },
   {
    "thema": "Toleranzrechnung",
-   "text": "Tolerance studies: save a study with the design and see which sizes lost their source",
-   "pr": "SC:40357",
+   "text": "Tolerance studies: check one study in other configurations, poses and sizes",
+   "pr": "SC:40358",
    "issue": "SC:36587",
    "wer": "Codex",
    "wo": "Cloud",
@@ -104,6 +122,14 @@
    "text": "Ungenaue Kugellage bei fernem Startwert",
    "pr": "",
    "wartet": "vorherige Schritte",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Offene Toleranzzonen beim STEP-Austausch prüfen",
+   "pr": "SX:423",
+   "wartet": "Nach #831",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -221,14 +247,6 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "AP242 Edition 2 beim Export wählbar",
-   "pr": "SC:41646 SC:41641",
-   "wartet": "vorherige Schritte",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "STEP-Tests mit gleichem Kernel bündeln",
    "pr": "SC:40829 SC:41012 SC:40860 SC:40970 SC:40762 SC:40971 SC:40678",
    "wartet": "Nach den Dokument- und Netztests",
@@ -264,14 +282,6 @@
    "text": "Toleranzkette mit main abgleichen und die Messwerte prüfen",
    "pr": "SC:40281 SC:40292 SC:40297 SC:40295 SC:40296 SC:40359 SC:40360 SC:40361 SC:41536",
    "wartet": "In Abhängigkeitsreihenfolge ab 40280",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Toleranzstudien mit den aktuellen Testfällen abgleichen",
-   "pr": "SC:40358",
-   "wartet": "Nach #40357",
    "wer": "Codex",
    "wo": "Cloud"
   },
