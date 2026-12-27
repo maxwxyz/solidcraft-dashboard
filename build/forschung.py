@@ -27,6 +27,7 @@ Benutzeroberfläche|Bedienelemente, Rückmeldungen, Kontrast und Tastaturbedienu
 UI-Texte und Hilfen|Großschreibung, verständliche Hinweise und konsistente englische Begriffe|39161|41358 41397 41421 41422 41428 38913 36466 38195
 PMI · Darstellung|Ansichten, Anmerkungen, Hinweislinien und Zeichnungsableitung|18275|36554 36559 36560 36566 39544 39568
 PMI · Benennung|PMI als Oberbegriff für Modellanmerkungen|18275|38801
+MBE und OMI · Zuordnung von Messwerten|Prüfplan, Berichtsnummer und Einbaupfad bei wiederholten Messungen. Zwei neue QIF-Issues.|SX:436|SX:876 SX:889
 MBD · Normregeln, Merkmalsmodell, Bedienung und Konformitätsprüfungen|30 Regelkarten, 23 Prüffälle und 11 Kommentarziele. Die Quote rechts zählt das neu angelegte Issue.|18275 SX:436 FC:1792|42237
 PMI · Prüfabläufe|Einzelstudien zu Prüfmerkmalen, Maßketten und Auswertung|18275|36627-36630 36649
 PMI · Regeln und Beratung|Toleranzzonen, Bezüge, Normprofile und Rückmeldungen|18275|36548-36553 36555 36556 36558 36625 36626
@@ -97,6 +98,16 @@ def forschungsabschnitt():
             raise ValueError('Doppelt erfasst in ' + thema)
         alle.update(keys)
         links = ' · '.join(link(k) for k in index) or '–'
+        if thema.startswith("MBE und OMI ·"):
+            belege = [
+                ("SCX · Messsatz und Einbaupfad", "https://github.com/tangency-labs/scx/issues/436#issuecomment-8121010193"),
+                ("SolidCraft · Wiederholungen", "https://github.com/tangency-labs/solidcraft/issues/36631#issuecomment-8119365927"),
+                ("Camcraft · Tastkugel und Kontaktpunkt", "https://github.com/NeoTech/Camcraft/issues/7728#issuecomment-8119371276"),
+                ("FieldCraft · Messrichtung", "https://github.com/tangency-labs/fieldcraft/issues/1786#issuecomment-8119364613"),
+            ]
+            links += '<details><summary>4 Beiträge</summary><ul>' + ''.join(
+                f'<li><a href="{escape(url)}" target="_blank" rel="noopener">{escape(name)}</a></li>'
+                for name, url in belege) + '</ul></details>'
         if thema.startswith("MBD ·"):
             belege = [["Profilmitte und äußere Grenze","https://github.com/tangency-labs/solidcraft/issues/36558#issuecomment-8119580094"],["Merkmalsidentität und Sollversion","https://github.com/tangency-labs/solidcraft/issues/36555#issuecomment-7989798679"],["Freigegebene Ansichten und Arbeitsfilter","https://github.com/tangency-labs/solidcraft/issues/36554#issuecomment-8043767145"],["Neue Bezugsauswertung auf unveränderten Messpunkten","https://github.com/tangency-labs/solidcraft/issues/36643#issuecomment-8036824324"],["Dokument- und Referenzkette bei fehlender UUID","https://github.com/tangency-labs/solidcraft/issues/36631#issuecomment-8036958473"],["Abweichende XML-Schlüssel für die Isttransformation","https://github.com/tangency-labs/scx/issues/436#issuecomment-8119587688"],["Virtueller Messstreifen nach Richtungswechsel","https://github.com/tangency-labs/fieldcraft/issues/1786#issuecomment-8119364613"],["Gleichteilkorrelation und doppelte Anzeige","https://github.com/tangency-labs/solidcraft/issues/36591#issuecomment-8030805213"],["Lokale Größenprüfung und Hüllenprüfung","https://github.com/tangency-labs/solidcraft/issues/36550#issuecomment-8031098140"],["Bezugsfolge je Vorkommen","https://github.com/tangency-labs/solidcraft/issues/36628#issuecomment-8119374020"],["Vertauschte Messpunkte","https://github.com/NeoTech/Camcraft/issues/7730#issuecomment-8116703340"]]
             links += '<details><summary>11 Beiträge</summary><ul>' + ''.join(

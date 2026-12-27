@@ -1,5 +1,5 @@
 {
- "stand": "27.12.2026, 13:53",
+ "stand": "27.12.2026, 14:12",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -8,7 +8,7 @@
    "issue": "SX:175",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 20
   },
   {
    "thema": "scx, der neue Kernel",
@@ -17,7 +17,7 @@
    "issue": "SX:506",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 63
+   "prozent": 80
   },
   {
    "thema": "scx, der neue Kernel",
@@ -39,12 +39,12 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP Edition 2 · Ready, Bilder des Exportdialogs nachreichen",
+   "text": "STEP Edition 2 · Abbildungen der geprüften Auswahl ergänzen",
    "pr": "SC:41646",
    "issue": "SC:41641",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 95
+   "prozent": 97
   },
   {
    "thema": "Transform, Move und Align",
@@ -57,25 +57,25 @@
   },
   {
    "thema": "Transform, Move und Align",
-   "text": "Align · zwei Bohrungen und Sitzfläche, Dialogtests nach dem laufenden Build",
+   "text": "Align · Dialogtests für zwei Bohrungen und Sitzfläche",
    "pr": "SC:39559",
    "issue": "SC:39481",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 90
+   "prozent": 94
   },
   {
    "thema": "Inspect",
-   "text": "Messwertliste · früheren Prüflauf auswerten, aktueller Stand weicht ab",
-   "pr": "SC:40948",
-   "issue": "SC:39287",
+   "text": "Schnittbox · Konflikt nach der Schnittkantenmessung auflösen",
+   "pr": "SC:41537",
+   "issue": "SC:39286",
    "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 90
+   "wo": "Cloud",
+   "prozent": 0
   },
   {
    "thema": "Inspect",
-   "text": "Messungen im Modellbaum · Spaltmaß und zweite Instanz prüfen",
+   "text": "Messungen · Umbenennung nach Undo und Löschen bei ausgeblendeter Auswahl prüfen",
    "pr": "SC:42213",
    "issue": "SC:42209",
    "wer": "Codex",
@@ -84,21 +84,12 @@
   },
   {
    "thema": "Ansicht, Navigation und Farben",
-   "text": "Look At · Blickrichtung am gewählten Punkt und am Rand prüfen",
+   "text": "Look At · Aufnahmen von Zylinder und Bohrung übertragen",
    "pr": "SC:42090",
    "issue": "SC:38904",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 90
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "Recherche · Vom CAD oder Scan zur Rechnung und zurück ins Modell",
-   "pr": "",
-   "issue": "FC:1792",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 15
   }
  ],
  "warteschlange": [
@@ -194,7 +185,7 @@
    "thema": "PMI und Zeichnungen",
    "text": "Änderungslisten auf Zeichnungen prüfen",
    "pr": "SC:40806",
-   "wartet": "Nach 40948",
+   "wartet": "Entscheidung der Projektleitung zu Plugin-Befehlen",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -242,15 +233,7 @@
    "thema": "STEP AP242 und Austausch",
    "text": "Bohrungen beim STEP-Export prüfen",
    "pr": "SC:40996",
-   "wartet": "Nach 40806 und Abgleich mit 40815",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Import versteckter Formen prüfen",
-   "pr": "SC:40279",
-   "wartet": "Nach den Engine-Tests",
+   "wartet": "Erst nach #40815 und Abgleich mit #40831 und #40949",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -290,7 +273,7 @@
    "thema": "STEP AP242 und Austausch",
    "text": "Recherche · MBE und OMI · Restliche GitHub-Zuordnung",
    "pr": "",
-   "wartet": "MBE- und OMI-Bericht mit MBD und GitHub abgleichen",
+   "wartet": "Übrige Beiträge abgleichen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -320,6 +303,14 @@
   },
   {
    "thema": "Inspect",
+   "text": "Beschriftungen gespeicherter Messungen integrieren",
+   "pr": "SC:39287",
+   "wartet": "3D-Beschriftung nach #40771 und #40948",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
    "text": "Messwert als Parameter oder Prüfkriterium verwenden",
    "pr": "SC:14145 SC:36183",
    "wartet": "Abhängigkeiten und Zyklenschutz vorab abstimmen",
@@ -331,14 +322,6 @@
    "text": "Trägheit in einem gewählten Koordinatensystem integrieren",
    "pr": "SC:10998",
    "wartet": "Nach #31372 und #40231, Folgepatch vorbereitet",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Schnittkanten messen · Konflikt beheben",
-   "pr": "SC:40194",
-   "wartet": "Konflikt erneut zuordnen, noch kein neuer Push",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -429,6 +412,14 @@
    "wartet": "Studie auswerten und mit den vorhandenen Issues abgleichen",
    "wer": "Codex",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Recherche · CAx und CAE · Vorschläge aus dem Bericht abgleichen",
+   "pr": "",
+   "wartet": "Abgleich mit #1792",
+   "wer": "Codex",
+   "wo": "Cloud"
   }
  ],
  "kontingente": [
@@ -447,9 +438,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 31,
+     "prozent": 36,
      "reset": "2027-01-02 23:52",
-     "stand": "2026-12-27 13:04"
+     "stand": "2026-12-27 14:10"
     }
    },
    "anbieter": "OpenAI"
