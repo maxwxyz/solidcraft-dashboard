@@ -1,5 +1,5 @@
 {
- "stand": "27.12.2026, 15:06",
+ "stand": "27.12.2026, 15:27",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -8,7 +8,7 @@
    "issue": "SX:744",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 50
+   "prozent": 75
   },
   {
    "thema": "scx, der neue Kernel",
@@ -17,7 +17,7 @@
    "issue": "SX:788",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 25
+   "prozent": 75
   },
   {
    "thema": "scx, der neue Kernel",
@@ -35,7 +35,7 @@
    "issue": "SX:805",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 30
+   "prozent": 55
   },
   {
    "thema": "scx, der neue Kernel",
@@ -44,16 +44,7 @@
    "issue": "SX:825",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 28
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "QIF · Zuordnung von Prüfplan und Bericht zum Messsatz",
-   "pr": "SX:879",
-   "issue": "SX:876",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 94
+   "prozent": 63
   },
   {
    "thema": "scx, der neue Kernel",
@@ -62,16 +53,7 @@
    "issue": "SX:889",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 80
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Recherche · MBE und OMI · Fünf Beiträge zu QIF, Einbaupositionen und Messdaten abgleichen",
-   "pr": "",
-   "issue": "SC:36631",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 82
+   "prozent": 90
   },
   {
    "thema": "STEP AP242 und Austausch",
