@@ -1,5 +1,5 @@
 {
- "stand": "27.12.2026, 15:34",
+ "stand": "27.12.2026, 15:35",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -90,15 +90,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 90
-  },
-  {
-   "thema": "Übergreifend",
-   "text": "STEP: complete AP242 Edition 1 and add Editions 2, 3 and 4, after the pipeline merge (follow-up to #2577)",
-   "pr": "",
-   "issue": "SC:13736",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 32
   }
  ],
  "warteschlange": [
