@@ -1,5 +1,5 @@
 {
- "stand": "27.12.2026, 15:27",
+ "stand": "27.12.2026, 15:34",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -35,7 +35,7 @@
    "issue": "SX:805",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 55
+   "prozent": 70
   },
   {
    "thema": "scx, der neue Kernel",
@@ -44,7 +44,7 @@
    "issue": "SX:825",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 63
+   "prozent": 66
   },
   {
    "thema": "scx, der neue Kernel",
@@ -57,7 +57,7 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP Edition 2 · Abbildungen der geprüften Auswahl ergänzen",
+   "text": "STEP Edition 2 · Abbildungen der Exportauswahl sichern",
    "pr": "SC:41646",
    "issue": "SC:41641",
    "wer": "Codex",
@@ -66,18 +66,9 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "Recherche · STEP AP242, PMI und MBE in SCX und SolidCraft",
+   "text": "STEP AP242 E1–4 · Abdeckung von PMI und MBE mit SCX prüfen und fehlende Issues erfassen",
    "pr": "",
    "issue": "SX:436 SC:13736",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "Transform, Move und Align",
-   "text": "Align · Klickfolge an zwei Platten in Version 0.74 prüfen",
-   "pr": "",
-   "issue": "SC:37728",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 32
@@ -89,7 +80,7 @@
    "issue": "SC:39481",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 94
+   "prozent": 95
   },
   {
    "thema": "Ansicht, Navigation und Farben",
@@ -99,6 +90,15 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 90
+  },
+  {
+   "thema": "Übergreifend",
+   "text": "STEP: complete AP242 Edition 1 and add Editions 2, 3 and 4, after the pipeline merge (follow-up to #2577)",
+   "pr": "",
+   "issue": "SC:13736",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 32
   }
  ],
  "warteschlange": [
@@ -463,9 +463,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 36,
+     "prozent": 40,
      "reset": "2027-01-02 23:52",
-     "stand": "2026-12-27 14:10"
+     "stand": "2026-12-27 15:30"
     }
    },
    "anbieter": "OpenAI"
