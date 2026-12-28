@@ -1,24 +1,6 @@
 {
- "stand": "28.12.2026, 21:05",
+ "stand": "28.12.2026, 21:36",
  "laeuft": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Historie · Teilstücke prüfen, reservierte Nummern erhalten und Geltungsbereich der IDs klären",
-   "pr": "SX:2382",
-   "issue": "SX:2374 SX:2375 SX:2376",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 8
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Case Lab · Ringnut mit offenen Rändern, Fase oder Rundung",
-   "pr": "SX:2384",
-   "issue": "SX:2383",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 35
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Ringnut · Kosten der Abstandsprüfung auf der Torusfläche senken",
@@ -30,39 +12,30 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Vernähen · Kante und Endpunkte bei genauem Grenzabstand gemeinsam verbinden",
-   "pr": "SX:2388",
-   "issue": "SX:2386",
+   "text": "Flächenkurven · fehlende Abstandsgrenzen bei der Erzeugung erkennen",
+   "pr": "SX:2394",
+   "issue": "SX:2391",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Historie · Koinzidenzziele im Ergebniskörper prüfen, vierter Commit in #2382",
-   "pr": "SX:2382",
-   "issue": "SX:2387",
+   "text": "Case Lab · Quernut in einer gewölbten Leiste mit Fase oder Rundung",
+   "pr": "SX:2393",
+   "issue": "SX:2392",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Fasen und ungleiche Radien bei 9,90 mm Versatz",
-   "pr": "SX:2379 SX:2380",
+   "text": "Fasen am außermittigen Loch · Grat bei zwei nach links gerichteten Nähten prüfen",
+   "pr": "SX:2379",
    "issue": "SX:649",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 90
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Recherche · SCX-Grenztests, Historie und Nähtoleranzen",
-   "pr": "",
-   "issue": "SX:704",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 32
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -93,21 +66,12 @@
   },
   {
    "thema": "Inspect",
-   "text": "Mit Umschaltklick einen weiteren Schnitt setzen und Apply erklären",
-   "pr": "SC:43261",
-   "issue": "SC:33461",
+   "text": "Alle sichtbaren Ebenen eines gespeicherten Schnitts wieder einblenden",
+   "pr": "SC:43267",
+   "issue": "SC:14555",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 65
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Mehrere Referenzen gemeinsam reparieren und Änderungen zurücknehmen",
-   "pr": "SC:43307",
-   "issue": "SC:39270",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
+   "prozent": 6
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -157,6 +121,14 @@
    "text": "Alle eigenen offenen SCX-Issues nach Claims und vorhandenen PRs abarbeiten",
    "pr": "",
    "wartet": "Zuteilung und Höchstzahl prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Verbleibende Fälle des Kernel-Sammlers abgleichen",
+   "pr": "SX:704",
+   "wartet": "#723 integriert · offene Einzelaufgaben prüfen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -402,6 +374,14 @@
   },
   {
    "thema": "Inspect",
+   "text": "Umschalt-Klick im Schnittdialog · mehrere Ebenen und Rücknahme testen",
+   "pr": "SC:43261",
+   "wartet": "Testlauf nach #43180, Bilder in der Cloud",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "Inspect",
    "text": "Griff der Schnittebene bleibt am Modell",
    "pr": "SC:40895",
    "wartet": "Antwort der Maintainer",
@@ -473,14 +453,6 @@
    "wo": "Cloud"
   },
   {
-   "thema": "Inspect",
-   "text": "Alle sichtbaren Ebenen eines gespeicherten Schnitts wieder einblenden",
-   "pr": "SC:43267",
-   "wartet": "Nach der Änderung an der Ebenenauswahl in #43261",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
    "thema": "Toleranzrechnung",
    "text": "Toleranzkette mit main abgleichen und die Messwerte prüfen",
    "pr": "SC:40281 SC:40292 SC:40297 SC:40295 SC:40296 SC:40359 SC:40360 SC:40361 SC:41536",
@@ -535,6 +507,14 @@
    "wartet": "PMI, STEP und Inspect zuerst",
    "wer": "Codex",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Verlorene Referenzen · Vorschau, Ersetzen und Wiederöffnen testen",
+   "pr": "SC:43307",
+   "wartet": "Testlauf nach #43180, Bilder in der Cloud",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
   },
   {
    "thema": "Ansicht, Navigation und Farben",
@@ -641,9 +621,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 51,
+     "prozent": 60,
      "reset": "2027-01-04 01:11",
-     "stand": "2026-12-28 19:51"
+     "stand": "2026-12-28 21:28"
     }
    },
    "anbieter": "OpenAI"

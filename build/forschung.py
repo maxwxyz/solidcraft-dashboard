@@ -10,6 +10,7 @@ REPOS = {'SC': 'tangency-labs/solidcraft', 'SX': 'tangency-labs/scx',
 STUDIEN = """3D-Ansicht und Navigation|Licht, Drehpunkt, Rollbewegung, Look At und Skizzenschnitt||36351 37912 37935 38903-38905 40301 41450 41452
 Auswahlfelder|Einheitliche Bezugstypen, Vorauswahl, Punkte und Kanten|39314|39315-39321 40242 40243
 Topologienamen · SolidCraft|Frühere Auswahl, Bezug nach einem Schnitt im STEP-Export und Ecken im Chat|39267 18275|43281 43288 43290
+SCX · Geometrische Grenztests|531 Prozesse mit Kontrollen und Wiederholungen zu Flächenkurven, Ringnut, Vernähen, Historie und Feldern|SX:704|SX:2383 SX:2385-2387 SX:2391-2392
 SCX · Änderungshistorie|Geltungsbereich der Kennungen, Löschen vor dem Speichern und ungültige Teilstücke||SX:2374-2376
 CAD-Vergleich und späte Änderungen|Verweise bei Dateitausch und Mustern, Zeichnungsstände und Ausgabe je Bauteil|39267|39268-39272
 Codeprüfung|Fehler bei Befehlen, Dateiverarbeitung, Werkzeugen und Dokumentation||39367-39377 39381 39383-39391 39393-39414 39416
