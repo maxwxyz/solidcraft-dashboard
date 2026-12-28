@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 04:51",
+ "stand": "28.12.2026, 05:32",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -9,6 +9,24 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 37
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Taschenboden · Zylinder und Trimmgrenzen in zwei Lagen vergleichen",
+   "pr": "SX:858",
+   "issue": "SX:798",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 90
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Tangentialkontakte · Einfluss geteilter Kanten auf die Toleranz prüfen",
+   "pr": "SX:959",
+   "issue": "SX:652",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
   }
  ],
  "warteschlange": [
@@ -160,7 +178,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Schraubflächen und Spulen · Kombination mit gespiegeltem Gewinde prüfen",
    "pr": "SX:972",
-   "wartet": "Sechs Befunde behoben · Integration bei den Maintainern",
+   "wartet": "Alle sechs Fälle im Integrationszweig bestanden · Prüfung beim Maintainer",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -200,7 +218,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Erhalt der letzten gültigen Eingabe verifizieren",
    "pr": "SX:1064",
-   "wartet": "Gegenproben vom Maintainer zugesagt · Integration prüfen",
+   "wartet": "16 Prüfungen bestanden · Integration angekündigt",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -238,17 +256,9 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Kegelschnitte · Testaufbau für die Trimmkurve prüfen",
+   "text": "Kegelschnitte · Prüfungen des korrigierten Testaufbaus",
    "pr": "SX:945",
-   "wartet": "Fehler im Testaufbau · Rückmeldung zur Korrektur ausstehend",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Taschenboden · Kreisquerschnitte an acht Übergängen",
-   "pr": "SX:858",
-   "wartet": "Zusätzliche Diagnose im aktuellen Testlauf",
+   "wartet": "Aktueller Testlauf nach Korrektur des Testkörpers",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -313,14 +323,6 @@
    "text": "Kegelspitze · nach Integration prüfen",
    "pr": "SX:968",
    "wartet": "Prüfung bestanden · Integration angekündigt",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Tangentialkontakte · Abnahme von Trommel und Kugel",
-   "pr": "SX:959",
-   "wartet": "Sieben Prüfungen bestanden · zur Prüfung freigegeben",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -408,7 +410,7 @@
    "thema": "STEP AP242 und Austausch",
    "text": "STEP-Tests mit gleichem Kernel bündeln",
    "pr": "SC:40970 SC:40762 SC:40971",
-   "wartet": "Konflikte mit main zuerst klären",
+   "wartet": "#40762 mit STEP XML integriert im PR-Zweig · #40970 und #40971 haben Konflikte",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -671,7 +673,7 @@
     "Woche": {
      "prozent": 4,
      "reset": "2027-01-04 01:11",
-     "stand": "2026-12-28 04:41"
+     "stand": "2026-12-28 05:26"
     }
    },
    "anbieter": "OpenAI"
