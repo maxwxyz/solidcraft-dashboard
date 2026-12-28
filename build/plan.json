@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 12:12",
+ "stand": "28.12.2026, 12:44",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -8,13 +8,22 @@
    "issue": "SX:1023",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 15
+   "prozent": 100
   },
   {
    "thema": "scx, der neue Kernel",
    "text": "QIF · Regelrollen und Ressourcen je Methode getrennt lesen",
    "pr": "",
    "issue": "SX:1987",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 12
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Recherche · AP242, PMI und QIF im Kernel",
+   "pr": "",
+   "issue": "SX:436",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
@@ -27,15 +36,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 12
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Sweep · Letzten Ringfall bei sehr kleinem Knick lösen",
-   "pr": "SX:2324",
-   "issue": "SX:753",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 90
   },
   {
    "thema": "scx, der neue Kernel",
@@ -66,6 +66,15 @@
   },
   {
    "thema": "PMI und Zeichnungen",
+   "text": "Recherche · PMI · Normregeln und Zeichnungsableitungen",
+   "pr": "",
+   "issue": "SC:18275",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "PMI und Zeichnungen",
    "text": "PMI · Zeichnungstexte nach der Umsetzung prüfen",
    "pr": "SC:42932",
    "issue": "SC:36627",
@@ -75,12 +84,21 @@
   },
   {
    "thema": "PMI und Zeichnungen",
+   "text": "Recherche · MBE · Prüfplanung, Ergebnis und Freigabe",
+   "pr": "",
+   "issue": "SC:36631",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "PMI und Zeichnungen",
    "text": "Zeichnung · Falt- und Pressverbindungen kennzeichnen",
    "pr": "SC:42933",
    "issue": "SC:37704",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 45
+   "prozent": 80
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -93,12 +111,30 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
+   "text": "Recherche · STEP E1–4 · Bearbeiten und erneut exportieren",
+   "pr": "",
+   "issue": "SC:13736",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "AP242 · Quellen, Anwendbarkeit und öffentliche Nachweise überprüfen",
+   "pr": "",
+   "issue": "SC:42353",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 15
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
    "text": "STEP E4 · Reihenfolge und Verzweigungen von Arbeitsschritten erhalten",
    "pr": "SC:42966",
    "issue": "SC:42369",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 95
+   "prozent": 98
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -107,7 +143,7 @@
    "issue": "SC:42873",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 100
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -117,6 +153,24 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 10
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Lastkombinationen · Ansicht und Speicherung",
+   "pr": "FC:1793",
+   "issue": "FC:1779",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 95
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Massenprüfung · Eingaben und Nachweis",
+   "pr": "FC:1794",
+   "issue": "FC:1782",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 95
   }
  ],
  "warteschlange": [
@@ -631,22 +685,6 @@
    "wartet": "Maintainer-Entscheidung · nur Analyse und Issues",
    "wer": "Codex",
    "wo": "Cloud"
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "Lastkombinationen · Ansicht und Speicherung",
-   "pr": "FC:1793",
-   "wartet": "Cloud-Sitzung beim früheren GitHub-Aufruf blockiert · exklusive Belegung bleibt erhalten",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "Massenprüfung · Eingaben und Nachweis",
-   "pr": "FC:1794",
-   "wartet": "Cloud-Sitzung beim früheren GitHub-Aufruf blockiert · exklusive Belegung bleibt erhalten",
-   "wer": "Codex",
-   "wo": "Cloud"
   }
  ],
  "kontingente": [
@@ -665,9 +703,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 23,
+     "prozent": 24,
      "reset": "2027-01-04 01:11",
-     "stand": "2026-12-28 12:10"
+     "stand": "2026-12-28 12:42"
     }
    },
    "anbieter": "OpenAI"
