@@ -1,32 +1,14 @@
 {
- "stand": "28.12.2026, 22:48",
+ "stand": "28.12.2026, 23:33",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Historie · Einzelschritt und Komposition isoliert prüfen",
+   "text": "Historie · Beim Falten auch neu erzeugte Kanten erhalten",
    "pr": "SX:2382",
    "issue": "SX:2387",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 20
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Sweep · Flächennamen an geteilten Wänden nachprüfen",
-   "pr": "SX:661",
-   "issue": "SX:638",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Kugellage bei weit entferntem Startwert nachprüfen",
-   "pr": "SX:684",
-   "issue": "SX:610",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
+   "prozent": 50
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -36,6 +18,15 @@
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 88
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Chat · Frisch gewählte Ecken an einer abgeflachten Welle korrekt erkennen",
+   "pr": "SC:43305",
+   "issue": "SC:43290",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
   }
  ],
  "warteschlange": [
@@ -512,9 +503,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 63,
+     "prozent": 64,
      "reset": "2027-01-04 01:11",
-     "stand": "2026-12-28 22:38"
+     "stand": "2026-12-28 23:23"
     }
    },
    "anbieter": "OpenAI"
