@@ -1,23 +1,14 @@
 {
- "stand": "28.12.2026, 21:36",
+ "stand": "28.12.2026, 22:08",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Ringnut · Kosten der Abstandsprüfung auf der Torusfläche senken",
-   "pr": "SX:2389",
-   "issue": "SX:2385",
+   "text": "Historie · Erhalt neuer Kantenzuordnungen beim Zusammenfassen prüfen",
+   "pr": "SX:2382",
+   "issue": "SX:2387",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 40
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Flächenkurven · fehlende Abstandsgrenzen bei der Erzeugung erkennen",
-   "pr": "SX:2394",
-   "issue": "SX:2391",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
+   "prozent": 15
   },
   {
    "thema": "scx, der neue Kernel",
@@ -26,34 +17,7 @@
    "issue": "SX:2392",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Fasen am außermittigen Loch · Grat bei zwei nach links gerichteten Nähten prüfen",
-   "pr": "SX:2379",
-   "issue": "SX:649",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI · Drei Reviewhinweise zu gezeichneten Anmerkungen im STEP-Import",
-   "pr": "SC:42932",
-   "issue": "SC:36627",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 91
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI · Filteränderung nur der betroffenen Prüfung zuordnen",
-   "pr": "SC:43180",
-   "issue": "SC:42373",
-   "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 60
+   "prozent": 85
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -65,13 +29,13 @@
    "prozent": 85
   },
   {
-   "thema": "Inspect",
-   "text": "Alle sichtbaren Ebenen eines gespeicherten Schnitts wieder einblenden",
-   "pr": "SC:43267",
-   "issue": "SC:14555",
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP XML · Namensräume und widersprüchliche Messwerte nach #42970 prüfen",
+   "pr": "",
+   "issue": "SC:42873",
    "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 6
+   "wo": "Intel-MacBook",
+   "prozent": 95
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -80,7 +44,7 @@
    "issue": "SC:43281",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 65
   }
  ],
  "warteschlange": [
@@ -254,6 +218,14 @@
   },
   {
    "thema": "PMI und Zeichnungen",
+   "text": "PMI · Zuordnung der Filteränderungen testen",
+   "pr": "SC:43180",
+   "wartet": "Testlauf unmittelbar nach #42883",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
    "text": "Änderungslisten auf Zeichnungen prüfen",
    "pr": "SC:40806",
    "wartet": "Konflikt mit main und Entscheidung zu Plugin-Befehlen",
@@ -301,12 +273,12 @@
    "wo": "Cloud"
   },
   {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP XML · Namensräume und Einheiten separat absichern",
-   "pr": "SC:42873",
-   "wartet": "Nach Integration von #42970 · Folgepatch mit 49 bestandenen Tests liegt vor",
+   "thema": "PMI und Zeichnungen",
+   "text": "STEP-Import · drei Reviewhinweise zu PMI prüfen",
+   "pr": "SC:42932",
+   "wartet": "Werkzeugaufruf blockiert, Rückgabe angefordert. Konflikt mit main",
    "wer": "Codex",
-   "wo": "Intel-MacBook"
+   "wo": "Cloud"
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -377,6 +349,14 @@
    "text": "Umschalt-Klick im Schnittdialog · mehrere Ebenen und Rücknahme testen",
    "pr": "SC:43261",
    "wartet": "Testlauf nach #43180, Bilder in der Cloud",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Gespeicherte Schnitte · fehlende Ebenen und Wiederöffnen testen",
+   "pr": "SC:43267",
+   "wartet": "Testlauf nach #43261 mit derselben Basis, Bilder in der Cloud",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -621,9 +601,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 60,
+     "prozent": 62,
      "reset": "2027-01-04 01:11",
-     "stand": "2026-12-28 21:28"
+     "stand": "2026-12-28 21:53"
     }
    },
    "anbieter": "OpenAI"
