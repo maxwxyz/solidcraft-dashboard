@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 19:04",
+ "stand": "28.12.2026, 19:21",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -36,6 +36,15 @@
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 85
+  },
+  {
+   "thema": "Inspect",
+   "text": "Mit Umschaltklick einen weiteren Schnitt setzen und Apply erklären",
+   "pr": "SC:43261",
+   "issue": "SC:33461",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
   }
  ],
  "warteschlange": [
@@ -396,6 +405,14 @@
    "text": "Schnittauswahl nach Verschieben der Ebene · Bilder ergänzen",
    "pr": "SC:42012",
    "wartet": "Ready · Aufnahmen übernehmen und Darstellung im PR prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Alle sichtbaren Ebenen eines gespeicherten Schnitts wieder einblenden",
+   "pr": "SC:43267",
+   "wartet": "Nach der Änderung an der Ebenenauswahl in #43261",
    "wer": "Codex",
    "wo": "Cloud"
   },
