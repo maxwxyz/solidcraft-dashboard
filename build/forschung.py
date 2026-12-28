@@ -30,6 +30,7 @@ Maschinenelemente|Mechanische Bauteile auslegen und prüfen|36614|36655-36659 36
 Normen je Dokument|Standards, Einheiten, Zeichnungen und Toleranzvorgaben|40773|40774-40781
 Benutzeroberfläche|Bedienelemente, Rückmeldungen, Kontrast und Tastaturbedienung|39161|39149-39151 39153-39159
 UI-Texte und Hilfen|Großschreibung, verständliche Hinweise und konsistente englische Begriffe|39161|41358 41397 41421 41422 41428 38913 36466 38195
+PMI · Abdeckung der Normregeln|Fehlende Prüfungen schon vor dem ersten Versionsvergleich erkennen|18275|42876
 PMI · Darstellung|Ansichten, Anmerkungen, Hinweislinien und Zeichnungsableitung|18275|36554 36559 36560 36566 39544 39568
 PMI · Benennung|PMI als Oberbegriff für Modellanmerkungen|18275|38801
 MBE und OMI · Zuordnung von Messwerten|25 Arbeitspakete zu Prüfplanung, Messläufen und Einbaupfaden. Die Quote zählt die beiden neuen SCX-Issues.|SX:436|SX:876 SX:889
@@ -52,6 +53,8 @@ SCX · Austausch und PMI|Geometrie, Kennungen, Toleranzen und Austauschformate|S
 SCX · Robustheit und Austausch|166 Parameterkombinationen und drei IGES-Proben zu Maßstab, Naht und Netz|SX:704|SX:694 SX:698 SX:700-703
 SCX · Flächenverrundung|Zwei oder drei Flächen ohne gemeinsame Kante||SX:610 SX:669
 SCX · Toleranzrechnung|Toleranzketten, Geometrie und Rechenverfahren|SX:526|SX:521-525
+STEP AP242 · Messwerte in XML|Prüfergebnis, Bezug zur Messung und Wechsel zwischen eingebetteten und referenzierten Werten|13736|42873
+SCX · QIF-Prüfpläne|Regelherkunft und Betriebsmittel je Prüfmethode durch Änderungen verfolgen|SX:436|SX:1987
 STEP AP242 · Austausch mit SCX|Editionen 1–4, Geometrie, PMI, XML, Lieferpakete und QIF nach Bearbeitung und erneutem Einlesen|13736 SX:436|42346 42351 42353 42355 42357-42362 42366-42371 42373 SX:929 SX:931-933 SX:935-941 SX:1023 SX:1024
 STEP AP242 · Editionen 1–4|Schemaabdeckung, Dokumente, Baugruppen und Vorkommen|13736 SX:436|40821 41641-41643 SX:721 SX:722
 STEP · Export|Ausgabeedition, Exportumfang und Verlustbericht|13736|36633 36642 39234 40822 40826

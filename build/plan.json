@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 05:58",
+ "stand": "28.12.2026, 08:50",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -12,21 +12,57 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Taschenboden · Zylinder und Trimmgrenzen in zwei Lagen vergleichen",
-   "pr": "SX:858",
-   "issue": "SX:798",
+   "text": "Netz am Verrundungsende mit Radius null",
+   "pr": "SX:943",
+   "issue": "SX:700",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 85
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Tangentialkontakte · Einfluss geteilter Kanten auf die Toleranz prüfen",
-   "pr": "SX:959",
-   "issue": "SX:652",
+   "text": "Vollrundung an Keil und Ring",
+   "pr": "SX:839",
+   "issue": "SX:669",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vollrundung an gekrümmten oder geteilten Wänden",
+   "pr": "SX:840",
+   "issue": "SX:669",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Modellbezüge und geordnete Bezugssysteme",
+   "pr": "",
+   "issue": "SC:36551",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Entfallene Prüfungen zwischen Prüferversionen erkennen",
+   "pr": "SC:42882",
+   "issue": "SC:42237",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 8
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP · Mehrfache Ebenenzuordnung und Sichtbarkeit erhalten",
+   "pr": "SC:42883",
+   "issue": "SC:42359",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -36,22 +72,57 @@
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 92
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Lastkombinationen · Ansicht und Speicherung",
+   "pr": "FC:1793",
+   "issue": "FC:1779",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Massenprüfung · Eingaben und Nachweis",
+   "pr": "FC:1794",
+   "issue": "FC:1782",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Presspassung · Herleitung und Kontaktbild",
+   "pr": "FC:1799",
+   "issue": "FC:1780",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
   }
  ],
  "warteschlange": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Vollrundung an Keil und Ring in die gemeinsame Funktion einbinden",
-   "pr": "SX:839",
-   "wartet": "#727 integriert · Freigabe zur Konfliktauflösung offen",
+   "text": "STEP · Zusätzliche Kennung nach der schließenden Klammer erkennen",
+   "pr": "SX:929",
+   "wartet": "Erster freier SCX-Platz und bestätigte Zuteilung",
    "wer": "Codex",
    "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Vollrundung an gekrümmten Wänden abschließen",
-   "pr": "SX:840",
-   "wartet": "Nach #839 · Konflikt mit main",
+   "text": "Studie · Abstandsgrenze am gerundeten Intervallmittelpunkt",
+   "pr": "SX:971",
+   "wartet": "Nach #929 und #700, eigener freier SCX-Platz und bestätigte Zuteilung",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Studie · Geänderte Geometrie aus dem Cache des Originals fernhalten",
+   "pr": "SX:969",
+   "wartet": "Parallel zu #971 bei freiem SCX-Platz und bestätigter Zuteilung",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -265,22 +336,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Kegelschnitte · Prüfungen des korrigierten Testaufbaus",
-   "pr": "SX:945",
-   "wartet": "Aktueller Testlauf nach Korrektur des Testkörpers",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Verrundung bis Radius null · Funktionsnachweis für fünf Radien",
-   "pr": "SX:943",
-   "wartet": "Konflikt mit #934 · Freigabe zur Integration ausstehend",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Überlappende Rundungen · Nahtabhängigkeit bei 9,4 und 9,49 mm Versatz",
    "pr": "SX:649",
    "wartet": "Ursprungsfälle integriert · Restfall laut Maintainer offen",
@@ -364,14 +419,6 @@
    "text": "Verknüpfte Zeichnungsblätter aus Modellansichten",
    "pr": "SC:36566",
    "wartet": "28672 von bherbruck",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Bezug umbenennen, Toleranzen ziehen mit",
-   "pr": "SC:36551",
-   "wartet": "Antwort der Maintainer zum Standardverhalten",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -672,9 +719,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 4,
+     "prozent": 5,
      "reset": "2027-01-04 01:11",
-     "stand": "2026-12-28 05:26"
+     "stand": "2026-12-28 08:20"
     }
    },
    "anbieter": "OpenAI"
