@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 01:51",
+ "stand": "28.12.2026, 02:36",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -12,12 +12,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Knotenabdeckung an gedrehten Bohrungen bei großer Entfernung prüfen",
-   "pr": "SX:959",
-   "issue": "SX:652",
+   "text": "Verrundung bis Radius null · Arbeitsbudget der Vernetzung prüfen",
+   "pr": "SX:943",
+   "issue": "SX:700",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 70
+   "prozent": 85
   }
  ],
  "warteschlange": [
@@ -231,30 +231,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Endende Verrundung · Aufwand und Darstellungsplan prüfen",
-   "pr": "SX:943",
-   "wartet": "CI des neuen Stands und Konflikt mit main",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Kleine Radien an Kegelschnitten · zwölf Gegenproben",
-   "pr": "SX:945",
-   "wartet": "Klärung der Regeln für Schnitte und Versatzkanten angefragt",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Doppelte Fallnamen in gespeicherten Prüfergebnissen",
-   "pr": "SX:1005",
-   "wartet": "Zuteilung und Rückgabe der ersten Draft-Anfrage ausstehend",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Eingabegrößen vor Zeitmessungen vergleichen",
    "pr": "SX:1067",
    "wartet": "Bench-Tests und Integration bei den Maintainern",
@@ -265,7 +241,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Erhalt der letzten gültigen Eingabe verifizieren",
    "pr": "SX:1064",
-   "wartet": "Nach Integration · separater Lauf der Fuzz-Tests",
+   "wartet": "Nach Integration · lange Dateinamen und separate Fuzz-Tests",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -295,9 +271,33 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Taschenboden bei tausendfacher Skalierung · Drehung und Verschiebung",
+   "text": "Doppelte Fallnamen vor dem Speichern erkennen",
+   "pr": "SX:1005",
+   "wartet": "Erst nach freiem Platz und bestätigter Zuteilung",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Tangentialkontakt · Teilabdeckung an Knoten nachprüfen",
+   "pr": "SX:959",
+   "wartet": "Vollständiger Testlauf am neuen Stand",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kleine Kegelschnitte · Profile, Schnitte und erhaltene Ränder unterscheiden",
+   "pr": "SX:945",
+   "wartet": "Vollständiger Testlauf am neuen Stand",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Taschenboden bei tausendfacher Skalierung · acht Übergänge",
    "pr": "SX:858",
-   "wartet": "Beide CI-Diagnosen hinterlegt · Übernahme der Werte noch offen",
+   "wartet": "Vollständiger Testlauf am neuen Stand",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -526,6 +526,14 @@
    "wo": "Cloud"
   },
   {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Vorzeichen und gemeinsame Eingabefelder im Leitfaden prüfen",
+   "pr": "SC:41424",
+   "wartet": "Entscheidung des Projekteigentümers zum Leitfaden",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
    "thema": "Reverse Engineering",
    "text": "Streupunkte in Punktwolken finden",
    "pr": "SC:39298",
@@ -630,9 +638,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 1,
+     "prozent": 2,
      "reset": "2027-01-04 01:11",
-     "stand": "2026-12-28 01:41"
+     "stand": "2026-12-28 02:26"
     }
    },
    "anbieter": "OpenAI"
