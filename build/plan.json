@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 08:50",
+ "stand": "28.12.2026, 09:25",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -17,7 +17,7 @@
    "issue": "SX:700",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 85
+   "prozent": 90
   },
   {
    "thema": "scx, der neue Kernel",
@@ -26,7 +26,7 @@
    "issue": "SX:669",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 85
   },
   {
    "thema": "scx, der neue Kernel",
@@ -35,7 +35,7 @@
    "issue": "SX:669",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 80
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -53,7 +53,7 @@
    "issue": "SC:42237",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 8
+   "prozent": 95
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -62,7 +62,7 @@
    "issue": "SC:42359",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 100
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
