@@ -1,23 +1,32 @@
 {
- "stand": "28.12.2026, 19:49",
+ "stand": "28.12.2026, 20:01",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP · Rückmeldung zum privaten Patch für mehrere Volumina ausstehend",
+   "text": "STEP · Zuordnung bei mehreren Volumina und erneutem Export prüfen",
    "pr": "SX:2355",
    "issue": "SX:2346",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 75
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Fasen und ungleiche Radien bei 9,90 mm Bohrungsversatz getrennt prüfen",
-   "pr": "",
-   "issue": "SX:649",
+   "text": "Historie · Teilstücke prüfen, reservierte Nummern erhalten und Geltungsbereich der IDs klären",
+   "pr": "SX:2382",
+   "issue": "SX:2374 SX:2375 SX:2376",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 8
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "PMI · Drei Reviewhinweise zu gezeichneten Anmerkungen im STEP-Import",
+   "pr": "SC:42932",
+   "issue": "SC:36627",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 91
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -44,7 +53,7 @@
    "issue": "SC:33461",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 65
   }
  ],
  "warteschlange": [
@@ -257,14 +266,6 @@
    "wo": "Cloud"
   },
   {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI · Zeichnungstexte nach der Umsetzung prüfen",
-   "pr": "SC:42932",
-   "wartet": "Drei Hinweise am bisherigen Head, Rückmeldung aus der Cloud ausstehend",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
    "thema": "STEP AP242 und Austausch",
    "text": "STEP XML · Namensräume und Einheiten separat absichern",
    "pr": "SC:42873",
@@ -388,7 +389,7 @@
    "thema": "Inspect",
    "text": "Schnittbox · Integration und Nachweise abgleichen",
    "pr": "SC:41537",
-   "wartet": "UI-Review und separater Befund zum Abstand null",
+   "wartet": "Neuer Konflikt mit main, keine Integrationsfreigabe. #40194 ist integriert. UI-Review offen.",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -577,9 +578,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 50,
+     "prozent": 51,
      "reset": "2027-01-04 01:11",
-     "stand": "2026-12-28 19:36"
+     "stand": "2026-12-28 19:51"
     }
    },
    "anbieter": "OpenAI"
