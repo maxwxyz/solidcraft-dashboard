@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 16:11",
+ "stand": "28.12.2026, 16:24",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -22,11 +22,11 @@
   {
    "thema": "scx, der neue Kernel",
    "text": "STEP · Produktkennung und Beschreibungen beim Bearbeiten erhalten",
-   "pr": "",
+   "pr": "SX:2349",
    "issue": "SX:2345",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 65
   },
   {
    "thema": "scx, der neue Kernel",
@@ -48,21 +48,21 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "STEP · Gemeinsame Bohrung in E1, E2 und E4 prüfen",
+   "pr": "SX:2350",
+   "issue": "SX:935",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 50
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "STEP · Spleißverbotsbereiche mit Lage, Umriss und Rahmen verknüpfen",
    "pr": "SX:2337",
    "issue": "SX:936",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 28
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP PMI · Oberflächenangaben und Härte getrennt lesen",
-   "pr": "SX:2316",
-   "issue": "SX:938",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 85
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -134,14 +134,6 @@
    "text": "STEP · Lokale Spline-Formen und Diagnosen",
    "pr": "SX:939",
    "wartet": "Freigabe für nächsten Teil noch offen",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Gemeinsame Bohrung in E1, E2 und E4 prüfen",
-   "pr": "SX:935",
-   "wartet": "Entwurf angefordert, Bestätigung auf GitHub ausstehend",
    "wer": "Codex",
    "wo": "Cloud"
   },
