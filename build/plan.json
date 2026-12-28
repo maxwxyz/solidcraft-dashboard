@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 16:24",
+ "stand": "28.12.2026, 16:43",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -12,27 +12,9 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP · Bemaßungsnorm getrennt vom Darstellungsdokument lesen",
-   "pr": "",
-   "issue": "SX:2344",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "STEP · Produktkennung und Beschreibungen beim Bearbeiten erhalten",
    "pr": "SX:2349",
    "issue": "SX:2345",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 65
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Netzflächen in einer Edition mit exakten Flächen verknüpfen",
-   "pr": "",
-   "issue": "SX:2346",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
@@ -40,20 +22,11 @@
   {
    "thema": "scx, der neue Kernel",
    "text": "PMI · Zylindrische und sphärische Einheitsflächen lesen und schreiben",
-   "pr": "",
+   "pr": "SX:2351",
    "issue": "SX:423",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Gemeinsame Bohrung in E1, E2 und E4 prüfen",
-   "pr": "SX:2350",
-   "issue": "SX:935",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 50
+   "prozent": 65
   },
   {
    "thema": "scx, der neue Kernel",
@@ -65,24 +38,6 @@
    "prozent": 28
   },
   {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI · Zeichnungstexte nach der Umsetzung prüfen",
-   "pr": "SC:42932",
-   "issue": "SC:36627",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI · Versionsvergleich und Fingerabdruck der Datei prüfen",
-   "pr": "SC:42882",
-   "issue": "SC:42237",
-   "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 94
-  },
-  {
    "thema": "STEP AP242 und Austausch",
    "text": "AP242 · Quellen, Anwendbarkeit und öffentliche Nachweise überprüfen",
    "pr": "",
@@ -90,42 +45,6 @@
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 60
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP · Drei Fehler beim Export von Ebenen beheben",
-   "pr": "SC:42883",
-   "issue": "SC:42359",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 85
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP · Körperzahl, Abbruch und doppelte Kennungen prüfen",
-   "pr": "SC:42967",
-   "issue": "SC:42895",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 97
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "Recherche · Schnitte, Look At, Ergebnisdarstellung und Animation",
-   "pr": "",
-   "issue": "FC:1792",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 85
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "Recherche · Solver-Dateien, Konvertierung und Datenerhalt",
-   "pr": "",
-   "issue": "FC:1884",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 90
   }
  ],
  "warteschlange": [
@@ -282,6 +201,22 @@
    "wo": "Cloud"
   },
   {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Bemaßungsnorm getrennt vom Darstellungsdokument lesen",
+   "pr": "SX:2344",
+   "wartet": "Entscheidung zum Reader erteilt, Übernahme durch Sitzung noch unbestätigt",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Netzflächen in einer Edition mit exakten Flächen verknüpfen",
+   "pr": "SX:2346",
+   "wartet": "Erster Draft-Aufruf ungeklärt, vor neuer Aktion Rückgabe prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
    "thema": "PMI und Zeichnungen",
    "text": "Zeichnung · Wechsel der Verbindungsart nachprüfen",
    "pr": "SC:42933",
@@ -338,6 +273,14 @@
    "wo": "Cloud"
   },
   {
+   "thema": "PMI und Zeichnungen",
+   "text": "PMI · Zeichnungstexte nach der Umsetzung prüfen",
+   "pr": "SC:42932",
+   "wartet": "Drei Hinweise am bisherigen Head, Rückmeldung aus der Cloud ausstehend",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
    "thema": "STEP AP242 und Austausch",
    "text": "STEP XML · Widersprüchliche Messwerte und Einheiten",
    "pr": "SC:42873",
@@ -390,6 +333,22 @@
    "text": "STEP AP242 E1–4 · Import, Bearbeitung, Export und erneutes Lesen",
    "pr": "",
    "wartet": "Nach PMI in der Reihenfolge des Dashboards",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP · Drei Fehler beim Export von Ebenen beheben",
+   "pr": "SC:42883",
+   "wartet": "Cloud-Speicher voll, Rückgabe des Arbeitsstands angefordert",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP · Körperzahl, Abbruch und doppelte Kennungen prüfen",
+   "pr": "SC:42967",
+   "wartet": "Befund der CI zum Testdiff übergeben, neue Rückmeldung ausstehend",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -634,9 +593,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 36,
+     "prozent": 38,
      "reset": "2027-01-04 01:11",
-     "stand": "2026-12-28 16:09"
+     "stand": "2026-12-28 16:37"
     }
    },
    "anbieter": "OpenAI"

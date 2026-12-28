@@ -19,6 +19,7 @@ Fieldcraft · UI-Texte und Feldhilfe|Leitfaden für Beiträge und Bedingungen f�
 Fieldcraft · Technische Zeichen|Minuszeichen, Durchmesser und Skalierung von Legendengrenzen||FC:1916-1917 FC:1919-1921
 Fieldcraft · Solver und Ergebnisaustausch|Zeitachsen in PVD, ungültige VTU-Werte, OpenFOAM-Einheiten, Partitionen und Netzstand|FC:1792|FC:1910-1913
 Fieldcraft · Schnitt und Ergebnisansichten|Schnitte, Blickrichtung, Messung im Schnitt, Darstellung, Vergleich zweier Ergebnisse und Animationsexport|FC:1792|FC:1959-1971
+Fieldcraft · Solver- und Dateiformate|Konvertierungsbericht, LS-DYNA, MSH, VTU, PVTU, VTK, Phasen, Knotenzuordnung, CGNS und MED|FC:1792|FC:1972 FC:1974-1983
 Fieldcraft · Gekoppelte Physik|Wandleistung, Lastübertragung, Eigenmoden, Wärme und Elektromagnetik|FC:1792|FC:1888 FC:1904-1905
 Fieldcraft · Betriebsfestigkeit|Rainflow, Miner, Weibull und Mehrkanallasten|FC:1792|FC:1886 FC:1900-1902
 3D-Kurven und Flächen|Kurven erzeugen und prüfen, Flächen aufbauen und verbinden|40208|40197-40207 36473
