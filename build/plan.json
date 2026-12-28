@@ -1,11 +1,20 @@
 {
- "stand": "28.12.2026, 14:10",
+ "stand": "28.12.2026, 15:04",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
    "text": "STEP · Fehlenden Richtungsbezug prüfen",
    "pr": "SX:2330",
    "issue": "SX:1023",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Kegelfläche einer 45°-Fase exakt übertragen",
+   "pr": "",
+   "issue": "SX:1436",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
@@ -26,7 +35,7 @@
    "issue": "SX:2334",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 100
   },
   {
    "thema": "scx, der neue Kernel",
@@ -35,7 +44,7 @@
    "issue": "SX:436",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -53,7 +62,16 @@
    "issue": "SX:705",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 100
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Gemeinsame Bohrung in E1, E2 und E4 prüfen",
+   "pr": "",
+   "issue": "SX:935",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
@@ -66,15 +84,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP · Filter bei gekürzter Verlustliste erhalten",
-   "pr": "SX:2328",
-   "issue": "SX:937",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 25
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "STEP PMI · Oberflächenangaben und Härte getrennt lesen",
    "pr": "SX:2316",
    "issue": "SX:938",
@@ -83,13 +92,22 @@
    "prozent": 65
   },
   {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Weitere lokale Spline-Formen und Diagnosen abgrenzen",
+   "pr": "",
+   "issue": "SX:939",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
    "thema": "PMI und Zeichnungen",
    "text": "Recherche · PMI · Normregeln und Zeichnungsableitungen",
    "pr": "",
    "issue": "SC:18275",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 95
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -144,6 +162,24 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 97
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Recherche · Schnitte, Look At, Ergebnisdarstellung und Animation",
+   "pr": "",
+   "issue": "FC:1792",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 3
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Recherche · Solver-Dateien, Konvertierung und Datenerhalt",
+   "pr": "",
+   "issue": "FC:1884",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 3
   }
  ],
  "warteschlange": [
@@ -567,7 +603,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "Beim Ändern einer Legendengrenze die andere in Millimetern erhalten",
    "pr": "FC:1917",
-   "wartet": "Maintainer-Entscheidung · nur Analyse und Issues",
+   "wartet": "Freigabe in #1916 angefragt, dann Claim und Draft",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -575,7 +611,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "In Add Node das Minuszeichen aus Eigenschaften auch im Exponenten lesen",
    "pr": "FC:1920",
-   "wartet": "Maintainer-Entscheidung · nur Analyse und Issues",
+   "wartet": "Freigabe in #1916 angefragt, dann Claim und Draft",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -583,7 +619,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "Kleine Legendengrenzen unterscheidbar anzeigen",
    "pr": "FC:1919",
-   "wartet": "Maintainer-Entscheidung · nur Analyse und Issues",
+   "wartet": "Nach Freigabe und #1917 im selben Steuerelement",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -591,7 +627,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "Mathematisches Minus in Ergebnisanzeigen und Tabellen",
    "pr": "FC:1916",
-   "wartet": "Maintainer-Entscheidung · nur Analyse und Issues",
+   "wartet": "Freigabe in #1916 angefragt, dann Claim und Draft",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -599,7 +635,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "Regeln für UI-Texte und Feldhilfe dokumentieren",
    "pr": "FC:1915",
-   "wartet": "Maintainer-Entscheidung · nur Analyse und Issues",
+   "wartet": "Freigabe in #1916 angefragt, dann Claim und Draft",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -607,7 +643,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "Temperatur und Druck bei der Berechnung des spezifischen Volumens erklären",
    "pr": "FC:1918",
-   "wartet": "Maintainer-Entscheidung · nur Analyse und Issues",
+   "wartet": "Freigabe in #1916 angefragt, dann Claim und Draft",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -615,25 +651,17 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "Durchmesserzeichen im Feature Graph mit lesbarer Ersatzdarstellung",
    "pr": "FC:1921",
-   "wartet": "Maintainer-Entscheidung · nur Analyse und Issues",
+   "wartet": "Freigabe in #1916 angefragt, dann Claim und Draft",
    "wer": "Codex",
    "wo": "Cloud"
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
-   "text": "Lastkombinationen · Ansicht und Speicherung",
-   "pr": "FC:1793",
-   "wartet": "Freigabe der Bilder",
+   "text": "Minus in gespeicherten Ansichtsnamen nach hebräischem Text erhalten",
+   "pr": "FC:1946",
+   "wartet": "Freigabe in #1916 angefragt, dann Claim und Draft",
    "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "Massenprüfung · Eingaben und Nachweis",
-   "pr": "FC:1794",
-   "wartet": "Freigabe der Bilder",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
+   "wo": "Cloud"
   }
  ],
  "kontingente": [
