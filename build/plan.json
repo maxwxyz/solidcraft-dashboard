@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 14:09",
+ "stand": "28.12.2026, 14:10",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -71,7 +71,7 @@
    "issue": "SX:937",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 25
   },
   {
    "thema": "scx, der neue Kernel",
@@ -99,15 +99,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 90
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Zeichnung · Aktive Skizze bei Wechsel der Verbindung prüfen",
-   "pr": "SC:42933",
-   "issue": "SC:37704",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 100
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -307,6 +298,14 @@
    "wartet": "13 Teilfälle offen · Integrationen und ursprüngliche Beispiele prüfen",
    "wer": "Codex",
    "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Zeichnung · Wechsel der Verbindungsart nachprüfen",
+   "pr": "SC:42933",
+   "wartet": "Nach #42882 bei noch ausstehender CI-Abdeckung",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
   },
   {
    "thema": "PMI und Zeichnungen",
