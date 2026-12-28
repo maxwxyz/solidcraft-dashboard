@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 04:03",
+ "stand": "28.12.2026, 04:51",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -8,7 +8,7 @@
    "issue": "SX:635",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 27
+   "prozent": 37
   }
  ],
  "warteschlange": [
@@ -46,14 +46,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "G2-Rundung mit veränderlichem Radius an sich kreuzenden Zylindern nachmessen",
-   "pr": "SX:684",
-   "wartet": "Nach Leistungskorrektur und Integration durch die Maintainer",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Gewinde mit vielen Umdrehungen · Integration nachprüfen",
    "pr": "SX:951",
    "wartet": "Maintainer ergänzen Korrekturen am Integrationszweig",
@@ -65,22 +57,6 @@
    "text": "Kreiswände bis zur Spitze oder zum Grat",
    "pr": "SX:961",
    "wartet": "Maintainer bearbeiten die letzte Korrektur",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Kleine Volumina bei starrer Bewegung",
-   "pr": "SX:913",
-   "wartet": "Prüfung bestanden · Integration angekündigt",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Geschlossene Bohrungen und Aufsätze beim Versatz",
-   "pr": "SX:955",
-   "wartet": "Prüfung bestanden · Integration angekündigt",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -262,25 +238,17 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Tangentialkontakt · Teilabdeckung an Knoten nachprüfen",
-   "pr": "SX:959",
-   "wartet": "Alle aktiven Prüfungen grün · Rückmeldung zur Veröffentlichung ausstehend",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Kleine Kegelschnitte · Profile, Schnitte und erhaltene Ränder unterscheiden",
+   "text": "Kegelschnitte · Testaufbau für die Trimmkurve prüfen",
    "pr": "SX:945",
-   "wartet": "Vier Hinweise geklärt · aktuelle Prüfungen und Integration",
+   "wartet": "Fehler im Testaufbau · Rückmeldung zur Korrektur ausstehend",
    "wer": "Codex",
    "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Taschenboden bei tausendfacher Skalierung · acht Übergänge",
+   "text": "Taschenboden · Kreisquerschnitte an acht Übergängen",
    "pr": "SX:858",
-   "wartet": "Testlauf nach der Korrektur am Kreisquerschnitt",
+   "wartet": "Zusätzliche Diagnose im aktuellen Testlauf",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -326,14 +294,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Halbkugel, Kegelspitze und Torus · nach Integration prüfen",
-   "pr": "SX:952 SX:968 SX:957",
-   "wartet": "Prüfungen bestanden · Integration angekündigt",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Dünne Wände · Rundungsschranken prüfen",
    "pr": "SX:963",
    "wartet": "Korrigierte Fassung in Prüfung",
@@ -345,6 +305,22 @@
    "text": "Kugeldom und gefaltete Fläche unterscheiden",
    "pr": "SX:915",
    "wartet": "Vergleich der Korrektur mit dem Hauptzweig",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kegelspitze · nach Integration prüfen",
+   "pr": "SX:968",
+   "wartet": "Prüfung bestanden · Integration angekündigt",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Tangentialkontakte · Abnahme von Trommel und Kugel",
+   "pr": "SX:959",
+   "wartet": "Sieben Prüfungen bestanden · zur Prüfung freigegeben",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -589,6 +565,14 @@
    "wo": "Cloud"
   },
   {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Gespeicherte Kollisionsentscheidung beim Löschen behalten",
+   "pr": "SC:41585",
+   "wartet": "Freigabe zur Integration des Hauptzweigs ausstehend",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
    "thema": "Ansicht, Navigation und Farben",
    "text": "Look At · Zylindersegment, Vollzylinder und Bohrung dokumentieren",
    "pr": "SC:42090",
@@ -687,7 +671,7 @@
     "Woche": {
      "prozent": 4,
      "reset": "2027-01-04 01:11",
-     "stand": "2026-12-28 04:02"
+     "stand": "2026-12-28 04:41"
     }
    },
    "anbieter": "OpenAI"
