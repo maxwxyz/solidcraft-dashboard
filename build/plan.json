@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 11:59",
+ "stand": "28.12.2026, 12:09",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -8,7 +8,7 @@
    "issue": "SX:1023",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 15
   },
   {
    "thema": "scx, der neue Kernel",
@@ -17,25 +17,16 @@
    "issue": "SX:1024",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 95
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Zahnräder · Editierbare Konstruktionsparameter verlustfrei speichern",
-   "pr": "SX:2321",
-   "issue": "SX:1025",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Grenzfälle · 17 von 30 abgeschlossen, Integrationen prüfen",
+   "text": "QIF · Regelrollen und Ressourcen je Methode erhalten",
    "pr": "",
-   "issue": "SX:635",
+   "issue": "SX:1987",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 57
+   "prozent": 0
   },
   {
    "thema": "scx, der neue Kernel",
@@ -53,25 +44,7 @@
    "issue": "SX:753",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 78
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Unzulässigen Zusatz hinter der Editionsangabe erkennen",
-   "pr": "SX:2279",
-   "issue": "SX:929",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 85
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Part 21 · Anker und Verweise ohne Dateizugriff auflösen",
-   "pr": "SX:2329",
-   "issue": "SX:931",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 100
+   "prozent": 90
   },
   {
    "thema": "scx, der neue Kernel",
@@ -98,16 +71,16 @@
    "issue": "SX:940",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 22
   },
   {
-   "thema": "scx, der neue Kernel",
-   "text": "QIF · Planinstanzen gegen übergebene Dokumente auflösen",
-   "pr": "SX:2319",
-   "issue": "SX:941",
+   "thema": "PMI und Zeichnungen",
+   "text": "PMI · Zeichnungstexte nach der Umsetzung prüfen",
+   "pr": "SC:42932",
+   "issue": "SC:36627",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 75
+   "prozent": 90
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -125,21 +98,12 @@
    "issue": "SC:42237",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 96
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI · Fehlende Prüfungen im ersten Prüfbericht erkennen",
-   "pr": "",
-   "issue": "SC:42876",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 100
+   "prozent": 97
   },
   {
    "thema": "STEP AP242 und Austausch",
    "text": "STEP E4 · Reihenfolge und Verzweigungen von Arbeitsschritten erhalten",
-   "pr": "",
+   "pr": "SC:42966",
    "issue": "SC:42369",
    "wer": "Codex",
    "wo": "Cloud",
@@ -148,7 +112,7 @@
   {
    "thema": "STEP AP242 und Austausch",
    "text": "STEP XML · Messung und Bewertung korrekt verknüpfen",
-   "pr": "",
+   "pr": "SC:42970",
    "issue": "SC:42873",
    "wer": "Codex",
    "wo": "Cloud",
@@ -157,29 +121,11 @@
   {
    "thema": "STEP AP242 und Austausch",
    "text": "STEP · Beziehungen zwischen Datensätzen prüfen",
-   "pr": "",
+   "pr": "SC:42967",
    "issue": "SC:42895",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 10
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "Lastkombinationen · Ansicht und Speicherung",
-   "pr": "FC:1793",
-   "issue": "FC:1779",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "Massenprüfung · Eingaben und Nachweis",
-   "pr": "FC:1794",
-   "issue": "FC:1782",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 60
   }
  ],
  "warteschlange": [
@@ -188,14 +134,6 @@
    "text": "STEP · Spleißverbotsbereiche an die richtige Lage binden",
    "pr": "SX:936",
    "wartet": "Nach #1023 im selben Lesepfad",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "QIF · Regelrollen und Ressourcen je Methode erhalten",
-   "pr": "SX:1987",
-   "wartet": "Nach der Dokumentauflösung aus #941",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -241,14 +179,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Vernetzung · Arbeitsschranke und Abbruch prüfen",
-   "pr": "SX:966",
-   "wartet": "Prüfung bestanden · Integration angekündigt",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "PMI · zylindrische und sphärische Einheitsflächen und untypisierte Angaben",
    "pr": "SX:423",
    "wartet": "Nach #855 weitere freie Teilaufgaben prüfen",
@@ -281,57 +211,9 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Viviani-Kurve · Schranken und Laufzeiten am größten Fall prüfen",
-   "pr": "SX:1042",
-   "wartet": "Zuerst Abstandsschranke, danach Laufzeitvergleich",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Schraubflächen und Spulen · Kombination mit gespiegeltem Gewinde prüfen",
    "pr": "SX:972",
    "wartet": "Alle sechs Fälle im Integrationszweig bestanden · Prüfung beim Maintainer",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Aufzeichnungen · Rollen und Dateierhalt nachprüfen",
-   "pr": "SX:1046 SX:1047",
-   "wartet": "Nach Integration durch die Maintainer",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Schwerpunkte und Schalentopologie · Grenzfälle abgleichen",
-   "pr": "SX:1048 SX:1049",
-   "wartet": "Nach Integration durch die Maintainer",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Manifestprüfung · offene Review-Hinweise abgleichen",
-   "pr": "SX:1050",
-   "wartet": "Nach Integration durch die Maintainer",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Eingabegrößen vor Zeitmessungen vergleichen",
-   "pr": "SX:1067",
-   "wartet": "Bench-Tests bestanden · Integration angekündigt",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Erhalt der letzten gültigen Eingabe verifizieren",
-   "pr": "SX:1064",
-   "wartet": "16 Prüfungen bestanden · Integration angekündigt",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -377,22 +259,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Tangentialkontakt von Kugel und Platte · Nahtwinkel prüfen",
-   "pr": "SX:944",
-   "wartet": "Korrektur bei den Maintainern",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Rundung nahe der Ecke · Rückläufer unterscheiden",
-   "pr": "SX:973",
-   "wartet": "Gegenprobe beim Maintainer",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Dünne Wände · Rundungsschranken prüfen",
    "pr": "SX:963",
    "wartet": "Korrigierte Fassung in Prüfung",
@@ -409,9 +275,33 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Kegelspitze · nach Integration prüfen",
-   "pr": "SX:968",
-   "wartet": "Prüfung bestanden · Integration angekündigt",
+   "text": "Zahnräder · Editierbare Konstruktionsparameter verlustfrei speichern",
+   "pr": "SX:2321",
+   "wartet": "Brett prüft zuerst die Felder, danach Speicherung und Funktionstests",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Part 21 · Anker und Verweise ohne Dateizugriff auflösen",
+   "pr": "SX:2329",
+   "wartet": "Bei Brett in Prüfung · Hinweis zur Trennung von Ankereintrag und Tags",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Unzulässigen Zusatz hinter der Editionsangabe erkennen",
+   "pr": "SX:2279",
+   "wartet": "Bei Brett in Prüfung · Hinweis zur fehlenden schließenden Klammer",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Grenzfälle · 17 von 30 abgeschlossen, Integrationen prüfen",
+   "pr": "SX:635",
+   "wartet": "13 Teilfälle offen · Integrationen und ursprüngliche Beispiele prüfen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -419,14 +309,6 @@
    "thema": "PMI und Zeichnungen",
    "text": "PMI · Bezugssysteme und Lesezugriffe prüfen",
    "pr": "SC:42913",
-   "wartet": "Nach #42882 mit passendem Cache",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Gezeichnete Maße · Leser und Engine prüfen",
-   "pr": "SC:42932",
    "wartet": "Nach #42882 mit passendem Cache",
    "wer": "Codex",
    "wo": "Intel-MacBook"
@@ -478,6 +360,14 @@
    "wartet": "Nach den bearbeitbaren SCX-Aufgaben",
    "wer": "Codex",
    "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "PMI · Fehlende Prüfungen im ersten Prüfbericht erkennen",
+   "pr": "SC:42963",
+   "wartet": "Cloud übergeben · nach #42882 Bedarf der PMI-Tests gegen grüne CI prüfen",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -534,22 +424,6 @@
    "wartet": "Nach PMI in der Reihenfolge des Dashboards",
    "wer": "Codex",
    "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP XML: keep each inspection result linked to its measurement (#42873)",
-   "pr": "SC:42970",
-   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
-   "wer": "Claude",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP: report duplicate uncertainty names in one context on import and export (#42895)",
-   "pr": "SC:42967",
-   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
-   "wer": "Claude",
-   "wo": "offen"
   },
   {
    "thema": "Transform, Move und Align",
@@ -766,6 +640,22 @@
    "wartet": "Maintainer-Entscheidung · nur Analyse und Issues",
    "wer": "Codex",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Lastkombinationen · Ansicht und Speicherung",
+   "pr": "FC:1793",
+   "wartet": "Cloud-Sitzung beim früheren GitHub-Aufruf blockiert · exklusive Belegung bleibt erhalten",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Massenprüfung · Eingaben und Nachweis",
+   "pr": "FC:1794",
+   "wartet": "Cloud-Sitzung beim früheren GitHub-Aufruf blockiert · exklusive Belegung bleibt erhalten",
+   "wer": "Codex",
+   "wo": "Cloud"
   }
  ],
  "kontingente": [
@@ -784,9 +674,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 18,
+     "prozent": 21,
      "reset": "2027-01-04 01:11",
-     "stand": "2026-12-28 11:36"
+     "stand": "2026-12-28 12:00"
     }
    },
    "anbieter": "OpenAI"
