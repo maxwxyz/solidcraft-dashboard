@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 22:46",
+ "stand": "28.12.2026, 22:48",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -27,15 +27,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "STEP-Import · drei Reviewhinweise zu PMI isoliert prüfen",
-   "pr": "SC:42932",
-   "issue": "SC:36627",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 91
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -181,6 +172,14 @@
    "text": "SolidCraft und Solidcore · PMI, Zeichnungen und Toleranzregeln umsetzen",
    "pr": "",
    "wartet": "Nach den bearbeitbaren SCX-Aufgaben",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "PMI · STEP-Prüftexte und fehlende Referenzen absichern",
+   "pr": "SC:42932",
+   "wartet": "Patch gesichert, Rückgabe des Zweigs ausstehend und Konflikt mit main",
    "wer": "Codex",
    "wo": "Cloud"
   },
