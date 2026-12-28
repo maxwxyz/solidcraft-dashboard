@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 17:54",
+ "stand": "28.12.2026, 17:56",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -33,6 +33,15 @@
    "text": "STEP · Part-21-Verweise über bereitgestellte Dateien auflösen",
    "pr": "SX:2357",
    "issue": "SX:931",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Doppelte Lageverweise bei Spleißverbotszonen prüfen",
+   "pr": "SX:2337",
+   "issue": "SX:936",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 5
