@@ -1,24 +1,6 @@
 {
- "stand": "28.12.2026, 11:45",
+ "stand": "28.12.2026, 11:59",
  "laeuft": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Pin-Dateien · Widersprüchliche Einträge ohne Datenverlust ablehnen",
-   "pr": "SX:2331",
-   "issue": "SX:1005",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "CADIR · Byteposition des doppelten Schlüssels melden",
-   "pr": "SX:2322",
-   "issue": "SX:1021",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "STEP · Winkelart von Verbundlagen beim Lesen und Schreiben bewahren",
@@ -26,7 +8,7 @@
    "issue": "SX:1023",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
@@ -71,7 +53,7 @@
    "issue": "SX:753",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 35
+   "prozent": 78
   },
   {
    "thema": "scx, der neue Kernel",
@@ -89,7 +71,7 @@
    "issue": "SX:931",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 15
+   "prozent": 100
   },
   {
    "thema": "scx, der neue Kernel",
@@ -98,7 +80,7 @@
    "issue": "SX:937",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 15
   },
   {
    "thema": "scx, der neue Kernel",
@@ -107,7 +89,7 @@
    "issue": "SX:938",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 65
   },
   {
    "thema": "scx, der neue Kernel",
@@ -123,15 +105,6 @@
    "text": "QIF · Planinstanzen gegen übergebene Dokumente auflösen",
    "pr": "SX:2319",
    "issue": "SX:941",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Studie · Schranke für den Spalt am Beschnitt nach außen runden",
-   "pr": "SX:2323",
-   "issue": "SX:971",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 75
@@ -170,7 +143,7 @@
    "issue": "SC:42369",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 95
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -207,15 +180,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 60
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "Presspassung · Flächenlimit, Kontaktdicke und kleine Überdeckungen prüfen",
-   "pr": "FC:1799",
-   "issue": "FC:1780",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 85
   }
  ],
  "warteschlange": [
@@ -583,14 +547,6 @@
    "thema": "STEP AP242 und Austausch",
    "text": "STEP: report duplicate uncertainty names in one context on import and export (#42895)",
    "pr": "SC:42967",
-   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
-   "wer": "Claude",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP import: keep the order and branches of work instructions (#42369)",
-   "pr": "SC:42966",
    "wartet": "Zuständigkeit und nächsten Schritt prüfen",
    "wer": "Claude",
    "wo": "offen"
