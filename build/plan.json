@@ -1,14 +1,32 @@
 {
- "stand": "28.12.2026, 13:26",
+ "stand": "28.12.2026, 14:09",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "QIF · Regelrollen und Ressourcen je Methode getrennt lesen",
+   "text": "STEP · Fehlenden Richtungsbezug prüfen",
+   "pr": "SX:2330",
+   "issue": "SX:1023",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "QIF · Gruppenverweise beim Auswählen schützen",
    "pr": "SX:2333",
    "issue": "SX:1987",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 12
+   "prozent": 90
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "QIF · Merkmalstyp mit dem externen Prüfplan abgleichen",
+   "pr": "SX:2338",
+   "issue": "SX:2334",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
@@ -21,21 +39,39 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Vernetzung · Stationsabgleich gegen räumliche Toleranz prüfen",
+   "pr": "SX:943",
+   "issue": "SX:700",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "STEP · Konstruktionsdaten von Grundkörpern vor dem Export prüfen",
    "pr": "SX:2318",
    "issue": "SX:705",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 90
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Spleißverbotsbereiche mit Lage, Umriss und Rahmen verknüpfen",
+   "pr": "SX:2337",
+   "issue": "SX:936",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 12
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP PMI · GPS-Filter mit Einheiten und Parameterreihenfolge einlesen",
+   "text": "STEP · Filter bei gekürzter Verlustliste erhalten",
    "pr": "SX:2328",
    "issue": "SX:937",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 85
+   "prozent": 0
   },
   {
    "thema": "scx, der neue Kernel",
@@ -47,22 +83,13 @@
    "prozent": 65
   },
   {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Gekrümmte Dreiecke samt Fehlergrenze erhalten",
-   "pr": "SX:2317",
-   "issue": "SX:940",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 85
-  },
-  {
    "thema": "PMI und Zeichnungen",
    "text": "Recherche · PMI · Normregeln und Zeichnungsableitungen",
    "pr": "",
    "issue": "SC:18275",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 10
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -75,12 +102,12 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "Recherche · MBE · Prüfplanung, Ergebnis und Freigabe",
-   "pr": "",
-   "issue": "SC:36631",
+   "text": "Zeichnung · Aktive Skizze bei Wechsel der Verbindung prüfen",
+   "pr": "SC:42933",
+   "issue": "SC:37704",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 100
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -89,16 +116,7 @@
    "issue": "SC:42237",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 85
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Recherche · STEP E1–4 · Bearbeiten und erneut exportieren",
-   "pr": "",
-   "issue": "SC:13736",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
+   "prozent": 90
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -120,49 +138,24 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP · Beziehungen zwischen Datensätzen prüfen",
+   "text": "STEP XML · Namensräume und Messzuordnung prüfen",
+   "pr": "SC:42970",
+   "issue": "SC:42873",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 95
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP · Körperzahl, Abbruch und doppelte Kennungen prüfen",
    "pr": "SC:42967",
    "issue": "SC:42895",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "Lastkombinationen · Ansicht und Speicherung",
-   "pr": "FC:1793",
-   "issue": "FC:1779",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 95
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "Massenprüfung · Eingaben und Nachweis",
-   "pr": "FC:1794",
-   "issue": "FC:1782",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 95
+   "prozent": 97
   }
  ],
  "warteschlange": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Spleißverbotsbereiche an die richtige Lage binden",
-   "pr": "SX:936",
-   "wartet": "Zuteilung bei Brett angefragt",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "QIF · Merkmalstyp mit dem externen Prüfplan abgleichen",
-   "pr": "SX:2334",
-   "wartet": "Zuteilung bei Brett angefragt",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Ungenaue Kugellage bei fernem Startwert",
@@ -314,14 +307,6 @@
    "wartet": "13 Teilfälle offen · Integrationen und ursprüngliche Beispiele prüfen",
    "wer": "Codex",
    "wo": "Cloud"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Zeichnung · Falt- und Pressverbindungen gezielt prüfen",
-   "pr": "SC:42933",
-   "wartet": "Nach #42882 mit passendem Cache, soweit noch nötig",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -634,6 +619,22 @@
    "wartet": "Maintainer-Entscheidung · nur Analyse und Issues",
    "wer": "Codex",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Lastkombinationen · Ansicht und Speicherung",
+   "pr": "FC:1793",
+   "wartet": "Freigabe der Bilder",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Massenprüfung · Eingaben und Nachweis",
+   "pr": "FC:1794",
+   "wartet": "Freigabe der Bilder",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
   }
  ],
  "kontingente": [
@@ -652,9 +653,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 25,
+     "prozent": 29,
      "reset": "2027-01-04 01:11",
-     "stand": "2026-12-28 13:12"
+     "stand": "2026-12-28 13:57"
     }
    },
    "anbieter": "OpenAI"

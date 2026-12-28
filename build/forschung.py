@@ -117,8 +117,12 @@ def forschungsabschnitt():
         links = ' · '.join(link(k) for k in index) or '–'
         if thema == "SCX · Numerik und Topologie":
             links += ' · <a href="https://github.com/tangency-labs/scx/issues/175#issuecomment-8125410297">Wurzeln und Schalen</a> · <a href="https://github.com/tangency-labs/scx/issues/704#issuecomment-8125413756">Modelloperationen</a> · <a href="https://github.com/tangency-labs/scx/pull/913">Platte</a>'
+        if thema == "STEP AP242 · Austausch mit SCX":
+            links += ' · <a href="https://github.com/tangency-labs/solidcraft/issues/42353#issuecomment-8150065526">Fünf Gegenproben beim Kernelwechsel</a> · <a href="https://github.com/tangency-labs/solidcraft/issues/42357">Struktur nach Bearbeitung</a> · <a href="https://github.com/tangency-labs/solidcraft/issues/36646">Externe Ziele</a>'
         if thema.startswith("MBE und OMI ·"):
             belege = [
+                ("SolidCraft · Nominalpfad, Istteil und Plan", "https://github.com/tangency-labs/solidcraft/issues/36631#issuecomment-8036958473"),
+                ("SolidCraft · Gemessene Anfangsform", "https://github.com/tangency-labs/solidcraft/issues/23622#issuecomment-7994358517"),
                 ("SCX · Messsatz und Einbaupfad", "https://github.com/tangency-labs/scx/issues/436#issuecomment-8121010193"),
                 ("SolidCraft · Fehlender Prüfpunkt im QIF-Plan", "https://github.com/tangency-labs/solidcraft/issues/36631"),
                 ("SolidCraft · Vertauschte Einbaupositionen", "https://github.com/tangency-labs/solidcraft/issues/36633"),
