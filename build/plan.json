@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 17:09",
+ "stand": "28.12.2026, 17:38",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -12,12 +12,39 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP · Quadratische Flächen mit lokaler Verfeinerung lesen",
-   "pr": "SX:2353",
-   "issue": "SX:939",
+   "text": "STEP · Bemaßungsnorm getrennt vom Darstellungsdokument lesen",
+   "pr": "SX:2356",
+   "issue": "SX:2344",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Netzflächen in einer Edition mit exakten Flächen verknüpfen",
+   "pr": "SX:2355",
+   "issue": "SX:2346",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 12
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "PMI · Zweites Maß bei Kreis und Quadrat prüfen",
+   "pr": "SX:2351",
+   "issue": "SX:423",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Drei Reviewhinweise zu Lage und Umriss einer Spleißverbotszone prüfen",
+   "pr": "SX:2337",
+   "issue": "SX:936",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
@@ -26,6 +53,15 @@
    "issue": "SX:939",
    "wer": "Codex",
    "wo": "Cloud",
+   "prozent": 60
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "PMI · Filteränderung nur der betroffenen Prüfung zuordnen",
+   "pr": "SC:43180",
+   "issue": "SC:42373",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
    "prozent": 5
   },
   {
@@ -39,12 +75,12 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP · Drei neue Exporttests am veröffentlichten Stand prüfen",
+   "text": "STEP · Ordnerwechsel, Sichtbarkeit und Update Links beim Export korrigieren",
    "pr": "SC:42883",
    "issue": "SC:42359",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 50
+   "prozent": 85
   }
  ],
  "warteschlange": [
@@ -194,17 +230,17 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP · Bemaßungsnorm getrennt vom Darstellungsdokument lesen",
-   "pr": "SX:2344",
-   "wartet": "Entscheidung zum Reader erteilt, Übernahme durch Sitzung noch unbestätigt",
+   "text": "STEP · Part-21-Verweise über mehrere Dateien im STEP-Leser auflösen",
+   "pr": "SX:931",
+   "wartet": "Nach #2329 · Zusage für scx-step angefragt",
    "wer": "Codex",
    "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP · Netzflächen in einer Edition mit exakten Flächen verknüpfen",
-   "pr": "SX:2346",
-   "wartet": "Erster Draft-Aufruf ungeklärt, vor neuer Aktion Rückgabe prüfen",
+   "text": "STEP · Kreisscheibe entlang einer offenen Freiformkurve einlesen",
+   "pr": "SX:1024",
+   "wartet": "Nach #2303 · Zusage für die offene Bahn angefragt",
    "wer": "Codex",
    "wo": "Cloud"
   },
