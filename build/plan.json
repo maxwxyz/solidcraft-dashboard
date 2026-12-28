@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 17:01",
+ "stand": "28.12.2026, 17:09",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -17,7 +17,7 @@
    "issue": "SX:939",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -39,21 +39,12 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP XML · Aliase und widersprüchliche Messwerte im Folgepatch prüfen",
-   "pr": "SC:42970",
-   "issue": "SC:42873",
-   "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 5
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP · Export nach Ordnerwechsel, Einblenden und Update Links absichern",
+   "text": "STEP · Drei neue Exporttests am veröffentlichten Stand prüfen",
    "pr": "SC:42883",
    "issue": "SC:42359",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 5
+   "prozent": 50
   }
  ],
  "warteschlange": [
@@ -272,6 +263,14 @@
    "wartet": "Drei Hinweise am bisherigen Head, Rückmeldung aus der Cloud ausstehend",
    "wer": "Codex",
    "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP XML · Namensräume und Einheiten separat absichern",
+   "pr": "SC:42873",
+   "wartet": "Nach Integration von #42970 · Folgepatch mit 49 bestandenen Tests liegt vor",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
   },
   {
    "thema": "STEP AP242 und Austausch",
