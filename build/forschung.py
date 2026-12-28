@@ -9,6 +9,8 @@ REPOS = {'SC': 'tangency-labs/solidcraft', 'SX': 'tangency-labs/scx',
 # Thema | öffentlicher Inhalt | Sammelissues | eigene Einzelissues
 STUDIEN = """3D-Ansicht und Navigation|Licht, Drehpunkt, Rollbewegung, Look At und Skizzenschnitt||36351 37912 37935 38903-38905 40301 41450 41452
 Auswahlfelder|Einheitliche Bezugstypen, Vorauswahl, Punkte und Kanten|39314|39315-39321 40242 40243
+Topologienamen · SolidCraft|Frühere Auswahl, Bezug nach einem Schnitt im STEP-Export und Ecken im Chat|39267 18275|43281 43288 43290
+SCX · Änderungshistorie|Geltungsbereich der Kennungen, Löschen vor dem Speichern und ungültige Teilstücke||SX:2374-2376
 CAD-Vergleich und späte Änderungen|Verweise bei Dateitausch und Mustern, Zeichnungsstände und Ausgabe je Bauteil|39267|39268-39272
 Codeprüfung|Fehler bei Befehlen, Dateiverarbeitung, Werkzeugen und Dokumentation||39367-39377 39381 39383-39391 39393-39414 39416
 Engineering Review|Baugruppen, Lieferantendaten, Vergleich und Übergabe von Befunden|36614|36650-36653 36919 36921 36854
@@ -118,6 +120,10 @@ def forschungsabschnitt():
             raise ValueError('Doppelt erfasst in ' + thema)
         alle.update(keys)
         links = ' · '.join(link(k) for k in index) or '–'
+        if thema == "Topologienamen · SolidCraft":
+            links += ' · <a href="https://github.com/tangency-labs/solidcraft/issues/23#issuecomment-8160604000">Spiegelbohrungen</a> · <a href="https://github.com/tangency-labs/solidcraft/issues/39270#issuecomment-8160309934">Drei Bezugsebenen</a>'
+        if thema == "SCX · Änderungshistorie":
+            links = '<a href="https://github.com/tangency-labs/scx/issues/2376#issuecomment-8160443908">Gemeinsame Abnahme</a>'
         if thema == "SCX · Numerik und Topologie":
             links += ' · <a href="https://github.com/tangency-labs/scx/issues/175#issuecomment-8125410297">Wurzeln und Schalen</a> · <a href="https://github.com/tangency-labs/scx/issues/704#issuecomment-8125413756">Modelloperationen</a> · <a href="https://github.com/tangency-labs/scx/pull/913">Platte</a>'
         if thema == "STEP AP242 · Austausch mit SCX":
