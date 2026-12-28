@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 23:33",
+ "stand": "28.12.2026, 23:35",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -8,7 +8,7 @@
    "issue": "SX:2387",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 50
+   "prozent": 85
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -26,7 +26,7 @@
    "issue": "SC:43290",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 25
   }
  ],
  "warteschlange": [
@@ -503,9 +503,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 64,
+     "prozent": 65,
      "reset": "2027-01-04 01:11",
-     "stand": "2026-12-28 23:23"
+     "stand": "2026-12-28 23:34"
     }
    },
    "anbieter": "OpenAI"
