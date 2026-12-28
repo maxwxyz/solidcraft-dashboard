@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 09:25",
+ "stand": "28.12.2026, 09:38",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -8,7 +8,7 @@
    "issue": "SX:635",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 37
+   "prozent": 50
   },
   {
    "thema": "scx, der neue Kernel",
@@ -29,17 +29,8 @@
    "prozent": 85
   },
   {
-   "thema": "scx, der neue Kernel",
-   "text": "Vollrundung an gekrümmten oder geteilten Wänden",
-   "pr": "SX:840",
-   "issue": "SX:669",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 80
-  },
-  {
    "thema": "PMI und Zeichnungen",
-   "text": "Modellbezüge und geordnete Bezugssysteme",
+   "text": "PMI · Entwurf für geordnete Bezugssysteme vorbereiten",
    "pr": "",
    "issue": "SC:36551",
    "wer": "Codex",
@@ -47,22 +38,13 @@
    "prozent": 0
   },
   {
-   "thema": "PMI und Zeichnungen",
-   "text": "Entfallene Prüfungen zwischen Prüferversionen erkennen",
-   "pr": "SC:42882",
-   "issue": "SC:42237",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 95
-  },
-  {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP · Mehrfache Ebenenzuordnung und Sichtbarkeit erhalten",
+   "text": "STEP · Review zur Ebenenzuordnung und Sichtbarkeit bearbeiten",
    "pr": "SC:42883",
    "issue": "SC:42359",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 100
+   "prozent": 90
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -71,7 +53,7 @@
    "issue": "SC:41583",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 92
+   "prozent": 94
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
@@ -218,7 +200,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Geneigtes Ende · ursprüngliche Grenzfälle abgleichen",
    "pr": "SX:982",
-   "wartet": "Vergleich verschiedener Querschnitte und Neigungen",
+   "wartet": "Zwei Korrekturen bei den Maintainern auf dem Integrationszweig",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -389,6 +371,14 @@
    "wartet": "Prüfung bestanden · Integration angekündigt",
    "wer": "Codex",
    "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "PMI · Prüfbericht und Offlinevergleich am fertigen Stand testen",
+   "pr": "SC:42882",
+   "wartet": "Intel-Platz nach #41585 und unveränderter PR-Stand",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -719,9 +709,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 5,
+     "prozent": 9,
      "reset": "2027-01-04 01:11",
-     "stand": "2026-12-28 08:20"
+     "stand": "2026-12-28 09:28"
     }
    },
    "anbieter": "OpenAI"
