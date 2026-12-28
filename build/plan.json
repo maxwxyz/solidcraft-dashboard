@@ -1,14 +1,23 @@
 {
- "stand": "28.12.2026, 23:35",
+ "stand": "29.12.2026, 00:44",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Historie · Beim Falten auch neu erzeugte Kanten erhalten",
-   "pr": "SX:2382",
-   "issue": "SX:2387",
+   "text": "Vollrundung · Geteilte Wand bis zur Berührung verfolgen",
+   "pr": "SX:2398",
+   "issue": "SX:669",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 85
+   "prozent": 2
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Extrusionen und Rotationskörper beim Schreiben erhalten",
+   "pr": "SX:2397",
+   "issue": "SX:705",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 2
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -20,13 +29,13 @@
    "prozent": 88
   },
   {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Chat · Frisch gewählte Ecken an einer abgeflachten Welle korrekt erkennen",
-   "pr": "SC:43305",
-   "issue": "SC:43290",
+   "thema": "Inspect",
+   "text": "Umschaltklick nach abgelehnter Auswahl und in der bereinigten Ansicht korrigieren",
+   "pr": "SC:43261",
+   "issue": "SC:33461",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 25
+   "prozent": 85
   }
  ],
  "warteschlange": [
@@ -43,14 +52,6 @@
    "text": "Drehen und Entformen bis zur gegenüberliegenden Kante",
    "pr": "SX:982",
    "wartet": "Review bestanden, Integration durch Maintainer ausstehend",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Vollcheck der Vereinigung in 100 m Entfernung nachverfolgen",
-   "pr": "SX:651",
-   "wartet": "Schnitt behoben, separaten Vollcheck bei 100 m zuordnen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -74,7 +75,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Grenzfälle · 25 von 30 Issues abgeschlossen",
    "pr": "SX:635",
-   "wartet": "Offen sind #640, #649, #652, #741 und #743. Originalfälle nach Integration prüfen",
+   "wartet": "25 von 30 abgeschlossen · #640, #649, #652, #741 und #743 offen. Vereinigung aus #651 separat als PF10309 erfasst.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -130,7 +131,7 @@
    "thema": "PMI und Zeichnungen",
    "text": "PMI-Hinweise für Ebenen und Bohrungen · Bilder ergänzen",
    "pr": "SC:42075",
-   "wartet": "Ready · Aufnahmen übernehmen und Darstellung im PR prüfen",
+   "wartet": "Freigegeben · Integration durch Maintainer, vorhandene Bilder prüfen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -240,17 +241,9 @@
   },
   {
    "thema": "Inspect",
-   "text": "Umschalt-Klick im Schnittdialog · mehrere Ebenen und Rücknahme testen",
-   "pr": "SC:43261",
-   "wartet": "Testlauf nach #43180, Bilder in der Cloud",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "Inspect",
    "text": "Gespeicherte Schnitte · fehlende Ebenen und Wiederöffnen testen",
    "pr": "SC:43267",
-   "wartet": "Testlauf nach #43261 mit derselben Basis, Bilder in der Cloud",
+   "wartet": "Testlauf nach #43180 auf 749524e4 mit Verschiebung in der Ebene, Bilder in der Cloud",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -386,7 +379,7 @@
    "thema": "Späte Änderungen und Baugruppen",
    "text": "Verlorene Referenzen · Vorschau, Ersetzen und Wiederöffnen testen",
    "pr": "SC:43307",
-   "wartet": "Testlauf nach #43180, Bilder in der Cloud",
+   "wartet": "Testlauf auf 8b2c57b0 mit Undo und Redo, Bilder in der Cloud",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -395,6 +388,14 @@
    "text": "Frühere Auswahl · drei Engine-Tests und Schließen der Vorschau prüfen",
    "pr": "SC:43306",
    "wartet": "Nach #43307 · Bilder separat in der Cloud",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Chat · Eckenauswahl bei Tabwechsel, Undo und verzögertem Versand prüfen",
+   "pr": "SC:43305",
+   "wartet": "Ready · Nur fehlende Tests in passender UI-Gruppe, Bildnachweis separat in der Cloud",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -503,9 +504,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 65,
-     "reset": "2027-01-04 01:11",
-     "stand": "2026-12-28 23:34"
+     "prozent": 1,
+     "reset": "2027-01-05 00:23",
+     "stand": "2026-12-29 00:37"
     }
    },
    "anbieter": "OpenAI"
