@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 18:54",
+ "stand": "28.12.2026, 19:03",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -186,7 +186,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Rundungen über feste Nähte · vier Versätze abgleichen",
    "pr": "SX:2365",
-   "wartet": "Review und Integration · Fasen und ungleiche Radien bei 9,90 mm bleiben offen",
+   "wartet": "Maintainer prüfen die Änderung zusammen mit ihrer Arbeit an touch.rs",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -551,9 +551,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 48,
+     "prozent": 49,
      "reset": "2027-01-04 01:11",
-     "stand": "2026-12-28 18:43"
+     "stand": "2026-12-28 19:02"
     }
    },
    "anbieter": "OpenAI"
