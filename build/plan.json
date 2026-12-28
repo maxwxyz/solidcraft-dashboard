@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 18:21",
+ "stand": "28.12.2026, 18:23",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -27,6 +27,15 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 77
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Überlappende Rundungen bei 9,40 und 9,49 mm über feste Zylindernähte führen",
+   "pr": "SX:2365",
+   "issue": "SX:649",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -150,14 +159,6 @@
    "text": "Vollcheck der Vereinigung in 100 m Entfernung nachverfolgen",
    "pr": "SX:651",
    "wartet": "Schnitt behoben · eigener Restfall laut Maintainer",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Überlappende Rundungen · Nahtabhängigkeit bei 9,40 und 9,49 mm Versatz",
-   "pr": "SX:649",
-   "wartet": "Ursprungsfälle integriert · Brett um Zuteilung des Restfalls gebeten",
    "wer": "Codex",
    "wo": "Cloud"
   },
