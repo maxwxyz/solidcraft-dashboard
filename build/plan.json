@@ -1,42 +1,6 @@
 {
- "stand": "28.12.2026, 15:04",
+ "stand": "28.12.2026, 15:19",
  "laeuft": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Fehlenden Richtungsbezug prüfen",
-   "pr": "SX:2330",
-   "issue": "SX:1023",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Kegelfläche einer 45°-Fase exakt übertragen",
-   "pr": "",
-   "issue": "SX:1436",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "QIF · Gruppenverweise beim Auswählen schützen",
-   "pr": "SX:2333",
-   "issue": "SX:1987",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "QIF · Merkmalstyp mit dem externen Prüfplan abgleichen",
-   "pr": "SX:2338",
-   "issue": "SX:2334",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 100
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Recherche · AP242, PMI und QIF im Kernel",
@@ -48,39 +12,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Vernetzung · Stationsabgleich gegen räumliche Toleranz prüfen",
-   "pr": "SX:943",
-   "issue": "SX:700",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Konstruktionsdaten von Grundkörpern vor dem Export prüfen",
-   "pr": "SX:2318",
-   "issue": "SX:705",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 100
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Gemeinsame Bohrung in E1, E2 und E4 prüfen",
-   "pr": "",
-   "issue": "SX:935",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "STEP · Spleißverbotsbereiche mit Lage, Umriss und Rahmen verknüpfen",
    "pr": "SX:2337",
    "issue": "SX:936",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 12
+   "prozent": 21
   },
   {
    "thema": "scx, der neue Kernel",
@@ -89,25 +26,7 @@
    "issue": "SX:938",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 65
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Weitere lokale Spline-Formen und Diagnosen abgrenzen",
-   "pr": "",
-   "issue": "SX:939",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Recherche · PMI · Normregeln und Zeichnungsableitungen",
-   "pr": "",
-   "issue": "SC:18275",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 95
+   "prozent": 85
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -134,7 +53,7 @@
    "issue": "SC:42353",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 50
+   "prozent": 55
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -144,15 +63,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 85
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP XML · Namensräume und Messzuordnung prüfen",
-   "pr": "SC:42970",
-   "issue": "SC:42873",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 95
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -170,7 +80,7 @@
    "issue": "FC:1792",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 3
+   "prozent": 75
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
@@ -179,10 +89,34 @@
    "issue": "FC:1884",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 3
+   "prozent": 44
   }
  ],
  "warteschlange": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Lokale Spline-Formen und Diagnosen",
+   "pr": "SX:939",
+   "wartet": "Freigabe für nächsten Teil noch offen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Gemeinsame Bohrung in E1, E2 und E4 prüfen",
+   "pr": "SX:935",
+   "wartet": "Entwurf angefordert, Bestätigung auf GitHub ausstehend",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Kegelförmige Fase gemeinsam mit #1699 prüfen",
+   "pr": "SX:1436",
+   "wartet": "Zuteilung für Teil 1 in #1436 angefragt",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Ungenaue Kugellage bei fernem Startwert",
@@ -388,6 +322,14 @@
    "text": "SolidCraft und Solidcore · PMI, Zeichnungen und Toleranzregeln umsetzen",
    "pr": "",
    "wartet": "Nach den bearbeitbaren SCX-Aufgaben",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP XML · Widersprüchliche Messwerte und Einheiten",
+   "pr": "SC:42873",
+   "wartet": "Eigener Folgeschritt nach #42970, kein weiterer Push auf den abgenommenen Stand",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -680,9 +622,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 29,
+     "prozent": 33,
      "reset": "2027-01-04 01:11",
-     "stand": "2026-12-28 13:57"
+     "stand": "2026-12-28 15:12"
     }
    },
    "anbieter": "OpenAI"
