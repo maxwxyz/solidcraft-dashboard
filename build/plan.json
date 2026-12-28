@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 16:43",
+ "stand": "28.12.2026, 17:01",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -12,30 +12,21 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP · Produktkennung und Beschreibungen beim Bearbeiten erhalten",
-   "pr": "SX:2349",
-   "issue": "SX:2345",
+   "text": "STEP · Quadratische Flächen mit lokaler Verfeinerung lesen",
+   "pr": "SX:2353",
+   "issue": "SX:939",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 5
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "PMI · Zylindrische und sphärische Einheitsflächen lesen und schreiben",
-   "pr": "SX:2351",
-   "issue": "SX:423",
+   "text": "STEP · Komplexe Spline-Instanzen in beiden Reihenfolgen erkennen",
+   "pr": "SX:2352",
+   "issue": "SX:939",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 65
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Spleißverbotsbereiche mit Lage, Umriss und Rahmen verknüpfen",
-   "pr": "SX:2337",
-   "issue": "SX:936",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 28
+   "prozent": 5
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -45,17 +36,27 @@
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 60
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP XML · Aliase und widersprüchliche Messwerte im Folgepatch prüfen",
+   "pr": "SC:42970",
+   "issue": "SC:42873",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 5
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP · Export nach Ordnerwechsel, Einblenden und Update Links absichern",
+   "pr": "SC:42883",
+   "issue": "SC:42359",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 5
   }
  ],
  "warteschlange": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Lokale Spline-Formen und Diagnosen",
-   "pr": "SX:939",
-   "wartet": "Freigabe für nächsten Teil noch offen",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Ungenaue Kugellage bei fernem Startwert",
@@ -218,14 +219,6 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "Zeichnung · Wechsel der Verbindungsart nachprüfen",
-   "pr": "SC:42933",
-   "wartet": "Nach #42882 bei noch ausstehender CI-Abdeckung",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
    "text": "Änderungslisten auf Zeichnungen prüfen",
    "pr": "SC:40806",
    "wartet": "Konflikt mit main und Entscheidung zu Plugin-Befehlen",
@@ -282,14 +275,6 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP XML · Widersprüchliche Messwerte und Einheiten",
-   "pr": "SC:42873",
-   "wartet": "Eigener Folgeschritt nach #42970, kein weiterer Push auf den abgenommenen Stand",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "Bohrungen beim STEP-Export prüfen",
    "pr": "SC:40996",
    "wartet": "Konflikt mit main und Abhängigkeit von #40815",
@@ -315,8 +300,8 @@
   {
    "thema": "STEP AP242 und Austausch",
    "text": "STEP-Tests mit gleichem Kernel bündeln",
-   "pr": "SC:40970 SC:40762 SC:40971",
-   "wartet": "#40762 mit STEP XML integriert im PR-Zweig · #40970 und #40971 haben Konflikte",
+   "pr": "SC:40970 SC:40971",
+   "wartet": "Konflikte mit main · Integration durch Maintainer ausstehend",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -333,22 +318,6 @@
    "text": "STEP AP242 E1–4 · Import, Bearbeitung, Export und erneutes Lesen",
    "pr": "",
    "wartet": "Nach PMI in der Reihenfolge des Dashboards",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP · Drei Fehler beim Export von Ebenen beheben",
-   "pr": "SC:42883",
-   "wartet": "Cloud-Speicher voll, Rückgabe des Arbeitsstands angefordert",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP · Körperzahl, Abbruch und doppelte Kennungen prüfen",
-   "pr": "SC:42967",
-   "wartet": "Befund der CI zum Testdiff übergeben, neue Rückmeldung ausstehend",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -593,9 +562,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 38,
+     "prozent": 39,
      "reset": "2027-01-04 01:11",
-     "stand": "2026-12-28 16:37"
+     "stand": "2026-12-28 16:45"
     }
    },
    "anbieter": "OpenAI"
