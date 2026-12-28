@@ -1,6 +1,15 @@
 {
- "stand": "28.12.2026, 17:38",
+ "stand": "28.12.2026, 17:54",
  "laeuft": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Kreisscheibe entlang einer offenen Freiformkurve einlesen",
+   "pr": "SX:2358",
+   "issue": "SX:1024",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 20
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "STEP · Exakte Kegelfläche einer Fase mit Genauigkeitsnachweis exportieren",
@@ -8,52 +17,34 @@
    "issue": "SX:1699",
    "wer": "Codex",
    "wo": "Cloud",
+   "prozent": 90
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · PMI ohne angegebene Norm korrekt exportieren und Verlust melden",
+   "pr": "SX:2359",
+   "issue": "SX:2344",
+   "wer": "Codex",
+   "wo": "Cloud",
    "prozent": 5
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP · Bemaßungsnorm getrennt vom Darstellungsdokument lesen",
-   "pr": "SX:2356",
-   "issue": "SX:2344",
+   "text": "STEP · Part-21-Verweise über bereitgestellte Dateien auflösen",
+   "pr": "SX:2357",
+   "issue": "SX:931",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 5
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP · Netzflächen in einer Edition mit exakten Flächen verknüpfen",
-   "pr": "SX:2355",
-   "issue": "SX:2346",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 12
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "PMI · Zweites Maß bei Kreis und Quadrat prüfen",
-   "pr": "SX:2351",
-   "issue": "SX:423",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Drei Reviewhinweise zu Lage und Umriss einer Spleißverbotszone prüfen",
-   "pr": "SX:2337",
-   "issue": "SX:936",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Komplexe Spline-Instanzen in beiden Reihenfolgen erkennen",
-   "pr": "SX:2352",
+   "text": "STEP · Prüfen, ob ein defekter Verweis eine fremde Fläche versteckt oder färbt",
+   "pr": "",
    "issue": "SX:939",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 0
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -230,17 +221,9 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP · Part-21-Verweise über mehrere Dateien im STEP-Leser auflösen",
-   "pr": "SX:931",
-   "wartet": "Nach #2329 · Zusage für scx-step angefragt",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Kreisscheibe entlang einer offenen Freiformkurve einlesen",
-   "pr": "SX:1024",
-   "wartet": "Nach #2303 · Zusage für die offene Bahn angefragt",
+   "text": "STEP · Kanten und geänderte Auswahltypen bei Editionswechseln prüfen",
+   "pr": "SX:2346",
+   "wartet": "Zweiter Teil nach #2355 · Zuordnung und Umfang vor eigenem Draft klären",
    "wer": "Codex",
    "wo": "Cloud"
   },
