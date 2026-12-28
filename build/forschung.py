@@ -56,6 +56,7 @@ SCX · Toleranzrechnung|Toleranzketten, Geometrie und Rechenverfahren|SX:526|SX:
 STEP AP242 · Prüfungen über mehrere Datensätze|Konflikte bei Unsicherheit, Zielkennungen und Toleranzzonen editionsgenau prüfen|13736|42895
 PMI · Messstudien|Messgerät und Kalibrierung dem richtigen Prüflauf zuordnen|18275|42896
 STEP AP242 · Messwerte in XML|Prüfergebnis, Bezug zur Messung und Wechsel zwischen eingebetteten und referenzierten Werten|13736|42873
+SCX · STEP-Datenerhalt|Bemaßungsnorm, getrennte Produktkennungen und Bezüge zwischen Netz und exakter Geometrie|SX:436|SX:2344-2346
 SCX · Externe QIF-Messbezüge|Durchmesser und Position am richtigen Prüfmerkmal im zugelieferten Plan prüfen|SX:436|SX:2334
 SCX · QIF-Prüfpläne|Regelherkunft und Betriebsmittel je Prüfmethode durch Änderungen verfolgen|SX:436|SX:1987
 STEP AP242 · Austausch mit SCX|Editionen 1–4, Geometrie, PMI, XML, Lieferpakete und QIF nach Bearbeitung und erneutem Einlesen|13736 SX:436|42346 42351 42353 42355 42357-42362 42366-42371 42373 SX:929 SX:931-933 SX:935-941 SX:1023 SX:1024

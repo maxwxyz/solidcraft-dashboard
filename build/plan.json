@@ -1,14 +1,50 @@
 {
- "stand": "28.12.2026, 15:19",
+ "stand": "28.12.2026, 16:11",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Recherche · AP242, PMI und QIF im Kernel",
-   "pr": "",
-   "issue": "SX:436",
+   "text": "STEP · Exakte Kegelfläche einer Fase mit Genauigkeitsnachweis exportieren",
+   "pr": "SX:2347",
+   "issue": "SX:1699",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 5
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Bemaßungsnorm getrennt vom Darstellungsdokument lesen",
+   "pr": "",
+   "issue": "SX:2344",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Produktkennung und Beschreibungen beim Bearbeiten erhalten",
+   "pr": "",
+   "issue": "SX:2345",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Netzflächen in einer Edition mit exakten Flächen verknüpfen",
+   "pr": "",
+   "issue": "SX:2346",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "PMI · Zylindrische und sphärische Einheitsflächen lesen und schreiben",
+   "pr": "",
+   "issue": "SX:423",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
   },
   {
    "thema": "scx, der neue Kernel",
@@ -17,7 +53,7 @@
    "issue": "SX:936",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 21
+   "prozent": 28
   },
   {
    "thema": "scx, der neue Kernel",
@@ -44,7 +80,7 @@
    "issue": "SC:42237",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 90
+   "prozent": 94
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -53,7 +89,7 @@
    "issue": "SC:42353",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 55
+   "prozent": 60
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -80,7 +116,7 @@
    "issue": "FC:1792",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 75
+   "prozent": 85
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
@@ -89,7 +125,7 @@
    "issue": "FC:1884",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 44
+   "prozent": 90
   }
  ],
  "warteschlange": [
@@ -106,14 +142,6 @@
    "text": "STEP · Gemeinsame Bohrung in E1, E2 und E4 prüfen",
    "pr": "SX:935",
    "wartet": "Entwurf angefordert, Bestätigung auf GitHub ausstehend",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Kegelförmige Fase gemeinsam mit #1699 prüfen",
-   "pr": "SX:1436",
-   "wartet": "Zuteilung für Teil 1 in #1436 angefragt",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -154,14 +182,6 @@
    "text": "Alle eigenen offenen SCX-Issues nach Claims und vorhandenen PRs abarbeiten",
    "pr": "",
    "wartet": "Zuteilung und Höchstzahl prüfen",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "PMI · zylindrische und sphärische Einheitsflächen und untypisierte Angaben",
-   "pr": "SX:423",
-   "wartet": "Nach #855 weitere freie Teilaufgaben prüfen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -622,9 +642,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 33,
+     "prozent": 36,
      "reset": "2027-01-04 01:11",
-     "stand": "2026-12-28 15:12"
+     "stand": "2026-12-28 16:09"
     }
    },
    "anbieter": "OpenAI"
