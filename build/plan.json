@@ -1,15 +1,6 @@
 {
- "stand": "28.12.2026, 10:40",
+ "stand": "28.12.2026, 10:47",
  "laeuft": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Zuteilung prüfen · Pin-Dateien · Widersprüchliche Einträge ohne Datenverlust ablehnen",
-   "pr": "",
-   "issue": "SX:1005",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "CADIR · Byteposition des doppelten Schlüssels melden",
@@ -21,30 +12,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Historie · Dokumentation der Vorwärts- und Rückwärtszuordnung korrigieren",
-   "pr": "",
-   "issue": "SX:1022",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Zuteilung prüfen · STEP · Winkelart von Verbundlagen beim Lesen und Schreiben bewahren",
-   "pr": "",
-   "issue": "SX:1023",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "STEP · Kreisscheibe entlang elliptischer Bahn einlesen",
-   "pr": "",
+   "pr": "SX:2303",
    "issue": "SX:1024",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
@@ -75,12 +48,30 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "STEP · Konstruktionsdaten von Grundkörpern vor dem Export prüfen",
+   "pr": "SX:2318",
+   "issue": "SX:705",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Sweep · Letzten Ringfall bei sehr kleinem Knick lösen",
+   "pr": "",
+   "issue": "SX:753",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Vollrundung an Keil und Ring",
    "pr": "SX:839",
    "issue": "SX:669",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 85
+   "prozent": 90
   },
   {
    "thema": "scx, der neue Kernel",
@@ -89,25 +80,34 @@
    "issue": "SX:929",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 85
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP · Scanpunkte mit Platzierung schreiben und zurücklesen",
+   "text": "Part 21 · Anker und Verweise ohne Dateizugriff auflösen",
    "pr": "",
-   "issue": "SX:932",
+   "issue": "SX:931",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP E3 · Zwei Vorkommen und die geteilte Bohrung nach Änderungen prüfen",
-   "pr": "SX:2278",
-   "issue": "SX:935",
+   "text": "STEP · Scanpunkte mit Platzierung schreiben und zurücklesen",
+   "pr": "SX:2312",
+   "issue": "SX:932",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 70
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Freie Ebenen, Achsen und Punkte je Teil exportieren",
+   "pr": "SX:2315",
+   "issue": "SX:933",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
@@ -120,12 +120,39 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Studie · Unabhängige Zellen beim Schreiben sicherstellen",
-   "pr": "SX:2280",
-   "issue": "SX:969",
+   "text": "STEP PMI · Oberflächenangaben und Härte getrennt lesen",
+   "pr": "SX:2316",
+   "issue": "SX:938",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Lokale Spline-Verfeinerung und Parameterabbildung prüfen",
+   "pr": "SX:2320",
+   "issue": "SX:939",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Gekrümmte Dreiecke samt Fehlergrenze erhalten",
+   "pr": "SX:2317",
+   "issue": "SX:940",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "QIF · Planinstanzen gegen übergebene Dokumente auflösen",
+   "pr": "SX:2319",
+   "issue": "SX:941",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
@@ -248,70 +275,6 @@
  "warteschlange": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Sweep · Letzten Ringfall bei sehr kleinem Knick lösen",
-   "pr": "SX:753",
-   "wartet": "Übernahme angefragt · Bestätigung steht aus",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Gekrümmte Dreiecke samt Fehlergrenze erhalten",
-   "pr": "SX:940",
-   "wartet": "Übernahme angefragt · Bestätigung steht aus",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "QIF · Planinstanzen gegen übergebene Dokumente auflösen",
-   "pr": "SX:941",
-   "wartet": "Übernahme angefragt · Bestätigung steht aus",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Lokale Spline-Verfeinerung und Parameterabbildung prüfen",
-   "pr": "SX:939",
-   "wartet": "Übernahme angefragt · Bestätigung steht aus",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Konstruktionsdaten von Grundkörpern vor dem Export prüfen",
-   "pr": "SX:705",
-   "wartet": "Übernahme angefragt · Bestätigung steht aus",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Part 21 · Anker und Verweise ohne Dateizugriff auflösen",
-   "pr": "SX:931",
-   "wartet": "Übernahme angefragt · Bestätigung steht aus",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Freie Ebenen, Achsen und Punkte je Teil exportieren",
-   "pr": "SX:933",
-   "wartet": "Übernahme angefragt · Bestätigung steht aus",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP PMI · Oberflächenangaben und Härte getrennt lesen",
-   "pr": "SX:938",
-   "wartet": "Übernahme angefragt · Bestätigung steht aus",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "STEP · Spleißverbotsbereiche an die richtige Lage binden",
    "pr": "SX:936",
    "wartet": "Nach #1023 im selben Lesepfad",
@@ -376,6 +339,22 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "CADIR-Fehlerort und Dokumentation der Flächenherkunft",
+   "pr": "SX:1021 SX:1022",
+   "wartet": "Nach bisherigen SCX-Aufträgen · getrennte Claims prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Faserlagen und Rohre entlang freier Leitkurven",
+   "pr": "SX:1023 SX:1024",
+   "wartet": "Nach bisherigen SCX-Aufträgen · getrennte Claims prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "PMI · zylindrische und sphärische Einheitsflächen und untypisierte Angaben",
    "pr": "SX:423",
    "wartet": "Nach #855 weitere freie Teilaufgaben prüfen",
@@ -395,6 +374,14 @@
    "text": "Geneigtes Ende · ursprüngliche Grenzfälle abgleichen",
    "pr": "SX:982",
    "wartet": "Zwei Korrekturen bei den Maintainern auf dem Integrationszweig",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Versuchsmodelle · Zwischenspeicher und obere Abstandsschranke",
+   "pr": "SX:969 SX:971",
+   "wartet": "Laut Maintainer erst nach produktivem Code",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -547,6 +534,22 @@
    "text": "Kegelspitze · nach Integration prüfen",
    "pr": "SX:968",
    "wartet": "Prüfung bestanden · Integration angekündigt",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Pin-Dateien · Widersprüchliche Einträge ohne Datenverlust ablehnen",
+   "pr": "SX:1005",
+   "wartet": "Nach Abschluss eines laufenden Auftrags anfragen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Winkelart von Verbundlagen beim Lesen und Schreiben bewahren",
+   "pr": "SX:1023",
+   "wartet": "Nach Abschluss eines laufenden Auftrags anfragen",
    "wer": "Codex",
    "wo": "Cloud"
   },
