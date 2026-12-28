@@ -1,14 +1,14 @@
 {
- "stand": "28.12.2026, 10:47",
+ "stand": "28.12.2026, 10:50",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
    "text": "CADIR · Byteposition des doppelten Schlüssels melden",
-   "pr": "",
+   "pr": "SX:2322",
    "issue": "SX:1021",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
@@ -22,11 +22,11 @@
   {
    "thema": "scx, der neue Kernel",
    "text": "Zahnräder · Editierbare Konstruktionsparameter verlustfrei speichern",
-   "pr": "",
+   "pr": "SX:2321",
    "issue": "SX:1025",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
@@ -107,7 +107,7 @@
    "issue": "SX:933",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 12
   },
   {
    "thema": "scx, der neue Kernel",
@@ -157,11 +157,11 @@
   {
    "thema": "scx, der neue Kernel",
    "text": "Studie · Schranke für den Spalt am Beschnitt nach außen runden",
-   "pr": "",
+   "pr": "SX:2323",
    "issue": "SX:971",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 10
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -210,12 +210,12 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP · Review und Integration des Hauptzweigs",
+   "text": "STEP · Nach der Konfliktlösung Ebenenzuordnung prüfen",
    "pr": "SC:42883",
    "issue": "SC:42359",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 95
+   "prozent": 98
   },
   {
    "thema": "STEP AP242 und Austausch",
