@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 10:50",
+ "stand": "28.12.2026, 10:56",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -30,12 +30,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "SCX · 30 Grenzfälle und Abnahme der Originalbeispiele koordinieren",
+   "text": "Grenzfälle · 17 von 30 abgeschlossen, Integrationen prüfen",
    "pr": "",
    "issue": "SX:635",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 50
+   "prozent": 57
   },
   {
    "thema": "scx, der neue Kernel",
@@ -58,11 +58,11 @@
   {
    "thema": "scx, der neue Kernel",
    "text": "Sweep · Letzten Ringfall bei sehr kleinem Knick lösen",
-   "pr": "",
+   "pr": "SX:2324",
    "issue": "SX:753",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 5
   },
   {
    "thema": "scx, der neue Kernel",
@@ -174,15 +174,6 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "PMI · Zeichnungstexte nach der Umsetzung prüfen",
-   "pr": "SC:42932",
-   "issue": "SC:36627",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 95
-  },
-  {
-   "thema": "PMI und Zeichnungen",
    "text": "Zeichnung · Falt- und Pressverbindungen kennzeichnen",
    "pr": "SC:42933",
    "issue": "SC:37704",
@@ -207,15 +198,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP · Nach der Konfliktlösung Ebenenzuordnung prüfen",
-   "pr": "SC:42883",
-   "issue": "SC:42359",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 98
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -555,6 +537,14 @@
   },
   {
    "thema": "PMI und Zeichnungen",
+   "text": "Gezeichnete Maße · Leser und Engine prüfen",
+   "pr": "SC:42932",
+   "wartet": "Nach #42882 mit passendem Cache",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
    "text": "Änderungslisten auf Zeichnungen prüfen",
    "pr": "SC:40806",
    "wartet": "Konflikt mit main und Entscheidung zu Plugin-Befehlen",
@@ -600,6 +590,14 @@
    "wartet": "Nach den bearbeitbaren SCX-Aufgaben",
    "wer": "Codex",
    "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP-Ebenen · Import und Ordner nach Konfliktlösung prüfen",
+   "pr": "SC:42883",
+   "wartet": "Nach #42882 mit passendem Cache",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -882,9 +880,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 10,
+     "prozent": 15,
      "reset": "2027-01-04 01:11",
-     "stand": "2026-12-28 10:24"
+     "stand": "2026-12-28 10:51"
     }
    },
    "anbieter": "OpenAI"
