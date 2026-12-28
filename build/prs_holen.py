@@ -6,8 +6,10 @@ def g(q):
     while True:
         a=['gh','api','graphql','-f','query='+Q,'-f','q='+q]+(['-f','c='+c] if c else [])
         r=subprocess.run(a,capture_output=True,text=True)
-        try: d=json.loads(r.stdout)['data']['search']
-        except Exception: print('ERR',q,r.stdout[:200],r.stderr[:200]); return out
+        answer=json.loads(r.stdout)
+        if r.returncode or answer.get('errors'):
+            raise RuntimeError('Unvollständige GitHub-Abfrage ' + q)
+        d=answer['data']['search']
         out+=[n for n in d['nodes'] if n]
         if not d['pageInfo']['hasNextPage']: return out
         c=d['pageInfo']['endCursor']

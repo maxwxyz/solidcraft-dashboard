@@ -1,24 +1,6 @@
 {
- "stand": "28.12.2026, 17:56",
+ "stand": "28.12.2026, 18:11",
  "laeuft": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Kreisscheibe entlang einer offenen Freiformkurve einlesen",
-   "pr": "SX:2358",
-   "issue": "SX:1024",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 20
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Exakte Kegelfläche einer Fase mit Genauigkeitsnachweis exportieren",
-   "pr": "SX:2347",
-   "issue": "SX:1699",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 90
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "STEP · PMI ohne angegebene Norm korrekt exportieren und Verlust melden",
@@ -30,30 +12,30 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP · Part-21-Verweise über bereitgestellte Dateien auflösen",
-   "pr": "SX:2357",
-   "issue": "SX:931",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 5
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Doppelte Lageverweise bei Spleißverbotszonen prüfen",
-   "pr": "SX:2337",
-   "issue": "SX:936",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 5
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Prüfen, ob ein defekter Verweis eine fremde Fläche versteckt oder färbt",
-   "pr": "",
-   "issue": "SX:939",
+   "text": "STEP · Verlust des Netzbezugs bei mehreren Volumina prüfen",
+   "pr": "SX:2355",
+   "issue": "SX:2346",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Grenzfälle · 23 von 30 abgeschlossen, Integrationen prüfen",
+   "pr": "",
+   "issue": "SX:635",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 77
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Unbeteiligte Flächen vor fehlerhaften Farb- und Sichtbarkeitszuweisungen schützen",
+   "pr": "SX:2360",
+   "issue": "SX:939",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -62,7 +44,7 @@
    "issue": "SC:42373",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 5
+   "prozent": 60
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -217,22 +199,6 @@
    "text": "Zahnräder · Editierbare Konstruktionsparameter verlustfrei speichern",
    "pr": "SX:2321",
    "wartet": "Brett prüft zuerst die Felder, danach Speicherung und Funktionstests",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Grenzfälle · 17 von 30 abgeschlossen, Integrationen prüfen",
-   "pr": "SX:635",
-   "wartet": "13 Teilfälle offen · Integrationen und ursprüngliche Beispiele prüfen",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Kanten und geänderte Auswahltypen bei Editionswechseln prüfen",
-   "pr": "SX:2346",
-   "wartet": "Zweiter Teil nach #2355 · Zuordnung und Umfang vor eigenem Draft klären",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -589,9 +555,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 39,
+     "prozent": 45,
      "reset": "2027-01-04 01:11",
-     "stand": "2026-12-28 16:45"
+     "stand": "2026-12-28 17:58"
     }
    },
    "anbieter": "OpenAI"
