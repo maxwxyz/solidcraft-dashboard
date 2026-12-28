@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 20:52",
+ "stand": "28.12.2026, 21:05",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -21,12 +21,30 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Recherche · Laufzeit der Ringnut bei 4,5 und 5 mm im Release-Profil",
-   "pr": "",
+   "text": "Ringnut · Kosten der Abstandsprüfung auf der Torusfläche senken",
+   "pr": "SX:2389",
    "issue": "SX:2385",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 25
+   "prozent": 40
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vernähen · Kante und Endpunkte bei genauem Grenzabstand gemeinsam verbinden",
+   "pr": "SX:2388",
+   "issue": "SX:2386",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Historie · Koinzidenzziele im Ergebniskörper prüfen, vierter Commit in #2382",
+   "pr": "SX:2382",
+   "issue": "SX:2387",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
@@ -41,7 +59,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Recherche · SCX-Grenztests, Historie und Nähtoleranzen",
    "pr": "",
-   "issue": "SX:704 SX:2386 SX:2387",
+   "issue": "SX:704",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 32
