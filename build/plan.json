@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 12:09",
+ "stand": "28.12.2026, 12:12",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -12,16 +12,7 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP · Kreisscheibe entlang elliptischer Bahn einlesen",
-   "pr": "SX:2303",
-   "issue": "SX:1024",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 95
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "QIF · Regelrollen und Ressourcen je Methode erhalten",
+   "text": "QIF · Regelrollen und Ressourcen je Methode getrennt lesen",
    "pr": "",
    "issue": "SX:1987",
    "wer": "Codex",
@@ -89,7 +80,7 @@
    "issue": "SC:37704",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 45
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -674,9 +665,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 21,
+     "prozent": 23,
      "reset": "2027-01-04 01:11",
-     "stand": "2026-12-28 12:00"
+     "stand": "2026-12-28 12:10"
     }
    },
    "anbieter": "OpenAI"
