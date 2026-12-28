@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 05:32",
+ "stand": "28.12.2026, 05:58",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -27,6 +27,15 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Gespeicherte Kollisionsentscheidungen beim Löschen von Kopien prüfen",
+   "pr": "SC:41585",
+   "issue": "SC:41583",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 92
   }
  ],
  "warteschlange": [
@@ -565,14 +574,6 @@
    "wartet": "PMI, STEP und Inspect zuerst",
    "wer": "Codex",
    "wo": "Cloud"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Gespeicherte Kollisionsentscheidung beim Löschen behalten",
-   "pr": "SC:41585",
-   "wartet": "Freigabe zur Integration des Hauptzweigs ausstehend",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
   },
   {
    "thema": "Ansicht, Navigation und Farben",
