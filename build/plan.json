@@ -1,15 +1,6 @@
 {
- "stand": "28.12.2026, 20:01",
+ "stand": "28.12.2026, 20:38",
  "laeuft": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Zuordnung bei mehreren Volumina und erneutem Export prüfen",
-   "pr": "SX:2355",
-   "issue": "SX:2346",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 75
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Historie · Teilstücke prüfen, reservierte Nummern erhalten und Geltungsbereich der IDs klären",
@@ -18,6 +9,24 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 8
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Fasen und ungleiche Radien bei 9,90 mm Versatz",
+   "pr": "SX:2379 SX:2380",
+   "issue": "SX:649",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 90
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Recherche · SCX-Grenztests, Historie und Ringnut im Case Lab",
+   "pr": "",
+   "issue": "SX:704 SX:2383",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 12
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -54,6 +63,24 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 65
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Mehrere Referenzen gemeinsam reparieren und Änderungen zurücknehmen",
+   "pr": "SC:43307",
+   "issue": "SC:39270",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Letzte gültige Auswahl bei verlorenen Referenzen anzeigen",
+   "pr": "SC:43306",
+   "issue": "SC:43281",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
   }
  ],
  "warteschlange": [
@@ -94,14 +121,6 @@
    "text": "Alle eigenen offenen SCX-Issues nach Claims und vorhandenen PRs abarbeiten",
    "pr": "",
    "wartet": "Zuteilung und Höchstzahl prüfen",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Verbleibende Fälle des Kernel-Sammlers abgleichen",
-   "pr": "SX:704",
-   "wartet": "#723 integriert · offene Einzelaufgaben prüfen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -190,6 +209,14 @@
    "text": "Grenzfälle · 23 von 30 abgeschlossen, Integrationen prüfen",
    "pr": "SX:635",
    "wartet": "7 Teilfälle offen · Integrationen und ursprüngliche Beispiele prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Kanten und geänderte Auswahltypen bei Editionswechseln prüfen",
+   "pr": "SX:2346",
+   "wartet": "Zweiter Teil nach #2355 · Zuordnung und Umfang vor eigenem Draft klären",
    "wer": "Codex",
    "wo": "Cloud"
   },
