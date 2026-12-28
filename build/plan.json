@@ -1,6 +1,15 @@
 {
- "stand": "28.12.2026, 10:56",
+ "stand": "28.12.2026, 11:45",
  "laeuft": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Pin-Dateien · Widersprüchliche Einträge ohne Datenverlust ablehnen",
+   "pr": "SX:2331",
+   "issue": "SX:1005",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "CADIR · Byteposition des doppelten Schlüssels melden",
@@ -9,6 +18,15 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Winkelart von Verbundlagen beim Lesen und Schreiben bewahren",
+   "pr": "SX:2330",
+   "issue": "SX:1023",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
   },
   {
    "thema": "scx, der neue Kernel",
@@ -39,21 +57,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Netz am Verrundungsende mit Radius null",
-   "pr": "SX:943",
-   "issue": "SX:700",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "STEP · Konstruktionsdaten von Grundkörpern vor dem Export prüfen",
    "pr": "SX:2318",
    "issue": "SX:705",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 12
   },
   {
    "thema": "scx, der neue Kernel",
@@ -62,16 +71,7 @@
    "issue": "SX:753",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 5
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Vollrundung an Keil und Ring",
-   "pr": "SX:839",
-   "issue": "SX:669",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 90
+   "prozent": 35
   },
   {
    "thema": "scx, der neue Kernel",
@@ -85,38 +85,20 @@
   {
    "thema": "scx, der neue Kernel",
    "text": "Part 21 · Anker und Verweise ohne Dateizugriff auflösen",
-   "pr": "",
+   "pr": "SX:2329",
    "issue": "SX:931",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Scanpunkte mit Platzierung schreiben und zurücklesen",
-   "pr": "SX:2312",
-   "issue": "SX:932",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Freie Ebenen, Achsen und Punkte je Teil exportieren",
-   "pr": "SX:2315",
-   "issue": "SX:933",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 12
+   "prozent": 15
   },
   {
    "thema": "scx, der neue Kernel",
    "text": "STEP PMI · GPS-Filter mit Einheiten und Parameterreihenfolge einlesen",
-   "pr": "",
+   "pr": "SX:2328",
    "issue": "SX:937",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
@@ -126,15 +108,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Lokale Spline-Verfeinerung und Parameterabbildung prüfen",
-   "pr": "SX:2320",
-   "issue": "SX:939",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 5
   },
   {
    "thema": "scx, der neue Kernel",
@@ -161,16 +134,7 @@
    "issue": "SX:971",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI · Modellbezüge und geordnete Bezugssysteme",
-   "pr": "SC:42913",
-   "issue": "SC:36551",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 97
+   "prozent": 75
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -197,7 +161,7 @@
    "issue": "SC:42876",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 100
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -206,7 +170,7 @@
    "issue": "SC:42369",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 10
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -215,7 +179,7 @@
    "issue": "SC:42873",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 10
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -224,7 +188,7 @@
    "issue": "SC:42895",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 10
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
@@ -246,12 +210,12 @@
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
-   "text": "Presspassung · Herleitung und Kontaktbild",
+   "text": "Presspassung · Flächenlimit, Kontaktdicke und kleine Überdeckungen prüfen",
    "pr": "FC:1799",
    "issue": "FC:1780",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 85
   }
  ],
  "warteschlange": [
@@ -321,22 +285,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "CADIR-Fehlerort und Dokumentation der Flächenherkunft",
-   "pr": "SX:1021 SX:1022",
-   "wartet": "Nach bisherigen SCX-Aufträgen · getrennte Claims prüfen",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Faserlagen und Rohre entlang freier Leitkurven",
-   "pr": "SX:1023 SX:1024",
-   "wartet": "Nach bisherigen SCX-Aufträgen · getrennte Claims prüfen",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "PMI · zylindrische und sphärische Einheitsflächen und untypisierte Angaben",
    "pr": "SX:423",
    "wartet": "Nach #855 weitere freie Teilaufgaben prüfen",
@@ -356,22 +304,6 @@
    "text": "Geneigtes Ende · ursprüngliche Grenzfälle abgleichen",
    "pr": "SX:982",
    "wartet": "Zwei Korrekturen bei den Maintainern auf dem Integrationszweig",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Versuchsmodelle · Zwischenspeicher und obere Abstandsschranke",
-   "pr": "SX:969 SX:971",
-   "wartet": "Laut Maintainer erst nach produktivem Code",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Netz bei 179,999° · doppelte Fläche im Testfall nachprüfen",
-   "pr": "SX:964",
-   "wartet": "Korrektur auf dem Integrationszweig in Arbeit",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -520,20 +452,12 @@
    "wo": "Cloud"
   },
   {
-   "thema": "scx, der neue Kernel",
-   "text": "Pin-Dateien · Widersprüchliche Einträge ohne Datenverlust ablehnen",
-   "pr": "SX:1005",
-   "wartet": "Nach Abschluss eines laufenden Auftrags anfragen",
+   "thema": "PMI und Zeichnungen",
+   "text": "PMI · Bezugssysteme und Lesezugriffe prüfen",
+   "pr": "SC:42913",
+   "wartet": "Nach #42882 mit passendem Cache",
    "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Winkelart von Verbundlagen beim Lesen und Schreiben bewahren",
-   "pr": "SX:1023",
-   "wartet": "Nach Abschluss eines laufenden Auftrags anfragen",
-   "wer": "Codex",
-   "wo": "Cloud"
+   "wo": "Intel-MacBook"
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -646,6 +570,30 @@
    "wartet": "Nach PMI in der Reihenfolge des Dashboards",
    "wer": "Codex",
    "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP XML: keep each inspection result linked to its measurement (#42873)",
+   "pr": "SC:42970",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
+   "wer": "Claude",
+   "wo": "offen"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP: report duplicate uncertainty names in one context on import and export (#42895)",
+   "pr": "SC:42967",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
+   "wer": "Claude",
+   "wo": "offen"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP import: keep the order and branches of work instructions (#42369)",
+   "pr": "SC:42966",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
+   "wer": "Claude",
+   "wo": "offen"
   },
   {
    "thema": "Transform, Move und Align",
@@ -880,9 +828,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 15,
+     "prozent": 18,
      "reset": "2027-01-04 01:11",
-     "stand": "2026-12-28 10:51"
+     "stand": "2026-12-28 11:36"
     }
    },
    "anbieter": "OpenAI"
