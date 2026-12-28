@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 12:44",
+ "stand": "28.12.2026, 13:05",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -44,7 +44,7 @@
    "issue": "SX:937",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 15
+   "prozent": 85
   },
   {
    "thema": "scx, der neue Kernel",
@@ -125,7 +125,7 @@
    "issue": "SC:42353",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 15
+   "prozent": 45
   },
   {
    "thema": "STEP AP242 und Austausch",
