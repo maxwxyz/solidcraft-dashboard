@@ -1,18 +1,9 @@
 {
- "stand": "28.12.2026, 18:23",
+ "stand": "28.12.2026, 18:54",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP · PMI ohne angegebene Norm korrekt exportieren und Verlust melden",
-   "pr": "SX:2359",
-   "issue": "SX:2344",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 5
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Verlust des Netzbezugs bei mehreren Volumina prüfen",
+   "text": "STEP · Rückmeldung zum privaten Patch für mehrere Volumina ausstehend",
    "pr": "SX:2355",
    "issue": "SX:2346",
    "wer": "Codex",
@@ -20,37 +11,10 @@
    "prozent": 0
   },
   {
-   "thema": "scx, der neue Kernel",
-   "text": "Grenzfälle · 23 von 30 abgeschlossen, Integrationen prüfen",
-   "pr": "",
-   "issue": "SX:635",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 77
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Überlappende Rundungen bei 9,40 und 9,49 mm über feste Zylindernähte führen",
-   "pr": "SX:2365",
-   "issue": "SX:649",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 5
-  },
-  {
    "thema": "PMI und Zeichnungen",
    "text": "PMI · Filteränderung nur der betroffenen Prüfung zuordnen",
    "pr": "SC:43180",
    "issue": "SC:42373",
-   "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 60
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "AP242 · Quellen, Anwendbarkeit und öffentliche Nachweise überprüfen",
-   "pr": "",
-   "issue": "SC:42353",
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 60
@@ -196,6 +160,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Grenzfälle · 23 von 30 abgeschlossen, Integrationen prüfen",
+   "pr": "SX:635",
+   "wartet": "7 Teilfälle offen · Integrationen und ursprüngliche Beispiele prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Tangentiale Kontakte weit vom Ursprung prüfen",
    "pr": "SX:959",
    "wartet": "Vorarbeit #800 integriert · Maintainer übernehmen Konflikt und Gegenproben",
@@ -206,7 +178,15 @@
    "thema": "scx, der neue Kernel",
    "text": "Exakte Kegelschnitte und flache Kuppeln gegen die Körperauflösung prüfen",
    "pr": "SX:945",
-   "wartet": "Stand 775807d29f bestätigt · Grenzfälle und vollständiger Test bei den Maintainern",
+   "wartet": "Stand 775807d29f liegt bei den Maintainern · Prüfung noch nicht begonnen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Rundungen über feste Nähte · vier Versätze abgleichen",
+   "pr": "SX:2365",
+   "wartet": "Review und Integration · Fasen und ungleiche Radien bei 9,90 mm bleiben offen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -321,6 +301,14 @@
    "wartet": "Nach PMI in der Reihenfolge des Dashboards",
    "wer": "Codex",
    "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "AP242 · Anwendbarkeit der Hüllbedingung R27 prüfen",
+   "pr": "SC:42353",
+   "wartet": "Frei zugänglicher Primärbeleg zu Geltungsbereich und Ausnahmen fehlt",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
   },
   {
    "thema": "Transform, Move und Align",
@@ -563,9 +551,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 47,
+     "prozent": 48,
      "reset": "2027-01-04 01:11",
-     "stand": "2026-12-28 18:20"
+     "stand": "2026-12-28 18:43"
     }
    },
    "anbieter": "OpenAI"
