@@ -1,41 +1,23 @@
 {
- "stand": "28.12.2026, 00:21",
+ "stand": "28.12.2026, 01:08",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Ungültige Schwerpunktkoordinaten erkennen",
-   "pr": "SX:1048",
-   "issue": "SX:1004",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 15
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Schalen ohne Flächen im Testhelfer unterscheiden",
-   "pr": "SX:1049",
-   "issue": "SX:1036",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 15
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Umbenannte Pakete bei der Schichtprüfung erkennen",
-   "pr": "SX:1050",
-   "issue": "SX:1037",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 15
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Unterschiedliche Eingabegrößen vor dem Leistungstest erkennen",
+   "text": "Doppelte Fallnamen vor dem Aktualisieren erkennen",
    "pr": "",
-   "issue": "SX:1038",
+   "issue": "SX:1005",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Letzte gültige Datei beim Reduzieren erhalten",
+   "pr": "SX:1064",
+   "issue": "SX:1034",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
@@ -62,46 +44,36 @@
    "issue": "SX:645",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 40
+   "prozent": 85
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Schraubflächen · sechs Fehler bei Auslauf, Spule und Verrundung beheben",
-   "pr": "SX:972",
-   "issue": "SX:742",
+   "text": "Vernetzung einer Nullradiusspitze · Zeit- und Speicherbedarf untersuchen",
+   "pr": "SX:943",
+   "issue": "SX:700",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 85
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Kegelschnitte · Dateien wiederhergestellt, Grenztests und Lint",
+   "text": "Exakte Kegelschnitte · zwölf fehlgeschlagene Prüfungen abgleichen",
    "pr": "SX:945",
    "issue": "SX:743",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 80
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Aufgezeichnete Aufrufe mit doppelten Rollen ablehnen",
-   "pr": "SX:1046",
-   "issue": "SX:995",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 80
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Letzte gültige Aufzeichnung bei Schreibfehlern erhalten",
-   "pr": "SX:1047",
-   "issue": "SX:996",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
   }
  ],
  "warteschlange": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Unterschiedliche Eingabegrößen vor dem Leistungstest erkennen",
+   "pr": "SX:1038",
+   "wartet": "Draft-Anlage wartet auf die Bestätigung von GitHub. Kein zweiter Versuch bei laufender Anfrage.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Vollrundung an Keil und Ring in die gemeinsame Funktion einbinden",
@@ -272,30 +244,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Doppelte Fallnamen beim Aufzeichnen von Vergleichsdaten",
-   "pr": "SX:1005",
-   "wartet": "Mit #1004 im gemeinsamen Verzeichnis abstimmen",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Letzten gültigen Testfall beim Reduzieren erhalten",
-   "pr": "SX:1034",
-   "wartet": "Nach den laufenden Korrekturen · Claim prüfen",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Nullradius an der Spitze · Nachweis für R20 und R30 abholen",
-   "pr": "SX:943",
-   "wartet": "Funktionstest läuft · vor Ready prüfen",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Tangentialkontakt · vier Befunde fern vom Ursprung beheben",
    "pr": "SX:959",
    "wartet": "Fehlerprotokoll übermittelt · Rückmeldung ausstehend",
@@ -328,9 +276,33 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Recherche · Feldmodelle und Rotor · Veröffentlichungen abschließend prüfen",
-   "pr": "SX:969 SX:971 SX:172",
-   "wartet": "GitHub-Aufruf blockiert · Rückgabe und Doppelprüfung ausstehend",
+   "text": "Schraubflächen und Spulen · Kombination mit gespiegeltem Gewinde prüfen",
+   "pr": "SX:972",
+   "wartet": "Sechs Befunde behoben · Integration bei den Maintainern",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Aufzeichnungen · Rollen und Dateierhalt nachprüfen",
+   "pr": "SX:1046 SX:1047",
+   "wartet": "Nach Integration durch die Maintainer",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Schwerpunkte und Schalentopologie · Grenzfälle abgleichen",
+   "pr": "SX:1048 SX:1049",
+   "wartet": "Nach Integration durch die Maintainer",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Manifestprüfung · offene Review-Hinweise abgleichen",
+   "pr": "SX:1050",
+   "wartet": "Nach Integration durch die Maintainer",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -663,9 +635,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 70,
+     "prozent": 71,
      "reset": "2027-01-02 23:52",
-     "stand": "2026-12-28 00:13"
+     "stand": "2026-12-28 00:56"
     }
    },
    "anbieter": "OpenAI"

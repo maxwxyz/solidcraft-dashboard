@@ -42,6 +42,7 @@ Rippen und Stege|Endbedingungen, Wandaufbau und Ecken||36490-36498 36517 36518 3
 Verrundung und Formteile|Übergänge, Formschrägen und Fertigungsgeometrie||36397 36419 36462 36557 36768 37693-37695
 Schnittanalyse|Schnittebenen, Ausrichtung, Bearbeitung und Schnittdarstellung|39276|36392 37678 37679 37734 40153 40154 40895 40896
 Schwerpunkt und Trägheit|Trägheit, Masse und Querschnittswerte|39276|36623 37691 37735
+SCX · Prototypen und Feldmodelle|Fünf Studien zu Körperkopien, Abstandsschranken, Grafikprozessoren, gespeicherten Vorschauen und bewegten Bauteilen|SX:172|SX:969 SX:971
 SCX · Prüfinfrastruktur|Zwölf Werkzeuge geprüft. Rollen, Aufzeichnungen, Messwerte, Reduktion, Topologie, Abhängigkeiten und Durchsatz||SX:995 SX:996 SX:1004 SX:1005 SX:1034 SX:1036-1038
 SCX · Diagnose und Modellhistorie|Fehlerort im CADIR-Modell und Herkunft geteilter Flächen nach dem Zusammenführen|SX:175|SX:1021 SX:1022
 SCX · Zahnradparameter|Zuständigkeit für gespeicherte Zahnradparameter und erneute Erzeugung beim Ändern der Bohrung||SX:1025
