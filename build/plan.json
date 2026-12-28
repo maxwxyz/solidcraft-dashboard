@@ -1,19 +1,10 @@
 {
- "stand": "28.12.2026, 13:05",
+ "stand": "28.12.2026, 13:26",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP · Winkelart von Verbundlagen beim Lesen und Schreiben bewahren",
-   "pr": "SX:2330",
-   "issue": "SX:1023",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 100
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "QIF · Regelrollen und Ressourcen je Methode getrennt lesen",
-   "pr": "",
+   "pr": "SX:2333",
    "issue": "SX:1987",
    "wer": "Codex",
    "wo": "Cloud",
@@ -62,7 +53,7 @@
    "issue": "SX:940",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 22
+   "prozent": 85
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -93,21 +84,12 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "Zeichnung · Falt- und Pressverbindungen kennzeichnen",
-   "pr": "SC:42933",
-   "issue": "SC:37704",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 80
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI · Prüfbericht und Offlinevergleich testen",
+   "text": "PMI · Versionsvergleich und Fingerabdruck der Datei prüfen",
    "pr": "SC:42882",
    "issue": "SC:42237",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 97
+   "prozent": 85
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -125,25 +107,16 @@
    "issue": "SC:42353",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 45
+   "prozent": 50
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP E4 · Reihenfolge und Verzweigungen von Arbeitsschritten erhalten",
-   "pr": "SC:42966",
-   "issue": "SC:42369",
+   "text": "STEP · Drei Fehler beim Export von Ebenen beheben",
+   "pr": "SC:42883",
+   "issue": "SC:42359",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 98
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP XML · Messung und Bewertung korrekt verknüpfen",
-   "pr": "SC:42970",
-   "issue": "SC:42873",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 100
+   "prozent": 85
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -178,7 +151,15 @@
    "thema": "scx, der neue Kernel",
    "text": "STEP · Spleißverbotsbereiche an die richtige Lage binden",
    "pr": "SX:936",
-   "wartet": "Nach #1023 im selben Lesepfad",
+   "wartet": "Zuteilung bei Brett angefragt",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "QIF · Merkmalstyp mit dem externen Prüfplan abgleichen",
+   "pr": "SX:2334",
+   "wartet": "Zuteilung bei Brett angefragt",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -328,22 +309,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Part 21 · Anker und Verweise ohne Dateizugriff auflösen",
-   "pr": "SX:2329",
-   "wartet": "Bei Brett in Prüfung · Hinweis zur Trennung von Ankereintrag und Tags",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Unzulässigen Zusatz hinter der Editionsangabe erkennen",
-   "pr": "SX:2279",
-   "wartet": "Bei Brett in Prüfung · Hinweis zur fehlenden schließenden Klammer",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Grenzfälle · 17 von 30 abgeschlossen, Integrationen prüfen",
    "pr": "SX:635",
    "wartet": "13 Teilfälle offen · Integrationen und ursprüngliche Beispiele prüfen",
@@ -352,9 +317,9 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "PMI · Bezugssysteme und Lesezugriffe prüfen",
-   "pr": "SC:42913",
-   "wartet": "Nach #42882 mit passendem Cache",
+   "text": "Zeichnung · Falt- und Pressverbindungen gezielt prüfen",
+   "pr": "SC:42933",
+   "wartet": "Nach #42882 mit passendem Cache, soweit noch nötig",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -405,22 +370,6 @@
    "wartet": "Nach den bearbeitbaren SCX-Aufgaben",
    "wer": "Codex",
    "wo": "Cloud"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI · Fehlende Prüfungen im ersten Prüfbericht erkennen",
-   "pr": "SC:42963",
-   "wartet": "Cloud übergeben · nach #42882 Bedarf der PMI-Tests gegen grüne CI prüfen",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP-Ebenen · Import und Ordner nach Konfliktlösung prüfen",
-   "pr": "SC:42883",
-   "wartet": "Nach #42882 mit passendem Cache",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -703,9 +652,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 24,
+     "prozent": 25,
      "reset": "2027-01-04 01:11",
-     "stand": "2026-12-28 12:42"
+     "stand": "2026-12-28 13:12"
     }
    },
    "anbieter": "OpenAI"
