@@ -1,11 +1,20 @@
 {
- "stand": "28.12.2026, 19:03",
+ "stand": "28.12.2026, 19:04",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
    "text": "STEP · Rückmeldung zum privaten Patch für mehrere Volumina ausstehend",
    "pr": "SX:2355",
    "issue": "SX:2346",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Fasen und ungleiche Radien bei 9,90 mm Bohrungsversatz getrennt prüfen",
+   "pr": "",
+   "issue": "SX:649",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
