@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 03:22",
+ "stand": "28.12.2026, 04:03",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -9,24 +9,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 27
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Tangentialkontakte · Nachweise ergänzen und Entwurf abschließen",
-   "pr": "SX:959",
-   "issue": "SX:652",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 85
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Profile, Schnitte und ebene Trimmungen · vier Review-Hinweise prüfen",
-   "pr": "SX:945",
-   "issue": "SX:743",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
   }
  ],
  "warteschlange": [
@@ -72,17 +54,9 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Gültigkeit von Schraubenkörpern bei umgekehrter Achse",
-   "pr": "SX:914",
-   "wartet": "Maintainer integrieren den Zweig",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Gewinde mit vielen Umdrehungen · Integration nachprüfen",
    "pr": "SX:951",
-   "wartet": "Korrektur auf dem Integrationszweig gemeldet",
+   "wartet": "Maintainer ergänzen Korrekturen am Integrationszweig",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -90,7 +64,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Kreiswände bis zur Spitze oder zum Grat",
    "pr": "SX:961",
-   "wartet": "Nach Integration durch die Maintainer",
+   "wartet": "Maintainer bearbeiten die letzte Korrektur",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -98,7 +72,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Kleine Volumina bei starrer Bewegung",
    "pr": "SX:913",
-   "wartet": "Nach Integration durch die Maintainer",
+   "wartet": "Prüfung bestanden · Integration angekündigt",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -106,7 +80,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Geschlossene Bohrungen und Aufsätze beim Versatz",
    "pr": "SX:955",
-   "wartet": "Nach Integration durch die Maintainer",
+   "wartet": "Prüfung bestanden · Integration angekündigt",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -122,7 +96,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Vernetzung · Arbeitsschranke und Abbruch prüfen",
    "pr": "SX:966",
-   "wartet": "Nach Integration durch die Maintainer",
+   "wartet": "Prüfung bestanden · Integration angekündigt",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -170,7 +144,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Geneigtes Ende · ursprüngliche Grenzfälle abgleichen",
    "pr": "SX:982",
-   "wartet": "Nach Integration durch die Maintainer",
+   "wartet": "Vergleich verschiedener Querschnitte und Neigungen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -186,7 +160,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Netz bei 179,999° · doppelte Fläche im Testfall nachprüfen",
    "pr": "SX:964",
-   "wartet": "Fehler gemeldet · Maintainer haben die Integration übernommen",
+   "wartet": "Korrektur auf dem Integrationszweig in Arbeit",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -194,7 +168,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Kontakt zweier Fußrundungen · Prüfung beim passenden Radius abgleichen",
    "pr": "SX:1031",
-   "wartet": "Nach Integration durch die Maintainer",
+   "wartet": "Maintainer ergänzen eine Korrektur zur Berührung",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -202,7 +176,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Viviani-Kurve · Schranken und Laufzeiten am größten Fall prüfen",
    "pr": "SX:1042",
-   "wartet": "Nach Messung und Integration durch die Maintainer",
+   "wartet": "Zuerst Abstandsschranke, danach Laufzeitvergleich",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -242,7 +216,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Eingabegrößen vor Zeitmessungen vergleichen",
    "pr": "SX:1067",
-   "wartet": "Bench-Tests und Integration bei den Maintainern",
+   "wartet": "Bench-Tests bestanden · Integration angekündigt",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -258,7 +232,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Streifenhöhe bei unveränderter Ringnaht prüfen",
    "pr": "SX:1041",
-   "wartet": "Integration bei den Maintainern",
+   "wartet": "Exakter Nachweis schmaler Streifen wird geprüft",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -266,7 +240,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Vollrundung am Rohrende mit versetzten Ringnähten prüfen",
    "pr": "SX:1028",
-   "wartet": "Integration bei den Maintainern",
+   "wartet": "Prüfung weiterer Wandstärken und Nahtwinkel",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -288,9 +262,25 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Tangentialkontakt · Teilabdeckung an Knoten nachprüfen",
+   "pr": "SX:959",
+   "wartet": "Alle aktiven Prüfungen grün · Rückmeldung zur Veröffentlichung ausstehend",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kleine Kegelschnitte · Profile, Schnitte und erhaltene Ränder unterscheiden",
+   "pr": "SX:945",
+   "wartet": "Vier Hinweise geklärt · aktuelle Prüfungen und Integration",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Taschenboden bei tausendfacher Skalierung · acht Übergänge",
    "pr": "SX:858",
-   "wartet": "Vollständiger Testlauf am neuen Stand",
+   "wartet": "Testlauf nach der Korrektur am Kreisquerschnitt",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -299,6 +289,62 @@
    "text": "Verrundung bis Radius null · Funktionsnachweis für fünf Radien",
    "pr": "SX:943",
    "wartet": "Konflikt mit #934 · Freigabe zur Integration ausstehend",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Überlappende Rundungen · Nahtabhängigkeit bei 9,4 und 9,49 mm Versatz",
+   "pr": "SX:649",
+   "wartet": "Ursprungsfälle integriert · Restfall laut Maintainer offen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Leicht geneigte Quader · Ergebnisse fern vom Ursprung abgleichen",
+   "pr": "SX:967",
+   "wartet": "Maintainer prüfen Größen, Positionen und Winkel",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Tangentialkontakt von Kugel und Platte · Nahtwinkel prüfen",
+   "pr": "SX:944",
+   "wartet": "Korrektur bei den Maintainern",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Rundung nahe der Ecke · Rückläufer unterscheiden",
+   "pr": "SX:973",
+   "wartet": "Gegenprobe beim Maintainer",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Halbkugel, Kegelspitze und Torus · nach Integration prüfen",
+   "pr": "SX:952 SX:968 SX:957",
+   "wartet": "Prüfungen bestanden · Integration angekündigt",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Dünne Wände · Rundungsschranken prüfen",
+   "pr": "SX:963",
+   "wartet": "Korrigierte Fassung in Prüfung",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kugeldom und gefaltete Fläche unterscheiden",
+   "pr": "SX:915",
+   "wartet": "Vergleich der Korrektur mit dem Hauptzweig",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -639,9 +685,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 3,
+     "prozent": 4,
      "reset": "2027-01-04 01:11",
-     "stand": "2026-12-28 03:11"
+     "stand": "2026-12-28 04:02"
     }
    },
    "anbieter": "OpenAI"
