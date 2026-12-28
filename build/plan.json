@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 18:11",
+ "stand": "28.12.2026, 18:21",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -27,15 +27,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 77
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Unbeteiligte Flächen vor fehlerhaften Farb- und Sichtbarkeitszuweisungen schützen",
-   "pr": "SX:2360",
-   "issue": "SX:939",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -116,9 +107,9 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Geneigtes Ende · ursprüngliche Grenzfälle abgleichen",
+   "text": "Drehen und Entformen bis zur gegenüberliegenden Kante",
    "pr": "SX:982",
-   "wartet": "Zwei Korrekturen bei den Maintainern auf dem Integrationszweig",
+   "wartet": "Korrekturen bei den Maintainern · Vergleich mit main und erneutes Review",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -140,17 +131,17 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Streifenhöhe bei unveränderter Ringnaht prüfen",
+   "text": "Stützenfuß an der Plattenkante bei schmalen Streifen verrunden",
    "pr": "SX:1041",
-   "wartet": "Exakter Nachweis schmaler Streifen wird geprüft",
+   "wartet": "Review und Tests bestanden · Integration durch Maintainer ausstehend",
    "wer": "Codex",
    "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Vollrundung am Rohrende mit versetzten Ringnähten prüfen",
+   "text": "Rohrende mit versetzten Zylindernähten voll verrunden",
    "pr": "SX:1028",
-   "wartet": "Prüfung weiterer Wandstärken und Nahtwinkel",
+   "wartet": "Review und Tests bestanden · Integration durch Maintainer ausstehend",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -164,17 +155,17 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Überlappende Rundungen · Nahtabhängigkeit bei 9,4 und 9,49 mm Versatz",
+   "text": "Überlappende Rundungen · Nahtabhängigkeit bei 9,40 und 9,49 mm Versatz",
    "pr": "SX:649",
-   "wartet": "Ursprungsfälle integriert · Restfall laut Maintainer offen",
+   "wartet": "Ursprungsfälle integriert · Brett um Zuteilung des Restfalls gebeten",
    "wer": "Codex",
    "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Leicht geneigte Quader · Ergebnisse fern vom Ursprung abgleichen",
+   "text": "Fast parallele Quader · Lage dünner Streifen bestimmen",
    "pr": "SX:967",
-   "wartet": "Maintainer prüfen Größen, Positionen und Winkel",
+   "wartet": "Maintainer korrigieren die Seitenprüfung nach Rückschritt bei Flächenverschiebungen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -199,6 +190,22 @@
    "text": "Zahnräder · Editierbare Konstruktionsparameter verlustfrei speichern",
    "pr": "SX:2321",
    "wartet": "Brett prüft zuerst die Felder, danach Speicherung und Funktionstests",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Tangentiale Kontakte weit vom Ursprung prüfen",
+   "pr": "SX:959",
+   "wartet": "Vorarbeit #800 integriert · Maintainer übernehmen Konflikt und Gegenproben",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Exakte Kegelschnitte und flache Kuppeln gegen die Körperauflösung prüfen",
+   "pr": "SX:945",
+   "wartet": "Stand 775807d29f bestätigt · Grenzfälle und vollständiger Test bei den Maintainern",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -555,9 +562,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 45,
+     "prozent": 47,
      "reset": "2027-01-04 01:11",
-     "stand": "2026-12-28 17:58"
+     "stand": "2026-12-28 18:20"
     }
    },
    "anbieter": "OpenAI"
