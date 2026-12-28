@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 20:38",
+ "stand": "28.12.2026, 20:52",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -12,6 +12,24 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Case Lab · Ringnut mit offenen Rändern, Fase oder Rundung",
+   "pr": "SX:2384",
+   "issue": "SX:2383",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 35
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Recherche · Laufzeit der Ringnut bei 4,5 und 5 mm im Release-Profil",
+   "pr": "",
+   "issue": "SX:2385",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 25
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Fasen und ungleiche Radien bei 9,90 mm Versatz",
    "pr": "SX:2379 SX:2380",
    "issue": "SX:649",
@@ -21,12 +39,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Recherche · SCX-Grenztests, Historie und Ringnut im Case Lab",
+   "text": "Recherche · SCX-Grenztests, Historie und Nähtoleranzen",
    "pr": "",
-   "issue": "SX:704 SX:2383",
+   "issue": "SX:704 SX:2386 SX:2387",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 12
+   "prozent": 32
   },
   {
    "thema": "PMI und Zeichnungen",
