@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 02:36",
+ "stand": "28.12.2026, 03:22",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -12,12 +12,21 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Verrundung bis Radius null · Arbeitsbudget der Vernetzung prüfen",
-   "pr": "SX:943",
-   "issue": "SX:700",
+   "text": "Tangentialkontakte · Nachweise ergänzen und Entwurf abschließen",
+   "pr": "SX:959",
+   "issue": "SX:652",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 85
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Profile, Schnitte und ebene Trimmungen · vier Review-Hinweise prüfen",
+   "pr": "SX:945",
+   "issue": "SX:743",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
   }
  ],
  "warteschlange": [
@@ -25,7 +34,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Vollrundung an Keil und Ring in die gemeinsame Funktion einbinden",
    "pr": "SX:839",
-   "wartet": "#727 ist integriert · Konflikt mit main",
+   "wartet": "#727 integriert · Freigabe zur Konfliktauflösung offen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -241,7 +250,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Erhalt der letzten gültigen Eingabe verifizieren",
    "pr": "SX:1064",
-   "wartet": "Nach Integration · lange Dateinamen und separate Fuzz-Tests",
+   "wartet": "Gegenproben vom Maintainer zugesagt · Integration prüfen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -279,25 +288,17 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Tangentialkontakt · Teilabdeckung an Knoten nachprüfen",
-   "pr": "SX:959",
-   "wartet": "Vollständiger Testlauf am neuen Stand",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Kleine Kegelschnitte · Profile, Schnitte und erhaltene Ränder unterscheiden",
-   "pr": "SX:945",
-   "wartet": "Vollständiger Testlauf am neuen Stand",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Taschenboden bei tausendfacher Skalierung · acht Übergänge",
    "pr": "SX:858",
    "wartet": "Vollständiger Testlauf am neuen Stand",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Verrundung bis Radius null · Funktionsnachweis für fünf Radien",
+   "pr": "SX:943",
+   "wartet": "Konflikt mit #934 · Freigabe zur Integration ausstehend",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -638,9 +639,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 2,
+     "prozent": 3,
      "reset": "2027-01-04 01:11",
-     "stand": "2026-12-28 02:26"
+     "stand": "2026-12-28 03:11"
     }
    },
    "anbieter": "OpenAI"
