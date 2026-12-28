@@ -1,24 +1,6 @@
 {
- "stand": "28.12.2026, 01:08",
+ "stand": "28.12.2026, 01:51",
  "laeuft": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Doppelte Fallnamen vor dem Aktualisieren erkennen",
-   "pr": "",
-   "issue": "SX:1005",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Letzte gültige Datei beim Reduzieren erhalten",
-   "pr": "SX:1064",
-   "issue": "SX:1034",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "SCX · 30 Grenzfälle und Abnahme der Originalbeispiele koordinieren",
@@ -26,54 +8,19 @@
    "issue": "SX:635",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 20
+   "prozent": 27
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Rohrende bei versetzten Nähten an beiden Zylinderwänden verrunden",
-   "pr": "SX:1028",
-   "issue": "SX:642",
+   "text": "Knotenabdeckung an gedrehten Bohrungen bei großer Entfernung prüfen",
+   "pr": "SX:959",
+   "issue": "SX:652",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 65
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Schnitt schmaler Streifen bei unveränderter Ringnaht",
-   "pr": "SX:1041",
-   "issue": "SX:645",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 85
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Vernetzung einer Nullradiusspitze · Zeit- und Speicherbedarf untersuchen",
-   "pr": "SX:943",
-   "issue": "SX:700",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 85
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Exakte Kegelschnitte · zwölf fehlgeschlagene Prüfungen abgleichen",
-   "pr": "SX:945",
-   "issue": "SX:743",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 80
+   "prozent": 70
   }
  ],
  "warteschlange": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Unterschiedliche Eingabegrößen vor dem Leistungstest erkennen",
-   "pr": "SX:1038",
-   "wartet": "Draft-Anlage wartet auf die Bestätigung von GitHub. Kein zweiter Versuch bei laufender Anfrage.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Vollrundung an Keil und Ring in die gemeinsame Funktion einbinden",
@@ -124,14 +71,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Gedrehte Taschenradien bei tausendfacher Skalierung prüfen",
-   "pr": "SX:858",
-   "wartet": "CI-Protokoll zugestellt · Cloud-Zugriff gestört",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Gewinde mit vielen Umdrehungen · Integration nachprüfen",
    "pr": "SX:951",
    "wartet": "Korrektur auf dem Integrationszweig gemeldet",
@@ -166,7 +105,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Alle eigenen offenen SCX-Issues nach Claims und vorhandenen PRs abarbeiten",
    "pr": "",
-   "wartet": "Nach der bereits geplanten Arbeit · vor jedem Fix Claim prüfen",
+   "wartet": "Zuteilung und Höchstzahl prüfen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -220,14 +159,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Ergebnisse zu Innenberührung und Kreuzung fern vom Ursprung abgleichen",
-   "pr": "SX:651 SX:653",
-   "wartet": "Nach Integration · beide Korrekturen bei den Maintainern",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Geneigtes Ende · ursprüngliche Grenzfälle abgleichen",
    "pr": "SX:982",
    "wartet": "Nach Integration durch die Maintainer",
@@ -239,14 +170,6 @@
    "text": "Versuchsmodelle · Zwischenspeicher und obere Abstandsschranke",
    "pr": "SX:969 SX:971",
    "wartet": "Laut Maintainer erst nach produktivem Code",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Tangentialkontakt · vier Befunde fern vom Ursprung beheben",
-   "pr": "SX:959",
-   "wartet": "Fehlerprotokoll übermittelt · Rückmeldung ausstehend",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -303,6 +226,78 @@
    "text": "Manifestprüfung · offene Review-Hinweise abgleichen",
    "pr": "SX:1050",
    "wartet": "Nach Integration durch die Maintainer",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Endende Verrundung · Aufwand und Darstellungsplan prüfen",
+   "pr": "SX:943",
+   "wartet": "CI des neuen Stands und Konflikt mit main",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kleine Radien an Kegelschnitten · zwölf Gegenproben",
+   "pr": "SX:945",
+   "wartet": "Klärung der Regeln für Schnitte und Versatzkanten angefragt",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Doppelte Fallnamen in gespeicherten Prüfergebnissen",
+   "pr": "SX:1005",
+   "wartet": "Zuteilung und Rückgabe der ersten Draft-Anfrage ausstehend",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Eingabegrößen vor Zeitmessungen vergleichen",
+   "pr": "SX:1067",
+   "wartet": "Bench-Tests und Integration bei den Maintainern",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Erhalt der letzten gültigen Eingabe verifizieren",
+   "pr": "SX:1064",
+   "wartet": "Nach Integration · separater Lauf der Fuzz-Tests",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Streifenhöhe bei unveränderter Ringnaht prüfen",
+   "pr": "SX:1041",
+   "wartet": "Integration bei den Maintainern",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vollrundung am Rohrende mit versetzten Ringnähten prüfen",
+   "pr": "SX:1028",
+   "wartet": "Integration bei den Maintainern",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vollcheck der Vereinigung in 100 m Entfernung nachverfolgen",
+   "pr": "SX:651",
+   "wartet": "Schnitt behoben · eigener Restfall laut Maintainer",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Taschenboden bei tausendfacher Skalierung · Drehung und Verschiebung",
+   "pr": "SX:858",
+   "wartet": "Beide CI-Diagnosen hinterlegt · Übernahme der Werte noch offen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -635,9 +630,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 71,
-     "reset": "2027-01-02 23:52",
-     "stand": "2026-12-28 00:56"
+     "prozent": 1,
+     "reset": "2027-01-04 01:11",
+     "stand": "2026-12-28 01:41"
     }
    },
    "anbieter": "OpenAI"
