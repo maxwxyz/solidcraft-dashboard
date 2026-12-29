@@ -1,32 +1,14 @@
 {
- "stand": "29.12.2026, 01:07",
+ "stand": "29.12.2026, 01:57",
  "laeuft": [
   {
-   "thema": "scx, der neue Kernel",
-   "text": "Vollrundung · Geteilte Wand bis zur Berührung verfolgen",
-   "pr": "SX:2398",
-   "issue": "SX:669",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 65
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Extrusionen und Rotationskörper beim Schreiben erhalten",
-   "pr": "SX:2397",
-   "issue": "SX:705",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 65
-  },
-  {
    "thema": "PMI und Zeichnungen",
-   "text": "STEP · Gezeichnete PMI aus vier NIST-Dateien prüfen und fehlende Verweise melden",
-   "pr": "SC:42932",
-   "issue": "SC:36627",
+   "text": "PMI · Freien Umfang der Funktionszuordnung prüfen",
+   "pr": "",
+   "issue": "SC:36625",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 94
+   "prozent": 0
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -38,22 +20,22 @@
    "prozent": 70
   },
   {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Referenzen ersetzen · Gemeinsame Auswahlen, Körper und Vorschau korrigieren",
-   "pr": "SC:43307",
-   "issue": "SC:39270",
+   "thema": "PMI und Zeichnungen",
+   "text": "QIF · Geräte, Kalibrierdaten und Studien vor dem Draft prüfen",
+   "pr": "",
+   "issue": "SC:42896",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 80
+   "prozent": 0
   },
   {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Frühere Auswahl · Vergleich begrenzen und abbrechbar machen",
-   "pr": "SC:43306",
-   "issue": "SC:43281",
+   "thema": "Inspect",
+   "text": "Schnitte · normalen Klick auf die zweite Ebene im Test prüfen",
+   "pr": "SC:43261",
+   "issue": "SC:33461",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 80
+   "prozent": 90
   }
  ],
  "warteschlange": [
@@ -178,6 +160,14 @@
    "wo": "Cloud"
   },
   {
+   "thema": "PMI und Zeichnungen",
+   "text": "PMI · Dokumentzugriff und erneutes Laden mit gezeichnetem STEP-Text prüfen",
+   "pr": "SC:42932",
+   "wartet": "230 von 230 NIST-Texten im Reader, Konflikt mit main bleibt offen",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
    "thema": "STEP AP242 und Austausch",
    "text": "Bohrungen beim STEP-Export prüfen",
    "pr": "SC:40996",
@@ -240,22 +230,6 @@
    "wartet": "Linux-Testpaket für den aktuellen Stand fehlt",
    "wer": "Codex",
    "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Umschalt-Klick im Schnittdialog · mehrere Ebenen und Rücknahme testen",
-   "pr": "SC:43261",
-   "wartet": "Nach #43180 fehlende Logiktests auf 57287a4, keine Grafiktests auf Intel",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Gespeicherte Schnitte · fehlende Ebenen und Wiederöffnen testen",
-   "pr": "SC:43267",
-   "wartet": "Nach #43180 fehlende Logiktests auf 749524e4, keine Grafiktests auf Intel",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
   },
   {
    "thema": "Inspect",
@@ -394,6 +368,22 @@
    "wo": "Intel-MacBook"
   },
   {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Verlorene Referenzen · Vorschau, Ersetzen und Wiederöffnen testen",
+   "pr": "SC:43307",
+   "wartet": "Nach #43180 nur fehlende Tests auf 5fbeab62. Liste und Vorschau in der Cloud aufnehmen",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Frühere Auswahl · Abbruch, Auswahl und Rücknahme prüfen",
+   "pr": "SC:43306",
+   "wartet": "Nach #43180 nur fehlende Tests auf e349e0c6. Menü und Vorschau in der Cloud aufnehmen",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
    "thema": "Ansicht, Navigation und Farben",
    "text": "Look At · Zylindersegment, Vollzylinder und Bohrung dokumentieren",
    "pr": "SC:42090",
@@ -498,9 +488,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 2,
+     "prozent": 4,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 00:53"
+     "stand": "2026-12-29 01:38"
     }
    },
    "anbieter": "OpenAI"
