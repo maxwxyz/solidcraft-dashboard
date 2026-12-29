@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 10:02",
+ "stand": "29.12.2026, 10:08",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -65,6 +65,42 @@
    "prozent": 20
   },
   {
+   "thema": "Inspect",
+   "text": "Vorprüfung · Interferenz · falscher Treffer und ungeprüfte Paare",
+   "pr": "",
+   "issue": "SC:14009",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 15
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorprüfung · Interferenz · veränderter beabsichtigter Kontakt",
+   "pr": "",
+   "issue": "SC:32922",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 15
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorprüfung · Schnittanalyse · Grafikstillstand auf dem Mac",
+   "pr": "",
+   "issue": "SC:36939",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 15
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorprüfung · Schnittmessung · verweigerte Höhen",
+   "pr": "",
+   "issue": "SC:41756",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 15
+  },
+  {
    "thema": "Späte Änderungen und Baugruppen",
    "text": "Chat · Ecken beim Tabwechsel und verzögertem Versand prüfen",
    "pr": "SC:43305",
@@ -72,6 +108,15 @@
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 91
+  },
+  {
+   "thema": "Übergreifend",
+   "text": "Measure: an imported round that is not quite a torus should still show its radius",
+   "pr": "",
+   "issue": "SC:39938",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 95
   }
  ],
  "warteschlange": [
@@ -375,7 +420,7 @@
    "thema": "Inspect",
    "text": "Radius importierter Rundungen messen",
    "pr": "SC:43686",
-   "wartet": "Gezielte Prüfungen nach dem laufenden Intel-Build und Bildnachweis.",
+   "wartet": "Ready. Gezielte Prüfung nach #43644 und Bildnachweis.",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -391,7 +436,7 @@
    "thema": "Inspect",
    "text": "Schnitt beim Abschluss behalten",
    "pr": "SC:39150",
-   "wartet": "Entscheidung zum Standardverhalten und #43261 beachten.",
+   "wartet": "Cancel für die Vorschau angefragt, ohne Verhaltensänderung.",
    "wer": "Codex",
    "wo": "Cloud"
   },
