@@ -1,6 +1,15 @@
 {
- "stand": "29.12.2026, 08:01",
+ "stand": "29.12.2026, 08:09",
  "laeuft": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Zahnrad · Parameter speichern, wieder einlesen und Innen- und Außenrad neu aufbauen",
+   "pr": "SX:2321",
+   "issue": "SX:1025",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 30
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Rotorabstand bei Bewegung und Referenzwechsel prüfen",
@@ -8,7 +17,7 @@
    "issue": "SX:172",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 95
   },
   {
    "thema": "scx, der neue Kernel",
@@ -17,25 +26,25 @@
    "issue": "SX:2385",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 85
+   "prozent": 90
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP AP242 · vier parallele Prüfungen zum Austausch nach einer Änderung",
-   "pr": "",
+   "text": "STEP AP242 · Editionswechsel, Instanzfarbe, externe Dateien und ungenutzte Datensätze",
+   "pr": "SX:2464 SX:2465 SX:2466 SX:2467",
    "issue": "SX:935",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 15
   },
   {
    "thema": "Inspect",
-   "text": "Gesamtlänge von Linien und Bögen im Messfenster",
-   "pr": "SC:43688",
-   "issue": "SC:12490",
+   "text": "Recherche · Inspect · offene Befunde",
+   "pr": "",
+   "issue": "SC:39276",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 12
+   "prozent": 0
   },
   {
    "thema": "Inspect",
@@ -127,14 +136,6 @@
    "text": "Verbleibende Fälle des Kernel-Sammlers abgleichen",
    "pr": "SX:704",
    "wartet": "Nachweise für #2383 und #2385 bis #2387 sowie #2391 und #2392 nach Integration prüfen",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Zahnräder · Editierbare Konstruktionsparameter verlustfrei speichern",
-   "pr": "SX:2321",
-   "wartet": "CI grün. Feldentscheidung in #1025 am 29.12. nachgefragt. Dann Speichern, Öffnen und Neubau nach Bohrungsänderung prüfen.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -305,6 +306,14 @@
    "wartet": "Nach #40771 und #40948. Konflikt ohne Mergefreigabe",
    "wer": "Codex",
    "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Messfenster · Gesamtlänge der offenen Kette",
+   "pr": "SC:43688",
+   "wartet": "Bilder vor und nach Auswahl des dritten Elements nachreichen.",
+   "wer": "Codex",
+   "wo": "Cloud"
   },
   {
    "thema": "PMI und Zeichnungen",
