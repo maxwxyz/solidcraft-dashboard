@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 15:33",
+ "stand": "29.12.2026, 15:36",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -12,21 +12,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Versionsvergleich · Flächen und lokale Toleranzen",
-   "pr": "SC:43925",
-   "issue": "SC:42580",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 65
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Neuberechnung · Materialgruppen und Kantenwahl",
    "pr": "SC:43926",
    "issue": "SC:42580",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 45
+   "prozent": 70
   },
   {
    "thema": "scx, der neue Kernel",
