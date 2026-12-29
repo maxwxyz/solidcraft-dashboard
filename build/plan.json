@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 08:32",
+ "stand": "29.12.2026, 08:38",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -12,57 +12,21 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Vorprüfung · Verrundung · Übergang von Gerade auf Ellipse",
+   "text": "Vorprüfung · Verrundung · Kegelschale über das Wandende hinaus",
    "pr": "",
-   "issue": "SX:2400",
+   "issue": "SX:2399",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Vorprüfung · Verrundung · Führung auf glatter Kante",
+   "text": "Vorprüfung · Regressionen · Zylindergehrung und kurzer Keil",
    "pr": "",
-   "issue": "SX:2401",
+   "issue": "SX:2403",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Vorprüfung · Loft · Kegelstumpf als Fläche verdicken",
-   "pr": "",
-   "issue": "SX:2453",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Vorprüfung · Kegelring · Orientierung und Volumen nach Bewegung",
-   "pr": "",
-   "issue": "SX:2463",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Vorprüfung · Schleifenprüfung · Verschachtelung vieler Bohrungen",
-   "pr": "",
-   "issue": "SX:2468",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Inspect",
-   "text": "Radius importierter Rundungen messen",
-   "pr": "SC:43686",
-   "issue": "SC:39938",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 90
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -75,6 +39,46 @@
   }
  ],
  "warteschlange": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Schleifenprüfung · Verschachtelung vieler Bohrungen",
+   "pr": "SX:2468",
+   "wartet": "Zuteilung nach /claim durch SCX",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Verrundung · Übergang von Gerade auf Ellipse",
+   "pr": "SX:2400",
+   "wartet": "Zuteilung nach /claim durch SCX",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Verrundung · Führung auf glatter Kante",
+   "pr": "SX:2401",
+   "wartet": "Zuteilung nach /claim durch SCX",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kegelring · Orientierung und Volumen nach Bewegung",
+   "pr": "SX:2463",
+   "wartet": "Zuteilung nach /claim durch SCX",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Loft · Kegelstumpf als Fläche verdicken",
+   "pr": "SX:2453",
+   "wartet": "Zuteilung nach /claim durch SCX",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Rundung an geneigten Wänden",
@@ -234,6 +238,14 @@
    "wartet": "Ready. Gemeinsamer Testlauf durch die Maintainer.",
    "wer": "Codex",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Radius importierter Rundungen messen",
+   "pr": "SC:43686",
+   "wartet": "Gezielte Prüfungen nach dem laufenden Intel-Build und Bildnachweis.",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
   },
   {
    "thema": "Inspect",
