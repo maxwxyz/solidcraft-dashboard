@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 18:40",
+ "stand": "29.12.2026, 18:46",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -11,19 +11,19 @@
    "prozent": 0
   },
   {
+   "thema": "scx, der neue Kernel",
+   "text": "AP242 E4: bind local layup instructions to the correct ply, region and occurrence",
+   "pr": "",
+   "issue": "SX:936",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 90
+  },
+  {
    "thema": "STEP AP242 und Austausch",
    "text": "STEP · Scanner und Aufnahmerahmen schreiben",
    "pr": "SX:2562",
    "issue": "SX:932",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 50
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP · Sperrfläche mit Lage, Umriss und Rahmen schreiben",
-   "pr": "SX:2565",
-   "issue": "SX:936",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 90
@@ -215,7 +215,7 @@
    "issue": "SC:36351",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 95
   },
   {
    "thema": "Ansicht, Navigation und Farben",
@@ -737,6 +737,14 @@
    "text": "Dringend · Case Lab, Fälle mit gleichem Namen trennen",
    "pr": "SX:1482",
    "wartet": "Fremdes Issue, nach den eigenen scx-Issues. Erst claimen und Zuteilung abwarten",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Sperrfläche mit Lage, Umriss und Rahmen schreiben",
+   "pr": "SX:2565",
+   "wartet": "Korrektur des Lesers in SCX #2337 durch die Maintainer",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -4003,9 +4011,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 4,
-     "reset": "2027-01-05 18:00",
-     "stand": "2026-12-29 18:39"
+     "prozent": 1,
+     "reset": "2027-01-05 00:23",
+     "stand": "2026-12-29 18:45"
     }
    }
   },
