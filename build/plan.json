@@ -1,6 +1,33 @@
 {
- "stand": "29.12.2026, 13:24",
+ "stand": "29.12.2026, 13:36",
  "laeuft": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Dialoge · Ebenen und Ausrichtung",
+   "pr": "SC:43857",
+   "issue": "SC:42580",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 20
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Formwerkzeuge · Körper im Browser",
+   "pr": "SC:43857",
+   "issue": "SC:42580",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 20
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Formwerkzeuge · Exakte Führungskurven",
+   "pr": "SC:43857",
+   "issue": "SC:42580",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 20
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Vollrundung · Volumen am Grenzradius",
@@ -8,18 +35,64 @@
    "issue": "SX:1983",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 20
+   "prozent": 80
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Geradenschnitt · Rundung nach Rücktransformation",
+   "pr": "SX:2500",
+   "issue": "SX:2215",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 25
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vorprüfung · STEP · Rauheit und Härte",
+   "pr": "",
+   "issue": "SX:938",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vorprüfung · QIF · Nächster offener Prüfschritt",
+   "pr": "",
+   "issue": "SX:941",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorprüfung · Inspect · Kontakt zwischen zwei Posen",
+   "pr": "",
+   "issue": "SC:36612",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Vorprüfung · QIF · Prüfmittelhistorie",
+   "pr": "",
+   "issue": "SC:42896",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Vorprüfung · PMI · Position und radiales Spiel",
+   "pr": "",
+   "issue": "SC:36604",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
   }
  ],
  "warteschlange": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Geradenschnitt · Überlauf und Toleranzen",
-   "pr": "SX:2500",
-   "wartet": "Beide Reviewfäden erledigt. Vergleichstests in CI, ältere Abweichungen separat prüfen.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "QIF · Einheiten und Zuordnung der Lücken",
@@ -561,14 +634,6 @@
    "text": "PMI · Bezugsgruppen aus der Funktion der Flächen ableiten",
    "pr": "SC:36625",
    "wartet": "Gruppierung und Format in #36552 abwarten, Überschneidung mit #42072",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "QIF · Messstudie mit Gerät und Kalibrierung verbinden",
-   "pr": "SC:42896",
-   "wartet": "Grundimport #36631 und SCX #941 fehlen noch",
    "wer": "Codex",
    "wo": "Cloud"
   },
