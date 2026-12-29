@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 08:48",
+ "stand": "29.12.2026, 08:52",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -96,7 +96,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Editierbare Zahnradparameter",
    "pr": "SX:2321",
-   "wartet": "CI und Rückmeldung prüfen.",
+   "wartet": "Maintainer prüfen Neuaufbau und fehlerhafte Datensätze. Kein Rebase nötig.",
    "wer": "Codex",
    "wo": "Cloud"
   },
