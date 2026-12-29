@@ -1,84 +1,95 @@
 {
- "stand": "29.12.2026, 13:44",
+ "stand": "29.12.2026, 14:07",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Formwerkzeuge · Körper im Browser",
+   "text": "Dialoge und Formwerkzeuge · sechs Kernelabfragen integrieren",
    "pr": "SC:43857",
    "issue": "SC:42580",
    "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 35
+   "wo": "Intel-MacBook",
+   "prozent": 48
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Formwerkzeuge · Führungskurven und UV-Punkte",
-   "pr": "SC:43857",
-   "issue": "SC:42580",
+   "text": "QIF · Referenzen auf lokale Messergebnisse",
+   "pr": "SX:2535",
+   "issue": "SX:2534",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 35
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Kernel · Kurventyp und Punkt je Kantenverwendung",
-   "pr": "SC:43857",
-   "issue": "SC:42580",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 35
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Vollrundung · Volumen am Grenzradius",
-   "pr": "SX:2501",
-   "issue": "SX:1983",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 80
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Geradenschnitt · Rundung nach Rücktransformation",
-   "pr": "SX:2500",
-   "issue": "SX:2215",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 25
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Review prüfen · Gültigkeit beider Loft-Wege",
-   "pr": "SX:2470",
-   "issue": "SX:2453",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Review prüfen · Überlappende Grenzen",
-   "pr": "SX:2472",
-   "issue": "SX:2468",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
+   "prozent": 12
   }
  ],
  "warteschlange": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Rauheit und Härte",
-   "pr": "SX:938",
-   "wartet": "Öffentliche Referenzdatei und unabhängiger Leser fehlen",
+   "text": "Rationale Kanten · Aufwand der Körperprüfung",
+   "pr": "SX:2480",
+   "wartet": "Claim eingereicht. Zuteilung der Maintainer abwarten.",
    "wer": "Codex",
    "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "QIF · Referenzen einer statistischen Studie",
-   "pr": "SX:2534",
-   "wartet": "Antwort auf den Vorschlag nach #2428",
+   "text": "Streifende Schnitte · Fehlergrenze",
+   "pr": "SX:2306",
+   "wartet": "Claim eingereicht. Zuteilung der Maintainer abwarten.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Flächen verschieben · Arbeit erschöpft",
+   "pr": "SX:2299",
+   "wartet": "Claim eingereicht. Zuteilung der Maintainer abwarten.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Case Lab · Kantenliste und verspätete Ergebnisse",
+   "pr": "SX:2300",
+   "wartet": "Claim eingereicht. Zuteilung der Maintainer abwarten.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Suche in verschachtelten Schleifen",
+   "pr": "SX:2472",
+   "wartet": "Integrationsprüfung der Maintainer",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Loft mit offenen Enden",
+   "pr": "SX:2470",
+   "wartet": "Integrationsprüfung der Maintainer",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Geradenschnitt bei extremen Maßstäben",
+   "pr": "SX:2500",
+   "wartet": "Integrationsprüfung der Maintainer",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vollrundung um eine Bohrung",
+   "pr": "SX:2501",
+   "wartet": "Integrationsprüfung der Maintainer",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Rauheit und Härte",
+   "pr": "SX:938",
+   "wartet": "Öffentliche Referenzdatei und unabhängiger Leser fehlen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -388,19 +399,43 @@
   },
   {
    "thema": "Inspect",
-   "text": "Kontakt zwischen zwei Posen",
-   "pr": "SC:36612",
-   "wartet": "Rückgabe der Vorprüfung prüfen",
+   "text": "Schmale Spalten im selben Körper erkennen",
+   "pr": "SC:33506",
+   "wartet": "Nach #43857 zunächst den Spalttest umsetzen",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Überschneidung zweier Körper ohne Modelländerung zeigen",
+   "pr": "SC:39582",
+   "wartet": "Nach dem Spalttest. Bildnachweis bei Bedarf in der Cloud.",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Ersatz für fehlende Referenzen",
+   "pr": "SC:43307",
+   "wartet": "Konflikt. Keine Freigabe zur Integration von main.",
    "wer": "Codex",
    "wo": "Cloud"
   },
   {
    "thema": "Inspect",
-   "text": "Letzte gültige Referenz",
+   "text": "Messung mit letzter gültiger Referenz",
    "pr": "SC:43306",
-   "wartet": "UI-Review und Bildübertragung ausstehend.",
+   "wartet": "UI-Review",
    "wer": "Codex",
-   "wo": "Intel-MacBook"
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Kontakt zwischen zwei Posen",
+   "pr": "SC:36612",
+   "wartet": "Rückgabe der Vorprüfung prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
   },
   {
    "thema": "Inspect",
@@ -412,27 +447,11 @@
   },
   {
    "thema": "Inspect",
-   "text": "Messung · Radius importierter Rundungen",
-   "pr": "SC:43686",
-   "wartet": "Alle drei Reviewpunkte gelöst. CI grün. Bilder ausstehend.",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "Inspect",
    "text": "Schnittanalyse · Grafikpfad auf Radeon Pro",
    "pr": "SC:43744",
    "wartet": "Ready. Neun CPU-Prüfungen bestanden. Hardwarewirkung offen. Kein GPU-Test auf Intel.",
    "wer": "Codex",
    "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Ersatz für fehlende Referenzen",
-   "pr": "SC:43307",
-   "wartet": "Zwei Bilder bei 5fbeab62 geprüft. Übertragung und PR-Einbettung ausstehend. Konflikt ohne Mergefreigabe.",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
   },
   {
    "thema": "Inspect",
@@ -748,11 +767,11 @@
   },
   {
    "thema": "Toleranzrechnung",
-   "text": "Zylindrische Positionszone",
+   "text": "Zylindrische Positionszone im festen Bezugssystem prüfen",
    "pr": "SC:36604",
-   "wartet": "Nur festen Bezug vor der Studienintegration abgrenzen",
+   "wartet": "Nur den unabhängigen Zonentest vorziehen",
    "wer": "Codex",
-   "wo": "Cloud"
+   "wo": "Intel-MacBook"
   },
   {
    "thema": "Toleranzrechnung",
@@ -811,6 +830,14 @@
    "wo": "Cloud"
   },
   {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Mehrere Zustände eines Bauteils",
+   "pr": "SC:40823",
+   "wartet": "Abhängig von #40971",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
    "thema": "Ansicht, Navigation und Farben",
    "text": "Look At · Zylindersegment, Vollzylinder und Bohrung dokumentieren",
    "pr": "SC:42090",
@@ -831,6 +858,30 @@
    "text": "Linie mit wählbarem nächsten Segment, letzte Ecke runden",
    "pr": "SC:41399 SC:41400",
    "wartet": "PR von Codex",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Ergebnisse · Minuszeichen nur in der Anzeige",
+   "pr": "FC:1916",
+   "wartet": "Zuweisung angefragt. Vorprüfung abgeschlossen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "UI-Texte · Leitfaden für Beiträge und Agenten",
+   "pr": "FC:1915",
+   "wartet": "Zuweisung angefragt. Vorprüfung abgeschlossen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Feature Graph · Durchmesserzeichen und Fallback",
+   "pr": "FC:1921",
+   "wartet": "Zuweisung angefragt. Vorprüfung abgeschlossen.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -860,32 +911,8 @@
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
-   "text": "Mathematisches Minus in Ergebnisanzeigen und Tabellen",
-   "pr": "FC:1916",
-   "wartet": "Freigabe in #1916 angefragt, dann Claim und Draft",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "Regeln für UI-Texte und Feldhilfe dokumentieren",
-   "pr": "FC:1915",
-   "wartet": "Freigabe in #1916 angefragt, dann Claim und Draft",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
    "text": "Temperatur und Druck bei der Berechnung des spezifischen Volumens erklären",
    "pr": "FC:1918",
-   "wartet": "Freigabe in #1916 angefragt, dann Claim und Draft",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "Durchmesserzeichen im Feature Graph mit lesbarer Ersatzdarstellung",
-   "pr": "FC:1921",
    "wartet": "Freigabe in #1916 angefragt, dann Claim und Draft",
    "wer": "Codex",
    "wo": "Cloud"
@@ -925,16 +952,16 @@
  ],
  "geplant": [
   {
-   "issue": "SC:36627",
-   "text": "Nur gezeichnete Toleranzen prüfen und als echte übernehmen, nach 41024"
+   "issue": "SC:33506",
+   "text": "Schmale Spalten im selben Körper erkennen"
   },
   {
-   "issue": "SC:37704",
-   "text": "Zeichnungssymbole für gefaltete, gepresste und geklebte Verbindungen, nach 40933"
+   "issue": "SC:39582",
+   "text": "Überschneidung zweier Körper ohne Modelländerung zeigen"
   },
   {
-   "issue": "SC:40823",
-   "text": "Teil in mehreren Zuständen, Schritt 2, nach 40971"
+   "issue": "SC:36604",
+   "text": "Zylindrische Positionszone im festen Bezugssystem prüfen"
   }
  ]
 }
