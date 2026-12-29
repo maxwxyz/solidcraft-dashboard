@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 14:55",
+ "stand": "29.12.2026, 14:58",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -9,24 +9,6 @@
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 67
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Vorprüfung · Umfang eines Teilberichts und Freigabe klären",
-   "pr": "",
-   "issue": "SC:42358",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Vorprüfung · STEP-Archiv wiederherstellen",
-   "pr": "",
-   "issue": "SC:42371",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
   },
   {
    "thema": "Toleranzrechnung",
@@ -705,6 +687,14 @@
   },
   {
    "thema": "PMI und Zeichnungen",
+   "text": "PMI · allgemeine Spezifikationen am Modell auswerten",
+   "pr": "SC:36553",
+   "wartet": "Maß- und Bezugssystem aus #36550 und #36551",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
    "text": "PMI: identify applicable ISO GPS and ASME checks missing even from the first report",
    "pr": "SC:42876",
    "wartet": "Offene PRs prüfen · SC:42963",
@@ -873,14 +863,6 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "PMI: Resolve general specifications on the 3D part and explain which features they cover",
-   "pr": "SC:36553",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
    "text": "PMI: Control hole patterns and profiles with linked tolerance zones and multi-row frames",
    "pr": "SC:36552",
    "wartet": "Offene PRs prüfen · SC:40681, SC:40943",
@@ -1030,6 +1012,38 @@
    "wartet": "Anfrage an Maintainer gestellt. Vor Draft Freigabe prüfen",
    "wer": "Codex",
    "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Prüfbericht über Lieferrevisionen hinweg zuordnen",
+   "pr": "SC:42358",
+   "wartet": "Zustimmung zur neuen Funktion, QIF-Entscheidung #36631",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP-Archiv · Original und Migration abgleichen",
+   "pr": "SC:42371",
+   "wartet": "Vorprüfung unterbrochen · Rückgabe ausstehend",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP · wiederholte Platzierungen beim Erstimport",
+   "pr": "SC:36921",
+   "wartet": "Dateiformat und Rundung nach #38438 klären · #43861 betrifft nur das Wiederöffnen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "QIF · Geometrie und Merkmale ausgeben",
+   "pr": "SC:39236",
+   "wartet": "Schnittstellenentscheidung zu #36631 und #42580",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -1193,14 +1207,6 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "QIF export: write the part with its dimensions and tolerances",
-   "pr": "SC:39236",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "JT export: write an assembly with names, colours and meshes",
    "pr": "SC:39235",
    "wartet": "Freigabe und Belegung prüfen",
@@ -1243,14 +1249,6 @@
    "thema": "STEP AP242 und Austausch",
    "text": "Export a standalone STEP XML file with the .stpx extension",
    "pr": "SC:37706",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP import: caching one plate placed 128 times runs 128 mass integrations",
-   "pr": "SC:36921",
    "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
