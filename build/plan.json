@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 00:44",
+ "stand": "29.12.2026, 01:07",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -8,7 +8,7 @@
    "issue": "SX:669",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 2
+   "prozent": 65
   },
   {
    "thema": "scx, der neue Kernel",
@@ -17,25 +17,43 @@
    "issue": "SX:705",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 2
+   "prozent": 65
   },
   {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP · Ordnerwechsel, Sichtbarkeit und Update Links beim Export korrigieren",
-   "pr": "SC:42883",
-   "issue": "SC:42359",
-   "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 88
-  },
-  {
-   "thema": "Inspect",
-   "text": "Umschaltklick nach abgelehnter Auswahl und in der bereinigten Ansicht korrigieren",
-   "pr": "SC:43261",
-   "issue": "SC:33461",
+   "thema": "PMI und Zeichnungen",
+   "text": "STEP · Gezeichnete PMI aus vier NIST-Dateien prüfen und fehlende Verweise melden",
+   "pr": "SC:42932",
+   "issue": "SC:36627",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 85
+   "prozent": 94
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "PMI · Zuordnung von Filteränderungen testen",
+   "pr": "SC:43180",
+   "issue": "SC:42373",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 70
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Referenzen ersetzen · Gemeinsame Auswahlen, Körper und Vorschau korrigieren",
+   "pr": "SC:43307",
+   "issue": "SC:39270",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 80
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Frühere Auswahl · Vergleich begrenzen und abbrechbar machen",
+   "pr": "SC:43306",
+   "issue": "SC:43281",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 80
   }
  ],
  "warteschlange": [
@@ -113,14 +131,6 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "PMI · Zuordnung der Filteränderungen testen",
-   "pr": "SC:43180",
-   "wartet": "Testlauf unmittelbar nach #42883",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
    "text": "Änderungslisten auf Zeichnungen prüfen",
    "pr": "SC:40806",
    "wartet": "Konflikt mit main und Entscheidung zu Plugin-Befehlen",
@@ -164,14 +174,6 @@
    "text": "SolidCraft und Solidcore · PMI, Zeichnungen und Toleranzregeln umsetzen",
    "pr": "",
    "wartet": "Nach den bearbeitbaren SCX-Aufgaben",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI · STEP-Prüftexte und fehlende Referenzen absichern",
-   "pr": "SC:42932",
-   "wartet": "Patch gesichert, Rückgabe des Zweigs ausstehend und Konflikt mit main",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -241,9 +243,17 @@
   },
   {
    "thema": "Inspect",
+   "text": "Umschalt-Klick im Schnittdialog · mehrere Ebenen und Rücknahme testen",
+   "pr": "SC:43261",
+   "wartet": "Nach #43180 fehlende Logiktests auf 57287a4, keine Grafiktests auf Intel",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "Inspect",
    "text": "Gespeicherte Schnitte · fehlende Ebenen und Wiederöffnen testen",
    "pr": "SC:43267",
-   "wartet": "Testlauf nach #43180 auf 749524e4 mit Verschiebung in der Ebene, Bilder in der Cloud",
+   "wartet": "Nach #43180 fehlende Logiktests auf 749524e4, keine Grafiktests auf Intel",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -377,22 +387,6 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Verlorene Referenzen · Vorschau, Ersetzen und Wiederöffnen testen",
-   "pr": "SC:43307",
-   "wartet": "Testlauf auf 8b2c57b0 mit Undo und Redo, Bilder in der Cloud",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Frühere Auswahl · drei Engine-Tests und Schließen der Vorschau prüfen",
-   "pr": "SC:43306",
-   "wartet": "Nach #43307 · Bilder separat in der Cloud",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
    "text": "Chat · Eckenauswahl bei Tabwechsel, Undo und verzögertem Versand prüfen",
    "pr": "SC:43305",
    "wartet": "Ready · Nur fehlende Tests in passender UI-Gruppe, Bildnachweis separat in der Cloud",
@@ -504,9 +498,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 1,
+     "prozent": 2,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 00:37"
+     "stand": "2026-12-29 00:53"
     }
    },
    "anbieter": "OpenAI"
