@@ -1,6 +1,15 @@
 {
- "stand": "29.12.2026, 04:54",
+ "stand": "29.12.2026, 05:32",
  "laeuft": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Scanner und Aufnahmerahmen unabhängig von der Platzierung lesen",
+   "pr": "SX:2436",
+   "issue": "SX:932",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 9
+  },
   {
    "thema": "STEP AP242 und Austausch",
    "text": "STEP · Notiztabellen und allgemeine Toleranzen beim Import getrennt lesen",
@@ -8,7 +17,7 @@
    "issue": "SC:42370",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 9
+   "prozent": 40
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -39,14 +48,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Fast parallele Quader · Lage dünner Streifen bestimmen",
-   "pr": "SX:967",
-   "wartet": "Review bestanden, Integration durch Maintainer ausstehend",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Zahnräder · Editierbare Konstruktionsparameter verlustfrei speichern",
    "pr": "SX:2321",
    "wartet": "Brett prüft zuerst die Felder, danach Speicherung und Funktionstests",
@@ -55,9 +56,9 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Grenzfälle · 25 von 30 Issues abgeschlossen",
+   "text": "Grenzfälle · 26 von 30 Issues abgeschlossen",
    "pr": "SX:635",
-   "wartet": "25 von 30 abgeschlossen · #640, #649, #652, #741 und #743 offen. Vereinigung aus #651 separat als PF10309 erfasst.",
+   "wartet": "Noch offen sind #649, #652, #741 und #743. Nach Integration die Originalprogramme prüfen. #640 ist mit #967 abgeschlossen.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -65,7 +66,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Tangentiale Kontakte weit vom Ursprung prüfen",
    "pr": "SX:959",
-   "wartet": "Vorarbeit #800 integriert · Maintainer übernehmen Konflikt und Gegenproben",
+   "wartet": "Maintainer haben die Zuordnung zum betroffenen Wandpaar eingegrenzt. Abschlusstests und erneutes Review bei ihnen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -81,7 +82,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Rundungen über feste Nähte · vier Versätze abgleichen",
    "pr": "SX:2365",
-   "wartet": "800 Größenfälle und 33 Fälle mit ungleichen Radien geprüft. Nahtfälle mit #2379 und #2380 bei den Maintainern",
+   "wartet": "800 Größenfälle und 33 Fälle mit ungleichen Radien geprüft. Maintainer prüfen die Korrekturen zu #2379 und #2380 gegen main",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -95,35 +96,19 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP · Kanten und Leseoptionen je Edition",
-   "pr": "SX:2419",
-   "wartet": "Korrektur für CI und vier Reviewpunkte vorbereitet. Vor dem Push Übernahme durch Maintainer klären",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "PMI · Beide Filter einer Toleranz erhalten",
-   "pr": "SX:2413",
-   "wartet": "Geprüfte Korrektur angeboten. Integrationsprüfung zusammen mit #2420 läuft beim Maintainer",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Scanner und Aufnahmerahmen getrennt lesen",
-   "pr": "SX:932",
-   "wartet": "Anfrage zur nächsten Teilaufgabe bei Brett, dann eigener Draft",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Torusnut · Laufzeit bei enger Toleranz",
    "pr": "SX:2389",
    "wartet": "Maintainer prüft den gemeinsamen Schnittalgorithmus. Messung bei 1e-10 separat gesichert",
    "wer": "Codex",
    "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "PMI · Rundung beim Vergleich von Filterlängen in µm und mm abfangen",
+   "pr": "SC:43180",
+   "wartet": "Auftrag beim Besitzer des Worktrees. #43305 nutzt den einzigen Buildplatz. Kein Parallelbuild",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -534,9 +519,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 13,
+     "prozent": 14,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 04:38"
+     "stand": "2026-12-29 05:23"
     }
    },
    "anbieter": "OpenAI"
