@@ -1,26 +1,33 @@
 {
- "stand": "29.12.2026, 12:36",
+ "stand": "29.12.2026, 12:46",
  "laeuft": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "QIF · Einheiten und Zuordnung der Lücken",
+   "pr": "SX:2508",
+   "issue": "SX:1436",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 20
+  }
+ ],
+ "warteschlange": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vektoren und Projektionen",
+   "pr": "SX:2500",
+   "wartet": "Review korrigiert. Vergleichsreihen und Integration ausstehend.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Vollrundung an einer Bohrung",
    "pr": "SX:2501",
-   "issue": "SX:1983",
+   "wartet": "18 neue Fälle. Funktionstests in CI.",
    "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 75
+   "wo": "Cloud"
   },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Vektoren · Review und Projektionsfehler",
-   "pr": "SX:2500",
-   "issue": "SX:2215",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 65
-  }
- ],
- "warteschlange": [
   {
    "thema": "scx, der neue Kernel",
    "text": "STEP · Offene kubische Flächen",
@@ -50,14 +57,6 @@
    "text": "Ungleiche Ränder",
    "pr": "SX:2504",
    "wartet": "Korrektur veröffentlicht. CI prüfen.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "QIF · Geschlossene Eckengruppen",
-   "pr": "SX:2508",
-   "wartet": "Review gelöst. Neue CI prüfen.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -367,14 +366,6 @@
   },
   {
    "thema": "Inspect",
-   "text": "Schnittanalyse · Abbrechen einer Vorschau",
-   "pr": "SC:43769",
-   "wartet": "Ready. UI-Tests und Bilder ausstehend. Beim Zusammenführen mit #43261 dort ebenfalls Cancel berücksichtigen.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
    "text": "Schnittanalyse · Grafikpfad auf Radeon Pro",
    "pr": "SC:43744",
    "wartet": "Ready. Neun CPU-Prüfungen bestanden. Hardwarewirkung offen. Kein GPU-Test auf Intel.",
@@ -641,7 +632,7 @@
    "thema": "STEP AP242 und Austausch",
    "text": "STEP Edition 2 · Abbildungen der Exportauswahl sichern",
    "pr": "SC:41646",
-   "wartet": "Integration und Konflikt bei den Maintainern · Bilder abholen",
+   "wartet": "Freigegeben, Integration bei den Maintainern.",
    "wer": "Codex",
    "wo": "Cloud"
   },
