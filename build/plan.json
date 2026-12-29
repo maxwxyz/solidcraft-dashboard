@@ -1,73 +1,83 @@
 {
- "stand": "29.12.2026, 11:49",
+ "stand": "29.12.2026, 12:24",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Review · Ecken geschlossener QIF-Schleifen",
-   "pr": "SX:2508",
-   "issue": "SX:1436",
+   "text": "Vollrundung an einer Bohrung",
+   "pr": "SX:2501",
+   "issue": "SX:1983",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 15
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "CI und Review · Winkel und Vektorgrenzen",
+   "text": "Vektoren · Review und Projektionsfehler",
    "pr": "SX:2500",
    "issue": "SX:2215",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 85
+   "prozent": 15
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Review · Knotenseite auf verschobenem Netz",
+   "text": "CI und Review · Integration am inneren Knoten",
    "pr": "SX:2498",
    "issue": "SX:2217",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 88
   },
   {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Chat · Ecken beim Tabwechsel und verzögertem Versand prüfen",
-   "pr": "SC:43305",
-   "issue": "SC:43290",
-   "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 91
-  }
- ],
- "warteschlange": [
-  {
    "thema": "scx, der neue Kernel",
-   "text": "Fehlerschätzung am Kegelring",
-   "pr": "SX:2475",
-   "wartet": "Schätzung 34,2 % über der Grenze. Brett integriert.",
+   "text": "STEP · Referenzen auf Richtungen",
+   "pr": "SX:2505",
+   "issue": "SX:931",
    "wer": "Codex",
-   "wo": "Cloud"
+   "wo": "Cloud",
+   "prozent": 15
   },
   {
    "thema": "scx, der neue Kernel",
    "text": "STEP · Offene kubische Flächen",
    "pr": "SX:2507",
-   "wartet": "Gegenprobe übergeben. Rückmeldung der Cloud ausstehend. Zweig exklusiv belegt.",
+   "issue": "SX:939",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 15
+  },
+  {
+   "thema": "Inspect",
+   "text": "Timeline · letzte gültige Referenz prüfen",
+   "pr": "SC:43306",
+   "issue": "SC:43281",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 95
+  }
+ ],
+ "warteschlange": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Ungleiche Ränder",
+   "pr": "SX:2504",
+   "wartet": "Korrektur veröffentlicht. CI prüfen.",
    "wer": "Codex",
    "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP · Externe Richtungsangaben",
-   "pr": "SX:2505",
-   "wartet": "Gegenprobe übergeben. Rückmeldung der Cloud ausstehend. Zweig exklusiv belegt.",
+   "text": "QIF · Geschlossene Eckengruppen",
+   "pr": "SX:2508",
+   "wartet": "Review gelöst. Neue CI prüfen.",
    "wer": "Codex",
    "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Volle Rundung neben einer Bohrung",
-   "pr": "SX:2501",
-   "wartet": "Rückmeldung der Cloud ausstehend. Zweig exklusiv belegt.",
+   "text": "Fehlerschätzung am Kegelring",
+   "pr": "SX:2475",
+   "wartet": "Schätzung 34,2 % über der Grenze. Brett integriert.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -81,17 +91,9 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Drei gleichzeitige Randverrundungen",
-   "pr": "SX:2504",
-   "wartet": "Ready. Lint bestanden. CI und Rückmeldung prüfen.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Rundung zwischen Kegel und Pfosten",
    "pr": "SX:2503",
-   "wartet": "Ready. Lint bestanden. CI und Rückmeldung prüfen.",
+   "wartet": "CI grün. Rückmeldung der Maintainer abwarten.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -99,7 +101,7 @@
    "thema": "scx, der neue Kernel",
    "text": "STEP · Ansichten reiner Kurvenmodelle",
    "pr": "SX:2506",
-   "wartet": "Ready. Lint bestanden. CI und Rückmeldung prüfen.",
+   "wartet": "CI grün. Rückmeldung der Maintainer abwarten.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -107,7 +109,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Rundung über einer Vertiefung",
    "pr": "SX:2502",
-   "wartet": "Ready. Lint bestanden. CI und Rückmeldung prüfen.",
+   "wartet": "CI grün. Rückmeldung der Maintainer abwarten.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -115,7 +117,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Verrundung beim Verschieben einer Wand",
    "pr": "SX:2499",
-   "wartet": "Ready. Lint bestanden. CI und Rückmeldung prüfen.",
+   "wartet": "CI grün. Rückmeldung der Maintainer abwarten.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -123,7 +125,7 @@
    "thema": "scx, der neue Kernel",
    "text": "STEP · Offene kubische Pfade",
    "pr": "SX:2491",
-   "wartet": "Ready. Funktionstests über CI, Rückmeldung und Zusammenspiel mit #2358 prüfen.",
+   "wartet": "CI grün. Rückmeldung der Maintainer abwarten.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -353,6 +355,22 @@
   },
   {
    "thema": "Inspect",
+   "text": "Punktklassifikation",
+   "pr": "SC:32803",
+   "wartet": "Toleranz durch frühere Tests festgelegt. Entscheidung des Maintainers offen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Messung · Auswahl einer weiteren Kurve",
+   "pr": "SC:43688",
+   "wartet": "Test korrigiert. Nach #43305 gezielt prüfen.",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "Inspect",
    "text": "Messung · Radius importierter Rundungen",
    "pr": "SC:43686",
    "wartet": "Alle drei Reviewpunkte gelöst. CI grün. Bilder ausstehend.",
@@ -380,22 +398,6 @@
    "text": "Ersatz für fehlende Referenzen",
    "pr": "SC:43307",
    "wartet": "Zwei Bilder bei 5fbeab62 geprüft. Übertragung und PR-Einbettung ausstehend. Konflikt ohne Mergefreigabe.",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Letzte gültige Auswahl",
-   "pr": "SC:43306",
-   "wartet": "Menü und Vergleich bei e349e0c6 geprüft. Bildübertragung an die Zentrale und PR-Einbettung ausstehend.",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Measure · Gesamtlänge",
-   "pr": "SC:43688",
-   "wartet": "Nach #43686 gezielte Logikprüfung. Für Bilder fehlen beide passenden App-Stände.",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -438,14 +440,6 @@
    "wartet": "Restumfang und Toleranz bei #38920 angefragt.",
    "wer": "Codex",
    "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Messung an der endlichen Kante",
-   "pr": "SC:43644",
-   "wartet": "Direkt nach #43305 bei fehlendem CI-Nachweis. Andernfalls weiter mit #43307 und #43306.",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
   },
   {
    "thema": "Inspect",
@@ -912,9 +906,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 54,
+     "prozent": 56,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 11:40"
+     "stand": "2026-12-29 11:59"
     }
    },
    "anbieter": "OpenAI"
