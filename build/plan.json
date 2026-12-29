@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 12:31",
+ "stand": "29.12.2026, 12:34",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -8,7 +8,7 @@
    "issue": "SX:1983",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 15
+   "prozent": 75
   },
   {
    "thema": "scx, der neue Kernel",
@@ -17,16 +17,7 @@
    "issue": "SX:2215",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 15
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Referenzen auf Richtungen",
-   "pr": "SX:2505",
-   "issue": "SX:931",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 15
+   "prozent": 65
   },
   {
    "thema": "scx, der neue Kernel",
@@ -35,10 +26,18 @@
    "issue": "SX:939",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 15
+   "prozent": 75
   }
  ],
  "warteschlange": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Externe Richtungsangaben",
+   "pr": "SX:2505",
+   "wartet": "Vier Regressionen hinzugefügt. Funktionstests in CI.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Integration am inneren Knoten",
@@ -872,9 +871,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 56,
+     "prozent": 60,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 11:59"
+     "stand": "2026-12-29 12:33"
     }
    },
    "anbieter": "OpenAI"
