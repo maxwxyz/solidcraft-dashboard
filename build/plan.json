@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 15:30",
+ "stand": "29.12.2026, 15:33",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -17,13 +17,31 @@
    "issue": "SC:42580",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 65
   },
   {
    "thema": "scx, der neue Kernel",
    "text": "Neuberechnung · Materialgruppen und Kantenwahl",
    "pr": "SC:43926",
    "issue": "SC:42580",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 45
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "QIF · geplante und berichtete Stichprobe trennen",
+   "pr": "SX:2551",
+   "issue": "SX:2549",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Drehen und Entformen · sechs Tests an der Auflösungsgrenze",
+   "pr": "SX:2550",
+   "issue": "SX:741",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 10
@@ -400,14 +418,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "QIF · Studienplan und tatsächliche Stichprobe trennen",
-   "pr": "SX:2549",
-   "wartet": "Zuteilung für den Folgeschritt zu #2535 angefragt",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "QIF · Pläne, Messmittel und Auswertung",
    "pr": "SX:941",
    "wartet": "Nächster eigenständiger Schritt ist #2549",
@@ -418,15 +428,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Ungleiche Radien an zwei oberen Rändern",
    "pr": "SX:649",
-   "wartet": "Freigabe für Nahtpaar 200° und 27,6° angefragt",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Auflösungsgrenze beim Neigen einer Fläche",
-   "pr": "SX:741",
-   "wartet": "Resthöhe und Abgrenzung zur laufenden Integration klären",
+   "wartet": "Freigegeben nach #2504 · beide Radienfolgen und benachbarte Nahtpaare",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -434,7 +436,7 @@
    "thema": "scx, der neue Kernel",
    "text": "STEP · Farbe einer Bohrung und Position gemeinsam prüfen",
    "pr": "SX:935",
-   "wartet": "Erweiterung nach der laufenden Integration angefragt",
+   "wartet": "Freigegeben sobald #2420 und #2465 integriert sind",
    "wer": "Codex",
    "wo": "Cloud"
   },
