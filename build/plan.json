@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 09:02",
+ "stand": "29.12.2026, 09:05",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -8,7 +8,7 @@
    "issue": "SX:2399",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 65
   },
   {
    "thema": "scx, der neue Kernel",
@@ -17,7 +17,7 @@
    "issue": "SX:2399",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 75
   },
   {
    "thema": "scx, der neue Kernel",
@@ -26,7 +26,7 @@
    "issue": "SX:2400",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 95
   },
   {
    "thema": "scx, der neue Kernel",
@@ -35,7 +35,7 @@
    "issue": "SX:2401",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 75
   },
   {
    "thema": "scx, der neue Kernel",
@@ -44,7 +44,7 @@
    "issue": "SX:2403",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 35
   },
   {
    "thema": "scx, der neue Kernel",
@@ -53,7 +53,7 @@
    "issue": "SX:2453",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 80
   },
   {
    "thema": "scx, der neue Kernel",
@@ -62,7 +62,7 @@
    "issue": "SX:2463",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 75
   },
   {
    "thema": "scx, der neue Kernel",
@@ -71,7 +71,7 @@
    "issue": "SX:2463",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 65
   },
   {
    "thema": "scx, der neue Kernel",
@@ -80,7 +80,7 @@
    "issue": "SX:2468",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 65
   },
   {
    "thema": "Inspect",
@@ -130,7 +130,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Dreiflächenrundung aus gekrümmter Spur",
    "pr": "SX:2444",
-   "wartet": "Ready. Nachweise der drei Kontaktschranken nach Integration prüfen.",
+   "wartet": "Brett integriert nach #2398. CI meldet eine Abweichung von 1,33 × 10⁻⁹ am Zylinder. Im integrierten Stand prüfen.",
    "wer": "Codex",
    "wo": "Cloud"
   },
