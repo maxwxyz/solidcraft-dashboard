@@ -1,11 +1,20 @@
 {
- "stand": "29.12.2026, 02:41",
+ "stand": "29.12.2026, 03:24",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP · Messkanäle beim Versetzen eines Scans erhalten",
-   "pr": "SX:2414",
-   "issue": "SX:932",
+   "text": "STEP · Exakte Kantenbezüge beim Editionswechsel erhalten",
+   "pr": "SX:2419",
+   "issue": "SX:2346",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 6
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Bezugsreihenfolge beim Verschieben einer Instanz erhalten",
+   "pr": "SX:2420",
+   "issue": "SX:935",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 6
@@ -17,7 +26,16 @@
    "issue": "SX:937",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 6
+   "prozent": 90
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Recherche · STEP-Zuordnung für Rauheit und Härte unabhängig prüfen",
+   "pr": "",
+   "issue": "SX:938",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -26,16 +44,7 @@
    "issue": "SC:42373",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 70
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Frühere Auswahl · Fehler-Menü und Vergleich der zwei Körper für die UI-Abnahme aufnehmen",
-   "pr": "SC:43306",
-   "issue": "SC:43281",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 94
+   "prozent": 74
   }
  ],
  "warteschlange": [
@@ -49,9 +58,9 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Drehen und Entformen bis zur gegenüberliegenden Kante",
-   "pr": "SX:982",
-   "wartet": "Review bestanden, Integration durch Maintainer ausstehend",
+   "text": "Entformen bis zur Gegenkante · weitere Fälle prüfen",
+   "pr": "SX:741",
+   "wartet": "Nach Integration von #982 lassen die Maintainer #741 für 40 weitere Fälle offen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -59,7 +68,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Fast parallele Quader · Lage dünner Streifen bestimmen",
    "pr": "SX:967",
-   "wartet": "Maintainer korrigieren die Seitenprüfung nach Rückschritt bei Flächenverschiebungen",
+   "wartet": "Review bestanden, Integration durch Maintainer ausstehend",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -76,14 +85,6 @@
    "text": "Grenzfälle · 25 von 30 Issues abgeschlossen",
    "pr": "SX:635",
    "wartet": "25 von 30 abgeschlossen · #640, #649, #652, #741 und #743 offen. Vereinigung aus #651 separat als PF10309 erfasst.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Kanten und geänderte Auswahltypen bei Editionswechseln prüfen",
-   "pr": "SX:2346",
-   "wartet": "Zweiter Teil nach #2355 · Zuordnung und Umfang vor eigenem Draft klären",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -161,9 +162,9 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "PMI · Dokumentzugriff und erneutes Laden mit gezeichnetem STEP-Text prüfen",
+   "text": "PMI · Kombinierte STEP-Einträge mit widersprüchlichem Text prüfen",
    "pr": "SC:42932",
-   "wartet": "230 von 230 NIST-Texten im Reader, Konflikt mit main bleibt offen",
+   "wartet": "7 Reader-Tests und 230 NIST-Texte bestätigt. Nur fehlende Integrationstests nach CI",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -401,11 +402,19 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Referenzen ersetzen · Liste der Auswahlen und Vorschau aufnehmen",
+   "text": "Referenzen ersetzen · Liste und Vorschau",
    "pr": "SC:43307",
-   "wartet": "Nach #43306 mit gemeinsamem App-Cache, danach fehlende Logiktests auf Intel",
+   "wartet": "Desktop-Aufnahmen geprüft. Veröffentlichung offen. Auf Intel nur fehlende Logiktests",
    "wer": "Codex",
-   "wo": "Cloud"
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Frühere Auswahl · Menü und Vergleich",
+   "pr": "SC:43306",
+   "wartet": "Desktop-Aufnahmen geprüft. Veröffentlichung offen. Auf Intel nur fehlende Logiktests",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
   },
   {
    "thema": "Ansicht, Navigation und Farben",
@@ -512,9 +521,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 6,
+     "prozent": 8,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 02:34"
+     "stand": "2026-12-29 03:22"
     }
    },
    "anbieter": "OpenAI"
