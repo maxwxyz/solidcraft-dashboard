@@ -1,83 +1,47 @@
 {
- "stand": "29.12.2026, 10:12",
+ "stand": "29.12.2026, 10:23",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP · Offene kubische Leitkurven",
+   "text": "STEP · Offene kubische Pfade prüfen",
    "pr": "SX:2491",
    "issue": "SX:1024",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 20
+   "prozent": 75
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "CI · Kegelschale mit gekrümmter Kante",
-   "pr": "SX:2477",
-   "issue": "SX:2399",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 20
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "CI · Führung auf glatter Wand",
+   "text": "CI · Führung auf glatter Wand prüfen",
    "pr": "SX:2471",
    "issue": "SX:2401",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 20
+   "prozent": 80
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "CI · Kegelring · Orientierung",
-   "pr": "SX:2473",
-   "issue": "SX:2463",
+   "text": "Review · Früh abbrechen bei verschachtelten Schleifen",
+   "pr": "SX:2472",
+   "issue": "SX:2468",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "CI · Kegelring · Volumen",
-   "pr": "SX:2475",
-   "issue": "SX:2463",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Abbruch bei der Scanausgabe",
-   "pr": "SX:2489",
-   "issue": "SX:932",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 20
+   "prozent": 35
   },
   {
    "thema": "Inspect",
-   "text": "Measure · Bildnachweis Gesamtlänge",
-   "pr": "SC:43688",
-   "issue": "SC:12490",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 95
-  },
-  {
-   "thema": "Inspect",
-   "text": "Vorprüfung · Schnittanalyse · Grafikstillstand auf dem Mac",
-   "pr": "",
+   "text": "Schnittanalyse · Grafikpfad auf Radeon Pro isolieren",
+   "pr": "SC:43744",
    "issue": "SC:36939",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 15
+   "prozent": 20
   },
   {
    "thema": "Inspect",
-   "text": "Measure · Bildnachweis importierter Radius",
-   "pr": "SC:43686",
-   "issue": "SC:39938",
+   "text": "Bildnachweis · Fehlende Referenzen und Ersatz",
+   "pr": "SC:43307",
+   "issue": "SC:39270",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 95
@@ -93,6 +57,38 @@
   }
  ],
  "warteschlange": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kegelring · Volumen",
+   "pr": "SX:2475",
+   "wartet": "CI nach Korrektur der Fehlerschätzung. Sieben gemeinsame Lagen nach #2473 prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Abbruch bei der Scanausgabe",
+   "pr": "SX:2489",
+   "wartet": "Ready. CI und Rückmeldung prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kegelring · Orientierung und Stützebenen",
+   "pr": "SX:2473",
+   "wartet": "Ready. CI und Rückmeldung prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kegelschale · neue CI nach Schnittkorrektur",
+   "pr": "SX:2477",
+   "wartet": "Ready. CI und Rückmeldung prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Gehrung und kurze Kante",
@@ -210,14 +206,6 @@
    "text": "Vektoren und Rundungsgrenzen",
    "pr": "SX:2215",
    "wartet": "Claim bestätigt eingetragen. Zuteilung bei SCX ausstehend.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Schleifen auf Flächen mit vielen Löchern",
-   "pr": "SX:2472",
-   "wartet": "Ready. CI und Rückmeldung prüfen.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -372,6 +360,30 @@
    "wartet": "Ready. Gemeinsamer Testlauf durch die Maintainer.",
    "wer": "Codex",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Letzte gültige Auswahl",
+   "pr": "SC:43306",
+   "wartet": "Nach #43307 mit dem gleichen App-Cache die Bildnachweise prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Measure · Radius",
+   "pr": "SC:43686",
+   "wartet": "Nach #43644 gezielte Filter. Cloud hat nur die 0.76-App.",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Measure · Gesamtlänge",
+   "pr": "SC:43688",
+   "wartet": "Nach #43686 gezielte Logikprüfung. Für Bilder fehlen beide passenden App-Stände.",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
   },
   {
    "thema": "Inspect",
@@ -790,22 +802,6 @@
    "wo": "Cloud"
   },
   {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Referenzen ersetzen · Liste und Vorschau",
-   "pr": "SC:43307",
-   "wartet": "Desktop-Aufnahmen geprüft. Veröffentlichung offen. Auf Intel nur fehlende Logiktests",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Frühere Auswahl · Menü und Vergleich",
-   "pr": "SC:43306",
-   "wartet": "Desktop-Aufnahmen geprüft. Veröffentlichung offen. Auf Intel nur fehlende Logiktests",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
    "thema": "Ansicht, Navigation und Farben",
    "text": "Look At · Zylindersegment, Vollzylinder und Bohrung dokumentieren",
    "pr": "SC:42090",
@@ -910,9 +906,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 40,
+     "prozent": 46,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 09:32"
+     "stand": "2026-12-29 10:14"
     }
    },
    "anbieter": "OpenAI"
