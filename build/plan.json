@@ -1,32 +1,59 @@
 {
- "stand": "29.12.2026, 08:38",
+ "stand": "29.12.2026, 08:44",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Zahnrad · Parameter speichern, wieder einlesen und Innen- und Außenrad neu aufbauen",
-   "pr": "SX:2321",
-   "issue": "SX:1025",
+   "text": "Umsetzung · Verrundung · Übergang von Gerade auf Ellipse",
+   "pr": "SX:2474",
+   "issue": "SX:2400",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 70
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Vorprüfung · Verrundung · Kegelschale über das Wandende hinaus",
-   "pr": "",
-   "issue": "SX:2399",
+   "text": "Umsetzung · Verrundung · Führung auf glatter Kante",
+   "pr": "SX:2471",
+   "issue": "SX:2401",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Vorprüfung · Regressionen · Zylindergehrung und kurzer Keil",
-   "pr": "",
-   "issue": "SX:2403",
+   "text": "Umsetzung · Loft · Kegelstumpf als Fläche verdicken",
+   "pr": "SX:2470",
+   "issue": "SX:2453",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Umsetzung · Kegelring · Orientierung",
+   "pr": "SX:2473",
+   "issue": "SX:2463",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Umsetzung · Kegelring · Volumen und Fehlergrenzen",
+   "pr": "SX:2475",
+   "issue": "SX:2463",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Umsetzung · Schleifenprüfung · Verschachtelung vieler Bohrungen",
+   "pr": "SX:2472",
+   "issue": "SX:2468",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -41,41 +68,25 @@
  "warteschlange": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Schleifenprüfung · Verschachtelung vieler Bohrungen",
-   "pr": "SX:2468",
+   "text": "Regressionen · Zylindergehrung und kurzer Keil",
+   "pr": "SX:2403",
    "wartet": "Zuteilung nach /claim durch SCX",
    "wer": "Codex",
    "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Verrundung · Übergang von Gerade auf Ellipse",
-   "pr": "SX:2400",
+   "text": "Verrundung · Kegelschale über das Wandende hinaus",
+   "pr": "SX:2399",
    "wartet": "Zuteilung nach /claim durch SCX",
    "wer": "Codex",
    "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Verrundung · Führung auf glatter Kante",
-   "pr": "SX:2401",
-   "wartet": "Zuteilung nach /claim durch SCX",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Kegelring · Orientierung und Volumen nach Bewegung",
-   "pr": "SX:2463",
-   "wartet": "Zuteilung nach /claim durch SCX",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Loft · Kegelstumpf als Fläche verdicken",
-   "pr": "SX:2453",
-   "wartet": "Zuteilung nach /claim durch SCX",
+   "text": "Editierbare Zahnradparameter",
+   "pr": "SX:2321",
+   "wartet": "CI und Rückmeldung prüfen.",
    "wer": "Codex",
    "wo": "Cloud"
   },
