@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 12:46",
+ "stand": "29.12.2026, 12:55",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -8,7 +8,7 @@
    "issue": "SX:1436",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 20
+   "prozent": 65
   }
  ],
  "warteschlange": [
@@ -48,7 +48,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Integration am inneren Knoten",
    "pr": "SX:2498",
-   "wartet": "Review korrigiert. CI und Integrationsprüfung bei den Maintainern.",
+   "wartet": "CI grün. Integration bei den Maintainern.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -56,7 +56,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Ungleiche Ränder",
    "pr": "SX:2504",
-   "wartet": "Korrektur veröffentlicht. CI prüfen.",
+   "wartet": "CI grün. Integration bei den Maintainern.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -595,6 +595,14 @@
    "wartet": "Anfrage an Maintainer gestellt. Vor Draft Freigabe prüfen",
    "wer": "Codex",
    "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP · Testdaten für importierte Bohrungen",
+   "pr": "SC:40815",
+   "wartet": "Neuer Test in main benötigt das Feld holes. Integration durch Maintainer ausstehend.",
+   "wer": "Codex",
+   "wo": "offen"
   },
   {
    "thema": "STEP AP242 und Austausch",
