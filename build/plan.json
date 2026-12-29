@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 12:24",
+ "stand": "29.12.2026, 12:31",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -21,15 +21,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "CI und Review · Integration am inneren Knoten",
-   "pr": "SX:2498",
-   "issue": "SX:2217",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 88
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "STEP · Referenzen auf Richtungen",
    "pr": "SX:2505",
    "issue": "SX:931",
@@ -45,18 +36,17 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 15
-  },
-  {
-   "thema": "Inspect",
-   "text": "Timeline · letzte gültige Referenz prüfen",
-   "pr": "SC:43306",
-   "issue": "SC:43281",
-   "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 95
   }
  ],
  "warteschlange": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Integration am inneren Knoten",
+   "pr": "SX:2498",
+   "wartet": "Review korrigiert. CI und Integrationsprüfung bei den Maintainern.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Ungleiche Ränder",
@@ -355,19 +345,19 @@
   },
   {
    "thema": "Inspect",
+   "text": "Letzte gültige Referenz",
+   "pr": "SC:43306",
+   "wartet": "UI-Review und Bildübertragung ausstehend.",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "Inspect",
    "text": "Punktklassifikation",
    "pr": "SC:32803",
    "wartet": "Toleranz durch frühere Tests festgelegt. Entscheidung des Maintainers offen.",
    "wer": "Codex",
    "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Messung · Auswahl einer weiteren Kurve",
-   "pr": "SC:43688",
-   "wartet": "Test korrigiert. Nach #43305 gezielt prüfen.",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
   },
   {
    "thema": "Inspect",
@@ -712,30 +702,6 @@
    "wartet": "Anfrage an Maintainer gestellt. Vor Draft Freigabe prüfen",
    "wer": "Codex",
    "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Tabellen, Maße und Umrechnung",
-   "pr": "SC:43590",
-   "wartet": "Ready. Nur bei CI-Lücke und passendem Cache prüfen",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Blattkennungen und Revisionen prüfen",
-   "pr": "SC:43632",
-   "wartet": "Ready. Nur bei CI-Lücke und passendem Cache prüfen",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Dreieckspaare nach Umnummerierung prüfen",
-   "pr": "SC:43629",
-   "wartet": "Ready. Nur bei CI-Lücke und passendem Cache prüfen",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
   },
   {
    "thema": "Transform, Move und Align",
