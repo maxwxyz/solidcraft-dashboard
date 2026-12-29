@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 10:34",
+ "stand": "29.12.2026, 11:08",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -9,6 +9,114 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 75
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Rundung zwischen Kegel und Pfosten",
+   "pr": "SX:2503",
+   "issue": "SX:1103",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Verrundung beim Verschieben einer Wand",
+   "pr": "SX:2499",
+   "issue": "SX:1394",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "QIF · Unterbrochene Kantenfolgen in drei NIST-Dateien",
+   "pr": "SX:2508",
+   "issue": "SX:1436",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Volle Rundung neben einer Bohrung",
+   "pr": "SX:2501",
+   "issue": "SX:1983",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Rundung über einer Vertiefung",
+   "pr": "SX:2502",
+   "issue": "SX:2064",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vektoren und Rundungsgrenzen",
+   "pr": "SX:2500",
+   "issue": "SX:2215",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Volumen · Prisma auf verschobenem Netz",
+   "pr": "SX:2498",
+   "issue": "SX:2217",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Drei gleichzeitige Randverrundungen",
+   "pr": "SX:2504",
+   "issue": "SX:649",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Externe Richtungsangaben",
+   "pr": "SX:2505",
+   "issue": "SX:931",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Ansichten reiner Kurvenmodelle",
+   "pr": "SX:2506",
+   "issue": "SX:933",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Offene kubische Flächen",
+   "pr": "SX:2507",
+   "issue": "SX:939",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "Inspect",
+   "text": "Schnittanalyse · Abbrechen einer Vorschau",
+   "pr": "SC:43769",
+   "issue": "SC:39150",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -34,14 +142,6 @@
    "text": "Schleifenprüfung · früher Abbruch",
    "pr": "SX:2472",
    "wartet": "Ready. CI und Rückmeldung prüfen.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "QIF · Unterbrochene Kantenzüge",
-   "pr": "SX:1436",
-   "wartet": "Nur Teil 4 angefragt. Bestätigung vor Draft abwarten.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -103,38 +203,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Dritte Rundung im selben Aufruf",
-   "pr": "SX:649",
-   "wartet": "Brett um Bestätigung des nächsten Teils gebeten. Vor Draft prüfen.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Offene kubische Patches",
-   "pr": "SX:939",
-   "wartet": "Brett um Bestätigung des nächsten Teils gebeten. Vor Draft prüfen.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Freie Kurven in gespeicherten Ansichten",
-   "pr": "SX:933",
-   "wartet": "Brett um Bestätigung des nächsten Teils gebeten. Vor Draft prüfen.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Externe Richtungen",
-   "pr": "SX:931",
-   "wartet": "Brett um Bestätigung des nächsten Teils gebeten. Vor Draft prüfen.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Kettenrundung · CI",
    "pr": "SX:2474",
    "wartet": "Drei CI-Abweichungen an Brett gemeldet. Integration bei Maintainern.",
@@ -146,54 +214,6 @@
    "text": "Kegelschale · gerade Kante",
    "pr": "SX:2476",
    "wartet": "Ready. CI und Rückmeldung prüfen.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Rundung über die Öffnung einer Kugelmulde",
-   "pr": "SX:2064",
-   "wartet": "Claim bestätigt eingetragen. Zuteilung bei SCX ausstehend.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Volle Rundung neben einer Bohrung",
-   "pr": "SX:1983",
-   "wartet": "Claim bestätigt eingetragen. Zuteilung bei SCX ausstehend.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Rundung zwischen Kegel und Pfosten",
-   "pr": "SX:1103",
-   "wartet": "Claim bestätigt eingetragen. Zuteilung bei SCX ausstehend.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Volumen eines verschobenen Prismas",
-   "pr": "SX:2217",
-   "wartet": "Nur Teil 1 angefragt, PF11244 betrifft Teil 2.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Verrundung beim Verschieben einer Wand",
-   "pr": "SX:1394",
-   "wartet": "Claim bestätigt eingetragen. Zuteilung bei SCX ausstehend.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Vektoren und Rundungsgrenzen",
-   "pr": "SX:2215",
-   "wartet": "Claim bestätigt eingetragen. Zuteilung bei SCX ausstehend.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -418,14 +438,6 @@
    "text": "Gespeicherte Baugruppen vergleichen",
    "pr": "SC:36510",
    "wartet": "Freigabe des Strukturvergleichs und #37339 abwarten.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Schnitt beim Abschluss behalten",
-   "pr": "SC:39150",
-   "wartet": "Cancel für die Vorschau angefragt, ohne Verhaltensänderung.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -910,9 +922,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 46,
+     "prozent": 50,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 10:14"
+     "stand": "2026-12-29 11:07"
     }
    },
    "anbieter": "OpenAI"
