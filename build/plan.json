@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 17:07",
+ "stand": "29.12.2026, 17:21",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -11,13 +11,40 @@
    "prozent": 78
   },
   {
-   "thema": "Reverse Engineering",
-   "text": "Repair Part · ebene Splineblätter nicht doppeln",
-   "pr": "SC:43994",
-   "issue": "SC:39294",
+   "thema": "STEP AP242 und Austausch",
+   "text": "Vorprüfung · STEP XML nach #42970",
+   "pr": "",
+   "issue": "SC:42873",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 0
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorprüfung · Richtungen aus dem Modell",
+   "pr": "",
+   "issue": "SC:38920",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorprüfung · Schnittgriff beim Zoomen",
+   "pr": "",
+   "issue": "SC:40895",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Ansicht, Navigation und Farben",
+   "text": "Ansichtsstil · Tangentenlinien im Untermenü",
+   "pr": "SC:36373",
+   "issue": "SC:23866",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 0
   }
  ],
  "warteschlange": [
@@ -1119,14 +1146,6 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP XML · fehlende Messwerte erkennen",
-   "pr": "SC:42873",
-   "wartet": "Nach Integration von #43386 das übergeordnete Wertobjekt prüfen",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "STEP AP242: preserve additive build orientation, plate, part placements and support structures",
    "pr": "SC:36641",
    "wartet": "Aufbau auf #36632. Stabile Zuordnung von Bauteilen und Trägern sowie Formatfreigabe offen.",
@@ -1450,22 +1469,6 @@
    "text": "Gespeicherte Baugruppen vergleichen",
    "pr": "SC:36510",
    "wartet": "Freigabe des Strukturvergleichs und #37339 abwarten.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Richtungspfeil und Auswahl in der Analysekarte",
-   "pr": "SC:38920",
-   "wartet": "Restumfang und Toleranz bei #38920 angefragt.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Drehpunkt der Schnittebene beim Zoomen behalten",
-   "pr": "SC:40895",
-   "wartet": "Abstimmung zum Standardverhalten",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -1977,7 +1980,7 @@
    "thema": "Richtige Zeichen",
    "text": "Minuszeichen auf Zeichnungen",
    "pr": "SC:40333",
-   "wartet": "Modellteil #40342 integriert · Entscheidung zum Zeichnungsstandard offen",
+   "wartet": "Zeichnungen brauchen eine Entscheidung zum bisherigen Bindestrich, siehe #15539 und #43669.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -2386,6 +2389,14 @@
    "text": "Canvas: straighten a photo taken at an angle, from four points of a known rectangle",
    "pr": "SC:39296",
    "wartet": "Offene PRs prüfen · SC:40634",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Repair Part with Patch holes calls a part closed although its loose lid was only covered from both sides",
+   "pr": "SC:39294",
+   "wartet": "Offene PRs prüfen · SC:43994",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2812,14 +2823,6 @@
    "wartet": "Aufnahme auf einem Cloud-System mit UI-Cache und freiem Speicher nachreichen",
    "wer": "Codex",
    "wo": "Cloud"
-  },
-  {
-   "thema": "Ansicht, Navigation und Farben",
-   "text": "Ansichtsstil · Tangentenlinien im Untermenü",
-   "pr": "SC:36373",
-   "wartet": "Nates Rückmeldung zur Menüstruktur und zur Kombination der Linienoptionen abwarten.",
-   "wer": "offen",
-   "wo": "offen"
   },
   {
    "thema": "Ansicht, Navigation und Farben",
@@ -3934,9 +3937,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 79,
+     "prozent": 80,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 16:59"
+     "stand": "2026-12-29 17:08"
     }
    },
    "anbieter": "OpenAI"
