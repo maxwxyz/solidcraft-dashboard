@@ -1,6 +1,15 @@
 {
- "stand": "29.12.2026, 04:10",
+ "stand": "29.12.2026, 04:17",
  "laeuft": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · 68 Abweichungen beim Import und vier Hinweise zu Kantenbezügen prüfen",
+   "pr": "SX:2419",
+   "issue": "SX:2346",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "QIF · Erlaubte und verwendete Messgeräte und Prozess getrennt lesen",
@@ -12,21 +21,21 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP · Abbruch bei der Ausgabe großer Scans prüfen",
-   "pr": "SX:2414",
-   "issue": "SX:932",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 65
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "STEP · Geteilte Kurve nach Entfernen einer Verwendung prüfen",
    "pr": "SX:2430",
    "issue": "SX:933",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 6
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Teilverlust bei zwei Filterspezifikationen auf einer Toleranz prüfen",
+   "pr": "SX:2413",
+   "issue": "SX:937",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
@@ -45,15 +54,6 @@
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 74
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Vorprüfung · Achsen, Einheiten und Vorzeichen eines Trägheitstensors belegen",
-   "pr": "",
-   "issue": "SC:42367",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 5
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -127,6 +127,14 @@
    "text": "Rundungen über feste Nähte · vier Versätze abgleichen",
    "pr": "SX:2365",
    "wartet": "Gemeinsame Prüfung mit #2379 und #2380 bei den Maintainern",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Abbruch bei der Ausgabe großer Scans",
+   "pr": "SX:2414",
+   "wartet": "Schlussprüfung beim Maintainer. Korrektur separat vorbereitet, offene Rückmeldung abwarten",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -273,6 +281,14 @@
    "wartet": "Frei zugänglicher Primärbeleg zu Geltungsbereich und Ausnahmen fehlt",
    "wer": "Codex",
    "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP · Maße eines gelieferten Trägheitstensors lesen",
+   "pr": "SC:42367",
+   "wartet": "Umfang und Profil für Vorzeichen und Achsen angefragt",
+   "wer": "Codex",
+   "wo": "Cloud"
   },
   {
    "thema": "Transform, Move und Align",
@@ -539,9 +555,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 10,
+     "prozent": 11,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 04:02"
+     "stand": "2026-12-29 04:13"
     }
    },
    "anbieter": "OpenAI"
