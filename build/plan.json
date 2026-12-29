@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 16:53",
+ "stand": "29.12.2026, 17:00",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -11,22 +11,13 @@
    "prozent": 78
   },
   {
-   "thema": "scx, der neue Kernel",
-   "text": "Vorprüfung · QIF und Bibliotheksentscheidung",
-   "pr": "",
-   "issue": "SX:431",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
    "thema": "Reverse Engineering",
-   "text": "Vorprüfung · Doppelflächen nach Repair Part",
-   "pr": "",
+   "text": "Repair Part · ebene Splineblätter nicht doppeln",
+   "pr": "SC:43994",
    "issue": "SC:39294",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 10
   }
  ],
  "warteschlange": [
@@ -3935,9 +3926,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 78,
+     "prozent": 79,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 16:43"
+     "stand": "2026-12-29 16:59"
     }
    },
    "anbieter": "OpenAI"
