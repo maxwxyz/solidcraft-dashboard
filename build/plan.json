@@ -1,6 +1,15 @@
 {
- "stand": "29.12.2026, 13:04",
+ "stand": "29.12.2026, 13:14",
  "laeuft": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vollrundung · Volumen am Grenzradius",
+   "pr": "SX:2501",
+   "issue": "SX:1983",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 20
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Geradenschnitt · Überlauf und Toleranzen",
@@ -8,7 +17,7 @@
    "issue": "SX:2215",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 15
+   "prozent": 70
   }
  ],
  "warteschlange": [
@@ -17,14 +26,6 @@
    "text": "QIF · Einheiten und Zuordnung der Lücken",
    "pr": "SX:2508",
    "wartet": "Integration durch Maintainer. Drei Korrekturen vorbereitet, noch nicht gepusht.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Vollrundung an einer Bohrung",
-   "pr": "SX:2501",
-   "wartet": "18 neue Fälle. Funktionstests in CI.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -248,7 +249,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Aufsatz auf Platte",
    "pr": "SX:2438",
-   "wartet": "Ready. Nach Integration verbleibende Fälle von #741 prüfen.",
+   "wartet": "Maintainer ergänzen die Wahl zwischen Durchschneiden und Stopp an der Platte.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -869,9 +870,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 60,
+     "prozent": 61,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 12:33"
+     "stand": "2026-12-29 13:12"
     }
    },
    "anbieter": "OpenAI"
