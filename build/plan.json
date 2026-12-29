@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 16:05",
+ "stand": "29.12.2026, 16:16",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -12,48 +12,39 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "Vorprüfung · STEP XML · eigenständige Datei",
+   "text": "Vorprüfung · STEP · Skizzen und explizite Geometrie",
    "pr": "",
-   "issue": "SC:37706",
+   "issue": "SC:36634",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "Vorprüfung · Interaktive HTML-Ausgabe · vorhandene Exportwege",
+   "text": "Vorprüfung · STEP-Baugruppen · Quellrevisionen und externe Links",
    "pr": "",
-   "issue": "SC:37724",
+   "issue": "SC:36635",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "Vorprüfung · Analyseübergabe · Baugruppen und Schweißangaben",
+   "text": "Vorprüfung · STEP · Prüfmerkmale und Nachweise",
    "pr": "",
-   "issue": "SC:37879",
+   "issue": "SC:36643",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "Vorprüfung · JT-Ausgabe · gemeinsame Netze und Maßstab",
+   "text": "Vorprüfung · STEP-Pakete · verbleibende Lesefehler",
    "pr": "",
-   "issue": "SC:39235",
+   "issue": "SC:36646",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Gespeicherte STEP-Auswahl vor Anwendung mit den Quelldateien abgleichen",
-   "pr": "SC:43940",
-   "issue": "SC:41643",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
   }
  ],
  "warteschlange": [
@@ -429,7 +420,7 @@
    "thema": "scx, der neue Kernel",
    "text": "QIF · Studienplan und tatsächliche Stichprobe trennen",
    "pr": "SX:2549",
-   "wartet": "Auf #2535 gestapelt · Freigabe erteilt",
+   "wartet": "#2551 Ready · gemeinsame Integration mit #2535 nach #2428",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -453,7 +444,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Auflösungsgrenze beim Neigen einer Fläche",
    "pr": "SX:741",
-   "wartet": "Nur Grenztests · Produktionsänderung bei den Maintainern",
+   "wartet": "Grenztests #2550 Ready · Integration mit der Änderung der Maintainer",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -973,7 +964,7 @@
    "thema": "STEP AP242 und Austausch",
    "text": "Zeile „Holes“ im STEP-Exportfenster",
    "pr": "SC:36642",
-   "wartet": "40996 gelandet",
+   "wartet": "#40996 nach #40815 · beide noch offen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -1091,6 +1082,62 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
+   "text": "JT-Export",
+   "pr": "SC:39235",
+   "wartet": "Lizenz und Plugin für #36648 klären · SCX #432 bleibt blockiert",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Schweißnähte im Analysemodell",
+   "pr": "SC:37879",
+   "wartet": "Freigabe für optionales Nahtinventar angefragt",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Interaktive HTML-Ausgabe",
+   "pr": "SC:37724",
+   "wartet": "Entscheidung über eingebettete Daten und Offline-Ansicht in #36652",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Eigenständige STEP-XML-Datei",
+   "pr": "SC:37706",
+   "wartet": "Profil und Umfang für #42355 offen · vorhandene Frage abwarten",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "JT-Baugruppen lesen",
+   "pr": "SC:36648",
+   "wartet": "Lizenz, Abhängigkeit und Plugin-Entscheidung angefragt",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "3D-PDF und PRC lesen",
+   "pr": "SC:36647",
+   "wartet": "Formatumfang und Plugin-Entscheidung angefragt",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Alternative Formen in STEP",
+   "pr": "SC:36644",
+   "wartet": "Zuerst #40971 integrieren",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
    "text": "STEP AP242: check relationships across records before accepting an imported or edited file",
    "pr": "SC:42895",
    "wartet": "Offene PRs prüfen · SC:42967",
@@ -1158,6 +1205,14 @@
    "text": "STEP import: a flatness of 0.02 in becomes 0.0508 mm and is exported at that value",
    "pr": "SC:42346",
    "wartet": "Offene PRs prüfen · SC:42434",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP: open the structure of a large linked assembly before loading all its shapes",
+   "pr": "SC:41643",
+   "wartet": "Offene PRs prüfen · SC:43940",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1259,46 +1314,6 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "Engineering Review: open JT assemblies with distinct display, exact-shape and PMI coverage",
-   "pr": "SC:36648",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Engineering Review: open 3D PDF and PRC content with saved views and graphical annotations",
-   "pr": "SC:36647",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP AP242: open compressed STEP packages and distinguish XML exchange profiles",
-   "pr": "SC:36646",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP AP242: export alternate shapes and distinguish exact, tessellated, scan and hybrid geometry",
-   "pr": "SC:36644",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP AP242: trace requirements, verification evidence and as-built items to the right revision",
-   "pr": "SC:36643",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "STEP AP242: preserve additive build orientation, plate, part placements and support structures",
    "pr": "SC:36641",
    "wartet": "Freigabe und Belegung prüfen",
@@ -1333,22 +1348,6 @@
    "thema": "STEP AP242 und Austausch",
    "text": "STEP AP242: exchange assembly mates, kinematic links, motion limits and mechanism states",
    "pr": "SC:36636",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP AP242: exchange a revisioned assembly with linked parts, variants and external documents",
-   "pr": "SC:36635",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP AP242: exchange explicit sketches, constraints and ordered construction steps alongside the solid",
-   "pr": "SC:36634",
    "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
@@ -1987,11 +1986,11 @@
   },
   {
    "thema": "Richtige Zeichen",
-   "text": "Drawing dimensions and tolerances mix a hyphen and a minus sign",
+   "text": "Minuszeichen auf Zeichnungen",
    "pr": "SC:40333",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
+   "wartet": "Modellteil #40342 integriert · Entscheidung zum Zeichnungsstandard offen",
+   "wer": "Codex",
+   "wo": "Cloud"
   },
   {
    "thema": "Richtige Zeichen",
@@ -3938,9 +3937,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 76,
+     "prozent": 77,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 15:58"
+     "stand": "2026-12-29 16:11"
     }
    },
    "anbieter": "OpenAI"
