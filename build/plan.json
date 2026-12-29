@@ -1,14 +1,14 @@
 {
- "stand": "29.12.2026, 19:51",
+ "stand": "29.12.2026, 20:39",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Blätter, die sich kreuzen oder nur berühren",
-   "pr": "SX:2575",
-   "issue": "SX:1059",
+   "text": "Körper, die sich um genau die Auflösung überlappen",
+   "pr": "SX:2576",
+   "issue": "SX:1052",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 20
   },
   {
    "thema": "scx, der neue Kernel",
@@ -17,7 +17,7 @@
    "issue": "SX:1085",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 35
   },
   {
    "thema": "scx, der neue Kernel",
@@ -26,7 +26,7 @@
    "issue": "SX:1086",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 45
   },
   {
    "thema": "scx, der neue Kernel",
@@ -35,7 +35,7 @@
    "issue": "SX:1087",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 40
   },
   {
    "thema": "scx, der neue Kernel",
@@ -44,7 +44,7 @@
    "issue": "SX:1088",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 50
   },
   {
    "thema": "scx, der neue Kernel",
@@ -53,7 +53,7 @@
    "issue": "SX:1241",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 20
   },
   {
    "thema": "scx, der neue Kernel",
@@ -62,7 +62,7 @@
    "issue": "SX:1378",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 20
   },
   {
    "thema": "scx, der neue Kernel",
@@ -179,7 +179,7 @@
    "issue": "SC:36517",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 20
+   "prozent": 65
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -210,12 +210,21 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
+   "text": "Assemblies: suggest another insertion direction or build order when a part is blocked",
+   "pr": "",
+   "issue": "SC:37710",
+   "wer": "Codex",
+   "wo": "offen",
+   "prozent": 0
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
    "text": "Schrauben folgen dem Lochmuster",
    "pr": "SC:44051",
    "issue": "SC:39271",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 70
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -233,7 +242,7 @@
    "issue": "SC:39153",
    "wer": "Claude",
    "wo": "Intel-MacBook",
-   "prozent": 20
+   "prozent": 30
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -291,15 +300,6 @@
   },
   {
    "thema": "Ansicht, Navigation und Farben",
-   "text": "3D view: show sharp edges while hiding lines along fillets",
-   "pr": "SC:36373",
-   "issue": "SC:23866",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Ansicht, Navigation und Farben",
    "text": "Mark swapped visibility with a hatched viewport border",
    "pr": "SC:36893",
    "issue": "SC:36879",
@@ -314,10 +314,34 @@
    "issue": "SC:36854",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 85
   }
  ],
  "warteschlange": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vorrang · Pumpengehäuse mit Fußrundung am Rohr aushöhlen",
+   "pr": "SX:907",
+   "wartet": "Wartet auf neue Cloud-Sitzung",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vorrang · Übergang zwischen zwei geschlossenen Rändern",
+   "pr": "SX:911",
+   "wartet": "Wartet auf neue Cloud-Sitzung",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vorrang · Blätter, die sich kreuzen oder nur berühren",
+   "pr": "SX:1059",
+   "wartet": "Wartet auf neue Cloud-Sitzung",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
   {
    "thema": "Fieldcraft · CAE und CAx",
    "text": "Vorrang · Ergebnisse · Minuszeichen nur in der Anzeige",
@@ -1786,7 +1810,7 @@
    "thema": "Inspect",
    "text": "Zebra: add highlight lines and isophotes that stay in place when the view turns",
    "pr": "SC:39291",
-   "wartet": "Offene PRs prüfen · SC:40706, SC:40885",
+   "wartet": "Offene PRs prüfen · SC:40885",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2074,7 +2098,7 @@
    "thema": "Toleranzrechnung",
    "text": "Tolerance Analysis: evaluate temperature ranges with material or manual expansion per part",
    "pr": "SC:36599",
-   "wartet": "Offene PRs prüfen · SC:40359",
+   "wartet": "Offene PRs prüfen · SC:40359, SC:40292",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2122,7 +2146,7 @@
    "thema": "Toleranzrechnung",
    "text": "Tolerance Analysis: save named studies, scenarios and live dimension references with the design",
    "pr": "SC:36587",
-   "wartet": "Offene PRs prüfen · SC:40357, SC:40358",
+   "wartet": "Offene PRs prüfen · SC:40357, SC:40358, SC:40292",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2464,14 +2488,6 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Assemblies: suggest another insertion direction or build order when a part is blocked",
-   "pr": "SC:37710",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
    "text": "Assemblies: open a lightweight view and load only the parts needed for editing or exact inspection",
    "pr": "SC:36919",
    "wartet": "Freigabe und Belegung prüfen",
@@ -2634,7 +2650,7 @@
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Point fields take different points in different tools",
    "pr": "SC:39319",
-   "wartet": "Offene PRs prüfen · SC:39692, SC:40135, SC:40162, SC:40475",
+   "wartet": "Offene PRs prüfen · SC:40135, SC:40162, SC:40475, SC:40476",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2666,7 +2682,7 @@
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Give every pick field a purpose, so the same purpose takes the same picks",
    "pr": "SC:39314",
-   "wartet": "Offene PRs prüfen · SC:39692, SC:40136, SC:40141, SC:40150",
+   "wartet": "Offene PRs prüfen · SC:40136, SC:40141, SC:40150, SC:40162",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3951,7 +3967,7 @@
     "Woche": {
      "prozent": 1,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 19:50"
+     "stand": "2026-12-29 20:36"
     }
    }
   },
@@ -3959,9 +3975,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 87,
+     "prozent": 88,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 18:47"
+     "stand": "2026-12-29 19:56"
     }
    },
    "anbieter": "OpenAI"
