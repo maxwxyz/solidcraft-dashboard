@@ -1,68 +1,41 @@
 {
- "stand": "29.12.2026, 17:42",
+ "stand": "29.12.2026, 17:55",
  "laeuft": [
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP · offene Abnahmekriterien und Textmodifikatoren",
-   "pr": "",
-   "issue": "SX:436",
+   "text": "QIF · Geplante und gemeldete Untergruppengröße",
+   "pr": "SX:2564",
+   "issue": "SX:2561",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 15
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP · Scanner und Abbruchprüfung",
-   "pr": "",
+   "text": "PMI · Typ der Modifikatoren beim Einlesen prüfen",
+   "pr": "SX:2563",
+   "issue": "SX:423 SX:436",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 15
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP · Scanner und Aufnahmerahmen schreiben",
+   "pr": "SX:2562",
    "issue": "SX:932",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 18
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP · regionale Lagenanweisungen schreiben",
-   "pr": "",
+   "text": "STEP · Sperrfläche mit Lage, Umriss und Rahmen schreiben",
+   "pr": "SX:2565",
    "issue": "SX:936",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP · unabhängiger Nachweis für Oberflächendaten",
-   "pr": "",
-   "issue": "SX:938",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "QIF · Statistiken und Messmittel",
-   "pr": "",
-   "issue": "SX:941",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Ansicht, Navigation und Farben",
-   "text": "Orbit · aktualisierte Bilder für UI-Review",
-   "pr": "SC:36352",
-   "issue": "SC:36351",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Ansicht, Navigation und Farben",
-   "text": "Tangentialkanten · Menüs und UI-Freigabe",
-   "pr": "SC:36373",
-   "issue": "SC:23866",
-   "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 90
+   "prozent": 15
   }
  ],
  "warteschlange": [
@@ -119,6 +92,14 @@
    "text": "Vollrundung um eine Bohrung",
    "pr": "SX:2501",
    "wartet": "Integrationsprüfung der Maintainer",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Rauheit und Härte",
+   "pr": "SX:938",
+   "wartet": "Öffentliche Referenzdatei und unabhängiger Leser fehlen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -436,6 +417,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "QIF · Pläne, Messmittel und Auswertung",
+   "pr": "SX:941",
+   "wartet": "Nächster eigenständiger Schritt ist #2549",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Ungleiche Radien an zwei oberen Rändern",
    "pr": "SX:649",
    "wartet": "Freigegeben nach #2504 · beide Radienfolgen und benachbarte Nahtpaare",
@@ -607,14 +596,6 @@
    "text": "scx-blend: a round between two faces that share no edge, such as the walls of two bosses",
    "pr": "SX:610",
    "wartet": "Offene PRs prüfen · SX:2442, SX:2443",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Give PMI its own data crate and complete geometric tolerances",
-   "pr": "SX:423",
-   "wartet": "Offene PRs prüfen · SX:2351",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2812,6 +2793,14 @@
   },
   {
    "thema": "Ansicht, Navigation und Farben",
+   "text": "Orbit around · Bildpaar mit Model center und View center",
+   "pr": "SC:36352",
+   "wartet": "Aufnahme auf einem Cloud-System mit UI-Cache und freiem Speicher nachreichen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Ansicht, Navigation und Farben",
    "text": "3D view: a flat face seen from the top shows a point with light rays in the middle of the view",
    "pr": "SC:40301",
    "wartet": "Offene PRs prüfen · SC:40395",
@@ -2903,6 +2892,14 @@
    "text": "3D view: give bodies different visual styles and temporarily show them all alike",
    "pr": "SC:36401",
    "wartet": "Offene PRs prüfen · SC:36402",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Ansicht, Navigation und Farben",
+   "text": "Navigation: View center follows the model or the last middle click after a pan",
+   "pr": "SC:36351",
+   "wartet": "Offene PRs prüfen · SC:36352",
    "wer": "offen",
    "wo": "offen"
   },
