@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 21:48",
+ "stand": "29.12.2026, 22:38",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -8,7 +8,16 @@
    "issue": "SX:1052",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 55
+   "prozent": 90
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Blätter, die sich kreuzen oder nur berühren",
+   "pr": "SX:2575",
+   "issue": "SX:1059",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
   },
   {
    "thema": "scx, der neue Kernel",
@@ -17,16 +26,7 @@
    "issue": "SX:1085",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Rundung, wo Würfel und Kugel sich gerade berühren",
-   "pr": "SX:2570",
-   "issue": "SX:1086",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 80
+   "prozent": 95
   },
   {
    "thema": "scx, der neue Kernel",
@@ -35,7 +35,7 @@
    "issue": "SX:1087",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 80
   },
   {
    "thema": "scx, der neue Kernel",
@@ -44,7 +44,7 @@
    "issue": "SX:1088",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 65
+   "prozent": 95
   },
   {
    "thema": "scx, der neue Kernel",
@@ -53,7 +53,7 @@
    "issue": "SX:1241",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 95
   },
   {
    "thema": "scx, der neue Kernel",
@@ -62,7 +62,25 @@
    "issue": "SX:1378",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 20
+   "prozent": 50
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Rounding two rims that touch in one point takes too much away without a warning",
+   "pr": "",
+   "issue": "SX:2585",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Pumpengehäuse mit Fußrundung am Rohr aushöhlen",
+   "pr": "SX:2577",
+   "issue": "SX:907",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
   },
   {
    "thema": "scx, der neue Kernel",
@@ -71,7 +89,7 @@
    "issue": "SX:911",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -93,12 +111,12 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "Doppelklick auf einen Toleranzrahmen behält die Fläche",
-   "pr": "SC:44086",
-   "issue": "SC:44085",
+   "text": "Mittellinien folgen der Norm der Zeichnung",
+   "pr": "SC:44229",
+   "issue": "SC:40775",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 80
+   "prozent": 0
   },
   {
    "thema": "Inspect",
@@ -209,6 +227,15 @@
    "prozent": 60
   },
   {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Grundkörper: Größe aus einem Parameter ziehen",
+   "pr": "SC:44207",
+   "issue": "SC:41195",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
    "thema": "Späte Änderungen und Baugruppen",
    "text": "Assemblies: suggest another insertion direction or build order when a part is blocked",
    "pr": "",
@@ -237,8 +264,8 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Assemblies: check a removal path that needs a turn to pass through an opening",
-   "pr": "",
+   "text": "Baugruppen · Ausbauweg mit Drehungen",
+   "pr": "SC:44146",
    "issue": "SC:44138",
    "wer": "Claude",
    "wo": "Cloud",
@@ -246,8 +273,8 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Assemblies: show when an installation step needs a temporary support or a different grip",
-   "pr": "",
+   "text": "Baugruppen · Halt und Greifstellen je Schritt",
+   "pr": "SC:44187",
    "issue": "SC:44141",
    "wer": "Claude",
    "wo": "Cloud",
@@ -255,8 +282,8 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Assemblies: check if a hole can be machined in place with the surrounding parts fitted",
-   "pr": "",
+   "text": "Baugruppen · Bohrungen von Ort aus erreichbar",
+   "pr": "SC:44147",
    "issue": "SC:44143",
    "wer": "Claude",
    "wo": "Cloud",
@@ -279,15 +306,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 75
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Scale an der Ecke ziehen",
-   "pr": "SC:44048",
-   "issue": "SC:41269",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 70
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -315,30 +333,31 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 95
+  },
+  {
+   "thema": "Übergreifend",
+   "text": "Moving a face together with its round gives a slightly wrong body, without a warning",
+   "pr": "",
+   "issue": "SX:1402",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
   }
  ],
  "warteschlange": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Vorrang · Pumpengehäuse mit Fußrundung am Rohr aushöhlen",
-   "pr": "SX:907",
-   "wartet": "Wartet auf neue Cloud-Sitzung",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Vorrang · Blätter, die sich kreuzen oder nur berühren",
-   "pr": "SX:1059",
-   "wartet": "Wartet auf neue Cloud-Sitzung",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
   {
    "thema": "Späte Änderungen und Baugruppen",
    "text": "Vorrang · Baugruppen · Zeitfenster bewegter Teile",
    "pr": "SC:44140",
    "wartet": "Baut auf 44138 auf",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Vorrang · Scale · gespeicherten Base point beim Bearbeiten anzeigen",
+   "pr": "SC:44231",
+   "wartet": "Nach 41195",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -752,6 +771,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Dringend · Rundung, wo Würfel und Kugel sich gerade treffen",
+   "pr": "SX:1086",
+   "wartet": "Fremdes Issue, nach den eigenen scx-Issues. Erst claimen und Zuteilung abwarten",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Dringend · Ecken mit ungleichen Rundungen und Fasen",
    "pr": "SX:1359",
    "wartet": "Fremdes Issue, nach den eigenen scx-Issues. Erst claimen und Zuteilung abwarten",
@@ -772,14 +799,6 @@
    "pr": "SX:2565",
    "wartet": "Korrektur des Lesers in SCX #2337 durch die Maintainer",
    "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Rounding two rims that touch in one point takes too much away without a warning",
-   "pr": "SX:2585",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
    "wo": "Cloud"
   },
   {
@@ -963,6 +982,14 @@
    "text": "PMI · allgemeine Spezifikationen am Modell auswerten",
    "pr": "SC:36553",
    "wartet": "Maß- und Bezugssystem aus #36550 und #36551",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Annotate: a double-click on a tolerance frame changes the face it controls to the one behind it",
+   "pr": "SC:44085",
+   "wartet": "Offene PRs prüfen · SC:44086",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2527,30 +2554,6 @@
    "wo": "offen"
   },
   {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Assemblies: show which installation step needs a temporary support or a different grip (#44141)",
-   "pr": "SC:44187",
-   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Assemblies: check if a hole can be machined with the surrounding parts fitted (#44143)",
-   "pr": "SC:44147",
-   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Assemblies: check a removal path that turns a part to pass through an opening (#44138)",
-   "pr": "SC:44146",
-   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Englische Schreibregeln abgleichen",
    "pr": "SC:41408",
@@ -2616,6 +2619,14 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Scale: pull a corner to change the factor",
+   "pr": "SC:41269",
+   "wartet": "Offene PRs prüfen · SC:44048",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Weldments: pull gussets, plates, caps, gaps and weld sizes in the model",
    "pr": "SC:41266",
    "wartet": "Offene PRs prüfen · SC:43572",
@@ -2666,15 +2677,7 @@
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Drag every size of a 3D tool in the model: which tool has a handle, which one still needs it",
    "pr": "SC:41259",
-   "wartet": "Teilaufgaben und Abschluss prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Pull a Box, Cylinder or other base shape to size with arrows in the model",
-   "pr": "SC:41195",
-   "wartet": "Offene PRs prüfen · SC:41203",
+   "wartet": "Offene PRs prüfen · SC:44048",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2845,14 +2848,6 @@
    "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
-  },
-  {
-   "thema": "Standards",
-   "text": "Mittellinien folgen der Norm der Zeichnung",
-   "pr": "SC:40775",
-   "wartet": "41535 fertig",
-   "wer": "Claude",
-   "wo": "Cloud"
   },
   {
    "thema": "Standards",
@@ -4055,7 +4050,7 @@
     "Woche": {
      "prozent": 12,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-29 21:45"
+     "stand": "2026-12-29 22:36"
     }
    }
   },
@@ -4063,9 +4058,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 90,
+     "prozent": 91,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 21:42"
+     "stand": "2026-12-29 22:30"
     }
    },
    "anbieter": "OpenAI"
