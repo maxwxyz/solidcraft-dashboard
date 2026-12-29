@@ -1,68 +1,23 @@
 {
- "stand": "29.12.2026, 04:17",
+ "stand": "29.12.2026, 04:54",
  "laeuft": [
   {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · 68 Abweichungen beim Import und vier Hinweise zu Kantenbezügen prüfen",
-   "pr": "SX:2419",
-   "issue": "SX:2346",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "QIF · Erlaubte und verwendete Messgeräte und Prozess getrennt lesen",
-   "pr": "SX:2428",
-   "issue": "SX:2426",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 6
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Geteilte Kurve nach Entfernen einer Verwendung prüfen",
-   "pr": "SX:2430",
-   "issue": "SX:933",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 6
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Teilverlust bei zwei Filterspezifikationen auf einer Toleranz prüfen",
-   "pr": "SX:2413",
-   "issue": "SX:937",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Benachbarte kubische Dreiecke mit gemeinsamer Kante schreiben",
-   "pr": "SX:2429",
-   "issue": "SX:940",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 6
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI · Zuordnung von Filteränderungen testen",
-   "pr": "SC:43180",
-   "issue": "SC:42373",
-   "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 74
-  },
-  {
    "thema": "STEP AP242 und Austausch",
-   "text": "Vorprüfung · Notizen und allgemeine Toleranztabellen getrennt lesen",
-   "pr": "",
+   "text": "STEP · Notiztabellen und allgemeine Toleranzen beim Import getrennt lesen",
+   "pr": "SC:43590",
    "issue": "SC:42370",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 9
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Chat · Ecken beim Tabwechsel und verzögertem Versand prüfen",
+   "pr": "SC:43305",
+   "issue": "SC:43290",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 91
   }
  ],
  "warteschlange": [
@@ -126,7 +81,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Rundungen über feste Nähte · vier Versätze abgleichen",
    "pr": "SX:2365",
-   "wartet": "Gemeinsame Prüfung mit #2379 und #2380 bei den Maintainern",
+   "wartet": "800 Größenfälle und 33 Fälle mit ungleichen Radien geprüft. Nahtfälle mit #2379 und #2380 bei den Maintainern",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -134,7 +89,39 @@
    "thema": "scx, der neue Kernel",
    "text": "STEP · Abbruch bei der Ausgabe großer Scans",
    "pr": "SX:2414",
-   "wartet": "Schlussprüfung beim Maintainer. Korrektur separat vorbereitet, offene Rückmeldung abwarten",
+   "wartet": "Brett hat zugestimmt. Abbruch beim letzten Ausgabeschritt in einem eigenen PR beheben, sobald #2414 integriert ist",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Kanten und Leseoptionen je Edition",
+   "pr": "SX:2419",
+   "wartet": "Korrektur für CI und vier Reviewpunkte vorbereitet. Vor dem Push Übernahme durch Maintainer klären",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "PMI · Beide Filter einer Toleranz erhalten",
+   "pr": "SX:2413",
+   "wartet": "Geprüfte Korrektur angeboten. Integrationsprüfung zusammen mit #2420 läuft beim Maintainer",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Scanner und Aufnahmerahmen getrennt lesen",
+   "pr": "SX:932",
+   "wartet": "Anfrage zur nächsten Teilaufgabe bei Brett, dann eigener Draft",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Torusnut · Laufzeit bei enger Toleranz",
+   "pr": "SX:2389",
+   "wartet": "Maintainer prüft den gemeinsamen Schnittalgorithmus. Messung bei 1e-10 separat gesichert",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -428,14 +415,6 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Chat · Eckenauswahl bei Tabwechsel, Undo und verzögertem Versand prüfen",
-   "pr": "SC:43305",
-   "wartet": "Ready · Nur fehlende Tests in passender UI-Gruppe, Bildnachweis separat in der Cloud",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
    "text": "Referenzen ersetzen · Liste und Vorschau",
    "pr": "SC:43307",
    "wartet": "Desktop-Aufnahmen geprüft. Veröffentlichung offen. Auf Intel nur fehlende Logiktests",
@@ -555,9 +534,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 11,
+     "prozent": 13,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 04:13"
+     "stand": "2026-12-29 04:38"
     }
    },
    "anbieter": "OpenAI"
