@@ -1,33 +1,6 @@
 {
- "stand": "29.12.2026, 11:16",
+ "stand": "29.12.2026, 11:39",
  "laeuft": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Rundung zwischen Kegel und Pfosten",
-   "pr": "SX:2503",
-   "issue": "SX:1103",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Verrundung beim Verschieben einer Wand",
-   "pr": "SX:2499",
-   "issue": "SX:1394",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "QIF · Unterbrochene Kantenfolgen in drei NIST-Dateien",
-   "pr": "SX:2508",
-   "issue": "SX:1436",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Volle Rundung neben einer Bohrung",
@@ -39,36 +12,18 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Rundung über einer Vertiefung",
-   "pr": "SX:2502",
-   "issue": "SX:2064",
+   "text": "CI prüfen · Rundung am Rillenrand",
+   "pr": "SX:2477",
+   "issue": "SX:2399",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Vektoren und Rundungsgrenzen",
-   "pr": "SX:2500",
-   "issue": "SX:2215",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Volumen · Prisma auf verschobenem Netz",
-   "pr": "SX:2498",
-   "issue": "SX:2217",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Drei gleichzeitige Randverrundungen",
-   "pr": "SX:2504",
-   "issue": "SX:649",
+   "text": "CI prüfen · dünner Kegelring",
+   "pr": "SX:2475",
+   "issue": "SX:2463",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 10
@@ -84,30 +39,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP · Ansichten reiner Kurvenmodelle",
-   "pr": "SX:2506",
-   "issue": "SX:933",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "STEP · Offene kubische Flächen",
    "pr": "SX:2507",
    "issue": "SX:939",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 10
-  },
-  {
-   "thema": "Inspect",
-   "text": "Messung · Radius importierter Rundungen überprüfen",
-   "pr": "SC:43686",
-   "issue": "SC:39938",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 95
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -120,6 +57,70 @@
   }
  ],
  "warteschlange": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Drei gleichzeitige Randverrundungen",
+   "pr": "SX:2504",
+   "wartet": "Ready. Lint bestanden. CI und Rückmeldung prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Rundung zwischen Kegel und Pfosten",
+   "pr": "SX:2503",
+   "wartet": "Ready. Lint bestanden. CI und Rückmeldung prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "QIF · Unterbrochene Kantenfolgen in drei NIST-Dateien",
+   "pr": "SX:2508",
+   "wartet": "Ready. Lint bestanden. CI und Rückmeldung prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Ansichten reiner Kurvenmodelle",
+   "pr": "SX:2506",
+   "wartet": "Ready. Lint bestanden. CI und Rückmeldung prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Rundung über einer Vertiefung",
+   "pr": "SX:2502",
+   "wartet": "Ready. Lint bestanden. CI und Rückmeldung prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vektoren und Rundungsgrenzen",
+   "pr": "SX:2500",
+   "wartet": "Ready. Lint bestanden. CI und Rückmeldung prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Verrundung beim Verschieben einer Wand",
+   "pr": "SX:2499",
+   "wartet": "Ready. Lint bestanden. CI und Rückmeldung prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Volumen · Prisma auf verschobenem Netz",
+   "pr": "SX:2498",
+   "wartet": "Ready. Lint bestanden. CI und Rückmeldung prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "STEP · Offene kubische Pfade",
@@ -154,14 +155,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Kegelring · Volumen",
-   "pr": "SX:2475",
-   "wartet": "CI nach Korrektur der Fehlerschätzung. Sieben gemeinsame Lagen nach #2473 prüfen.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "STEP · Abbruch bei der Scanausgabe",
    "pr": "SX:2489",
    "wartet": "Ready. CI und Rückmeldung prüfen.",
@@ -172,14 +165,6 @@
    "thema": "scx, der neue Kernel",
    "text": "Kegelring · Orientierung und Stützebenen",
    "pr": "SX:2473",
-   "wartet": "Ready. CI und Rückmeldung prüfen.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Kegelschale · neue CI nach Schnittkorrektur",
-   "pr": "SX:2477",
    "wartet": "Ready. CI und Rückmeldung prüfen.",
    "wer": "Codex",
    "wo": "Cloud"
@@ -367,6 +352,14 @@
    "wartet": "Ready. Gemeinsamer Testlauf durch die Maintainer.",
    "wer": "Codex",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Messung · Radius importierter Rundungen",
+   "pr": "SC:43686",
+   "wartet": "Alle drei Reviewpunkte gelöst. CI grün. Bilder ausstehend.",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
   },
   {
    "thema": "Inspect",
@@ -921,9 +914,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 52,
+     "prozent": 53,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 11:15"
+     "stand": "2026-12-29 11:20"
     }
    },
    "anbieter": "OpenAI"
