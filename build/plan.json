@@ -1,9 +1,18 @@
 {
- "stand": "29.12.2026, 11:46",
+ "stand": "29.12.2026, 11:49",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "CI · Winkel und Vektorgrenzen prüfen",
+   "text": "Review · Ecken geschlossener QIF-Schleifen",
+   "pr": "SX:2508",
+   "issue": "SX:1436",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 90
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "CI und Review · Winkel und Vektorgrenzen",
    "pr": "SX:2500",
    "issue": "SX:2215",
    "wer": "Codex",
@@ -12,12 +21,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "CI · Fehlergrenze des Kegelrings prüfen",
-   "pr": "SX:2475",
-   "issue": "SX:2463",
+   "text": "Review · Knotenseite auf verschobenem Netz",
+   "pr": "SX:2498",
+   "issue": "SX:2217",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 55
+   "prozent": 90
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -30,6 +39,14 @@
   }
  ],
  "warteschlange": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Fehlerschätzung am Kegelring",
+   "pr": "SX:2475",
+   "wartet": "Schätzung 34,2 % über der Grenze. Brett integriert.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "STEP · Offene kubische Flächen",
@@ -80,14 +97,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "QIF · Unterbrochene Kantenfolgen in drei NIST-Dateien",
-   "pr": "SX:2508",
-   "wartet": "Ready. Lint bestanden. CI und Rückmeldung prüfen.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "STEP · Ansichten reiner Kurvenmodelle",
    "pr": "SX:2506",
    "wartet": "Ready. Lint bestanden. CI und Rückmeldung prüfen.",
@@ -106,14 +115,6 @@
    "thema": "scx, der neue Kernel",
    "text": "Verrundung beim Verschieben einer Wand",
    "pr": "SX:2499",
-   "wartet": "Ready. Lint bestanden. CI und Rückmeldung prüfen.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Volumen · Prisma auf verschobenem Netz",
-   "pr": "SX:2498",
    "wartet": "Ready. Lint bestanden. CI und Rückmeldung prüfen.",
    "wer": "Codex",
    "wo": "Cloud"
