@@ -1,32 +1,32 @@
 {
- "stand": "29.12.2026, 09:47",
+ "stand": "29.12.2026, 10:02",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Umsetzung · STEP · Arbeitsbudget",
-   "pr": "SX:2485",
-   "issue": "SX:1147",
+   "text": "STEP · Offene kubische Leitkurven",
+   "pr": "SX:2491",
+   "issue": "SX:1024",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 20
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Umsetzung · STEP · Entartete Platzierung",
-   "pr": "SX:2484",
-   "issue": "SX:1147",
+   "text": "CI · Kegelschale mit gekrümmter Kante",
+   "pr": "SX:2477",
+   "issue": "SX:2399",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 20
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "CI · Drei Fehler bei verrundeten Ketten eingrenzen",
-   "pr": "SX:2474",
-   "issue": "SX:2400",
+   "text": "CI · Führung auf glatter Wand",
+   "pr": "SX:2471",
+   "issue": "SX:2401",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 25
+   "prozent": 20
   },
   {
    "thema": "scx, der neue Kernel",
@@ -39,48 +39,30 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "PR-Abgleich · Austausch und Abhängigkeiten",
-   "pr": "",
-   "issue": "SX:436",
+   "text": "CI · Kegelring · Orientierung",
+   "pr": "SX:2473",
+   "issue": "SX:2463",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 0
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "PR-Abgleich · Flächenrundungen",
-   "pr": "",
-   "issue": "SX:669",
+   "text": "CI · Kegelring · Volumen",
+   "pr": "SX:2475",
+   "issue": "SX:2463",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 0
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "PR-Abgleich · Robustheit und Falltabellen",
-   "pr": "",
-   "issue": "SX:704",
+   "text": "STEP · Abbruch bei der Scanausgabe",
+   "pr": "SX:2489",
+   "issue": "SX:932",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "PR-Abgleich · Austausch und Messwerte",
-   "pr": "",
-   "issue": "SX:705",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "PR-Abgleich · STEP, PMI und QIF",
-   "pr": "",
-   "issue": "SX:938",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
+   "prozent": 20
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -93,6 +75,62 @@
   }
  ],
  "warteschlange": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Arbeitsbudget",
+   "pr": "SX:2485",
+   "wartet": "Ready. Funktionstests über CI.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Entartete Platzierungen",
+   "pr": "SX:2484",
+   "wartet": "Ready. Funktionstests über CI.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Dritte Rundung im selben Aufruf",
+   "pr": "SX:649",
+   "wartet": "Brett um Bestätigung des nächsten Teils gebeten. Vor Draft prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Offene kubische Patches",
+   "pr": "SX:939",
+   "wartet": "Brett um Bestätigung des nächsten Teils gebeten. Vor Draft prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Freie Kurven in gespeicherten Ansichten",
+   "pr": "SX:933",
+   "wartet": "Brett um Bestätigung des nächsten Teils gebeten. Vor Draft prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Externe Richtungen",
+   "pr": "SX:931",
+   "wartet": "Brett um Bestätigung des nächsten Teils gebeten. Vor Draft prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kettenrundung · CI",
+   "pr": "SX:2474",
+   "wartet": "Drei CI-Abweichungen an Brett gemeldet. Integration bei Maintainern.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Kegelschale · gerade Kante",
@@ -151,40 +189,8 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Kegelschale · gekrümmte Kante",
-   "pr": "SX:2477",
-   "wartet": "Ready. CI und Rückmeldung prüfen.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Kegelring · Volumen",
-   "pr": "SX:2475",
-   "wartet": "Ready. Sieben gemeinsame Lagen nach Integration beider Teile prüfen.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Kegelring · Orientierung",
-   "pr": "SX:2473",
-   "wartet": "Ready. Sieben gemeinsame Lagen nach Integration beider Teile prüfen.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Schleifen auf Flächen mit vielen Löchern",
    "pr": "SX:2472",
-   "wartet": "Ready. CI und Rückmeldung prüfen.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Kontakt auf glatter Wand",
-   "pr": "SX:2471",
    "wartet": "Ready. CI und Rückmeldung prüfen.",
    "wer": "Codex",
    "wo": "Cloud"
@@ -282,22 +288,6 @@
    "text": "Exakte Kegelschnitte und flache Kuppeln gegen die Körperauflösung prüfen",
    "pr": "SX:945",
    "wartet": "Stand 775807d29f liegt bei den Maintainern · Prüfung noch nicht begonnen",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Rundungen über feste Nähte · vier Versätze abgleichen",
-   "pr": "SX:2365",
-   "wartet": "800 Größenfälle und 33 Fälle mit ungleichen Radien geprüft. Maintainer prüfen die Korrekturen zu #2379 und #2380 gegen main",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Abbruch bei der Ausgabe großer Scans",
-   "pr": "SX:2414",
-   "wartet": "Brett hat zugestimmt. Abbruch beim letzten Ausgabeschritt in einem eigenen PR beheben, sobald #2414 integriert ist",
    "wer": "Codex",
    "wo": "Cloud"
   },
