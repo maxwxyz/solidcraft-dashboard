@@ -1,11 +1,20 @@
 {
- "stand": "29.12.2026, 01:57",
+ "stand": "29.12.2026, 02:36",
  "laeuft": [
   {
    "thema": "PMI und Zeichnungen",
-   "text": "PMI · Freien Umfang der Funktionszuordnung prüfen",
+   "text": "Messpunkte · Nächsten Prüffall nach der Integration der ebenen Flächen klären",
    "pr": "",
-   "issue": "SC:36625",
+   "issue": "SC:36630",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "QIF · Ersten Leseschritt und Abhängigkeit von der Kernelanbindung prüfen",
+   "pr": "",
+   "issue": "SC:36631",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
@@ -20,22 +29,13 @@
    "prozent": 70
   },
   {
-   "thema": "PMI und Zeichnungen",
-   "text": "QIF · Geräte, Kalibrierdaten und Studien vor dem Draft prüfen",
-   "pr": "",
-   "issue": "SC:42896",
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Frühere Auswahl · Fehler-Menü und Vergleich der zwei Körper für die UI-Abnahme aufnehmen",
+   "pr": "SC:43306",
+   "issue": "SC:43281",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Inspect",
-   "text": "Schnitte · normalen Klick auf die zweite Ebene im Test prüfen",
-   "pr": "SC:43261",
-   "issue": "SC:33461",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 90
+   "prozent": 94
   }
  ],
  "warteschlange": [
@@ -112,6 +112,22 @@
    "wo": "Cloud"
   },
   {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Filter beim Schreiben an die richtige Toleranz binden",
+   "pr": "SX:937",
+   "wartet": "Leser integriert. Zusage zum Schreibschritt angefragt",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Messkanäle beim Versetzen eines Scans erhalten",
+   "pr": "SX:932",
+   "wartet": "Koordinaten integriert. Zusage für die Messkanäle angefragt",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
    "thema": "PMI und Zeichnungen",
    "text": "Änderungslisten auf Zeichnungen prüfen",
    "pr": "SC:40806",
@@ -166,6 +182,22 @@
    "wartet": "230 von 230 NIST-Texten im Reader, Konflikt mit main bleibt offen",
    "wer": "Codex",
    "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "PMI · Bezugsgruppen aus der Funktion der Flächen ableiten",
+   "pr": "SC:36625",
+   "wartet": "Gruppierung und Format in #36552 abwarten, Überschneidung mit #42072",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "QIF · Messstudie mit Gerät und Kalibrierung verbinden",
+   "pr": "SC:42896",
+   "wartet": "Grundimport #36631 und SCX #941 fehlen noch",
+   "wer": "Codex",
+   "wo": "Cloud"
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -369,19 +401,11 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Verlorene Referenzen · Vorschau, Ersetzen und Wiederöffnen testen",
+   "text": "Referenzen ersetzen · Liste der Auswahlen und Vorschau aufnehmen",
    "pr": "SC:43307",
-   "wartet": "Nach #43180 nur fehlende Tests auf 5fbeab62. Liste und Vorschau in der Cloud aufnehmen",
+   "wartet": "Nach #43306 mit gemeinsamem App-Cache, danach fehlende Logiktests auf Intel",
    "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Frühere Auswahl · Abbruch, Auswahl und Rücknahme prüfen",
-   "pr": "SC:43306",
-   "wartet": "Nach #43180 nur fehlende Tests auf e349e0c6. Menü und Vorschau in der Cloud aufnehmen",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
+   "wo": "Cloud"
   },
   {
    "thema": "Ansicht, Navigation und Farben",
@@ -488,9 +512,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 4,
+     "prozent": 6,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 01:38"
+     "stand": "2026-12-29 02:34"
     }
    },
    "anbieter": "OpenAI"
