@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 05:32",
+ "stand": "29.12.2026, 05:37",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -8,16 +8,16 @@
    "issue": "SX:932",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 9
+   "prozent": 64
   },
   {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP · Notiztabellen und allgemeine Toleranzen beim Import getrennt lesen",
-   "pr": "SC:43590",
-   "issue": "SC:42370",
+   "thema": "PMI und Zeichnungen",
+   "text": "PMI · Rundung beim Vergleich von Filterlängen in µm und mm abfangen",
+   "pr": "SC:43180",
+   "issue": "SC:42373",
    "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 40
+   "wo": "Intel-MacBook",
+   "prozent": 85
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -101,14 +101,6 @@
    "wartet": "Maintainer prüft den gemeinsamen Schnittalgorithmus. Messung bei 1e-10 separat gesichert",
    "wer": "Codex",
    "wo": "Cloud"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI · Rundung beim Vergleich von Filterlängen in µm und mm abfangen",
-   "pr": "SC:43180",
-   "wartet": "Auftrag beim Besitzer des Worktrees. #43305 nutzt den einzigen Buildplatz. Kein Parallelbuild",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -203,6 +195,14 @@
    "text": "Bohrungen beim STEP-Export prüfen",
    "pr": "SC:40996",
    "wartet": "Konflikt mit main und Abhängigkeit von #40815",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP · Notiz- und Toleranztabellen beim Einlesen prüfen",
+   "pr": "SC:43590",
+   "wartet": "Ready auf 9bb61a3fd9. Nach #43305 gezielt bei CI-Lücke und passendem Kernel- und Engine-Cache",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
