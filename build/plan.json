@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 13:14",
+ "stand": "29.12.2026, 13:24",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -9,18 +9,17 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 20
-  },
+  }
+ ],
+ "warteschlange": [
   {
    "thema": "scx, der neue Kernel",
    "text": "Geradenschnitt · Überlauf und Toleranzen",
    "pr": "SX:2500",
-   "issue": "SX:2215",
+   "wartet": "Beide Reviewfäden erledigt. Vergleichstests in CI, ältere Abweichungen separat prüfen.",
    "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 70
-  }
- ],
- "warteschlange": [
+   "wo": "Cloud"
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "QIF · Einheiten und Zuordnung der Lücken",
