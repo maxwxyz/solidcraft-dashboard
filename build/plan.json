@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 16:16",
+ "stand": "29.12.2026, 16:25",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -12,39 +12,30 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "Vorprüfung · STEP · Skizzen und explizite Geometrie",
-   "pr": "",
-   "issue": "SC:36634",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Vorprüfung · STEP-Baugruppen · Quellrevisionen und externe Links",
-   "pr": "",
+   "text": "STEP XML · wiederholte Dokumentverweise einmal auswerten",
+   "pr": "SC:43963",
    "issue": "SC:36635",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 10
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "Vorprüfung · STEP · Prüfmerkmale und Nachweise",
-   "pr": "",
-   "issue": "SC:36643",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Vorprüfung · STEP-Pakete · verbleibende Lesefehler",
-   "pr": "",
+   "text": "STEP · kombinierte Größenlimits für ZIP und GZip prüfen",
+   "pr": "SC:43961",
    "issue": "SC:36646",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 10
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Review · abgeschnittene Zahlen und Aufzählungen",
+   "pr": "SC:43939",
+   "issue": "SC:39295",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 80
   }
  ],
  "warteschlange": [
@@ -1138,17 +1129,33 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP AP242: check relationships across records before accepting an imported or edited file",
-   "pr": "SC:42895",
-   "wartet": "Offene PRs prüfen · SC:42967",
-   "wer": "offen",
-   "wo": "offen"
+   "text": "Skizzen und explizite Geometrie",
+   "pr": "SC:36634",
+   "wartet": "Produktentscheidung und Abgleich mit #39233",
+   "wer": "Codex",
+   "wo": "Cloud"
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP XML: keep the measured characteristic attached to its evaluation across AP242 E2, E3 and E4",
+   "text": "Prüfmerkmale und Nachweise",
+   "pr": "SC:36643",
+   "wartet": "Umfang und Modell für Prüfdaten noch offen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP XML · fehlende Messwerte erkennen",
    "pr": "SC:42873",
-   "wartet": "Offene PRs prüfen · SC:43386",
+   "wartet": "Nach Integration von #43386 das übergeordnete Wertobjekt prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP AP242: check relationships across records before accepting an imported or edited file",
+   "pr": "SC:42895",
+   "wartet": "Offene PRs prüfen · SC:42967",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1277,14 +1284,6 @@
    "text": "STEP import: an extra part, a lost assembly or a lost position with some assembly records",
    "pr": "SC:40820",
    "wartet": "Offene PRs prüfen · SC:40829",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP import: open the readable part of a cut-off or partly unreadable file and say what is missing",
-   "pr": "SC:39295",
-   "wartet": "Offene PRs prüfen · SC:43939",
    "wer": "offen",
    "wo": "offen"
   },
