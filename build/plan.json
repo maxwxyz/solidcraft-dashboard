@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 14:46",
+ "stand": "29.12.2026, 14:49",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -9,6 +9,24 @@
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 67
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Vorprüfung · Lieferrevision und Prüfergebnisse",
+   "pr": "",
+   "issue": "SC:42358",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Vorprüfung · STEP-Archiv wiederherstellen",
+   "pr": "",
+   "issue": "SC:42371",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
   }
  ],
  "warteschlange": [
@@ -1022,14 +1040,6 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP archive: restore an original delivery and verify its relationship to a migrated derivative",
-   "pr": "SC:42371",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "STEP PMI: keep structured note tables and the scope of a default tolerance through editing",
    "pr": "SC:42370",
    "wartet": "Offene PRs prüfen · SC:43590",
@@ -1065,14 +1075,6 @@
    "text": "STEP: keep overlapping groups, classification and layer memberships through an edit",
    "pr": "SC:42359",
    "wartet": "Offene PRs prüfen · SC:42883",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "MBE: deliver a revisioned product package and reconcile inspection results after an engineering change",
-   "pr": "SC:42358",
-   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
