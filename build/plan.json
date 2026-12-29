@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 20:50",
+ "stand": "29.12.2026, 20:56",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -116,7 +116,7 @@
    "issue": "SC:40202",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 35
   },
   {
    "thema": "3D-Kurven und Flächen",
@@ -152,7 +152,7 @@
    "issue": "SC:36620",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 70
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -206,7 +206,7 @@
    "issue": "SC:37710",
    "wer": "Codex",
    "wo": "offen",
-   "prozent": 5
+   "prozent": 85
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -231,6 +231,24 @@
    "text": "Timeline: show where a broken face or edge pick last worked (#43281)",
    "pr": "SC:43306",
    "issue": "SC:43281 SC:39270",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Assemblies: check a removal path that needs a turn to pass through an opening",
+   "pr": "",
+   "issue": "SC:44138",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Assemblies: check if a hole can be machined in place with the surrounding parts fitted",
+   "pr": "",
+   "issue": "SC:44143",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -269,7 +287,7 @@
    "issue": "SC:41269",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 70
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -306,24 +324,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
-  },
-  {
-   "thema": "Fehler aus der Code-Prüfung",
-   "text": "Assemblies: check a removal path that needs a turn to pass through an opening",
-   "pr": "",
-   "issue": "SC:44138",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Fehler aus der Code-Prüfung",
-   "text": "Assemblies: check if a hole can be machined in place with the surrounding parts fitted",
-   "pr": "",
-   "issue": "SC:44143",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
   }
  ],
  "warteschlange": [
@@ -352,7 +352,7 @@
    "wo": "Cloud"
   },
   {
-   "thema": "Fehler aus der Code-Prüfung",
+   "thema": "Späte Änderungen und Baugruppen",
    "text": "Vorrang · Baugruppen · Stütze und Griff je Schritt",
    "pr": "SC:44141",
    "wartet": "Nächste freie Sitzung, nach dem Bild für 36894",
@@ -360,7 +360,7 @@
    "wo": "Cloud"
   },
   {
-   "thema": "Fehler aus der Code-Prüfung",
+   "thema": "Späte Änderungen und Baugruppen",
    "text": "Vorrang · Baugruppen · Zeitfenster bewegter Teile",
    "pr": "SC:44140",
    "wartet": "Baut auf 44138 auf",
@@ -2528,6 +2528,22 @@
    "wo": "offen"
   },
   {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Assemblies: check if a hole can be machined with the surrounding parts fitted (#44143)",
+   "pr": "SC:44147",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Assemblies: check a removal path that turns a part to pass through an opening (#44138)",
+   "pr": "SC:44146",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Englische Schreibregeln abgleichen",
    "pr": "SC:41408",
@@ -3360,22 +3376,6 @@
    "wo": "offen"
   },
   {
-   "thema": "Fehler aus der Code-Prüfung",
-   "text": "Assemblies: check if a hole can be machined with the surrounding parts fitted (#44143)",
-   "pr": "SC:44147",
-   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Fehler aus der Code-Prüfung",
-   "text": "Assemblies: check a removal path that turns a part to pass through an opening (#44138)",
-   "pr": "SC:44146",
-   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
    "thema": "Fieldcraft · CAE und CAx",
    "text": "Beim Ändern einer Legendengrenze die andere in Millimetern erhalten",
    "pr": "FC:1917",
@@ -4024,7 +4024,7 @@
     "Woche": {
      "prozent": 1,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 20:49"
+     "stand": "2026-12-29 20:55"
     }
    }
   },
