@@ -1,22 +1,22 @@
 {
- "stand": "29.12.2026, 12:55",
+ "stand": "29.12.2026, 13:04",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "QIF · Einheiten und Zuordnung der Lücken",
-   "pr": "SX:2508",
-   "issue": "SX:1436",
+   "text": "Geradenschnitt · Überlauf und Toleranzen",
+   "pr": "SX:2500",
+   "issue": "SX:2215",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 65
+   "prozent": 15
   }
  ],
  "warteschlange": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Vektoren und Projektionen",
-   "pr": "SX:2500",
-   "wartet": "Review korrigiert. Vergleichsreihen und Integration ausstehend.",
+   "text": "QIF · Einheiten und Zuordnung der Lücken",
+   "pr": "SX:2508",
+   "wartet": "Integration durch Maintainer. Drei Korrekturen vorbereitet, noch nicht gepusht.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -32,7 +32,7 @@
    "thema": "scx, der neue Kernel",
    "text": "STEP · Offene kubische Flächen",
    "pr": "SX:2507",
-   "wartet": "Ungleiche Gewichte und Knoteneinfügung. Funktionstests in CI.",
+   "wartet": "CI grün. Gemeinsame STEP-Integration durch die Maintainer begonnen.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -40,7 +40,7 @@
    "thema": "scx, der neue Kernel",
    "text": "STEP · Externe Richtungsangaben",
    "pr": "SX:2505",
-   "wartet": "Vier Regressionen hinzugefügt. Funktionstests in CI.",
+   "wartet": "CI grün. Gemeinsame STEP-Integration durch die Maintainer begonnen.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -88,7 +88,7 @@
    "thema": "scx, der neue Kernel",
    "text": "STEP · Ansichten reiner Kurvenmodelle",
    "pr": "SX:2506",
-   "wartet": "CI grün. Rückmeldung der Maintainer abwarten.",
+   "wartet": "CI grün. Gemeinsame STEP-Integration durch die Maintainer begonnen.",
    "wer": "Codex",
    "wo": "Cloud"
   },
