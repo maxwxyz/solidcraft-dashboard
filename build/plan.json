@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 12:34",
+ "stand": "29.12.2026, 12:36",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -18,18 +18,17 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 65
-  },
+  }
+ ],
+ "warteschlange": [
   {
    "thema": "scx, der neue Kernel",
    "text": "STEP · Offene kubische Flächen",
    "pr": "SX:2507",
-   "issue": "SX:939",
+   "wartet": "Ungleiche Gewichte und Knoteneinfügung. Funktionstests in CI.",
    "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 75
-  }
- ],
- "warteschlange": [
+   "wo": "Cloud"
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "STEP · Externe Richtungsangaben",
