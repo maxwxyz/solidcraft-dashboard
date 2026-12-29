@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 20:56",
+ "stand": "29.12.2026, 21:37",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -26,7 +26,7 @@
    "issue": "SX:1086",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 45
+   "prozent": 80
   },
   {
    "thema": "scx, der neue Kernel",
@@ -66,6 +66,15 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Übergang zwischen zwei geschlossenen Rändern",
+   "pr": "SX:2578",
+   "issue": "SX:911",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "AP242 E4: bind local layup instructions to the correct ply, region and occurrence",
    "pr": "",
    "issue": "SX:936",
@@ -89,7 +98,7 @@
    "issue": "SC:44085",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 80
   },
   {
    "thema": "Inspect",
@@ -107,7 +116,7 @@
    "issue": "SC:40199",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 75
   },
   {
    "thema": "3D-Kurven und Flächen",
@@ -116,7 +125,7 @@
    "issue": "SC:40202",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 35
+   "prozent": 75
   },
   {
    "thema": "3D-Kurven und Flächen",
@@ -125,7 +134,7 @@
    "issue": "SC:40204",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 65
   },
   {
    "thema": "3D-Kurven und Flächen",
@@ -152,7 +161,7 @@
    "issue": "SC:36620",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 70
+   "prozent": 80
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -206,7 +215,7 @@
    "issue": "SC:37710",
    "wer": "Codex",
    "wo": "offen",
-   "prozent": 85
+   "prozent": 70
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -224,16 +233,7 @@
    "issue": "SC:40203",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Timeline: show where a broken face or edge pick last worked (#43281)",
-   "pr": "SC:43306",
-   "issue": "SC:43281 SC:39270",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
+   "prozent": 80
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -242,7 +242,7 @@
    "issue": "SC:44138",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 25
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -252,15 +252,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Maß über die Karte setzen · Bilder für die UI-Freigabe, Bau läuft",
-   "pr": "SC:41405",
-   "issue": "SC:39153",
-   "wer": "Claude",
-   "wo": "Intel-MacBook",
-   "prozent": 30
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -278,7 +269,7 @@
    "issue": "SC:41267",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 20
+   "prozent": 75
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -317,13 +308,13 @@
    "prozent": 95
   },
   {
-   "thema": "Ansicht, Navigation und Farben",
-   "text": "Mark swapped visibility with a hatched viewport border",
-   "pr": "SC:36893",
-   "issue": "SC:36879",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Recherche · Analytische Vorabschätzung und Ergebnisprüfung",
+   "pr": "",
+   "issue": "FC:1792",
+   "wer": "Codex",
+   "wo": "offen",
+   "prozent": 50
   }
  ],
  "warteschlange": [
@@ -331,14 +322,6 @@
    "thema": "scx, der neue Kernel",
    "text": "Vorrang · Pumpengehäuse mit Fußrundung am Rohr aushöhlen",
    "pr": "SX:907",
-   "wartet": "Wartet auf neue Cloud-Sitzung",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Vorrang · Übergang zwischen zwei geschlossenen Rändern",
-   "pr": "SX:911",
    "wartet": "Wartet auf neue Cloud-Sitzung",
    "wer": "Claude",
    "wo": "Cloud"
@@ -797,6 +780,14 @@
    "pr": "SX:2565",
    "wartet": "Korrektur des Lesers in SCX #2337 durch die Maintainer",
    "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Rounding two rims that touch in one point takes too much away without a warning",
+   "pr": "SX:2585",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
    "wo": "Cloud"
   },
   {
@@ -2457,6 +2448,14 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
+   "text": "Messung mit letzter gültiger Referenz",
+   "pr": "SC:43306",
+   "wartet": "UI-Review",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
    "text": "Agent chat: distinguish a saved vertex pick from a corner that still exists",
    "pr": "SC:43290",
    "wartet": "Offene PRs prüfen · SC:43305",
@@ -2516,14 +2515,6 @@
    "text": "Assemblies: open a lightweight view and load only the parts needed for editing or exact inspection",
    "pr": "SC:36919",
    "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Assemblies: find a clear insertion direction or a working build order (#37710)",
-   "pr": "SC:44148",
-   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2772,6 +2763,14 @@
    "text": "The same command has different names on its button, in its window and in command search",
    "pr": "SC:39154",
    "wartet": "Offene PRs prüfen · SC:39888",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Drawings: Base View, Break View, Dimension and Note have a different panel and different buttons than the other drawing tools",
+   "pr": "SC:39153",
+   "wartet": "Offene PRs prüfen · SC:41405",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3233,6 +3232,22 @@
   },
   {
    "thema": "Fehler aus der Code-Prüfung",
+   "text": "Motion: check whether a motor and its supply can deliver the requested torque throughout a cycle",
+   "pr": "SC:44185",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fehler aus der Code-Prüfung",
+   "text": "Motion: show which joint settings affect a run and which only travel with the exported assembly",
+   "pr": "SC:44183",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fehler aus der Code-Prüfung",
    "text": "Joints: the origin at the slanted end of an imported cone can sit a few millimetres too low",
    "pr": "SC:39413",
    "wartet": "Offene PRs prüfen · SC:39742",
@@ -3414,6 +3429,22 @@
    "wartet": "Freigabe in #1916 angefragt, dann Claim und Draft",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Loads: check impulse and moment when a force history changes time grid",
+   "pr": "FC:2180",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Explicit dynamics: report the impulse each rigid wall applies to the model",
+   "pr": "FC:2179",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
@@ -3897,14 +3928,6 @@
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
-   "text": "From a solved model to a decision: what is missing for everyday strength checks, and a suggested order (tracking)",
-   "pr": "FC:1792",
-   "wartet": "Offene PRs prüfen · FC:2035, FC:2036, FC:2067, FC:2068",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
    "text": "interaction.connector: joints whose axes turn with the parts in large-displacement steps",
    "pr": "FC:1791",
    "wartet": "Nur nachhalten",
@@ -4024,7 +4047,7 @@
     "Woche": {
      "prozent": 1,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 20:55"
+     "stand": "2026-12-29 21:35"
     }
    }
   },
@@ -4032,9 +4055,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 88,
+     "prozent": 89,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 19:56"
+     "stand": "2026-12-29 21:20"
     }
    },
    "anbieter": "OpenAI"
