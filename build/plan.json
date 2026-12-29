@@ -1,15 +1,6 @@
 {
- "stand": "29.12.2026, 06:33",
+ "stand": "29.12.2026, 06:44",
  "laeuft": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Radius längs der Aufsätze ändern",
-   "pr": "SX:2443",
-   "issue": "SX:610",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 4
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Mehrere Mittelflächen ersetzen",
@@ -17,7 +8,7 @@
    "issue": "SX:669",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 4
+   "prozent": 85
   },
   {
    "thema": "scx, der neue Kernel",
@@ -47,60 +38,6 @@
    "prozent": 4
   },
   {
-   "thema": "scx, der neue Kernel",
-   "text": "Aufsatz auf Platte drehen und entformen",
-   "pr": "SX:2438",
-   "issue": "SX:741",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 9
-  },
-  {
-   "thema": "Inspect",
-   "text": "Vorprüfung · Vergleich gespeicherter Baugruppen nach #35710",
-   "pr": "",
-   "issue": "SC:36510",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Inspect",
-   "text": "Vorprüfung · Richtungswahl nach #39022 und #41167",
-   "pr": "",
-   "issue": "SC:38920",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Inspect",
-   "text": "Vorprüfung · Schnitt nach Done erhalten, aktuelles Verhalten prüfen",
-   "pr": "",
-   "issue": "SC:39150",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Inspect",
-   "text": "Inspect · Abstand zur endlichen Kante statt zu ihrer Verlängerung",
-   "pr": "SC:43644",
-   "issue": "",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Zwei Reviewhinweise zu doppelten Blattnummern und Zuordnungen",
-   "pr": "SC:43632",
-   "issue": "SC:42360",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 85
-  },
-  {
    "thema": "Späte Änderungen und Baugruppen",
    "text": "Chat · Ecken beim Tabwechsel und verzögertem Versand prüfen",
    "pr": "SC:43305",
@@ -111,6 +48,22 @@
   }
  ],
  "warteschlange": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Veränderlicher Radius",
+   "pr": "SX:2443",
+   "wartet": "Ready. Funktionsergebnisse und nächste Rückmeldung zu #610 prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Aufsatz auf Platte",
+   "pr": "SX:2438",
+   "wartet": "Ready. Nach Integration verbleibende Fälle von #741 prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Geteilte Wände in mehreren Rundungen",
@@ -182,6 +135,38 @@
    "wartet": "Maintainer prüft den gemeinsamen Schnittalgorithmus. Messung bei 1e-10 separat gesichert",
    "wer": "Codex",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Gespeicherte Baugruppen vergleichen",
+   "pr": "SC:36510",
+   "wartet": "Freigabe des Strukturvergleichs und #37339 abwarten.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Schnitt beim Abschluss behalten",
+   "pr": "SC:39150",
+   "wartet": "Entscheidung zum Standardverhalten und #43261 beachten.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Richtungspfeil und Auswahl in der Analysekarte",
+   "pr": "SC:38920",
+   "wartet": "Restumfang und Toleranz bei #38920 angefragt.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Messung an der endlichen Kante",
+   "pr": "SC:43644",
+   "wartet": "Ready auf dd906fe500. Fünf Tests bei CI-Lücke nach #43305. CLI-Nachweise nach Verfügbarkeit.",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
   },
   {
    "thema": "Inspect",
@@ -475,6 +460,14 @@
    "thema": "STEP AP242 und Austausch",
    "text": "Tabellen, Maße und Umrechnung",
    "pr": "SC:43590",
+   "wartet": "Ready. Nur bei CI-Lücke und passendem Cache prüfen",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Blattkennungen und Revisionen prüfen",
+   "pr": "SC:43632",
    "wartet": "Ready. Nur bei CI-Lücke und passendem Cache prüfen",
    "wer": "Codex",
    "wo": "Intel-MacBook"
