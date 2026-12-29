@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 14:09",
+ "stand": "29.12.2026, 14:10",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -39,6 +39,15 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Rationale Kanten · Aufwand der Körperprüfung",
+   "pr": "SX:2541",
+   "issue": "SX:2480",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 12
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "QIF · Referenzen auf lokale Messergebnisse",
    "pr": "SX:2535",
    "issue": "SX:2534",
@@ -48,14 +57,6 @@
   }
  ],
  "warteschlange": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Rationale Kanten · Aufwand der Körperprüfung",
-   "pr": "SX:2480",
-   "wartet": "Claim eingereicht. Zuteilung der Maintainer abwarten.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Suche in verschachtelten Schleifen",
