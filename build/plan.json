@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 14:43",
+ "stand": "29.12.2026, 14:46",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -9,33 +9,6 @@
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 67
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Spiel bei ebener Auflage · Cloud-Speicher wird geprüft",
-   "pr": "SC:43888",
-   "issue": "SC:36603",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 12
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Positionszone · sechs Tests nach #43857",
-   "pr": "SC:43890",
-   "issue": "SC:36604",
-   "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 67
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Maßpfad · Intervallgrenzen der Projektion prüfen",
-   "pr": "SC:43889",
-   "issue": "SC:36611",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 53
   }
  ],
  "warteschlange": [
@@ -1825,6 +1798,22 @@
   },
   {
    "thema": "Toleranzrechnung",
+   "text": "Spiel bei ebener Auflage",
+   "pr": "SC:36603 SC:43888",
+   "wartet": "Cloud-Speicher voll · Rückmeldung ausstehend",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Positionszone · sieben gezielte Tests",
+   "pr": "SC:36604 SC:43890",
+   "wartet": "Direkt nach #43857 auf Intel",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "Toleranzrechnung",
    "text": "Toleranzkette mit main abgleichen und die Messwerte prüfen",
    "pr": "SC:40281 SC:40292 SC:40297 SC:40295 SC:40296 SC:40359 SC:40360 SC:40361 SC:41536",
    "wartet": "In Abhängigkeitsreihenfolge ab 40280",
@@ -1852,6 +1841,14 @@
    "text": "Tolerance Analysis: replay variation in the assembly and find the first clearance violation",
    "pr": "SC:36612",
    "wartet": "Offene PRs prüfen · SC:43886",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: derive a chain from closing features and carry a spatial study into 1D",
+   "pr": "SC:36611",
+   "wartet": "Offene PRs prüfen · SC:43889",
    "wer": "offen",
    "wo": "offen"
   },
