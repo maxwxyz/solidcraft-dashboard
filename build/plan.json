@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 07:33",
+ "stand": "29.12.2026, 08:01",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -8,13 +8,40 @@
    "issue": "SX:172",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 12
+   "prozent": 90
   },
   {
    "thema": "scx, der neue Kernel",
    "text": "Torusnut · Spaltnachweise bei 1e-10",
    "pr": "SX:2460",
    "issue": "SX:2385",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 85
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP AP242 · vier parallele Prüfungen zum Austausch nach einer Änderung",
+   "pr": "",
+   "issue": "SX:935",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "Inspect",
+   "text": "Gesamtlänge von Linien und Bögen im Messfenster",
+   "pr": "SC:43688",
+   "issue": "SC:12490",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 12
+  },
+  {
+   "thema": "Inspect",
+   "text": "Radius importierter Rundungen messen",
+   "pr": "SC:43686",
+   "issue": "SC:39938",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 12
@@ -35,7 +62,7 @@
    "issue": "FC:1792",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 2
+   "prozent": 76
   }
  ],
  "warteschlange": [
@@ -107,7 +134,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Zahnräder · Editierbare Konstruktionsparameter verlustfrei speichern",
    "pr": "SX:2321",
-   "wartet": "Brett prüft zuerst die Felder, danach Speicherung und Funktionstests",
+   "wartet": "CI grün. Feldentscheidung in #1025 am 29.12. nachgefragt. Dann Speichern, Öffnen und Neubau nach Bohrungsänderung prüfen.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -187,7 +214,7 @@
    "thema": "Inspect",
    "text": "Messung an der endlichen Kante",
    "pr": "SC:43644",
-   "wartet": "4f11378492 behebt die Parallelität. Faden gelöst und Maintainer beantwortet. Nur bei CI-Lücke gezielte Tests.",
+   "wartet": "Direkt nach #43305 bei fehlendem CI-Nachweis. Andernfalls weiter mit #43307 und #43306.",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -688,9 +715,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 23,
+     "prozent": 26,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 07:17"
+     "stand": "2026-12-29 07:52"
     }
    },
    "anbieter": "OpenAI"
