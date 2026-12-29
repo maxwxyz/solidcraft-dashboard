@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 10:23",
+ "stand": "29.12.2026, 10:29",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -12,12 +12,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "CI · Führung auf glatter Wand prüfen",
-   "pr": "SX:2471",
-   "issue": "SX:2401",
+   "text": "CI · Arbeitsbudget beim STEP-Import prüfen",
+   "pr": "SX:2485",
+   "issue": "SX:1147",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 80
+   "prozent": 25
   },
   {
    "thema": "scx, der neue Kernel",
@@ -35,16 +35,7 @@
    "issue": "SC:36939",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 20
-  },
-  {
-   "thema": "Inspect",
-   "text": "Bildnachweis · Fehlende Referenzen und Ersatz",
-   "pr": "SC:43307",
-   "issue": "SC:39270",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 95
+   "prozent": 55
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -57,6 +48,22 @@
   }
  ],
  "warteschlange": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "QIF · Unterbrochene Kantenzüge",
+   "pr": "SX:1436",
+   "wartet": "Nur Teil 4 angefragt. Bestätigung vor Draft abwarten.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Glatte Wand · Sample und Prove",
+   "pr": "SX:2471",
+   "wartet": "Ready. Funktionsergebnis nach 4cd641a019 prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Kegelring · Volumen",
@@ -94,14 +101,6 @@
    "text": "Gehrung und kurze Kante",
    "pr": "SX:2479",
    "wartet": "Ready. CI und Rückmeldung prüfen.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Arbeitsbudget",
-   "pr": "SX:2485",
-   "wartet": "Ready. Funktionstests über CI.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -363,17 +362,25 @@
   },
   {
    "thema": "Inspect",
+   "text": "Ersatz für fehlende Referenzen",
+   "pr": "SC:43307",
+   "wartet": "Zwei Bilder bei 5fbeab62 geprüft. Übertragung und PR-Einbettung ausstehend. Konflikt ohne Mergefreigabe.",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "Inspect",
    "text": "Letzte gültige Auswahl",
    "pr": "SC:43306",
-   "wartet": "Nach #43307 mit dem gleichen App-Cache die Bildnachweise prüfen.",
+   "wartet": "Menü und Vergleich bei e349e0c6 geprüft. Bildübertragung an die Zentrale und PR-Einbettung ausstehend.",
    "wer": "Codex",
-   "wo": "Cloud"
+   "wo": "Intel-MacBook"
   },
   {
    "thema": "Inspect",
    "text": "Measure · Radius",
    "pr": "SC:43686",
-   "wartet": "Nach #43644 gezielte Filter. Cloud hat nur die 0.76-App.",
+   "wartet": "Ready. Gezielte Prüfung nach #43644 und Bildnachweis.",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
