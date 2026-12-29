@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 15:59",
+ "stand": "29.12.2026, 16:05",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -12,12 +12,39 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "Vollständige STEP-Datensätze bei vorzeitigem Dateiende erhalten",
-   "pr": "SC:43939",
-   "issue": "SC:39295",
+   "text": "Vorprüfung · STEP XML · eigenständige Datei",
+   "pr": "",
+   "issue": "SC:37706",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 0
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Vorprüfung · Interaktive HTML-Ausgabe · vorhandene Exportwege",
+   "pr": "",
+   "issue": "SC:37724",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Vorprüfung · Analyseübergabe · Baugruppen und Schweißangaben",
+   "pr": "",
+   "issue": "SC:37879",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Vorprüfung · JT-Ausgabe · gemeinsame Netze und Maßstab",
+   "pr": "",
+   "issue": "SC:39235",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -1200,17 +1227,17 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP: keep records SolidCraft can't use with the imported part and write them back",
-   "pr": "SC:39239",
-   "wartet": "Offene PRs prüfen · SC:40881",
+   "text": "STEP import: open the readable part of a cut-off or partly unreadable file and say what is missing",
+   "pr": "SC:39295",
+   "wartet": "Offene PRs prüfen · SC:43939",
    "wer": "offen",
    "wo": "offen"
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "JT export: write an assembly with names, colours and meshes",
-   "pr": "SC:39235",
-   "wartet": "Freigabe und Belegung prüfen",
+   "text": "STEP: keep records SolidCraft can't use with the imported part and write them back",
+   "pr": "SC:39239",
+   "wartet": "Offene PRs prüfen · SC:40881",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1227,30 +1254,6 @@
    "text": "STEP import: name the kinds of information that were not used",
    "pr": "SC:39233",
    "wartet": "Offene PRs prüfen · SC:40678",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Exchange snapshot: let analysis tools tell which welds and cable routes a design contains",
-   "pr": "SC:37879",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Export a model as one interactive HTML file with searchable PMI, drawings and assembly instructions",
-   "pr": "SC:37724",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Export a standalone STEP XML file with the .stpx extension",
-   "pr": "SC:37706",
-   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
