@@ -1,23 +1,32 @@
 {
- "stand": "29.12.2026, 15:07",
+ "stand": "29.12.2026, 15:30",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Kernelabfragen · Adapter und Formwerkzeuge gezielt testen",
+   "text": "Sechs Kernelzugriffe umgestellt · gezielte Tests",
    "pr": "SC:43857",
    "issue": "SC:42580",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 67
+   "prozent": 78
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "QIF · zwei Review-Hinweise mit der Basis vergleichen",
-   "pr": "SX:2535",
-   "issue": "SX:2534",
+   "text": "Versionsvergleich · Flächen und lokale Toleranzen",
+   "pr": "SC:43925",
+   "issue": "SC:42580",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 99
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Neuberechnung · Materialgruppen und Kantenwahl",
+   "pr": "SC:43926",
+   "issue": "SC:42580",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
   }
  ],
  "warteschlange": [
@@ -391,17 +400,65 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "QIF results: distinguish permitted devices, devices used and the manufacturing process",
-   "pr": "SX:2426",
-   "wartet": "Offene PRs prüfen · SX:2428",
-   "wer": "offen",
-   "wo": "offen"
+   "text": "QIF · Studienplan und tatsächliche Stichprobe trennen",
+   "pr": "SX:2549",
+   "wartet": "Zuteilung für den Folgeschritt zu #2535 angefragt",
+   "wer": "Codex",
+   "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Profile the cost after cutting an eccentric seal groove at a 5 mm offset",
+   "text": "QIF · Pläne, Messmittel und Auswertung",
+   "pr": "SX:941",
+   "wartet": "Nächster eigenständiger Schritt ist #2549",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Ungleiche Radien an zwei oberen Rändern",
+   "pr": "SX:649",
+   "wartet": "Freigabe für Nahtpaar 200° und 27,6° angefragt",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Auflösungsgrenze beim Neigen einer Fläche",
+   "pr": "SX:741",
+   "wartet": "Resthöhe und Abgrenzung zur laufenden Integration klären",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Farbe einer Bohrung und Position gemeinsam prüfen",
+   "pr": "SX:935",
+   "wartet": "Erweiterung nach der laufenden Integration angefragt",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Versetzte Dichtnut · Leistung",
    "pr": "SX:2385",
-   "wartet": "Offene PRs prüfen · SX:2389, SX:2460",
+   "wartet": "Beide Teile bei den Maintainern zur gemeinsamen Prüfung",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "QIF · Messberichte einer Studie",
+   "pr": "SX:2534",
+   "wartet": "Integration nach #2428 durch Maintainer",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "QIF results: distinguish permitted devices, devices used and the manufacturing process",
+   "pr": "SX:2426",
+   "wartet": "Offene PRs prüfen · SX:2428",
    "wer": "offen",
    "wo": "offen"
   },
@@ -426,14 +483,6 @@
    "text": "STEP import: sweep a disk along an elliptical or free-form directrix with a checked geometric bound",
    "pr": "SX:1024",
    "wartet": "Offene PRs prüfen · SX:2358, SX:2491",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "QIF 3.0: carry plans, resources, rules, results and statistics through a typed edit",
-   "pr": "SX:941",
-   "wartet": "Offene PRs prüfen · SX:2428",
    "wer": "offen",
    "wo": "offen"
   },
@@ -471,14 +520,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP AP242: keep a typed exchange graph through an edit and verify all four editions",
-   "pr": "SX:935",
-   "wartet": "Offene PRs prüfen · SX:2420, SX:2464, SX:2465, SX:2466",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "STEP export: keep free curves and construction items separate from part bodies and PMI",
    "pr": "SX:933",
    "wartet": "Offene PRs prüfen · SX:2430, SX:2506",
@@ -511,14 +552,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Turning or drafting a face until it reaches the opposite edge is refused, while lowering it there works",
-   "pr": "SX:741",
-   "wartet": "Offene PRs prüfen · SX:2438",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Write solids by construction to STEP as an option, beside the exact body",
    "pr": "SX:705",
    "wartet": "Offene PRs prüfen · SX:2397",
@@ -546,14 +579,6 @@
    "text": "Bodies with a tangent contact lose their proof, and sometimes their mesh, when they stand 10 m or more from the origin",
    "pr": "SX:652",
    "wartet": "Offene PRs prüfen · SX:959",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Rounding both rims of an off-centre hole near the wall is refused as soon as the two rounds overlap",
-   "pr": "SX:649",
-   "wartet": "Offene PRs prüfen · SX:2379, SX:2504",
    "wer": "offen",
    "wo": "offen"
   },
@@ -631,9 +656,9 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "Vorschau der Toleranzzone · Bilder ergänzen",
+   "text": "Vorher-/Nachher-Bilder ergänzen · Vorschau der Toleranzzone",
    "pr": "SC:42072",
-   "wartet": "Bilder ergänzen",
+   "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -1527,11 +1552,11 @@
   },
   {
    "thema": "Inspect",
-   "text": "Messungen im Modellbaum · Bilder ergänzen",
+   "text": "Vorher-/Nachher-Bilder ergänzen · Messungen im Modellbaum",
    "pr": "SC:42213",
-   "wartet": "Nach #40771 und #40948. Konflikt ohne Mergefreigabe",
+   "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen · Nach #40771 und #40948. Konflikt ohne Mergefreigabe",
    "wer": "Codex",
-   "wo": "Intel-MacBook"
+   "wo": "Cloud"
   },
   {
    "thema": "Inspect",
@@ -1625,7 +1650,7 @@
    "thema": "Inspect",
    "text": "Moulded parts: find undercuts and parting edges for a pull direction",
    "pr": "SC:39288",
-   "wartet": "Offene PRs prüfen · SC:41000",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2106,6 +2131,14 @@
    "text": "Vorzeichen und gemeinsame Eingabefelder im Leitfaden prüfen",
    "pr": "SC:41424",
    "wartet": "Entscheidung des Projekteigentümers zum Leitfaden",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Vorher-/Nachher-Bilder ergänzen · Drawings: finish placing dimensions from the shared tool panel",
+   "pr": "SC:41405",
+   "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -2647,17 +2680,17 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Ersatz für fehlende Referenzen",
+   "text": "Vorher-/Nachher-Bilder ergänzen · Ersatz für fehlende Referenzen",
    "pr": "SC:43307",
-   "wartet": "Konflikt. Keine Freigabe zur Integration von main.",
+   "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen · Konflikt. Keine Freigabe zur Integration von main.",
    "wer": "Codex",
    "wo": "Cloud"
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Messung mit letzter gültiger Referenz",
+   "text": "Vorher-/Nachher-Bilder ergänzen · Messung mit letzter gültiger Referenz",
    "pr": "SC:43306",
-   "wartet": "UI-Review",
+   "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen · UI-Review",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -3305,7 +3338,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "checks: match cavity resonance groups to a rectangular PEC reference",
    "pr": "FC:2061",
-   "wartet": "Nur nachhalten",
+   "wartet": "Offene PRs prüfen · FC:2128",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3321,7 +3354,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "checks: predict the complex response of a single forced degree of freedom on the requested sweep",
    "pr": "FC:2059",
-   "wartet": "Nur nachhalten",
+   "wartet": "Offene PRs prüfen · FC:2124",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3329,7 +3362,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "checks: compare the critical force of a pinned column with a full-length Euler estimate",
    "pr": "FC:2058",
-   "wartet": "Nur nachhalten",
+   "wartet": "Offene PRs prüfen · FC:2125",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3337,7 +3370,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "checks: compare a cantilever end displacement with bending and shear estimates",
    "pr": "FC:2057",
-   "wartet": "Nur nachhalten",
+   "wartet": "Offene PRs prüfen · FC:2120",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3345,7 +3378,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "verification: check temperature between nodes and boundary flux on a manufactured heat problem",
    "pr": "FC:2056",
-   "wartet": "Nur nachhalten",
+   "wartet": "Offene PRs prüfen · FC:2123",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3361,7 +3394,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "checks: predict signed heat transfer through a slab and compare both end rates",
    "pr": "FC:2054",
-   "wartet": "Nur nachhalten",
+   "wartet": "Offene PRs prüfen · FC:2119",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3369,7 +3402,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "checks: predict axial extension and the support reaction before solving a uniform bar",
    "pr": "FC:2053",
-   "wartet": "Nur nachhalten",
+   "wartet": "Offene PRs prüfen · FC:2118",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3377,7 +3410,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "checks: save an independent signed reaction target before the first solve",
    "pr": "FC:2052",
-   "wartet": "Nur nachhalten",
+   "wartet": "Offene PRs prüfen · FC:2116",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3649,7 +3682,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "steps: use a scaled mode shape as an imperfection or an initial vibration",
    "pr": "FC:1891",
-   "wartet": "Nur nachhalten",
+   "wartet": "Offene PRs prüfen · FC:2114",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3918,9 +3951,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 71,
+     "prozent": 72,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 15:02"
+     "stand": "2026-12-29 15:11"
     }
    },
    "anbieter": "OpenAI"
