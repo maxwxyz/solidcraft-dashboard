@@ -37,7 +37,7 @@ jobs:
           gh api rate_limit --jq '.resources.graphql|"Quota: \(.used) of \(.limit) used, new at \(.reset|todate)"' || true
           [ "$before" -ge 200 ] || keep "only $before points of the hourly quota are left"
           mkdir -p out
-          printf '{"stand":[{"zeit":"%s"}],"sitzungen":[],"warteschlange":[],"termine":[],"naechste":[]}' "$(date '+%Y-%m-%d %H:%M')" > hand.json
+          printf '{"stand":[{"zeit":"%s"}],"sitzungen":[],"warteschlange":[],"termine":[]}' "$(date '+%Y-%m-%d %H:%M')" > hand.json
           for f in issues_holen prs_holen pr_details thema titel_holen stand pr_tabelle; do
             for try in 1 2; do
               code=0; python3 $f.py > $f.log 2>&1 || code=$?
@@ -60,6 +60,12 @@ jobs:
           # Another upload may land while the numbers are read: start again from it, a few times.
           for try in 1 2 3 4 5; do
             git fetch -q origin main
+            # This page was rendered against the checkout's plan and templates.
+            # A concurrent publication wins even when it lands during a retry.
+            if ! git diff --quiet "$GITHUB_SHA" origin/main -- build/ .github/workflows/update.yml; then
+              echo "::notice::Keeping the newer dashboard publication."
+              exit 0
+            fi
             git reset -q --hard origin/main
             cp "$RUNNER_TEMP/index.html" index.html
             git add index.html
