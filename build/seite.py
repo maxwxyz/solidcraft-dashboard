@@ -39,7 +39,7 @@ if os.path.exists("plan.json"):
             if not a["fenster"]: Z.append([wo, td(""), td("nicht gemeldet"), td(""), td(""), td("")])
         return tab(["Agent", "Anbieter", "Zeitraum", "Verbraucht", "Frei", "Beginnt neu", "Gemeldet"], Z)
     balk = lambda p: f'<span class="sb-prog"><i style="width:{max(0, min(100, int(p)))}%"></i></span>{int(p)} %'
-    zuletzt = f'''  <section><h2 id="laeuft">Läuft gerade</h2><p class="sb-mut">{len(P["laeuft"])} Aufgaben, {", ".join(f"{n} bei {a}" for a, n in O.most_common())}. Aufgabenliste vom {P["stand"]} Uhr, der Fortschritt ist geschätzt.</p>{tab(["Thema", "Aufgabe", "PR", "Issue", "Wer", "Wo", "Fortschritt"], [[td(e(x["thema"])), td(e(x["text"]), "sb-w"), td(ln(x["pr"]), "sb-refs"), td(ln(x["issue"]), "sb-refs"), td(e(x["wer"]), "sb-nw"), td(e(x["wo"]), "sb-nw"), td(balk(x["prozent"]), "sb-nw")] for x in P["laeuft"]])}</section>
+    zuletzt = f'''  <section data-plan="{e(P['stand'])}"><h2 id="laeuft">Läuft gerade</h2><p class="sb-mut">{len(P["laeuft"])} Aufgaben, {", ".join(f"{n} bei {a}" for a, n in O.most_common())}. Aufgabenliste vom {P["stand"]} Uhr, Fortschritt geschätzt. Die Aufgabenliste prüft im sichtbaren Tab jede Minute auf neue Veröffentlichungen.</p>{tab(["Thema", "Aufgabe", "PR", "Issue", "Wer", "Wo", "Fortschritt"], [[td(e(x["thema"])), td(e(x["text"]), "sb-w"), td(ln(x["pr"]), "sb-refs"), td(ln(x["issue"]), "sb-refs"), td(e(x["wer"]), "sb-nw"), td(e(x["wo"]), "sb-nw"), td(balk(x["prozent"]), "sb-nw")] for x in P["laeuft"]])}</section>
   <section><h2 id="warteschlange">Warteschlange</h2>{tab(["Thema", "Aufgabe", "Issue oder PR", "Wartet auf", "Wer", "Wo geplant"], [[td(e(x["thema"])), td(e(x["text"]), "sb-w"), td(ln(x["pr"]), "sb-refs"), td(e(x["wartet"])), td(e(x["wer"]), "sb-nw"), td(e(x.get("wo","offen")), "sb-nw")] for x in P["warteschlange"]])}</section>
   <section><h2 id="kontingente">Kontingente</h2>{kont()}</section>
   <section><h2 id="geplant">Als Nächstes geplant</h2><div class="sb-card"><ul>{"".join(f"<li>{ln(x['issue'])} {e(x['text'])}</li>" for x in P["geplant"])}</ul></div></section>''' + zuletzt
@@ -48,5 +48,42 @@ zuletzt += forschungsabschnitt()
 js = json.dumps(daten, ensure_ascii=False).replace("</", "<\\/").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
 s = open("vorlage.html").read()
 for a, b in (("<!--ZULETZT-->", zuletzt), ("/*DATEN*/", f"window.DATEN={js};")): assert s.count(a) == 1, a; s = s.replace(a, b)
+s = s.replace("</body>", r'''<script id="refresh-plan">
+(() => {
+  if (location.protocol !== "https:" || !document.getElementById("laeuft")) return;
+  const ids = ["laeuft", "warteschlange", "kontingente", "geplant"];
+  const section = (doc, id) => doc.getElementById(id)?.closest("section");
+  const stamp = doc => section(doc, "laeuft")?.dataset.plan;
+  const opts = {cache: "no-store", credentials: "omit", mode: "same-origin", redirect: "error"};
+  let checking = false;
+  async function checkPlan() {
+    if (checking || document.hidden || !navigator.onLine) return;
+    checking = true;
+    try {
+      const minute = Math.floor(Date.now() / 60000);
+      const plan = await fetch("./build/plan.json?v=" + minute, opts);
+      if (!plan.ok) return;
+      const {stand} = await plan.json();
+      const time = s => Date.parse((s || "").replace(/^(\d\d)\.(\d\d)\.(\d{4}), (\d\d:\d\d)$/, "$3-$2-$1T$4:00Z"));
+      if (!(time(stand) > time(stamp(document)))) return;
+      const page = await fetch("./index.html?v=" + minute, opts);
+      if (!page.ok) return;
+      const next = new DOMParser().parseFromString(await page.text(), "text/html");
+      if (stamp(next) !== stand || document.hidden) return;
+      const rows = ids.map(id => [section(document, id), section(next, id)]);
+      if (rows.some(([a, b]) => !a || !b || a.contains(document.activeElement))) return;
+      for (const [a, b] of rows) a.replaceWith(b);
+    } catch {
+      // Keep the last complete view while offline or during deployment.
+    } finally {
+      checking = false;
+    }
+  }
+  document.addEventListener("visibilitychange", checkPlan);
+  window.addEventListener("online", checkPlan);
+  setInterval(checkPlan, 60000);
+  checkPlan();
+})();
+</script></body>''')
 s = s.replace("</body>", f"<!-- page-time:{int(os.path.getmtime('out/stand.json'))} --></body>")   # age of the numbers
 open(ZIEL, "w").write(s); print("geschrieben:", len(s) // 1024, "KB, gelandet:", len(G))
