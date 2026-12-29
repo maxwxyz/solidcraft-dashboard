@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 08:52",
+ "stand": "29.12.2026, 09:02",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -33,6 +33,15 @@
    "text": "Umsetzung · Verrundung · Führung auf glatter Kante",
    "pr": "SX:2471",
    "issue": "SX:2401",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Umsetzung · Regressionen · Zylindergehrung und kurze Kante",
+   "pr": "SX:2479",
+   "issue": "SX:2403",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 10
@@ -74,6 +83,15 @@
    "prozent": 10
   },
   {
+   "thema": "Inspect",
+   "text": "Review · Bogenketten, Mehrfachauswahl und Auswahlgrenze",
+   "pr": "SC:43688",
+   "issue": "SC:12490",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 85
+  },
+  {
    "thema": "Späte Änderungen und Baugruppen",
    "text": "Chat · Ecken beim Tabwechsel und verzögertem Versand prüfen",
    "pr": "SC:43305",
@@ -86,17 +104,9 @@
  "warteschlange": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Regressionen · Zylindergehrung und kurze Kante",
-   "pr": "SX:2403",
-   "wartet": "Zuteilung nach /claim durch SCX",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Editierbare Zahnradparameter",
    "pr": "SX:2321",
-   "wartet": "Maintainer prüfen Neuaufbau und fehlerhafte Datensätze. Kein Rebase nötig.",
+   "wartet": "Maintainer prüfen Neuaufbau und fehlerhafte Datensätze.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -387,14 +397,6 @@
    "wartet": "Nach #40771 und #40948. Konflikt ohne Mergefreigabe",
    "wer": "Codex",
    "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Messfenster · Gesamtlänge der offenen Kette",
-   "pr": "SC:43688",
-   "wartet": "Bilder vor und nach Auswahl des dritten Elements nachreichen.",
-   "wer": "Codex",
-   "wo": "Cloud"
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -805,9 +807,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 31,
+     "prozent": 35,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 08:30"
+     "stand": "2026-12-29 08:56"
     }
    },
    "anbieter": "OpenAI"
