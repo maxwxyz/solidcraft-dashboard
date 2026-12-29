@@ -1,23 +1,23 @@
 {
- "stand": "29.12.2026, 02:36",
+ "stand": "29.12.2026, 02:41",
  "laeuft": [
   {
-   "thema": "PMI und Zeichnungen",
-   "text": "Messpunkte · Nächsten Prüffall nach der Integration der ebenen Flächen klären",
-   "pr": "",
-   "issue": "SC:36630",
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Messkanäle beim Versetzen eines Scans erhalten",
+   "pr": "SX:2414",
+   "issue": "SX:932",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 6
   },
   {
-   "thema": "PMI und Zeichnungen",
-   "text": "QIF · Ersten Leseschritt und Abhängigkeit von der Kernelanbindung prüfen",
-   "pr": "",
-   "issue": "SC:36631",
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Filter beim Schreiben an die bearbeitete Toleranz binden",
+   "pr": "SX:2413",
+   "issue": "SX:937",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 6
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -112,22 +112,6 @@
    "wo": "Cloud"
   },
   {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Filter beim Schreiben an die richtige Toleranz binden",
-   "pr": "SX:937",
-   "wartet": "Leser integriert. Zusage zum Schreibschritt angefragt",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Messkanäle beim Versetzen eines Scans erhalten",
-   "pr": "SX:932",
-   "wartet": "Koordinaten integriert. Zusage für die Messkanäle angefragt",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
    "thema": "PMI und Zeichnungen",
    "text": "Änderungslisten auf Zeichnungen prüfen",
    "pr": "SC:40806",
@@ -196,6 +180,22 @@
    "text": "QIF · Messstudie mit Gerät und Kalibrierung verbinden",
    "pr": "SC:42896",
    "wartet": "Grundimport #36631 und SCX #941 fehlen noch",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Messpunkte · Symmetrisches Profil mit festem Bezugssystem prüfen",
+   "pr": "SC:36630",
+   "wartet": "Freigabe nach #40812 und Reihenfolge mit #42072 angefragt",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "QIF · Dokument, Teil und Nennanforderungen lesen",
+   "pr": "SC:36631",
+   "wartet": "Schnittstelle zum SCX-Modellleser und Reihenfolge mit #42580 angefragt",
    "wer": "Codex",
    "wo": "Cloud"
   },
