@@ -37,7 +37,7 @@ for k,v in P.items():
 # Was noch fehlt, in einer Abfrage holen
 such=set()
 for t,l in ROOT.items(): such|={ref(r,n) for r,n in l}
-for k in('sitzungen','warteschlange','naechste'):
+for k in('sitzungen','warteschlange'):
     for x in h[k]:
         for f in('pr','issue'): 
             for y in (x.get(f) or '').split(): such.add(y); such|=set(Z.get(y,[]))

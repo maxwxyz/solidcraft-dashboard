@@ -40,9 +40,11 @@ if os.path.exists("plan.json"):
         return tab(["Agent", "Anbieter", "Zeitraum", "Verbraucht", "Frei", "Beginnt neu", "Gemeldet"], Z)
     balk = lambda p: f'<span class="sb-prog"><i style="width:{max(0, min(100, int(p)))}%"></i></span>{int(p)} %'
     zuletzt = f'''  <section data-plan="{e(P['stand'])}"><h2 id="laeuft">Läuft gerade</h2><p class="sb-mut">{len(P["laeuft"])} Aufgaben, {", ".join(f"{n} bei {a}" for a, n in O.most_common())}. Aufgabenliste vom {P["stand"]} Uhr, Fortschritt geschätzt. Die Aufgabenliste prüft im sichtbaren Tab jede Minute auf neue Veröffentlichungen.</p>{tab(["Thema", "Aufgabe", "PR", "Issue", "Wer", "Wo", "Fortschritt"], [[td(e(x["thema"])), td(e(x["text"]), "sb-w"), td(ln(x["pr"]), "sb-refs"), td(ln(x["issue"]), "sb-refs"), td(e(x["wer"]), "sb-nw"), td(e(x["wo"]), "sb-nw"), td(balk(x["prozent"]), "sb-nw")] for x in P["laeuft"]])}</section>
-  <section><h2 id="warteschlange">Warteschlange</h2>{tab(["Thema", "Aufgabe", "Issue oder PR", "Wartet auf", "Wer", "Wo geplant"], [[td(e(x["thema"])), td(e(x["text"]), "sb-w"), td(ln(x["pr"]), "sb-refs"), td(e(x["wartet"])), td(e(x["wer"]), "sb-nw"), td(e(x.get("wo","offen")), "sb-nw")] for x in P["warteschlange"]])}</section>
+  <section><h2 id="warteschlange">Warteschlange</h2>
+  <p>Direkte Aufträge zuerst, danach in Themenreihenfolge. Laufende Aufgaben stehen oben.</p>
+  <p><label>Suche <input type="search" id="queue-find" placeholder="Thema, Nummer oder Status"></label> <output id="queue-total" aria-live="polite">{len(P["warteschlange"])} Aufgaben</output></p>{tab(["Thema", "Aufgabe", "Issue oder PR", "Wartet auf", "Wer", "Wo geplant"], [[td(e(x["thema"])), td(e(x["text"]), "sb-w"), td(ln(x["pr"]), "sb-refs"), td(e(x["wartet"])), td(e(x["wer"]), "sb-nw"), td(e(x.get("wo","offen")), "sb-nw")] for x in P["warteschlange"]])}</section>
   <section><h2 id="kontingente">Kontingente</h2>{kont()}</section>
-  <section><h2 id="geplant">Als Nächstes geplant</h2><div class="sb-card"><ul>{"".join(f"<li>{ln(x['issue'])} {e(x['text'])}</li>" for x in P["geplant"])}</ul></div></section>''' + zuletzt
+''' + zuletzt
 from forschung import forschungsabschnitt
 zuletzt += forschungsabschnitt()
 js = json.dumps(daten, ensure_ascii=False).replace("</", "<\\/").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
@@ -50,8 +52,22 @@ s = open("vorlage.html").read()
 for a, b in (("<!--ZULETZT-->", zuletzt), ("/*DATEN*/", f"window.DATEN={js};")): assert s.count(a) == 1, a; s = s.replace(a, b)
 s = s.replace("</body>", r'''<script id="refresh-plan">
 (() => {
+  function filterQueue(query) {
+    const rows = document.getElementById("warteschlange")?.closest("section").querySelectorAll("tbody tr");
+    if (!rows) return;
+    let count = 0;
+    for (const row of rows) {
+      const match = Array.from(row.cells, cell => cell.textContent).join(" ").toLowerCase().includes(query.trim().toLowerCase().replace(/^#/, ""));
+      row.hidden = !match;
+      if (match) count++;
+    }
+    document.getElementById("queue-total").textContent = count + " von " + rows.length + " Aufgaben";
+  }
+  document.addEventListener("input", e => {
+    if (e.target.id === "queue-find") filterQueue(e.target.value);
+  });
   if (location.protocol !== "https:" || !document.getElementById("laeuft")) return;
-  const ids = ["laeuft", "warteschlange", "kontingente", "geplant"];
+  const ids = ["laeuft", "warteschlange", "kontingente"];
   const section = (doc, id) => doc.getElementById(id)?.closest("section");
   const stamp = doc => section(doc, "laeuft")?.dataset.plan;
   const opts = {cache: "no-store", credentials: "omit", mode: "same-origin", redirect: "error"};
@@ -72,7 +88,15 @@ s = s.replace("</body>", r'''<script id="refresh-plan">
       if (stamp(next) !== stand || document.hidden) return;
       const rows = ids.map(id => [section(document, id), section(next, id)]);
       if (rows.some(([a, b]) => !a || !b || a.contains(document.activeElement))) return;
+      const query = document.getElementById("queue-find").value;
+      const script = Array.from(next.scripts).find(s => s.textContent.startsWith("window.DATEN="));
+      if (!script) return;
+      const payload = JSON.parse(script.textContent.split("\n", 1)[0].slice("window.DATEN=".length, -1));
+      Object.assign(window.DATEN, payload);
+      for (const id of new Set(Array.from(document.querySelectorAll("[data-draw]"), n => n.dataset.draw))) dash.draw(id);
       for (const [a, b] of rows) a.replaceWith(b);
+      document.getElementById("queue-find").value = query;
+      filterQueue(query);
     } catch {
       // Keep the last complete view while offline or during deployment.
     } finally {
