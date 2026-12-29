@@ -1,36 +1,27 @@
 {
- "stand": "29.12.2026, 11:39",
+ "stand": "29.12.2026, 11:43",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Volle Rundung neben einer Bohrung",
+   "text": "Vollrundung neben Bohrung · Rückmeldung ausstehend",
    "pr": "SX:2501",
    "issue": "SX:1983",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 15
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "CI prüfen · Rundung am Rillenrand",
-   "pr": "SX:2477",
-   "issue": "SX:2399",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "CI prüfen · dünner Kegelring",
+   "text": "CI · Fehlergrenze des Kegelrings prüfen",
    "pr": "SX:2475",
    "issue": "SX:2463",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 55
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP · Externe Richtungsangaben",
+   "text": "STEP · Referenzwerte für externe Richtungen · Gegenprobe",
    "pr": "SX:2505",
    "issue": "SX:931",
    "wer": "Codex",
@@ -39,7 +30,7 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP · Offene kubische Flächen",
+   "text": "STEP · Kubische Fläche mit ungleichen Gewichten · Gegenprobe",
    "pr": "SX:2507",
    "issue": "SX:939",
    "wer": "Codex",
@@ -57,6 +48,14 @@
   }
  ],
  "warteschlange": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Rundung am Rillenrand",
+   "pr": "SX:2477",
+   "wartet": "Fünf Fehler beim Integrationstest. Brett hat die Prüfung übernommen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Drei gleichzeitige Randverrundungen",
@@ -914,9 +913,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 53,
+     "prozent": 54,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 11:20"
+     "stand": "2026-12-29 11:40"
     }
    },
    "anbieter": "OpenAI"
