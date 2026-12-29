@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 14:07",
+ "stand": "29.12.2026, 14:09",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -9,6 +9,33 @@
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 48
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Flächen verschieben · Arbeit erschöpft",
+   "pr": "SX:2539",
+   "issue": "SX:2299",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 12
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Case Lab · Kantenliste und verspätete Ergebnisse",
+   "pr": "SX:2540",
+   "issue": "SX:2300",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 12
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Streifende Schnitte · Fehlergrenze",
+   "pr": "SX:2538",
+   "issue": "SX:2306",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 12
   },
   {
    "thema": "scx, der neue Kernel",
@@ -25,30 +52,6 @@
    "thema": "scx, der neue Kernel",
    "text": "Rationale Kanten · Aufwand der Körperprüfung",
    "pr": "SX:2480",
-   "wartet": "Claim eingereicht. Zuteilung der Maintainer abwarten.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Streifende Schnitte · Fehlergrenze",
-   "pr": "SX:2306",
-   "wartet": "Claim eingereicht. Zuteilung der Maintainer abwarten.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Flächen verschieben · Arbeit erschöpft",
-   "pr": "SX:2299",
-   "wartet": "Claim eingereicht. Zuteilung der Maintainer abwarten.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Case Lab · Kantenliste und verspätete Ergebnisse",
-   "pr": "SX:2300",
    "wartet": "Claim eingereicht. Zuteilung der Maintainer abwarten.",
    "wer": "Codex",
    "wo": "Cloud"
