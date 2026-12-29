@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 21:37",
+ "stand": "29.12.2026, 21:47",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -8,7 +8,7 @@
    "issue": "SX:1052",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 20
+   "prozent": 55
   },
   {
    "thema": "scx, der neue Kernel",
@@ -17,7 +17,7 @@
    "issue": "SX:1085",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 35
+   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -35,7 +35,7 @@
    "issue": "SX:1087",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 40
+   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -44,7 +44,7 @@
    "issue": "SX:1088",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 50
+   "prozent": 65
   },
   {
    "thema": "scx, der neue Kernel",
@@ -53,7 +53,7 @@
    "issue": "SX:1241",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 20
+   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -197,7 +197,7 @@
    "issue": "SC:37694",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 20
+   "prozent": 70
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -243,6 +243,15 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 25
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Assemblies: show when an installation step needs a temporary support or a different grip",
+   "pr": "",
+   "issue": "SC:44141",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -306,15 +315,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 95
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "Recherche · Analytische Vorabschätzung und Ergebnisprüfung",
-   "pr": "",
-   "issue": "FC:1792",
-   "wer": "Codex",
-   "wo": "offen",
-   "prozent": 50
   }
  ],
  "warteschlange": [
@@ -331,14 +331,6 @@
    "text": "Vorrang · Blätter, die sich kreuzen oder nur berühren",
    "pr": "SX:1059",
    "wartet": "Wartet auf neue Cloud-Sitzung",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Vorrang · Baugruppen · Stütze und Griff je Schritt",
-   "pr": "SC:44141",
-   "wartet": "Nächste freie Sitzung, nach dem Bild für 36894",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -2456,6 +2448,22 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
+   "text": "Motion: check whether a motor and its supply can deliver the requested torque throughout a cycle",
+   "pr": "SC:44185",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Motion: show which joint settings affect a run and which only travel with the exported assembly",
+   "pr": "SC:44183",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
    "text": "Agent chat: distinguish a saved vertex pick from a corner that still exists",
    "pr": "SC:43290",
    "wartet": "Offene PRs prüfen · SC:43305",
@@ -2515,6 +2523,14 @@
    "text": "Assemblies: open a lightweight view and load only the parts needed for editing or exact inspection",
    "pr": "SC:36919",
    "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Assemblies: show which installation step needs a temporary support or a different grip (#44141)",
+   "pr": "SC:44187",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3232,22 +3248,6 @@
   },
   {
    "thema": "Fehler aus der Code-Prüfung",
-   "text": "Motion: check whether a motor and its supply can deliver the requested torque throughout a cycle",
-   "pr": "SC:44185",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Fehler aus der Code-Prüfung",
-   "text": "Motion: show which joint settings affect a run and which only travel with the exported assembly",
-   "pr": "SC:44183",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Fehler aus der Code-Prüfung",
    "text": "Joints: the origin at the slanted end of an imported cone can sit a few millimetres too low",
    "pr": "SC:39413",
    "wartet": "Offene PRs prüfen · SC:39742",
@@ -3928,6 +3928,14 @@
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
+   "text": "From a solved model to a decision: what is missing for everyday strength checks, and a suggested order (tracking)",
+   "pr": "FC:1792",
+   "wartet": "Offene PRs prüfen · FC:2035, FC:2036, FC:2067, FC:2068",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
    "text": "interaction.connector: joints whose axes turn with the parts in large-displacement steps",
    "pr": "FC:1791",
    "wartet": "Nur nachhalten",
@@ -4047,7 +4055,7 @@
     "Woche": {
      "prozent": 1,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 21:35"
+     "stand": "2026-12-29 21:45"
     }
    }
   },
@@ -4055,9 +4063,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 89,
+     "prozent": 90,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 21:20"
+     "stand": "2026-12-29 21:42"
     }
    },
    "anbieter": "OpenAI"
