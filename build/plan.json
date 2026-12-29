@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 09:08",
+ "stand": "29.12.2026, 09:10",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -36,15 +36,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 35
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Umsetzung · Loft · Kegelstumpf als Fläche verdicken",
-   "pr": "SX:2470",
-   "issue": "SX:2453",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 80
   },
   {
    "thema": "scx, der neue Kernel",
@@ -111,6 +102,14 @@
   }
  ],
  "warteschlange": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kegelstumpf als Loft-Fläche verdicken",
+   "pr": "SX:2470",
+   "wartet": "Ready. Funktionsergebnisse für beide Loft-Wege in CI prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Verrundung zwischen Gerade und Ellipse",
