@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 17:00",
+ "stand": "29.12.2026, 17:07",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -2812,6 +2812,14 @@
    "wartet": "Aufnahme auf einem Cloud-System mit UI-Cache und freiem Speicher nachreichen",
    "wer": "Codex",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Ansicht, Navigation und Farben",
+   "text": "Ansichtsstil · Tangentenlinien im Untermenü",
+   "pr": "SC:36373",
+   "wartet": "Nates Rückmeldung zur Menüstruktur und zur Kombination der Linienoptionen abwarten.",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Ansicht, Navigation und Farben",
