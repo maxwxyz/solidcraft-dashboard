@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 15:44",
+ "stand": "29.12.2026, 15:59",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -11,49 +11,22 @@
    "prozent": 78
   },
   {
-   "thema": "scx, der neue Kernel",
-   "text": "QIF · geplante und berichtete Stichprobe trennen",
-   "pr": "SX:2551",
-   "issue": "SX:2549",
+   "thema": "STEP AP242 und Austausch",
+   "text": "Vollständige STEP-Datensätze bei vorzeitigem Dateiende erhalten",
+   "pr": "SC:43939",
+   "issue": "SC:39295",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 10
   },
   {
-   "thema": "scx, der neue Kernel",
-   "text": "Drehen und Entformen · sechs Tests an der Auflösungsgrenze",
-   "pr": "SX:2550",
-   "issue": "SX:741",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 50
-  },
-  {
    "thema": "STEP AP242 und Austausch",
-   "text": "Vorprüfung · STEP-Dateiende und Teilladen",
-   "pr": "",
-   "issue": "SC:39295",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Vorprüfung · gespeicherte Auswahl nach Baugruppentausch",
-   "pr": "",
+   "text": "Gespeicherte STEP-Auswahl vor Anwendung mit den Quelldateien abgleichen",
+   "pr": "SC:43940",
    "issue": "SC:41643",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Spiel bei ebener Auflage",
-   "pr": "SC:43888",
-   "issue": "SC:36603",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 12
+   "prozent": 10
   }
  ],
  "warteschlange": [
@@ -427,6 +400,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "QIF · Studienplan und tatsächliche Stichprobe trennen",
+   "pr": "SX:2549",
+   "wartet": "Auf #2535 gestapelt · Freigabe erteilt",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "QIF · Pläne, Messmittel und Auswertung",
    "pr": "SX:941",
    "wartet": "Nächster eigenständiger Schritt ist #2549",
@@ -438,6 +419,14 @@
    "text": "Ungleiche Radien an zwei oberen Rändern",
    "pr": "SX:649",
    "wartet": "Freigegeben nach #2504 · beide Radienfolgen und benachbarte Nahtpaare",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Auflösungsgrenze beim Neigen einer Fläche",
+   "pr": "SX:741",
+   "wartet": "Nur Grenztests · Produktionsänderung bei den Maintainern",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -1899,6 +1888,14 @@
   },
   {
    "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: simulate locating, fastener float and assembly order before measuring gaps",
+   "pr": "SC:36603",
+   "wartet": "Offene PRs prüfen · SC:43888, SC:43886",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
    "text": "Tolerance Analysis: evaluate spatial chains at a functional point, axis or surface",
    "pr": "SC:36601",
    "wartet": "Offene PRs prüfen · SC:40297",
@@ -1982,14 +1979,6 @@
    "text": "Tolerance Analysis: plan 1D, 2D and 3D studies for functional gaps, fits and assembly variation",
    "pr": "SC:36583",
    "wartet": "Offene PRs prüfen · SC:43886, SC:43888, SC:43889, SC:43890",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Check an axis against a cylindrical position zone and bound the radial clearance (#36604)",
-   "pr": "SC:43890",
-   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3341,7 +3330,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "checks: compare periodic channel velocities at the actual sample locations",
    "pr": "FC:2060",
-   "wartet": "Nur nachhalten",
+   "wartet": "Offene PRs prüfen · FC:2129",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3605,7 +3594,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "results.openfoam: detect incomplete partitions and changes to the sampled mesh",
    "pr": "FC:1913",
-   "wartet": "Nur nachhalten",
+   "wartet": "Offene PRs prüfen · FC:2130",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3637,7 +3626,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "Driven electromagnetics: transfer conductor wall losses to a heat step and check the power by face",
    "pr": "FC:1905",
-   "wartet": "Nur nachhalten",
+   "wartet": "Offene PRs prüfen · FC:2133",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3685,7 +3674,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "explicit dynamics: retain prior material damage and failed elements for a second load event",
    "pr": "FC:1890",
-   "wartet": "Nur nachhalten",
+   "wartet": "Offene PRs prüfen · FC:2136",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3781,7 +3770,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "geometry.open: transfer an analysis setup to a similar part using a reviewed face map",
    "pr": "FC:1878",
-   "wartet": "Nur nachhalten",
+   "wartet": "Offene PRs prüfen · FC:2135",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3789,7 +3778,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "study: sample uncertain inputs reproducibly and report uncertainty in the failure rate",
    "pr": "FC:1877",
-   "wartet": "Nur nachhalten",
+   "wartet": "Offene PRs prüfen · FC:2134",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3946,9 +3935,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 74,
+     "prozent": 76,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 15:38"
+     "stand": "2026-12-29 15:58"
     }
    },
    "anbieter": "OpenAI"
