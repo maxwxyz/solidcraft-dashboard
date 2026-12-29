@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 14:49",
+ "stand": "29.12.2026, 14:55",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -12,7 +12,7 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "Vorprüfung · Lieferrevision und Prüfergebnisse",
+   "text": "Vorprüfung · Umfang eines Teilberichts und Freigabe klären",
    "pr": "",
    "issue": "SC:42358",
    "wer": "Codex",
@@ -27,6 +27,15 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Review · freien Weg bis zur letzten sicheren Position erhalten",
+   "pr": "SC:43886",
+   "issue": "SC:36612",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 15
   }
  ],
  "warteschlange": [
@@ -1835,14 +1844,6 @@
    "text": "Machine Elements: turn a measured shaft and hub into a checked interference-fit design",
    "pr": "SC:36658",
    "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Tolerance Analysis: replay variation in the assembly and find the first clearance violation",
-   "pr": "SC:36612",
-   "wartet": "Offene PRs prüfen · SC:43886",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3919,9 +3920,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 69,
+     "prozent": 70,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 14:31"
+     "stand": "2026-12-29 14:52"
     }
    },
    "anbieter": "OpenAI"
