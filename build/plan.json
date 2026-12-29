@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 14:38",
+ "stand": "29.12.2026, 14:43",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -11,17 +11,8 @@
    "prozent": 67
   },
   {
-   "thema": "scx, der neue Kernel",
-   "text": "QIF · Messergebnisse und Schema prüfen",
-   "pr": "SX:2535",
-   "issue": "SX:2534",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 55
-  },
-  {
    "thema": "Toleranzrechnung",
-   "text": "Toleranzanalyse · Spiel bei ebener Auflage",
+   "text": "Spiel bei ebener Auflage · Cloud-Speicher wird geprüft",
    "pr": "SC:43888",
    "issue": "SC:36603",
    "wer": "Codex",
@@ -30,30 +21,21 @@
   },
   {
    "thema": "Toleranzrechnung",
-   "text": "Positionszone · fester Bezug und radiales Spiel",
+   "text": "Positionszone · sechs Tests nach #43857",
    "pr": "SC:43890",
    "issue": "SC:36604",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 12
+   "prozent": 67
   },
   {
    "thema": "Toleranzrechnung",
-   "text": "Toleranzanalyse · vorgegebenen Maßpfad projizieren",
+   "text": "Maßpfad · Intervallgrenzen der Projektion prüfen",
    "pr": "SC:43889",
    "issue": "SC:36611",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 12
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Inspect · erste Berührung eines schwenkenden Stifts",
-   "pr": "SC:43886",
-   "issue": "SC:36612",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 12
+   "prozent": 53
   }
  ],
  "warteschlange": [
@@ -424,6 +406,14 @@
    "wartet": "Ready. Gemeinsamer Testlauf durch die Maintainer.",
    "wer": "Codex",
    "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "QIF results: keep the local result sets named by a simple statistical study",
+   "pr": "SX:2534",
+   "wartet": "Offene PRs prüfen · SX:2535",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "scx, der neue Kernel",
@@ -1854,6 +1844,14 @@
    "text": "Machine Elements: turn a measured shaft and hub into a checked interference-fit design",
    "pr": "SC:36658",
    "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: replay variation in the assembly and find the first clearance violation",
+   "pr": "SC:36612",
+   "wartet": "Offene PRs prüfen · SC:43886",
    "wer": "offen",
    "wo": "offen"
   },
