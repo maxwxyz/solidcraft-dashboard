@@ -1,23 +1,77 @@
 {
- "stand": "29.12.2026, 05:37",
+ "stand": "29.12.2026, 06:27",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP · Scanner und Aufnahmerahmen unabhängig von der Platzierung lesen",
-   "pr": "SX:2436",
-   "issue": "SX:932",
+   "text": "Radius längs der Aufsätze ändern",
+   "pr": "SX:2443",
+   "issue": "SX:610",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 64
+   "prozent": 4
   },
   {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI · Rundung beim Vergleich von Filterlängen in µm und mm abfangen",
-   "pr": "SC:43180",
-   "issue": "SC:42373",
+   "thema": "scx, der neue Kernel",
+   "text": "Mehrere Mittelflächen ersetzen",
+   "pr": "SX:2445",
+   "issue": "SX:669",
    "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 85
+   "wo": "Cloud",
+   "prozent": 4
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Zusammenlaufende Wände an den Enden trimmen",
+   "pr": "SX:2446",
+   "issue": "SX:669",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 4
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Rundung zwischen Splinewänden",
+   "pr": "SX:2442",
+   "issue": "SX:610",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 4
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Grenzfälle · 25 von 30 Issues abgeschlossen",
+   "pr": "",
+   "issue": "SX:635",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 87
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Dreiflächenrundung aus gekrümmter Spur",
+   "pr": "SX:2444",
+   "issue": "SX:669",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 4
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Aufsatz auf Platte drehen und entformen",
+   "pr": "SX:2438",
+   "issue": "SX:741",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 9
+  },
+  {
+   "thema": "Inspect",
+   "text": "Inspect · Abstand zur endlichen Kante statt zu ihrer Verlängerung",
+   "pr": "SC:43644",
+   "issue": "",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 6
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -32,6 +86,14 @@
  "warteschlange": [
   {
    "thema": "scx, der neue Kernel",
+   "text": "Geteilte Wände in mehreren Rundungen",
+   "pr": "SX:2398",
+   "wartet": "Brett hat zugestimmt. Erst nach Integration von #2398 auf diesem Stand beginnen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Verbleibende Fälle des Kernel-Sammlers abgleichen",
    "pr": "SX:704",
    "wartet": "Nachweise für #2383 und #2385 bis #2387 sowie #2391 und #2392 nach Integration prüfen",
@@ -40,25 +102,9 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Entformen bis zur Gegenkante · weitere Fälle prüfen",
-   "pr": "SX:741",
-   "wartet": "Nach Integration von #982 lassen die Maintainer #741 für 40 weitere Fälle offen",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Zahnräder · Editierbare Konstruktionsparameter verlustfrei speichern",
    "pr": "SX:2321",
    "wartet": "Brett prüft zuerst die Felder, danach Speicherung und Funktionstests",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Grenzfälle · 26 von 30 Issues abgeschlossen",
-   "pr": "SX:635",
-   "wartet": "Noch offen sind #649, #652, #741 und #743. Nach Integration die Originalprogramme prüfen. #640 ist mit #967 abgeschlossen.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -191,18 +237,18 @@
    "wo": "Cloud"
   },
   {
+   "thema": "PMI und Zeichnungen",
+   "text": "ANSI-Zeichnungsvorlagen und Toleranzfelder",
+   "pr": "SC:40781",
+   "wartet": "Anfrage an Maintainer gestellt. Vor Draft Freigabe prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
    "thema": "STEP AP242 und Austausch",
    "text": "Bohrungen beim STEP-Export prüfen",
    "pr": "SC:40996",
    "wartet": "Konflikt mit main und Abhängigkeit von #40815",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP · Notiz- und Toleranztabellen beim Einlesen prüfen",
-   "pr": "SC:43590",
-   "wartet": "Ready auf 9bb61a3fd9. Nach #43305 gezielt bei CI-Lücke und passendem Kernel- und Engine-Cache",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -263,6 +309,70 @@
    "wo": "Cloud"
   },
   {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Maßgleichungen und Referenzen",
+   "pr": "SC:42361",
+   "wartet": "Anfrage an Maintainer gestellt. Vor Draft Freigabe prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Materialverbindungen je Einbauposition",
+   "pr": "SC:42362",
+   "wartet": "Anfrage an Maintainer gestellt. Vor Draft Freigabe prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Freigaben in Lieferdaten",
+   "pr": "SC:42368",
+   "wartet": "Anfrage an Maintainer gestellt. Vor Draft Freigabe prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Eigenständiges Part-28-XML",
+   "pr": "SC:42355",
+   "wartet": "Anfrage an Maintainer gestellt. Vor Draft Freigabe prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Ältere XML-Baugruppen mit verschiedenen Einheiten",
+   "pr": "SC:42357",
+   "wartet": "Anfrage an Maintainer gestellt. Vor Draft Freigabe prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Tabellen, Maße und Umrechnung",
+   "pr": "SC:43590",
+   "wartet": "Ready. Nur bei CI-Lücke und passendem Cache prüfen",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Blattkennungen und Revisionen prüfen",
+   "pr": "SC:43632",
+   "wartet": "Ready. Nur bei CI-Lücke und passendem Cache prüfen",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Dreieckspaare nach Umnummerierung prüfen",
+   "pr": "SC:43629",
+   "wartet": "Ready. Nur bei CI-Lücke und passendem Cache prüfen",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
    "thema": "Transform, Move und Align",
    "text": "Align · Platten mit der Maus ausrichten",
    "pr": "SC:39559",
@@ -272,9 +382,49 @@
   },
   {
    "thema": "Inspect",
-   "text": "Griff der Schnittebene bleibt am Modell",
+   "text": "Interferenzprüfung mit Enter neu berechnen",
+   "pr": "SC:26225",
+   "wartet": "Tastaturverhalten angefragt",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Drehpunkt der Schnittebene beim Zoomen behalten",
    "pr": "SC:40895",
-   "wartet": "Antwort der Maintainer",
+   "wartet": "Abstimmung zum Standardverhalten",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Mitte oder Rand je Messbezug wählen",
+   "pr": "SC:41443",
+   "wartet": "Freigabe der Wahl je Bezug separat von #43644",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Mehrere Abstände zur ersten Auswahl",
+   "pr": "SC:41444",
+   "wartet": "Freigabe und Abstimmung mit #40771",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Exakte Messung als schreibgeschützten Parameter nutzen",
+   "pr": "SC:14145",
+   "wartet": "Zustimmung und Integration von #40771",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Mit dem letzten Speicherstand vergleichen",
+   "pr": "SC:39283",
+   "wartet": "Entscheidung und #37339, #35710 integriert",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -282,15 +432,7 @@
    "thema": "Inspect",
    "text": "Measure: Fläche aus zwei Kanten, die eine Schleife schließen",
    "pr": "SC:40771",
-   "wartet": "Integration durch Maintainer vor #40948",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Measure: Abstand zweier Kreise, mehrere Teile gegen einen Bezug",
-   "pr": "SC:41441 SC:41443 SC:41444",
-   "wartet": "Plan von Codex",
+   "wartet": "Maintainer übernehmen #40771. #40948 baut darauf auf",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -299,14 +441,6 @@
    "text": "Beschriftungen gespeicherter Messungen integrieren",
    "pr": "SC:39287",
    "wartet": "3D-Beschriftung nach #40771 und #40948",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Messwert als Parameter oder Prüfkriterium verwenden",
-   "pr": "SC:14145 SC:36183",
-   "wartet": "Abhängigkeiten und Zyklenschutz vorab abstimmen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -330,17 +464,9 @@
    "thema": "Inspect",
    "text": "Messungen im Modellbaum · Bilder ergänzen",
    "pr": "SC:42213",
-   "wartet": "Konflikt mit main · Vergleichsbilder ausstehend",
+   "wartet": "Nach #40771 und #40948. Konflikt ohne Mergefreigabe",
    "wer": "Codex",
    "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Schnittauswahl nach Verschieben der Ebene · Bilder ergänzen",
-   "pr": "SC:42012",
-   "wartet": "Ready · Aufnahmen übernehmen und Darstellung im PR prüfen",
-   "wer": "Codex",
-   "wo": "Cloud"
   },
   {
    "thema": "Toleranzrechnung",
@@ -519,9 +645,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 14,
+     "prozent": 19,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 05:23"
+     "stand": "2026-12-29 06:19"
     }
    },
    "anbieter": "OpenAI"
