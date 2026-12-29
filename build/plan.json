@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 23:46",
+ "stand": "30.12.2026, 00:15",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -12,30 +12,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Blätter, die sich kreuzen oder nur berühren",
-   "pr": "SX:2575",
-   "issue": "SX:1059",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Fase und Rundung am Rand neben einer Wand, Splineflächen",
    "pr": "SX:2569",
    "issue": "SX:1085",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 95
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Große Fase an einer Rille in der Kugel, Splineflächen",
-   "pr": "SX:2571",
-   "issue": "SX:1087",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 80
   },
   {
    "thema": "scx, der neue Kernel",
@@ -93,9 +75,27 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Loft an Schienen verliert eine ebene Seite",
+   "pr": "SX:2615",
+   "issue": "SX:1498",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Ränder, die sich in einem Punkt berühren",
    "pr": "SX:2596",
    "issue": "SX:2585",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Rundung in der Ecke zweier Spline-Wände zwischen zwei Kehlen",
+   "pr": "SX:2616",
+   "issue": "SX:2599",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -192,12 +192,12 @@
   },
   {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
-   "text": "Punkt am Schnitt von Kurven und Flächen",
-   "pr": "SC:44068",
-   "issue": "SC:36620",
+   "text": "Punkt und Normale auf gekrümmter Fläche",
+   "pr": "SC:44319",
+   "issue": "SC:36619",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 80
+   "prozent": 0
   },
   {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
@@ -327,15 +327,6 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Griffe für Fillet und Chamfer",
-   "pr": "SC:44057",
-   "issue": "SC:41264",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Griffe für Boss, Rest, Lip und Snap Fit",
    "pr": "SC:44046",
    "issue": "SC:41267",
@@ -375,6 +366,15 @@
    "text": "Drawings: a new drawing of a design in inches starts with ASME tolerances and numbers (#40776)",
    "pr": "SC:44052",
    "issue": "SC:40781 SC:40776",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Netzkörper mit einer Ebene schneiden",
+   "pr": "SC:44311",
+   "issue": "SC:37755",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -810,6 +810,14 @@
    "thema": "scx, der neue Kernel",
    "text": "Dringend · Rundung, wo Würfel und Kugel sich gerade treffen",
    "pr": "SX:1086",
+   "wartet": "Fremdes Issue, nach den eigenen scx-Issues. Erst claimen und Zuteilung abwarten",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Dringend · Fase an schmaler Nut in der Kugel",
+   "pr": "SX:1087",
    "wartet": "Fremdes Issue, nach den eigenen scx-Issues. Erst claimen und Zuteilung abwarten",
    "wer": "Claude",
    "wo": "Cloud"
@@ -1898,7 +1906,7 @@
    "thema": "Inspect",
    "text": "Show the value under the pointer in the Draft, Thickness, Curvature and Overhang colours",
    "pr": "SC:39290",
-   "wartet": "Offene PRs prüfen · SC:40558",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2320,14 +2328,6 @@
   },
   {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
-   "text": "Punkt und Normalachse auf einer gekrümmten Fläche",
-   "pr": "SC:36619",
-   "wartet": "Nach #36620, gleiche Dateien",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Konstruktionsgeometrie und Schwerpunkt",
    "text": "Construction geometry at the centre of mass and along principal inertia axes",
    "pr": "SC:36623",
    "wartet": "Offene PRs prüfen · SC:40308, SC:40309, SC:40310",
@@ -2339,6 +2339,14 @@
    "text": "Construction plane through a planar curve or model edge",
    "pr": "SC:36622",
    "wartet": "Offene PRs prüfen · SC:38800",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Konstruktionsgeometrie und Schwerpunkt",
+   "text": "Construction points at the intersection of two curves or a curve and a curved face",
+   "pr": "SC:36620",
+   "wartet": "Offene PRs prüfen · SC:44068",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2704,6 +2712,14 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Fillet and Chamfer: one handle for each radius, both distances and the angle",
+   "pr": "SC:41264",
+   "wartet": "Offene PRs prüfen · SC:44057",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Patterns: turn the angle, slide the spacing and pull the number of copies in the model",
    "pr": "SC:41262",
    "wartet": "Offene PRs prüfen · SC:41534",
@@ -2738,7 +2754,7 @@
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Drag every size of a 3D tool in the model: which tool has a handle, which one still needs it",
    "pr": "SC:41259",
-   "wartet": "Offene PRs prüfen · SC:44048",
+   "wartet": "Offene PRs prüfen · SC:44048, SC:44057",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3082,14 +3098,6 @@
    "thema": "Reverse Engineering",
    "text": "Scan to CAD: build an open mesh from point samples and show gaps in the scan",
    "pr": "SC:37756",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Reverse Engineering",
-   "text": "Cut a mesh body with a plane and keep either side or both as meshes",
-   "pr": "SC:37755",
    "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
@@ -4109,9 +4117,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 15,
+     "prozent": 16,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-29 23:44"
+     "stand": "2026-12-30 00:14"
     }
    }
   },
