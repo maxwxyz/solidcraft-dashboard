@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 08:09",
+ "stand": "29.12.2026, 08:23",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -12,39 +12,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Rotorabstand bei Bewegung und Referenzwechsel prüfen",
-   "pr": "SX:2461",
-   "issue": "SX:172",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 95
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Torusnut · Spaltnachweise bei 1e-10",
-   "pr": "SX:2460",
-   "issue": "SX:2385",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP AP242 · Editionswechsel, Instanzfarbe, externe Dateien und ungenutzte Datensätze",
-   "pr": "SX:2464 SX:2465 SX:2466 SX:2467",
+   "text": "STEP AP242 · externe Referenzen und ungenutzte Datensätze",
+   "pr": "SX:2466 SX:2467",
    "issue": "SX:935",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 15
-  },
-  {
-   "thema": "Inspect",
-   "text": "Recherche · Inspect · offene Befunde",
-   "pr": "",
-   "issue": "SC:39276",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
+   "prozent": 55
   },
   {
    "thema": "Inspect",
@@ -63,15 +36,6 @@
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 91
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "Recherche · Analytische Vorabschätzung und Ergebnisprüfung",
-   "pr": "",
-   "issue": "FC:1792",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 90
   }
  ],
  "warteschlange": [
@@ -184,6 +148,38 @@
    "text": "Torusnut bei Bohrungskontakt",
    "pr": "SX:2389",
    "wartet": "Bei Brett in Prüfung nach 1.211 Vergleichsfällen. #2460 behandelt die hohe Genauigkeit separat.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Rotorabstand nach Referenzwechsel",
+   "pr": "SX:2461",
+   "wartet": "CI grün. Rückmeldung und Integration stehen aus.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Torusnut am Bohrungskontakt",
+   "pr": "SX:2460",
+   "wartet": "Gemeinsame Abnahme mit #2389 und Laufzeit der Vollprüfung offen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP AP242 · zwölf Editionswechsel",
+   "pr": "SX:2464",
+   "wartet": "Ready. CI und Rückmeldung prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP AP242 · Instanzfarbe nach dem Verschieben",
+   "pr": "SX:2465",
+   "wartet": "Ready. CI und Rückmeldung prüfen.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -724,9 +720,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 26,
+     "prozent": 29,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 07:52"
+     "stand": "2026-12-29 08:11"
     }
    },
    "anbieter": "OpenAI"

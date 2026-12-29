@@ -21,6 +21,7 @@ FCStd-Import|Verborgene Zwischenformen und Ladezeit großer Modelle||
 Fieldcraft|Kontakte, Lastfälle, Festigkeit, Nachweise und Ergebnisvergleich|FC:1792|FC:1779-1791 FC:1849 FC:1876-1885 FC:1887 FC:1889-1891 37879
 Fieldcraft · UI-Texte und Feldhilfe|Leitfaden für Beiträge und Bedingungen für Temperatur und Druck||FC:1915 FC:1918
 Fieldcraft · Technische Zeichen|Minuszeichen, Durchmesser und Skalierung von Legendengrenzen||FC:1916-1917 FC:1919-1921
+Fieldcraft · Analytische Ergebnisprüfung|36 Prüffälle und acht ausgeführte Modelle für unabhängige Vergleiche vor und nach der Rechnung|FC:1792|FC:2052-2061
 Fieldcraft · Solver und Ergebnisaustausch|Zeitachsen in PVD, ungültige VTU-Werte, OpenFOAM-Einheiten, Partitionen und Netzstand|FC:1792|FC:1910-1913
 Fieldcraft · Schnitt und Ergebnisansichten|Schnitte, Blickrichtung, Messung im Schnitt, Darstellung, Vergleich zweier Ergebnisse und Animationsexport|FC:1792|FC:1959-1971
 Fieldcraft · Solver- und Dateiformate|Konvertierungsbericht, LS-DYNA, MSH, VTU, PVTU, VTK, Phasen, Knotenzuordnung, CGNS und MED|FC:1792|FC:1972 FC:1974-1983
