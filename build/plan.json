@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 16:41",
+ "stand": "29.12.2026, 16:50",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -9,6 +9,24 @@
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 78
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Vorprüfung · Compare Bodies und die beiden Spline-Befehle",
+   "pr": "",
+   "issue": "SC:39151",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Vorprüfung · Doppelflächen nach Repair Part",
+   "pr": "",
+   "issue": "SC:39294",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
   }
  ],
  "warteschlange": [
@@ -384,7 +402,7 @@
    "thema": "scx, der neue Kernel",
    "text": "QIF · Studienplan und tatsächliche Stichprobe trennen",
    "pr": "SX:2549",
-   "wartet": "#2551 Ready · gemeinsame Integration mit #2535 nach #2428",
+   "wartet": "#2551 und #2535 nach #2428 bei Brett. Gemeinsamer XML-Leerzeichenbefund, kein zweiter Push.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -408,7 +426,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Auflösungsgrenze beim Neigen einer Fläche",
    "pr": "SX:741",
-   "wartet": "Grenztests #2550 Ready · Integration mit der Änderung der Maintainer",
+   "wartet": "Grenzfälle in #2550, zusammen mit der Korrektur der direkten Bearbeitung bei Brett.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -435,6 +453,54 @@
    "wartet": "Integration nach #2428 durch Maintainer",
    "wer": "Codex",
    "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Read and write PRC, the model inside a 3D PDF",
+   "pr": "SX:433",
+   "wartet": "PRC durch Entscheidung in #436 zurückgestellt. Erst zulässige Formatquelle klären.",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Read and write JT: structure, meshes, exact shapes and PMI",
+   "pr": "SX:432",
+   "wartet": "Kein JT-Leser im Kernel nach #436. Entscheidung zum Transport zusätzlicher Daten abwarten.",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Bounded Deflate and XML crates on the standard library",
+   "pr": "SX:431",
+   "wartet": "#436 entscheidet gegen eigene Bibliotheken. Eingabe-Prüfungen im QIF-Leser abgleichen.",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Track what tolerance analysis needs from the kernel",
+   "pr": "SX:526",
+   "wartet": "Gemeinsamer Bolzenfall und abhängige Anwendungen in SolidCraft #36583 prüfen.",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Track STEP AP242, PMI, JT, PRC and QIF",
+   "pr": "SX:436",
+   "wartet": "Offene STEP- und QIF-Integrationen, PRC zurückgestellt",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Track SCX robustness across solid modeling, surface checks, meshing and CAD exchange",
+   "pr": "SX:704",
+   "wartet": "Gemeinsame Akzeptanzfälle und Integration der restlichen Operationen offen",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "scx, der neue Kernel",
@@ -542,14 +608,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Track SCX robustness across solid modeling, surface checks, meshing and CAD exchange",
-   "pr": "SX:704",
-   "wartet": "Teilaufgaben und Abschluss prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "scx-blend: proposal for a round between three faces that replaces the middle one",
    "pr": "SX:669",
    "wartet": "Offene PRs prüfen · SX:2398, SX:2444, SX:2445, SX:2446",
@@ -571,46 +629,6 @@
    "wartet": "Offene PRs prüfen · SX:2442, SX:2443",
    "wer": "offen",
    "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Track what tolerance analysis needs from the kernel",
-   "pr": "SX:526",
-   "wartet": "Teilaufgaben und Abschluss prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Track STEP AP242, PMI, JT, PRC and QIF",
-   "pr": "SX:436",
-   "wartet": "Teilaufgaben und Abschluss prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Read and write PRC, the model inside a 3D PDF",
-   "pr": "SX:433",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Read and write JT: structure, meshes, exact shapes and PMI",
-   "pr": "SX:432",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Bounded Deflate and XML crates on the standard library",
-   "pr": "SX:431",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
@@ -1126,6 +1144,30 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
+   "text": "STEP AP242: preserve additive build orientation, plate, part placements and support structures",
+   "pr": "SC:36641",
+   "wartet": "Aufbau auf #36632. Stabile Zuordnung von Bauteilen und Trägern sowie Formatfreigabe offen.",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP AP242: exchange harness branches, cable routes, conductors and connector pins",
+   "pr": "SC:36639",
+   "wartet": "#36632 und Anschlusszuordnung in #32651. Elektrischer Austausch noch nicht freigegeben.",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP AP242: exchange assembly mates, kinematic links, motion limits and mechanism states",
+   "pr": "SC:36636",
+   "wartet": "Mit #42362 und #36565 abstimmen. Kinematikprofil und Freigabe offen.",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
    "text": "STEP AP242: check relationships across records before accepting an imported or edited file",
    "pr": "SC:42895",
    "wartet": "Offene PRs prüfen · SC:42967",
@@ -1176,7 +1218,7 @@
    "thema": "STEP AP242 und Austausch",
    "text": "STEP import: a second identifier in the same schema string escapes strict diagnostics",
    "pr": "SC:42351",
-   "wartet": "Offene PRs prüfen · SC:42463, SC:42491",
+   "wartet": "Offene PRs prüfen · SC:42491",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1302,14 +1344,6 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP AP242: preserve additive build orientation, plate, part placements and support structures",
-   "pr": "SC:36641",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "STEP AP242: keep composite plies, stacking order, layup directions and validation properties",
    "pr": "SC:36640",
    "wartet": "Offene PRs prüfen · SC:40900",
@@ -1318,25 +1352,9 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP AP242: exchange harness branches, cable routes, conductors and connector pins",
-   "pr": "SC:36639",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "STEP AP242: keep typed material properties, conditions, local assignments and engineering attributes",
    "pr": "SC:36637",
    "wartet": "Offene PRs prüfen · SC:41012",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP AP242: exchange assembly mates, kinematic links, motion limits and mechanism states",
-   "pr": "SC:36636",
-   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1550,6 +1568,22 @@
   },
   {
    "thema": "Inspect",
+   "text": "Moulded parts: find undercuts and parting edges for a pull direction",
+   "pr": "SC:39288",
+   "wartet": "usulrasolas ist zugeteilt und arbeitet an der Umsetzung.",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Engineering Review: save a portable review with measurements, decisions and illustrated reports",
+   "pr": "SC:36652",
+   "wartet": "#36554, #36555 und #36628 sind noch in Arbeit. Portabler Bericht mit #37724 abzustimmen.",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
    "text": "Browser: show each kept measurement as an item in the design tree",
    "pr": "SC:42209",
    "wartet": "Offene PRs prüfen · SC:42213",
@@ -1569,14 +1603,6 @@
    "text": "Measure: the endpoints of the minimum and maximum gaps between two circles disagree with the distances",
    "pr": "SC:41441",
    "wartet": "Offene PRs prüfen · SC:43823, SC:43842, SC:43843, SC:43846",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Clearance: the gap between a pin and a countersink is reported too large, and as exact",
-   "pr": "SC:40930",
-   "wartet": "Offene PRs prüfen · SC:40931",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1625,14 +1651,6 @@
    "text": "Check a body in one step: geometry errors, open edges, tiny edges and faces, each shown in 3D",
    "pr": "SC:39289",
    "wartet": "Offene PRs prüfen · SC:40766, SC:41010",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Moulded parts: find undercuts and parting edges for a pull direction",
-   "pr": "SC:39288",
-   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1769,14 +1787,6 @@
    "text": "Engineering Review: make review examples, offline help and package capabilities discoverable",
    "pr": "SC:36653",
    "wartet": "Offene PRs prüfen · SC:43734",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Engineering Review: save a portable review with measurements, decisions and illustrated reports",
-   "pr": "SC:36652",
-   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2040,7 +2050,7 @@
    "thema": "Standards",
    "text": "Preferences: a start standard for new designs, also in settings profiles and company policy",
    "pr": "SC:40779",
-   "wartet": "Freigabe und Belegung prüfen",
+   "wartet": "Offene PRs prüfen · SC:43954",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2358,14 +2368,6 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Joint Limits and Reach Point in the Assemble menu can only answer with a parameter error",
-   "pr": "SC:39151",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Feature dialogs: the error or missing-pick message sits below the visible part, so the reason is cut off",
    "pr": "SC:39149",
    "wartet": "Offene PRs prüfen · SC:39172",
@@ -2393,14 +2395,6 @@
    "text": "Canvas: straighten a photo taken at an angle, from four points of a known rectangle",
    "pr": "SC:39296",
    "wartet": "Offene PRs prüfen · SC:40634",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Reverse Engineering",
-   "text": "Repair Part with Patch holes calls a part closed although its loose lid was only covered from both sides",
-   "pr": "SC:39294",
-   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3941,9 +3935,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 77,
+     "prozent": 78,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 16:11"
+     "stand": "2026-12-29 16:43"
     }
    },
    "anbieter": "OpenAI"
