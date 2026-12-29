@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 10:08",
+ "stand": "29.12.2026, 10:12",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -30,15 +30,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Gehrung und kurze Kante prüfen",
-   "pr": "SX:2479",
-   "issue": "SX:2403",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 75
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "CI · Kegelring · Orientierung",
    "pr": "SX:2473",
    "issue": "SX:2463",
@@ -66,21 +57,12 @@
   },
   {
    "thema": "Inspect",
-   "text": "Vorprüfung · Interferenz · falscher Treffer und ungeprüfte Paare",
-   "pr": "",
-   "issue": "SC:14009",
+   "text": "Measure · Bildnachweis Gesamtlänge",
+   "pr": "SC:43688",
+   "issue": "SC:12490",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 15
-  },
-  {
-   "thema": "Inspect",
-   "text": "Vorprüfung · Interferenz · veränderter beabsichtigter Kontakt",
-   "pr": "",
-   "issue": "SC:32922",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 15
+   "prozent": 95
   },
   {
    "thema": "Inspect",
@@ -93,12 +75,12 @@
   },
   {
    "thema": "Inspect",
-   "text": "Vorprüfung · Schnittmessung · verweigerte Höhen",
-   "pr": "",
-   "issue": "SC:41756",
+   "text": "Measure · Bildnachweis importierter Radius",
+   "pr": "SC:43686",
+   "issue": "SC:39938",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 15
+   "prozent": 95
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -108,18 +90,17 @@
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 91
-  },
-  {
-   "thema": "Übergreifend",
-   "text": "Measure: an imported round that is not quite a torus should still show its radius",
-   "pr": "",
-   "issue": "SC:39938",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 95
   }
  ],
  "warteschlange": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Gehrung und kurze Kante",
+   "pr": "SX:2479",
+   "wartet": "Ready. CI und Rückmeldung prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "STEP · Arbeitsbudget",
@@ -394,6 +375,14 @@
   },
   {
    "thema": "Inspect",
+   "text": "Interferenz · beabsichtigte Kontakte",
+   "pr": "SC:32922",
+   "wartet": "Optionale Volumengrenze in mm³ angefragt. Entscheidung vor Code.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
    "text": "Measure · Praxisbeispiel",
    "pr": "SC:43734",
    "wartet": "Ready. Gerenderte Buchansicht und Anwendung am Modell prüfen.",
@@ -407,22 +396,6 @@
    "wartet": "Paketumfang abstimmen. Zugriff auf Markierungen gesondert prüfen.",
    "wer": "Codex",
    "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Measure · Gesamtlänge von Kurven",
-   "pr": "SC:43688",
-   "wartet": "Drei Threads erledigt. UI-Filter bei 9313706ec7 nach dem laufenden Build.",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Radius importierter Rundungen messen",
-   "pr": "SC:43686",
-   "wartet": "Ready. Gezielte Prüfung nach #43644 und Bildnachweis.",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
   },
   {
    "thema": "Inspect",
