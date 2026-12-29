@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 14:58",
+ "stand": "29.12.2026, 15:05",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -11,13 +11,22 @@
    "prozent": 67
   },
   {
-   "thema": "Toleranzrechnung",
-   "text": "Review · freien Weg bis zur letzten sicheren Position erhalten",
-   "pr": "SC:43886",
-   "issue": "SC:36612",
+   "thema": "scx, der neue Kernel",
+   "text": "QIF · zwei Review-Hinweise mit der Basis vergleichen",
+   "pr": "SX:2535",
+   "issue": "SX:2534",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 15
+   "prozent": 99
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Vorprüfung · Archivwiederherstellung und Herkunft",
+   "pr": "",
+   "issue": "SC:42371",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 12
   }
  ],
  "warteschlange": [
@@ -388,14 +397,6 @@
    "wartet": "Ready. Gemeinsamer Testlauf durch die Maintainer.",
    "wer": "Codex",
    "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "QIF results: keep the local result sets named by a simple statistical study",
-   "pr": "SX:2534",
-   "wartet": "Offene PRs prüfen · SX:2535",
-   "wer": "offen",
-   "wo": "offen"
   },
   {
    "thema": "scx, der neue Kernel",
@@ -1018,14 +1019,6 @@
    "text": "Prüfbericht über Lieferrevisionen hinweg zuordnen",
    "pr": "SC:42358",
    "wartet": "Zustimmung zur neuen Funktion, QIF-Entscheidung #36631",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP-Archiv · Original und Migration abgleichen",
-   "pr": "SC:42371",
-   "wartet": "Vorprüfung unterbrochen · Rückgabe ausstehend",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1842,6 +1835,14 @@
    "text": "Machine Elements: turn a measured shaft and hub into a checked interference-fit design",
    "pr": "SC:36658",
    "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: replay variation in the assembly and find the first clearance violation",
+   "pr": "SC:36612",
+   "wartet": "Offene PRs prüfen · SC:43886",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3918,9 +3919,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 70,
+     "prozent": 71,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 14:52"
+     "stand": "2026-12-29 15:02"
     }
    },
    "anbieter": "OpenAI"
