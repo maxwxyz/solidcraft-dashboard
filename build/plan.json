@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 00:15",
+ "stand": "30.12.2026, 00:47",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -8,7 +8,7 @@
    "issue": "SX:1052",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 85
   },
   {
    "thema": "scx, der neue Kernel",
@@ -36,6 +36,15 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 95
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Fläche genau um ihre Höhe versetzen",
+   "pr": "SX:2620",
+   "issue": "SX:1252",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 15
   },
   {
    "thema": "scx, der neue Kernel",
@@ -84,15 +93,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Ränder, die sich in einem Punkt berühren",
-   "pr": "SX:2596",
-   "issue": "SX:2585",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Rundung in der Ecke zweier Spline-Wände zwischen zwei Kehlen",
    "pr": "SX:2616",
    "issue": "SX:2599",
@@ -107,7 +107,7 @@
    "issue": "SX:907",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 85
+   "prozent": 88
   },
   {
    "thema": "scx, der neue Kernel",
@@ -152,7 +152,7 @@
    "issue": "SC:40202",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 75
+   "prozent": 90
   },
   {
    "thema": "3D-Kurven und Flächen",
@@ -161,7 +161,7 @@
    "issue": "SC:40206",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 75
   },
   {
    "thema": "3D-Kurven und Flächen",
@@ -188,7 +188,7 @@
    "issue": "SC:36618",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 70
+   "prozent": 90
   },
   {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
@@ -233,7 +233,7 @@
    "issue": "SC:36672",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 88
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -264,21 +264,12 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Schrauben folgen dem Lochmuster",
-   "pr": "SC:44051",
-   "issue": "SC:39271",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 70
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
    "text": "Benannte Auswahl als Eingabe von Features",
    "pr": "SC:44070",
    "issue": "SC:40203",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 80
+   "prozent": 85
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -326,13 +317,22 @@
    "prozent": 0
   },
   {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Schrauben folgen Mustern in verlinkten Teilen und auf Pfaden",
+   "pr": "SC:44338",
+   "issue": "SC:44337",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Griffe für Boss, Rest, Lip und Snap Fit",
    "pr": "SC:44046",
    "issue": "SC:41267",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 75
+   "prozent": 88
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -848,6 +848,30 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "scx-offset: An outward shell is built wrong where the pipe's outer wall reaches the disc's rounded rim",
+   "pr": "SX:2622",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "scx-blend: A pipe's foot round is refused where the seam of the disc runs through it",
+   "pr": "SX:2621",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Rounding two rims that touch in one point takes too much away without a warning",
+   "pr": "SX:2585",
+   "wartet": "Offene PRs prüfen · SX:2596",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "QIF statistics: keep planned and reported subgroup sizes separate for simple studies",
    "pr": "SX:2561",
    "wartet": "Offene PRs prüfen · SX:2564",
@@ -1114,7 +1138,7 @@
    "thema": "PMI und Zeichnungen",
    "text": "PMI: recover reviewed plate and stepped-shaft dimensions from legacy drawings",
    "pr": "SC:36649",
-   "wartet": "Offene PRs prüfen · SC:42073",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2546,7 +2570,7 @@
    "thema": "Späte Änderungen und Baugruppen",
    "text": "Edit Scale: Base point says \"Select\" although a point is saved",
    "pr": "SC:44231",
-   "wartet": "Offene PRs prüfen · SC:44243, SC:44244",
+   "wartet": "Offene PRs prüfen · SC:44243",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2579,6 +2603,14 @@
    "text": "Export: one STEP file per part of an assembly, named by part number and revision",
    "pr": "SC:39272",
    "wartet": "Offene PRs prüfen · SC:42741",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Assembly: a component pattern that follows a hole pattern, so added holes get their screws",
+   "pr": "SC:39271",
+   "wartet": "Offene PRs prüfen · SC:44051",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4117,9 +4149,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 16,
+     "prozent": 17,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 00:14"
+     "stand": "2026-12-30 00:45"
     }
    }
   },
