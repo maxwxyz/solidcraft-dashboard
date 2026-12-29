@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 16:25",
+ "stand": "29.12.2026, 16:40",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -11,31 +11,13 @@
    "prozent": 78
   },
   {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP XML · wiederholte Dokumentverweise einmal auswerten",
-   "pr": "SC:43963",
-   "issue": "SC:36635",
+   "thema": "Ansicht, Navigation und Farben",
+   "text": "Navigation · Aufnahme der neuen Drehpunktnamen prüfen",
+   "pr": "SC:36352",
+   "issue": "SC:36351",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP · kombinierte Größenlimits für ZIP und GZip prüfen",
-   "pr": "SC:43961",
-   "issue": "SC:36646",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Review · abgeschnittene Zahlen und Aufzählungen",
-   "pr": "SC:43939",
-   "issue": "SC:39295",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 80
+   "prozent": 0
   }
  ],
  "warteschlange": [
@@ -1289,6 +1271,14 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
+   "text": "STEP import: open the readable part of a cut-off or partly unreadable file and say what is missing",
+   "pr": "SC:39295",
+   "wartet": "Offene PRs prüfen · SC:43939",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
    "text": "STEP: keep records SolidCraft can't use with the imported part and write them back",
    "pr": "SC:39239",
    "wartet": "Offene PRs prüfen · SC:40881",
@@ -1308,6 +1298,14 @@
    "text": "STEP import: name the kinds of information that were not used",
    "pr": "SC:39233",
    "wartet": "Offene PRs prüfen · SC:40678",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP AP242: open compressed STEP packages and distinguish XML exchange profiles",
+   "pr": "SC:36646",
+   "wartet": "Offene PRs prüfen · SC:43961",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1348,6 +1346,14 @@
    "text": "STEP AP242: exchange assembly mates, kinematic links, motion limits and mechanism states",
    "pr": "SC:36636",
    "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP AP242: exchange a revisioned assembly with linked parts, variants and external documents",
+   "pr": "SC:36635",
+   "wartet": "Offene PRs prüfen · SC:43963",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2916,14 +2922,6 @@
    "text": "3D view: give bodies different visual styles and temporarily show them all alike",
    "pr": "SC:36401",
    "wartet": "Offene PRs prüfen · SC:36402",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Ansicht, Navigation und Farben",
-   "text": "Navigation: View center follows the model or the last middle click after a pan",
-   "pr": "SC:36351",
-   "wartet": "Offene PRs prüfen · SC:36352",
    "wer": "offen",
    "wo": "offen"
   },
