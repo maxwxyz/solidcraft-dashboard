@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 15:36",
+ "stand": "29.12.2026, 15:44",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -9,15 +9,6 @@
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 78
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Neuberechnung · Materialgruppen und Kantenwahl",
-   "pr": "SC:43926",
-   "issue": "SC:42580",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 70
   },
   {
    "thema": "scx, der neue Kernel",
@@ -35,7 +26,34 @@
    "issue": "SX:741",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 50
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Vorprüfung · STEP-Dateiende und Teilladen",
+   "pr": "",
+   "issue": "SC:39295",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Vorprüfung · gespeicherte Auswahl nach Baugruppentausch",
+   "pr": "",
+   "issue": "SC:41643",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Spiel bei ebener Auflage",
+   "pr": "SC:43888",
+   "issue": "SC:36603",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 12
   }
  ],
  "warteschlange": [
@@ -1129,14 +1147,6 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP: open the structure of a large linked assembly before loading all its shapes",
-   "pr": "SC:41643",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "STEP XML: keep the bore, its size and its position tolerance linked across two occurrences",
    "pr": "SC:41642",
    "wartet": "Offene PRs prüfen · SC:41647",
@@ -1196,14 +1206,6 @@
    "text": "STEP import: an extra part, a lost assembly or a lost position with some assembly records",
    "pr": "SC:40820",
    "wartet": "Offene PRs prüfen · SC:40829",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP import: open the readable part of a cut-off or partly unreadable file and say what is missing",
-   "pr": "SC:39295",
-   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1817,22 +1819,6 @@
   },
   {
    "thema": "Toleranzrechnung",
-   "text": "Spiel bei ebener Auflage",
-   "pr": "SC:36603 SC:43888",
-   "wartet": "Cloud-Speicher voll · Rückmeldung ausstehend",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Positionszone · sieben gezielte Tests",
-   "pr": "SC:36604 SC:43890",
-   "wartet": "Direkt nach #43857 auf Intel",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "Toleranzrechnung",
    "text": "Toleranzkette mit main abgleichen und die Messwerte prüfen",
    "pr": "SC:40281 SC:40292 SC:40297 SC:40295 SC:40296 SC:40359 SC:40360 SC:40361 SC:41536",
    "wartet": "In Abhängigkeitsreihenfolge ab 40280",
@@ -1900,6 +1886,14 @@
    "text": "Tolerance Analysis: explain results, capability and contributor rankings in the model and reports",
    "pr": "SC:36605",
    "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: evaluate supported geometric tolerance zones, datum mobility and material conditions",
+   "pr": "SC:36604",
+   "wartet": "Offene PRs prüfen · SC:43890",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1988,6 +1982,14 @@
    "text": "Tolerance Analysis: plan 1D, 2D and 3D studies for functional gaps, fits and assembly variation",
    "pr": "SC:36583",
    "wartet": "Offene PRs prüfen · SC:43886, SC:43888, SC:43889, SC:43890",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Check an axis against a cylindrical position zone and bound the radial clearance (#36604)",
+   "pr": "SC:43890",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3944,9 +3946,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 72,
+     "prozent": 74,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 15:11"
+     "stand": "2026-12-29 15:38"
     }
    },
    "anbieter": "OpenAI"
