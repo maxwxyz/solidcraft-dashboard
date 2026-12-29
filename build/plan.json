@@ -1,59 +1,23 @@
 {
- "stand": "29.12.2026, 14:10",
+ "stand": "29.12.2026, 14:21",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Dialoge und Formwerkzeuge · sechs Kernelabfragen integrieren",
+   "text": "Kernelabfragen · Adapter und Formwerkzeuge gezielt testen",
    "pr": "SC:43857",
    "issue": "SC:42580",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 48
+   "prozent": 67
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Flächen verschieben · Arbeit erschöpft",
-   "pr": "SX:2539",
-   "issue": "SX:2299",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 12
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Case Lab · Kantenliste und verspätete Ergebnisse",
-   "pr": "SX:2540",
-   "issue": "SX:2300",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 12
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Streifende Schnitte · Fehlergrenze",
-   "pr": "SX:2538",
-   "issue": "SX:2306",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 12
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Rationale Kanten · Aufwand der Körperprüfung",
-   "pr": "SX:2541",
-   "issue": "SX:2480",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 12
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "QIF · Referenzen auf lokale Messergebnisse",
+   "text": "QIF · Messergebnisse und Schema prüfen",
    "pr": "SX:2535",
    "issue": "SX:2534",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 12
+   "prozent": 55
   }
  ],
  "warteschlange": [
@@ -403,22 +367,6 @@
   },
   {
    "thema": "Inspect",
-   "text": "Schmale Spalten im selben Körper erkennen",
-   "pr": "SC:33506",
-   "wartet": "Nach #43857 zunächst den Spalttest umsetzen",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Überschneidung zweier Körper ohne Modelländerung zeigen",
-   "pr": "SC:39582",
-   "wartet": "Nach dem Spalttest. Bildnachweis bei Bedarf in der Cloud.",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "Inspect",
    "text": "Ersatz für fehlende Referenzen",
    "pr": "SC:43307",
    "wartet": "Konflikt. Keine Freigabe zur Integration von main.",
@@ -443,25 +391,9 @@
   },
   {
    "thema": "Inspect",
-   "text": "Punktklassifikation",
-   "pr": "SC:32803",
-   "wartet": "Toleranz durch frühere Tests festgelegt. Entscheidung des Maintainers offen.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
    "text": "Schnittanalyse · Grafikpfad auf Radeon Pro",
    "pr": "SC:43744",
    "wartet": "Ready. Neun CPU-Prüfungen bestanden. Hardwarewirkung offen. Kein GPU-Test auf Intel.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Interferenz · beabsichtigte Kontakte",
-   "pr": "SC:32922",
-   "wartet": "Optionale Volumengrenze in mm³ angefragt. Entscheidung vor Code.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -478,14 +410,6 @@
    "text": "Richtungspfeil und Auswahl in der Analysekarte",
    "pr": "SC:38920",
    "wartet": "Restumfang und Toleranz bei #38920 angefragt.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Interferenzprüfung mit Enter neu berechnen",
-   "pr": "SC:26225",
-   "wartet": "Tastaturverhalten angefragt",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -773,7 +697,7 @@
    "thema": "Toleranzrechnung",
    "text": "Zylindrische Positionszone im festen Bezugssystem prüfen",
    "pr": "SC:36604",
-   "wartet": "Nur den unabhängigen Zonentest vorziehen",
+   "wartet": "Nach #43857. Vor Code Draft verifizieren.",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -946,9 +870,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 61,
+     "prozent": 68,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 13:12"
+     "stand": "2026-12-29 14:16"
     }
    },
    "anbieter": "OpenAI"
@@ -956,16 +880,8 @@
  ],
  "geplant": [
   {
-   "issue": "SC:33506",
-   "text": "Schmale Spalten im selben Körper erkennen"
-  },
-  {
-   "issue": "SC:39582",
-   "text": "Überschneidung zweier Körper ohne Modelländerung zeigen"
-  },
-  {
    "issue": "SC:36604",
-   "text": "Zylindrische Positionszone im festen Bezugssystem prüfen"
+   "text": "Zylindrische Positionszone mit festem Bezug"
   }
  ]
 }
