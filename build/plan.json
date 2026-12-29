@@ -1,50 +1,68 @@
 {
- "stand": "29.12.2026, 17:21",
+ "stand": "29.12.2026, 17:42",
  "laeuft": [
   {
-   "thema": "scx, der neue Kernel",
-   "text": "Sechs Kernelzugriffe umgestellt · gezielte Tests",
-   "pr": "SC:43857",
-   "issue": "SC:42580",
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP · offene Abnahmekriterien und Textmodifikatoren",
+   "pr": "",
+   "issue": "SX:436",
    "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 78
+   "wo": "Cloud",
+   "prozent": 0
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "Vorprüfung · STEP XML nach #42970",
+   "text": "STEP · Scanner und Abbruchprüfung",
    "pr": "",
-   "issue": "SC:42873",
+   "issue": "SX:932",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
   },
   {
-   "thema": "Inspect",
-   "text": "Vorprüfung · Richtungen aus dem Modell",
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP · regionale Lagenanweisungen schreiben",
    "pr": "",
-   "issue": "SC:38920",
+   "issue": "SX:936",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
   },
   {
-   "thema": "Inspect",
-   "text": "Vorprüfung · Schnittgriff beim Zoomen",
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP · unabhängiger Nachweis für Oberflächendaten",
    "pr": "",
-   "issue": "SC:40895",
+   "issue": "SX:938",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "QIF · Statistiken und Messmittel",
+   "pr": "",
+   "issue": "SX:941",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
   },
   {
    "thema": "Ansicht, Navigation und Farben",
-   "text": "Ansichtsstil · Tangentenlinien im Untermenü",
+   "text": "Orbit · aktualisierte Bilder für UI-Review",
+   "pr": "SC:36352",
+   "issue": "SC:36351",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Ansicht, Navigation und Farben",
+   "text": "Tangentialkanten · Menüs und UI-Freigabe",
    "pr": "SC:36373",
    "issue": "SC:23866",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 0
+   "prozent": 90
   }
  ],
  "warteschlange": [
@@ -101,14 +119,6 @@
    "text": "Vollrundung um eine Bohrung",
    "pr": "SX:2501",
    "wartet": "Integrationsprüfung der Maintainer",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Rauheit und Härte",
-   "pr": "SX:938",
-   "wartet": "Öffentliche Referenzdatei und unabhängiger Leser fehlen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -426,14 +436,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "QIF · Pläne, Messmittel und Auswertung",
-   "pr": "SX:941",
-   "wartet": "Nächster eigenständiger Schritt ist #2549",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Ungleiche Radien an zwei oberen Rändern",
    "pr": "SX:649",
    "wartet": "Freigegeben nach #2504 · beide Radienfolgen und benachbarte Nahtpaare",
@@ -485,22 +487,6 @@
    "text": "Read and write JT: structure, meshes, exact shapes and PMI",
    "pr": "SX:432",
    "wartet": "Kein JT-Leser im Kernel nach #436. Entscheidung zum Transport zusätzlicher Daten abwarten.",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Track what tolerance analysis needs from the kernel",
-   "pr": "SX:526",
-   "wartet": "Gemeinsamer Bolzenfall und abhängige Anwendungen in SolidCraft #36583 prüfen.",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Track STEP AP242, PMI, JT, PRC and QIF",
-   "pr": "SX:436",
-   "wartet": "Offene STEP- und QIF-Integrationen, PRC zurückgestellt",
    "wer": "offen",
    "wo": "offen"
   },
@@ -570,25 +556,9 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "AP242 E4: bind local layup instructions to the correct ply, region and occurrence",
-   "pr": "SX:936",
-   "wartet": "Offene PRs prüfen · SX:2337",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "STEP export: keep free curves and construction items separate from part bodies and PMI",
    "pr": "SX:933",
    "wartet": "Offene PRs prüfen · SX:2430, SX:2506",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP: write scan point sets with their channels and coordinate frames",
-   "pr": "SX:932",
-   "wartet": "Offene PRs prüfen · SX:2436, SX:2489",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1146,6 +1116,14 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
+   "text": "STEP XML · fehlende Messwerte erkennen",
+   "pr": "SC:42873",
+   "wartet": "Nach Integration von #43386 das übergeordnete Wertobjekt prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
    "text": "STEP AP242: preserve additive build orientation, plate, part placements and support structures",
    "pr": "SC:36641",
    "wartet": "Aufbau auf #36632. Stabile Zuordnung von Bauteilen und Trägern sowie Formatfreigabe offen.",
@@ -1469,6 +1447,22 @@
    "text": "Gespeicherte Baugruppen vergleichen",
    "pr": "SC:36510",
    "wartet": "Freigabe des Strukturvergleichs und #37339 abwarten.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Richtungspfeil und Auswahl in der Analysekarte",
+   "pr": "SC:38920",
+   "wartet": "Restumfang und Toleranz bei #38920 angefragt.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Drehpunkt der Schnittebene beim Zoomen behalten",
+   "pr": "SC:40895",
+   "wartet": "Abstimmung zum Standardverhalten",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -2818,14 +2812,6 @@
   },
   {
    "thema": "Ansicht, Navigation und Farben",
-   "text": "Orbit around · Bildpaar mit Model center und View center",
-   "pr": "SC:36352",
-   "wartet": "Aufnahme auf einem Cloud-System mit UI-Cache und freiem Speicher nachreichen",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Ansicht, Navigation und Farben",
    "text": "3D view: a flat face seen from the top shows a point with light rays in the middle of the view",
    "pr": "SC:40301",
    "wartet": "Offene PRs prüfen · SC:40395",
@@ -2917,14 +2903,6 @@
    "text": "3D view: give bodies different visual styles and temporarily show them all alike",
    "pr": "SC:36401",
    "wartet": "Offene PRs prüfen · SC:36402",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Ansicht, Navigation und Farben",
-   "text": "Navigation: View center follows the model or the last middle click after a pan",
-   "pr": "SC:36351",
-   "wartet": "Offene PRs prüfen · SC:36352",
    "wer": "offen",
    "wo": "offen"
   },
