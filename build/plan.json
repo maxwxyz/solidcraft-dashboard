@@ -1,6 +1,24 @@
 {
- "stand": "29.12.2026, 08:46",
+ "stand": "29.12.2026, 08:48",
  "laeuft": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Umsetzung · Kegelschale · gekrümmte Kante",
+   "pr": "SX:2477",
+   "issue": "SX:2399",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Umsetzung · Kegelschale · gerade Kante",
+   "pr": "SX:2476",
+   "issue": "SX:2399",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Umsetzung · Verrundung · Übergang von Gerade auf Ellipse",
@@ -68,16 +86,8 @@
  "warteschlange": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Regressionen · Zylindergehrung und kurzer Keil",
+   "text": "Regressionen · Zylindergehrung und kurze Kante",
    "pr": "SX:2403",
-   "wartet": "Zuteilung nach /claim durch SCX",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Verrundung · Kegelschale über das Wandende hinaus",
-   "pr": "SX:2399",
    "wartet": "Zuteilung nach /claim durch SCX",
    "wer": "Codex",
    "wo": "Cloud"
