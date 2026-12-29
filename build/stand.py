@@ -47,7 +47,8 @@ for item in d['prs']:
     h['warteschlange'].append(dict(pr=key,t=item.get('t') or '-',kurz=label,was=label,aufgabe=label,wartet=reason,wartet_kurz=reason,wer='offen',ort='offen'))
     listed.add(key)
 for k in('sitzungen','warteschlange'):
-    h[k].sort(key=lambda row: list(N).index(row["t"]) if row["t"] in N else len(N))
+    reihenfolge = list(dict.fromkeys([*h.get("vorrang", []), *N]))
+    h[k].sort(key=lambda row: reihenfolge.index(row["t"]) if row["t"] in reihenfolge else len(reihenfolge))
     for i,x in enumerate(h[k],1): x["nr"]=i
     for x in h[k]: assert x['t'] in N or x['t']=='-',x; x['thema']=N.get(x['t'],'Übergreifend')
 for x in h['sitzungen']:     # PR und Issue in eigenen Spalten; „issue“ in hand.json geht vor

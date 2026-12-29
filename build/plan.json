@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 06:27",
+ "stand": "29.12.2026, 06:28",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -36,15 +36,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 4
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Grenzfälle · 25 von 30 Issues abgeschlossen",
-   "pr": "",
-   "issue": "SX:635",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 87
   },
   {
    "thema": "scx, der neue Kernel",
@@ -110,6 +101,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Grenzfälle · 26 von 30 Issues abgeschlossen",
+   "pr": "SX:635",
+   "wartet": "Noch offen sind #649, #652, #741 und #743. Nach Integration die Originalprogramme prüfen. #640 ist mit #967 abgeschlossen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Tangentiale Kontakte weit vom Ursprung prüfen",
    "pr": "SX:959",
    "wartet": "Maintainer haben die Zuordnung zum betroffenen Wandpaar eingegrenzt. Abschlusstests und erneutes Review bei ihnen",
@@ -147,6 +146,94 @@
    "wartet": "Maintainer prüft den gemeinsamen Schnittalgorithmus. Messung bei 1e-10 separat gesichert",
    "wer": "Codex",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Interferenzprüfung mit Enter neu berechnen",
+   "pr": "SC:26225",
+   "wartet": "Tastaturverhalten angefragt",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Drehpunkt der Schnittebene beim Zoomen behalten",
+   "pr": "SC:40895",
+   "wartet": "Abstimmung zum Standardverhalten",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Mitte oder Rand je Messbezug wählen",
+   "pr": "SC:41443",
+   "wartet": "Freigabe der Wahl je Bezug separat von #43644",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Mehrere Abstände zur ersten Auswahl",
+   "pr": "SC:41444",
+   "wartet": "Freigabe und Abstimmung mit #40771",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Exakte Messung als schreibgeschützten Parameter nutzen",
+   "pr": "SC:14145",
+   "wartet": "Zustimmung und Integration von #40771",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Mit dem letzten Speicherstand vergleichen",
+   "pr": "SC:39283",
+   "wartet": "Entscheidung und #37339, #35710 integriert",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Measure: Fläche aus zwei Kanten, die eine Schleife schließen",
+   "pr": "SC:40771",
+   "wartet": "Maintainer übernehmen #40771. #40948 baut darauf auf",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Beschriftungen gespeicherter Messungen integrieren",
+   "pr": "SC:39287",
+   "wartet": "3D-Beschriftung nach #40771 und #40948",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Trägheit in einem gewählten Koordinatensystem integrieren",
+   "pr": "SC:10998",
+   "wartet": "Nach #31372 und #40231, Folgepatch vorbereitet",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Schnittbox · Integration und Nachweise abgleichen",
+   "pr": "SC:41537",
+   "wartet": "Neuer Konflikt mit main, keine Integrationsfreigabe. #40194 ist integriert. UI-Review offen.",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Messungen im Modellbaum · Bilder ergänzen",
+   "pr": "SC:42213",
+   "wartet": "Nach #40771 und #40948. Konflikt ohne Mergefreigabe",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -379,94 +466,6 @@
    "wartet": "Linux-Testpaket für den aktuellen Stand fehlt",
    "wer": "Codex",
    "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Interferenzprüfung mit Enter neu berechnen",
-   "pr": "SC:26225",
-   "wartet": "Tastaturverhalten angefragt",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Drehpunkt der Schnittebene beim Zoomen behalten",
-   "pr": "SC:40895",
-   "wartet": "Abstimmung zum Standardverhalten",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Mitte oder Rand je Messbezug wählen",
-   "pr": "SC:41443",
-   "wartet": "Freigabe der Wahl je Bezug separat von #43644",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Mehrere Abstände zur ersten Auswahl",
-   "pr": "SC:41444",
-   "wartet": "Freigabe und Abstimmung mit #40771",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Exakte Messung als schreibgeschützten Parameter nutzen",
-   "pr": "SC:14145",
-   "wartet": "Zustimmung und Integration von #40771",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Mit dem letzten Speicherstand vergleichen",
-   "pr": "SC:39283",
-   "wartet": "Entscheidung und #37339, #35710 integriert",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Measure: Fläche aus zwei Kanten, die eine Schleife schließen",
-   "pr": "SC:40771",
-   "wartet": "Maintainer übernehmen #40771. #40948 baut darauf auf",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Beschriftungen gespeicherter Messungen integrieren",
-   "pr": "SC:39287",
-   "wartet": "3D-Beschriftung nach #40771 und #40948",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Trägheit in einem gewählten Koordinatensystem integrieren",
-   "pr": "SC:10998",
-   "wartet": "Nach #31372 und #40231, Folgepatch vorbereitet",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Schnittbox · Integration und Nachweise abgleichen",
-   "pr": "SC:41537",
-   "wartet": "Neuer Konflikt mit main, keine Integrationsfreigabe. #40194 ist integriert. UI-Review offen.",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Messungen im Modellbaum · Bilder ergänzen",
-   "pr": "SC:42213",
-   "wartet": "Nach #40771 und #40948. Konflikt ohne Mergefreigabe",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
   },
   {
    "thema": "Toleranzrechnung",
