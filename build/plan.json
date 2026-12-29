@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 23:19",
+ "stand": "29.12.2026, 23:46",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -147,15 +147,6 @@
   },
   {
    "thema": "3D-Kurven und Flächen",
-   "text": "Boundary mit Krümmung auf vier Seiten",
-   "pr": "SC:44049",
-   "issue": "SC:40199",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 75
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
    "text": "Glatter Übergang an der Spiegelebene",
    "pr": "SC:44050",
    "issue": "SC:40202",
@@ -165,21 +156,21 @@
   },
   {
    "thema": "3D-Kurven und Flächen",
-   "text": "Sweep im festen Winkel zur Fläche",
-   "pr": "SC:44058",
-   "issue": "SC:40204",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 65
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
    "text": "Offset mit veränderlichem Abstand",
    "pr": "SC:44059",
    "issue": "SC:40206",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 60
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
+   "text": "Sweep: stop short of the start and end of the path by a distance (#37695)",
+   "pr": "SC:44055",
+   "issue": "SC:37695",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
   },
   {
    "thema": "3D-Kurven und Flächen",
@@ -246,12 +237,12 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
-   "text": "Hole · Schräge an der Stufenbohrung",
-   "pr": "SC:44056",
-   "issue": "SC:37694",
+   "text": "Tasche gegenüber einer Sackbohrung hält die Wanddicke",
+   "pr": "SC:44292",
+   "issue": "SC:37693",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 70
+   "prozent": 0
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -317,6 +308,24 @@
    "prozent": 0
   },
   {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Bewegung: zeigen, welche Gelenkwerte ein Lauf nutzt",
+   "pr": "SC:44287",
+   "issue": "SC:44183",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Motor und Versorgung gegen das Drehmoment prüfen",
+   "pr": "SC:44306",
+   "issue": "SC:44185",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Griffe für Fillet und Chamfer",
    "pr": "SC:44057",
@@ -333,6 +342,15 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 75
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Extrude: pull the start offset, the wall thickness and the taper of both sides in the model (#41270)",
+   "pr": "SC:44047",
+   "issue": "SC:41270",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -353,19 +371,19 @@
    "prozent": 0
   },
   {
+   "thema": "Standards",
+   "text": "Drawings: a new drawing of a design in inches starts with ASME tolerances and numbers (#40776)",
+   "pr": "SC:44052",
+   "issue": "SC:40781 SC:40776",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
    "thema": "Ansicht, Navigation und Farben",
    "text": "Navigation: turn around the center of the viewport after panning",
    "pr": "SC:36352",
    "issue": "SC:36351",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 95
-  },
-  {
-   "thema": "Übergreifend",
-   "text": "scx-make: blend_edges between two closed rims is not supported",
-   "pr": "",
-   "issue": "SX:911",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 95
@@ -2246,6 +2264,22 @@
   },
   {
    "thema": "3D-Kurven und Flächen",
+   "text": "Sweep: keep the profile at a fixed angle to a surface along the path",
+   "pr": "SC:40204",
+   "wartet": "Offene PRs prüfen · SC:44058",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
+   "text": "Boundary Surface: Curvature on curves of both directions, so a patch can fit smoothly on all four sides",
+   "pr": "SC:40199",
+   "wartet": "Offene PRs prüfen · SC:44049",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
    "text": "3D sketch: get one curve from a top view and a side view, also when they have several segments",
    "pr": "SC:40198",
    "wartet": "Offene PRs prüfen · SC:41509",
@@ -2342,14 +2376,6 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
-   "text": "Hole · Wanddicke zu einer Rücktasche halten",
-   "pr": "SC:37693",
-   "wartet": "Nach #37694, gleiche Dateien",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
    "text": "Revolve und Sweep mit Dünnwandprofil",
    "pr": "SC:36497",
    "wartet": "Nach #36496",
@@ -2385,6 +2411,14 @@
    "text": "Trim a sweep by independent distances from the start and end of its path",
    "pr": "SC:37695",
    "wartet": "Offene PRs prüfen · SC:44055",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Set a draft angle on a counterbore wall in Hole",
+   "pr": "SC:37694",
+   "wartet": "Offene PRs prüfen · SC:44056",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2477,6 +2511,14 @@
    "wo": "offen"
   },
   {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Hole: a draft angle for the counterbore wall (#37694)",
+   "pr": "SC:44056",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
    "thema": "Späte Änderungen und Baugruppen",
    "text": "Ersatz für fehlende Referenzen",
    "pr": "SC:43307",
@@ -2497,22 +2539,6 @@
    "text": "Edit Scale: Base point says \"Select\" although a point is saved",
    "pr": "SC:44231",
    "wartet": "Offene PRs prüfen · SC:44243, SC:44244",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Motion: check whether a motor and its supply can deliver the requested torque throughout a cycle",
-   "pr": "SC:44185",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Motion: show which joint settings affect a run and which only travel with the exported assembly",
-   "pr": "SC:44183",
-   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4083,9 +4109,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 14,
+     "prozent": 15,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-29 23:18"
+     "stand": "2026-12-29 23:44"
     }
    }
   },
