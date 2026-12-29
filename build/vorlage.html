@@ -15,6 +15,12 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font:14px/1.5 -ap
 .sb-mut{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
 .sb-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(122px,1fr));gap:var(--cds-gap-md)}
 .sb-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+#kpi-issues b{font-size:clamp(20px,2.1vw,26px);white-space:nowrap}
+.sb-diff td,.sb-diff th{white-space:nowrap}
+.sb-diff tfoot{font-weight:600;border-top:var(--cds-border)}
+.sb-diff .plus{color:var(--color-ok)}
+.sb-diff .minus{color:var(--color-bad)}
+.sb-diff small{display:block;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
 .sb-kpi{padding:var(--cds-pad-md)}
 .sb-kpi b{display:block;font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums}
 .sb-kpi span{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
@@ -95,7 +101,7 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font:14px/1.5 -ap
   </header>
 
   <section class="sb-kpis" aria-label="Kennzahlen">
-    <div class="sb-card sb-kpi" id="kpi-issues" data-embeddable><b data-draw="k-issues" data-source="gesamt" data-field="issues" data-row="0">—</b><span>offene Issues</span></div>
+    <div class="sb-card sb-kpi" id="kpi-issues" data-embeddable><b data-draw="k-issues" data-source="gesamt" data-field="issues" data-row="0">—</b><span>offene Issues / gesamt</span></div>
     <div class="sb-card sb-kpi" id="kpi-mitpr" data-embeddable><b data-draw="k-mitpr" data-source="gesamt" data-field="mit_pr" data-row="0">—</b><span>davon mit PR</span></div>
     <div class="sb-card sb-kpi" id="kpi-meinpr" data-embeddable><b data-draw="k-meinpr" data-source="gesamt" data-field="mein_pr" data-row="0">—</b><span>davon mit eigenem PR</span></div>
     <div class="sb-card sb-kpi" id="kpi-offen" data-embeddable><b data-draw="k-offen" data-source="gesamt" data-field="prs_offen" data-row="0">—</b><span>offene PRs</span></div>
@@ -120,10 +126,19 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font:14px/1.5 -ap
     <h2 id="repos">Issues und PRs je Repo</h2>
     <div class="sb-card sb-scroll">
       <table data-source="repos" data-row-key="repo">
-        <thead><tr><th data-field="repo">Repo</th><th class="sb-r" data-field="issues">Offene Issues</th><th class="sb-r" data-field="mit_pr">mit PR</th><th class="sb-r" data-field="mein_pr">mit eigenem PR</th><th class="sb-r" data-field="ohne_pr">ohne PR</th><th class="sb-r" data-field="prs_offen">Offene PRs</th><th class="sb-r" data-field="prs_ready">Ready</th><th class="sb-r" data-field="prs_entwurf">Entwurf</th><th class="sb-r" data-field="prs_gelandet">gelandet</th><th class="sb-r" data-field="prs_zurueck">zurückgezogen</th></tr></thead>
+        <thead><tr><th data-field="repo">Repo</th><th class="sb-r" data-field="issues">Offen / gesamt</th><th class="sb-r" data-field="mit_pr">mit PR</th><th class="sb-r" data-field="mein_pr">mit eigenem PR</th><th class="sb-r" data-field="ohne_pr">ohne PR</th><th class="sb-r" data-field="prs_offen">Offene PRs</th><th class="sb-r" data-field="prs_ready">Ready</th><th class="sb-r" data-field="prs_entwurf">Entwurf</th><th class="sb-r" data-field="prs_gelandet">gelandet</th><th class="sb-r" data-field="prs_zurueck">zurückgezogen</th></tr></thead>
         <tbody data-draw="t-repos"></tbody>
       </table>
     </div>
+    <h3>Geänderte Zeilen in PRs von maxwxyz</h3>
+    <div class="sb-card sb-scroll">
+      <table class="sb-diff" aria-label="Hinzugefügte und entfernte Zeilen nach PR-Status">
+        <thead><tr><th>Repo</th><th class="sb-r">Gemergt</th><th class="sb-r">Separat integriert</th><th class="sb-r">Offen inkl. Drafts</th><th class="sb-r">Sonstige geschlossene</th><th class="sb-r">Alle erstellten PRs</th></tr></thead>
+        <tbody data-draw="diff-repos"></tbody>
+        <tfoot data-draw="diff-summe"></tfoot>
+      </table>
+    </div>
+    <p class="sb-mut">+ hinzugefügt, − entfernt. Jeder PR zählt mit seinem letzten GitHub-Diff einschließlich Tests und Dokumentation. Überlappende Änderungen können in mehreren PRs vorkommen. Separat integrierte Beiträge stehen außerhalb der GitHub-Merges.</p>
   </section>
 
 
@@ -176,9 +191,11 @@ const url=x=>{const [r,n]=x.split(':'),e=eintrag(x);return REPO[r]&&/^\d+$/.test
 const verweis=(x,text)=>{const u=url(x);if(!u)return document.createTextNode(text);const a=el('a',null,text);a.href=u;a.target='_blank';a.rel='noopener';return a};
 const links=(box,s)=>{String(s||'').split(' ').filter(Boolean).forEach((x,i)=>{const [r,n]=x.split(':');if(!REPO[r]||!/^\d+$/.test(n))return;
   if(i)box.append(', ');const a=document.createElement('a');a.href=`https://github.com/${REPO[r][0]}/issues/${n}`;a.target='_blank';a.rel='noopener';a.textContent=REPO[r][1]+n;merke(a,x);box.append(a)})};
-dash.calc('gesamt',{inputs:['repos'],title:'Summen über alle Repos',description:'Zeilen der Repo-Tabelle addiert.',fn:(repos)=>{const s=k=>repos.reduce((a,r)=>a+Number(r[k]),0);return [{issues:s('issues'),mit_pr:s('mit_pr'),mein_pr:s('mein_pr'),prs_offen:s('prs_offen'),prs_entwurf:s('prs_entwurf'),prs_gelandet:s('prs_gelandet')}]}});
+dash.calc('gesamt',{inputs:['repos'],title:'Summen über alle Repos',description:'Zeilen der Repo-Tabelle addiert.',fn:(repos)=>{const s=k=>repos.reduce((a,r)=>a+Number(r[k]),0);return [{issues:s('issues'),issues_gesamt:s('issues_gesamt'),mit_pr:s('mit_pr'),mein_pr:s('mein_pr'),prs_offen:s('prs_offen'),prs_entwurf:s('prs_entwurf'),prs_gelandet:s('prs_gelandet')}]}});
 const one=(name,id,f,s='')=>dash.draw(name,e=>{const d=ok(id);e.textContent=d&&d[0]?d[0][f]+s:'—'});
-one('k-issues','gesamt','issues');one('k-mitpr','gesamt','mit_pr');one('k-meinpr','gesamt','mein_pr');one('k-offen','gesamt','prs_offen');one('k-gelandet','gesamt','prs_gelandet');
+const ratio=r=>r.issues+' / '+r.issues_gesamt;
+dash.draw('k-issues',e=>{const d=ok('gesamt');e.textContent=d?ratio(d[0]):'—'});
+one('k-mitpr','gesamt','mit_pr');one('k-meinpr','gesamt','mein_pr');one('k-offen','gesamt','prs_offen');one('k-gelandet','gesamt','prs_gelandet');
 dash.draw('zeit',e=>{const d=ok('stand');if(!d){e.textContent='—';return}const m=/^(\d+)-(\d+)-(\d+) (.*)$/.exec(d[0].zeit);e.textContent=m?`${m[3]}.${m[2]}.${m[1]}, ${m[4]} Uhr`:d[0].zeit});
 let offen=null;
 const zu=()=>{offen=null;document.querySelectorAll('.sb-pop').forEach(p=>{p.hidden=true;p.replaceChildren()});document.querySelectorAll('.sb-cnt[aria-expanded]').forEach(b=>b.setAttribute('aria-expanded','false'))};
@@ -221,7 +238,26 @@ dash.draw('karten',e=>{const d=ok('themen'),s=ok('sitzungen')||[];e.replaceChild
     if(l.length){a.append('Läuft: ');links(a,l.map(x=>x.pr).filter(Boolean).join(' '));if(l.some(x=>!x.pr))a.append(l.some(x=>x.pr)?' und ein Testlauf':'ein Testlauf')}else a.hidden=true;
     f.append(a);c.append(f);e.append(c);if(offen&&offen.t===t.id){const s=S.find(x=>x[0]===offen.f);if(s)zeige(s[0],s[2])}})});
 const table=(name,id,row)=>dash.draw(name,e=>{const d=ok(id);e.replaceChildren();if(d)d.forEach(r=>{const tr=el('tr');row(r).forEach(td=>tr.append(td));e.append(tr)})});
-table('t-repos','repos',r=>['repo','issues','mit_pr','mein_pr','ohne_pr','prs_offen','prs_ready','prs_entwurf','prs_gelandet','prs_zurueck'].map((k,i)=>el('td',i?'sb-r':'sb-nw',r[k])));
+table('t-repos','repos',r=>['repo','issues','mit_pr','mein_pr','ohne_pr','prs_offen','prs_ready','prs_entwurf','prs_gelandet','prs_zurueck'].map((k,i)=>el('td',i?'sb-r':'sb-nw',k==='issues'?ratio(r):r[k])));
+const diffKeys=['merged','integriert','offen','geschlossen','alle'];
+const deZahl=new Intl.NumberFormat('de-DE');
+function diffRow(r){
+  return [el('th','sb-nw',r.repo),...diffKeys.map(g=>{
+    const f='loc_'+g,td=el('td','sb-r'),n=r[f];
+    td.append(el('span','plus','+'+deZahl.format(r[f+'_plus'])),'  ',el('span','minus','−'+deZahl.format(r[f+'_minus'])),el('small','',n+(n===1?' PR':' PRs')));
+    return td;
+  })];
+}
+dash.calc('diff-total',{inputs:['repos'],title:'PR-Diffs gesamt',fn:rows=>{
+  const sums={repo:'Gesamt'};
+  for(const g of diffKeys)for(const suffix of ['','_plus','_minus']){
+    const k='loc_'+g+suffix;
+    sums[k]=rows.reduce((v,r)=>v+r[k],0);
+  }
+  return [sums];
+}});
+table('diff-repos','repos',diffRow);
+table('diff-summe','diff-total',diffRow);
 const mit=(txt,pr,cls)=>{const t=el('td',cls);t.append(txt);if(pr){const s=el('div','sb-mut');links(s,pr);t.append(s)}return t};
 const spalte=s=>{const t=el('td','sb-refs');String(s||'').split(' ').filter(Boolean).forEach(x=>{const z=el('div');links(z,x);t.append(z)});return t};
 const thema=r=>{const t=el('td');t.append(el('span','sb-chip',r.thema));return t};

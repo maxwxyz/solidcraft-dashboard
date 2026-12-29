@@ -1,41 +1,23 @@
 {
- "stand": "29.12.2026, 06:44",
+ "stand": "29.12.2026, 07:33",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Mehrere Mittelflächen ersetzen",
-   "pr": "SX:2445",
-   "issue": "SX:669",
+   "text": "Rotorabstand bei Bewegung und Referenzwechsel prüfen",
+   "pr": "SX:2461",
+   "issue": "SX:172",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 85
+   "prozent": 12
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Zusammenlaufende Wände an den Enden trimmen",
-   "pr": "SX:2446",
-   "issue": "SX:669",
+   "text": "Torusnut · Spaltnachweise bei 1e-10",
+   "pr": "SX:2460",
+   "issue": "SX:2385",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 4
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Rundung zwischen Splinewänden",
-   "pr": "SX:2442",
-   "issue": "SX:610",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 4
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Dreiflächenrundung aus gekrümmter Spur",
-   "pr": "SX:2444",
-   "issue": "SX:669",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 4
+   "prozent": 12
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -45,14 +27,55 @@
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 91
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Recherche · Analytische Vorabschätzung und Ergebnisprüfung",
+   "pr": "",
+   "issue": "FC:1792",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 2
   }
  ],
  "warteschlange": [
   {
    "thema": "scx, der neue Kernel",
+   "text": "Rundung an geneigten Wänden",
+   "pr": "SX:2446",
+   "wartet": "Brett integriert nach #2445.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Mehrere Mittelflächen ersetzen",
+   "pr": "SX:2445",
+   "wartet": "Brett integriert nach #2398.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Dreiflächenrundung aus gekrümmter Spur",
+   "pr": "SX:2444",
+   "wartet": "Ready. Nachweise der drei Kontaktschranken nach Integration prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Rundung zwischen Splinewänden",
+   "pr": "SX:2442",
+   "wartet": "Brett integriert gemeinsam mit #2443.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Veränderlicher Radius",
    "pr": "SX:2443",
-   "wartet": "Ready. Funktionsergebnisse und nächste Rückmeldung zu #610 prüfen.",
+   "wartet": "Bei Integration mit #2442 den offenen Befund zur Kerbe bei 35° prüfen.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -130,9 +153,9 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Torusnut · Laufzeit bei enger Toleranz",
+   "text": "Torusnut bei Bohrungskontakt",
    "pr": "SX:2389",
-   "wartet": "Maintainer prüft den gemeinsamen Schnittalgorithmus. Messung bei 1e-10 separat gesichert",
+   "wartet": "Bei Brett in Prüfung nach 1.211 Vergleichsfällen. #2460 behandelt die hohe Genauigkeit separat.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -164,7 +187,7 @@
    "thema": "Inspect",
    "text": "Messung an der endlichen Kante",
    "pr": "SC:43644",
-   "wartet": "Ready auf dd906fe500. Fünf Tests bei CI-Lücke nach #43305. CLI-Nachweise nach Verfügbarkeit.",
+   "wartet": "4f11378492 behebt die Parallelität. Faden gelöst und Maintainer beantwortet. Nur bei CI-Lücke gezielte Tests.",
    "wer": "Codex",
    "wo": "Intel-MacBook"
   },
@@ -665,9 +688,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 20,
+     "prozent": 23,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 06:30"
+     "stand": "2026-12-29 07:17"
     }
    },
    "anbieter": "OpenAI"

@@ -19,11 +19,41 @@ for t,name in T.items():
       'prozent_fertig':round(100*c['fertig']/n) if n else 0,'prozent_mit_pr':round(100*(c['fertig']+c['loest'])/n) if n else 0,
       'prs':p['ready']+p['entwurf']+p['gelandet'],'prs_offen':p['ready']+p['entwurf'],'prs_entwurf':p['entwurf'],'prs_gelandet':p['gelandet'],
       'sammel':' '.join(f'{K[r]}:{n}' for r,n in ROOT.get(t,[]))})
+# Sum each author's PR diff once. Separately integrated patches are not GitHub merges.
+def zeilen(projektdaten):
+    result = {}
+    seen = set()
+    for key, pulls in projektdaten.items():
+        repo = key.split('|')[0]
+        counters = result.setdefault(repo, collections.Counter())
+        for pr in pulls:
+            identity = (repo, pr['number'])
+            if identity in seen:
+                raise ValueError(f'Doppelte PR-Zuordnung {identity}')
+            seen.add(identity)
+            if pr['mergedAt']:
+                kind = 'merged'
+            elif pr['state'] == 'OPEN':
+                kind = 'offen'
+            elif pr['gelandet']:
+                kind = 'integriert'
+            else:
+                kind = 'geschlossen'
+            for group in (kind, 'alle'):
+                counters[group] += 1
+                counters[group+'_plus'] += pr['additions']
+                counters[group+'_minus'] += pr['deletions']
+    return result
+
+diffs = zeilen(json.load(open('prs.json')))
 repos=[]
 for r in(SC,SX,FC,CA,PC):
     o=[x for x in d['issues'] if x['repo']==r and x['state']=='open']; p=collections.Counter(prst(x) for x in d['prs'] if x['repo']==r)
     L=lambda f:sum(any(gilt(p) and f(p) for p in x['prs']) for x in o)
-    repos.append({'repo':r.split('/')[1],'issues':len(o),'mit_pr':L(lambda p:1),'mein_pr':L(lambda p:p['me']),'ohne_pr':len(o)-L(lambda p:1),
+    loc = diffs[r]
+    groups = ('merged','integriert','offen','geschlossen','alle')
+    stats = {'loc_'+g+suffix:loc[g+suffix] for g in groups for suffix in ('','_plus','_minus')}
+    repos.append({**stats,'issues_gesamt':sum(x['repo']==r for x in d['issues']),'repo':r.split('/')[1],'issues':len(o),'mit_pr':L(lambda p:1),'mein_pr':L(lambda p:p['me']),'ohne_pr':len(o)-L(lambda p:1),
       'prs_offen':p['ready']+p['entwurf'],'prs_ready':p['ready'],'prs_entwurf':p['entwurf'],'prs_gelandet':p['gelandet'],'prs_zurueck':p['zurueck']})
 code=[{'label':'thema.py','value':open('thema.py').read(),'type':'code','lang':'python'},{'label':'stand.py','value':open('stand.py').read(),'type':'code','lang':'python'}]
 json.dump({'rows':themen,'meta':code},open('out/themen.json','w'),ensure_ascii=False)
