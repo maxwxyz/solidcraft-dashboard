@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 22:38",
+ "stand": "29.12.2026, 22:47",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -66,8 +66,35 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Rounding two rims that touch in one point takes too much away without a warning",
+   "text": "Rundung neben einem geteilten Deckel",
+   "pr": "SX:2594",
+   "issue": "SX:1402",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Lofts mit verschieden beginnenden Kreisen und geteilter Seite",
    "pr": "",
+   "issue": "SX:1477",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Prüffall Kugel und Kasten: Rundung genau halb so breit",
+   "pr": "",
+   "issue": "SX:1483",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Ränder, die sich in einem Punkt berühren",
+   "pr": "SX:2596",
    "issue": "SX:2585",
    "wer": "Claude",
    "wo": "Cloud",
@@ -89,7 +116,7 @@
    "issue": "SX:911",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 95
   },
   {
    "thema": "scx, der neue Kernel",
@@ -333,15 +360,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 95
-  },
-  {
-   "thema": "Übergreifend",
-   "text": "Moving a face together with its round gives a slightly wrong body, without a warning",
-   "pr": "",
-   "issue": "SX:1402",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
   }
  ],
  "warteschlange": [
@@ -4048,9 +4066,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 12,
+     "prozent": 13,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-29 22:36"
+     "stand": "2026-12-29 22:45"
     }
    }
   },
