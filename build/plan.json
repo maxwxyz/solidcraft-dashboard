@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 22:47",
+ "stand": "29.12.2026, 23:19",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -76,7 +76,7 @@
   {
    "thema": "scx, der neue Kernel",
    "text": "Lofts mit verschieden beginnenden Kreisen und geteilter Seite",
-   "pr": "",
+   "pr": "SX:2598",
    "issue": "SX:1477",
    "wer": "Claude",
    "wo": "Cloud",
@@ -85,7 +85,7 @@
   {
    "thema": "scx, der neue Kernel",
    "text": "Prüffall Kugel und Kasten: Rundung genau halb so breit",
-   "pr": "",
+   "pr": "SX:2597",
    "issue": "SX:1483",
    "wer": "Claude",
    "wo": "Cloud",
@@ -107,16 +107,7 @@
    "issue": "SX:907",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Übergang zwischen zwei geschlossenen Rändern",
-   "pr": "SX:2578",
-   "issue": "SX:911",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 95
+   "prozent": 85
   },
   {
    "thema": "scx, der neue Kernel",
@@ -191,6 +182,15 @@
    "prozent": 60
   },
   {
+   "thema": "3D-Kurven und Flächen",
+   "text": "Repair Part · fehlende ebene Fläche eben schließen",
+   "pr": "SC:44263",
+   "issue": "SC:44226",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
    "text": "Punkt, Achse und Schnitt entlang einer Kurve",
    "pr": "SC:44069",
@@ -207,6 +207,15 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 80
+  },
+  {
+   "thema": "Konstruktionsgeometrie und Schwerpunkt",
+   "text": "Tangentialebene durch einen Punkt neben dem Zylinder",
+   "pr": "SC:44277",
+   "issue": "SC:36621",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -246,15 +255,6 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
-   "text": "Sweep an beiden Enden kürzen",
-   "pr": "SC:44055",
-   "issue": "SC:37695",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
    "text": "Grundkörper: Größe aus einem Parameter ziehen",
    "pr": "SC:44207",
    "issue": "SC:41195",
@@ -269,7 +269,7 @@
    "issue": "SC:37710",
    "wer": "Codex",
    "wo": "offen",
-   "prozent": 70
+   "prozent": 75
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -296,7 +296,7 @@
    "issue": "SC:44138",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 25
+   "prozent": 35
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -305,7 +305,7 @@
    "issue": "SC:44141",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 25
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -336,27 +336,36 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Mehr Griffe für Extrude",
-   "pr": "SC:44047",
-   "issue": "SC:41270",
+   "text": "Scale: pull a grip on the box round the bodies to change the factor (#41269)",
+   "pr": "SC:44048",
+   "issue": "SC:41269",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 20
+   "prozent": 0
   },
   {
    "thema": "Standards",
-   "text": "Zeichnung eines Zoll-Designs beginnt mit ASME",
-   "pr": "SC:44052",
-   "issue": "SC:40776",
+   "text": "Standards-Fenster · neue Teile und Sprung zur Einstellung",
+   "pr": "SC:44271",
+   "issue": "SC:40774",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 0
   },
   {
    "thema": "Ansicht, Navigation und Farben",
    "text": "Navigation: turn around the center of the viewport after panning",
    "pr": "SC:36352",
    "issue": "SC:36351",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 95
+  },
+  {
+   "thema": "Übergreifend",
+   "text": "scx-make: blend_edges between two closed rims is not supported",
+   "pr": "",
+   "issue": "SX:911",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 95
@@ -368,14 +377,6 @@
    "text": "Vorrang · Baugruppen · Zeitfenster bewegter Teile",
    "pr": "SC:44140",
    "wartet": "Baut auf 44138 auf",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Vorrang · Scale · gespeicherten Base point beim Bearbeiten anzeigen",
-   "pr": "SC:44231",
-   "wartet": "Nach 41195",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -1183,7 +1184,7 @@
    "thema": "PMI und Zeichnungen",
    "text": "PMI: Select a whole bore, axis, slot or pattern as the feature a 3D tolerance controls",
    "pr": "SC:36549",
-   "wartet": "Offene PRs prüfen · SC:39743",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2309,14 +2310,6 @@
   },
   {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
-   "text": "Construction planes should offer both angle bisectors and both cylinder tangents through an outside point",
-   "pr": "SC:36621",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Konstruktionsgeometrie und Schwerpunkt",
    "text": "Sketches and construction planes should follow a chosen origin and direction on their support",
    "pr": "SC:36615",
    "wartet": "Offene PRs prüfen · SC:36624",
@@ -2384,6 +2377,14 @@
    "text": "Create a shaft keyseat and matching hub keyway from a standard size",
    "pr": "SC:37696",
    "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Trim a sweep by independent distances from the start and end of its path",
+   "pr": "SC:37695",
+   "wartet": "Offene PRs prüfen · SC:44055",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2490,6 +2491,14 @@
    "wartet": "UI-Review",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Edit Scale: Base point says \"Select\" although a point is saved",
+   "pr": "SC:44231",
+   "wartet": "Offene PRs prüfen · SC:44243, SC:44244",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -2624,6 +2633,14 @@
    "text": "UI text: clarify what an ellipsis means and how to word prompts, progress and errors",
    "pr": "SC:41397",
    "wartet": "Offene PRs prüfen · SC:41408",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Extrude: handles for the offset of the start, the wall thickness and the taper on both sides",
+   "pr": "SC:41270",
+   "wartet": "Offene PRs prüfen · SC:44047",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2909,9 +2926,9 @@
   },
   {
    "thema": "Standards",
-   "text": "Show in one place which standard applies to which part of a design",
-   "pr": "SC:40774",
-   "wartet": "Offene PRs prüfen · SC:40832",
+   "text": "Drawings: a new drawing of an inch design starts with ISO tolerances and ISO numbers",
+   "pr": "SC:40776",
+   "wartet": "Offene PRs prüfen · SC:44052",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2919,7 +2936,7 @@
    "thema": "Standards",
    "text": "Standards: one choice per design, and a clear answer to which standard applies where",
    "pr": "SC:40773",
-   "wartet": "Teilaufgaben und Abschluss prüfen",
+   "wartet": "Offene PRs prüfen · SC:44052",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4066,9 +4083,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 13,
+     "prozent": 14,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-29 22:45"
+     "stand": "2026-12-29 23:18"
     }
    }
   },
