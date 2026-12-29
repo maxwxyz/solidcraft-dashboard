@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 16:40",
+ "stand": "29.12.2026, 16:41",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -9,15 +9,6 @@
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 78
-  },
-  {
-   "thema": "Ansicht, Navigation und Farben",
-   "text": "Navigation · Aufnahme der neuen Drehpunktnamen prüfen",
-   "pr": "SC:36352",
-   "issue": "SC:36351",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
   }
  ],
  "warteschlange": [
@@ -2831,6 +2822,14 @@
   },
   {
    "thema": "Ansicht, Navigation und Farben",
+   "text": "Orbit around · Bildpaar mit Model center und View center",
+   "pr": "SC:36352",
+   "wartet": "Aufnahme auf einem Cloud-System mit UI-Cache und freiem Speicher nachreichen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Ansicht, Navigation und Farben",
    "text": "3D view: a flat face seen from the top shows a point with light rays in the middle of the view",
    "pr": "SC:40301",
    "wartet": "Offene PRs prüfen · SC:40395",
@@ -2922,6 +2921,14 @@
    "text": "3D view: give bodies different visual styles and temporarily show them all alike",
    "pr": "SC:36401",
    "wartet": "Offene PRs prüfen · SC:36402",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Ansicht, Navigation und Farben",
+   "text": "Navigation: View center follows the model or the last middle click after a pan",
+   "pr": "SC:36351",
+   "wartet": "Offene PRs prüfen · SC:36352",
    "wer": "offen",
    "wo": "offen"
   },
