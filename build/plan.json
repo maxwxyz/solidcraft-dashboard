@@ -1,23 +1,14 @@
 {
- "stand": "29.12.2026, 17:55",
+ "stand": "29.12.2026, 18:40",
  "laeuft": [
   {
-   "thema": "STEP AP242 und Austausch",
-   "text": "QIF · Geplante und gemeldete Untergruppengröße",
-   "pr": "SX:2564",
-   "issue": "SX:2561",
-   "wer": "Codex",
+   "thema": "scx, der neue Kernel",
+   "text": "Dialogs and form tools: read faces and edges through the kernel interface",
+   "pr": "SC:43857",
+   "issue": "SC:42580",
+   "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 15
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "PMI · Typ der Modifikatoren beim Einlesen prüfen",
-   "pr": "SX:2563",
-   "issue": "SX:423 SX:436",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 15
+   "prozent": 0
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -26,7 +17,7 @@
    "issue": "SX:932",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 18
+   "prozent": 50
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -35,7 +26,205 @@
    "issue": "SX:936",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 15
+   "prozent": 90
+  },
+  {
+   "thema": "Inspect",
+   "text": "Schnittansicht · Marker nur bei aktivem Feld Plane",
+   "pr": "SC:44066",
+   "issue": "SC:44065",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
+   "text": "Boundary mit Krümmung auf vier Seiten",
+   "pr": "SC:44049",
+   "issue": "SC:40199",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
+   "text": "Glatter Übergang an der Spiegelebene",
+   "pr": "SC:44050",
+   "issue": "SC:40202",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
+   "text": "Sweep im festen Winkel zur Fläche",
+   "pr": "SC:44058",
+   "issue": "SC:40204",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
+   "text": "Offset mit veränderlichem Abstand",
+   "pr": "SC:44059",
+   "issue": "SC:40206",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Konstruktionsgeometrie und Schwerpunkt",
+   "text": "Punkt, Achse und Schnitt entlang einer Kurve",
+   "pr": "SC:44069",
+   "issue": "SC:36618",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Konstruktionsgeometrie und Schwerpunkt",
+   "text": "Punkt am Schnitt von Kurven und Flächen",
+   "pr": "SC:44068",
+   "issue": "SC:36620",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Dünnwand · runde Enden und Ecken",
+   "pr": "SC:44054",
+   "issue": "SC:36496",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rippe · Dicke am Wandfuß",
+   "pr": "SC:44053",
+   "issue": "SC:36517",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Web · eigener Körper je Wandgruppe",
+   "pr": "SC:44067",
+   "issue": "SC:36672",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Hole · Schräge an der Stufenbohrung",
+   "pr": "SC:44056",
+   "issue": "SC:37694",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Sweep an beiden Enden kürzen",
+   "pr": "SC:44055",
+   "issue": "SC:37695",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Schrauben folgen dem Lochmuster",
+   "pr": "SC:44051",
+   "issue": "SC:39271",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Benannte Auswahl als Eingabe von Features",
+   "pr": "SC:44070",
+   "issue": "SC:40203",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Griffe für Fillet und Chamfer",
+   "pr": "SC:44057",
+   "issue": "SC:41264",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Griffe für Boss, Rest, Lip und Snap Fit",
+   "pr": "SC:44046",
+   "issue": "SC:41267",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Scale an der Ecke ziehen",
+   "pr": "SC:44048",
+   "issue": "SC:41269",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Mehr Griffe für Extrude",
+   "pr": "SC:44047",
+   "issue": "SC:41270",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Standards",
+   "text": "Zeichnung eines Zoll-Designs beginnt mit ASME",
+   "pr": "SC:44052",
+   "issue": "SC:40776",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Repair Part: refuse a duplicate patch on a flat spline sheet (#39294)",
+   "pr": "SC:43994",
+   "issue": "SC:39294",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Ansicht, Navigation und Farben",
+   "text": "Navigation: turn around the center of the viewport after panning",
+   "pr": "SC:36352",
+   "issue": "SC:36351",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Ansicht, Navigation und Farben",
+   "text": "3D view: show sharp edges while hiding lines along fillets",
+   "pr": "SC:36373",
+   "issue": "SC:23866",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
   }
  ],
  "warteschlange": [
@@ -44,7 +233,7 @@
    "text": "Vorrang · Ergebnisse · Minuszeichen nur in der Anzeige",
    "pr": "FC:1916",
    "wartet": "Zuweisung angefragt. Vorprüfung abgeschlossen.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -52,7 +241,7 @@
    "text": "Vorrang · UI-Texte · Leitfaden für Beiträge und Agenten",
    "pr": "FC:1915",
    "wartet": "Zuweisung angefragt. Vorprüfung abgeschlossen.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -60,7 +249,7 @@
    "text": "Vorrang · Feature Graph · Durchmesserzeichen und Fallback",
    "pr": "FC:1921",
    "wartet": "Zuweisung angefragt. Vorprüfung abgeschlossen.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -68,7 +257,7 @@
    "text": "Suche in verschachtelten Schleifen",
    "pr": "SX:2472",
    "wartet": "Integrationsprüfung der Maintainer",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -76,7 +265,7 @@
    "text": "Loft mit offenen Enden",
    "pr": "SX:2470",
    "wartet": "Integrationsprüfung der Maintainer",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -84,7 +273,7 @@
    "text": "Geradenschnitt bei extremen Maßstäben",
    "pr": "SX:2500",
    "wartet": "Integrationsprüfung der Maintainer",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -92,7 +281,7 @@
    "text": "Vollrundung um eine Bohrung",
    "pr": "SX:2501",
    "wartet": "Integrationsprüfung der Maintainer",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -100,7 +289,7 @@
    "text": "Rauheit und Härte",
    "pr": "SX:938",
    "wartet": "Öffentliche Referenzdatei und unabhängiger Leser fehlen",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -108,7 +297,7 @@
    "text": "QIF · Einheiten und Zuordnung der Lücken",
    "pr": "SX:2508",
    "wartet": "Integration durch Maintainer. Drei Korrekturen vorbereitet, noch nicht gepusht.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -116,7 +305,7 @@
    "text": "STEP · Offene kubische Flächen",
    "pr": "SX:2507",
    "wartet": "CI grün. Gemeinsame STEP-Integration durch die Maintainer begonnen.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -124,7 +313,7 @@
    "text": "STEP · Externe Richtungsangaben",
    "pr": "SX:2505",
    "wartet": "CI grün. Gemeinsame STEP-Integration durch die Maintainer begonnen.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -132,7 +321,7 @@
    "text": "Integration am inneren Knoten",
    "pr": "SX:2498",
    "wartet": "CI grün. Integration bei den Maintainern.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -140,7 +329,7 @@
    "text": "Ungleiche Ränder",
    "pr": "SX:2504",
    "wartet": "CI grün. Integration bei den Maintainern.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -148,7 +337,7 @@
    "text": "Fehlerschätzung am Kegelring",
    "pr": "SX:2475",
    "wartet": "Schätzung 34,2 % über der Grenze. Brett integriert.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -156,7 +345,7 @@
    "text": "Rundung am Rillenrand",
    "pr": "SX:2477",
    "wartet": "Fünf Fehler beim Integrationstest. Brett hat die Prüfung übernommen.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -164,7 +353,7 @@
    "text": "Rundung zwischen Kegel und Pfosten",
    "pr": "SX:2503",
    "wartet": "CI grün. Rückmeldung der Maintainer abwarten.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -172,7 +361,7 @@
    "text": "STEP · Ansichten reiner Kurvenmodelle",
    "pr": "SX:2506",
    "wartet": "CI grün. Gemeinsame STEP-Integration durch die Maintainer begonnen.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -180,7 +369,7 @@
    "text": "Rundung über einer Vertiefung",
    "pr": "SX:2502",
    "wartet": "CI grün. Rückmeldung der Maintainer abwarten.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -188,7 +377,7 @@
    "text": "Verrundung beim Verschieben einer Wand",
    "pr": "SX:2499",
    "wartet": "CI grün. Rückmeldung der Maintainer abwarten.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -196,7 +385,7 @@
    "text": "STEP · Offene kubische Pfade",
    "pr": "SX:2491",
    "wartet": "CI grün. Rückmeldung der Maintainer abwarten.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -204,7 +393,7 @@
    "text": "STEP · Abschlussprüfung des Arbeitsbudgets",
    "pr": "SX:2485",
    "wartet": "Ready. CI und Rückmeldung prüfen.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -212,7 +401,7 @@
    "text": "Glatte Wand · Sample und Prove",
    "pr": "SX:2471",
    "wartet": "Ready. Funktionsergebnis nach 4cd641a019 prüfen.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -220,7 +409,7 @@
    "text": "STEP · Abbruch bei der Scanausgabe",
    "pr": "SX:2489",
    "wartet": "Ready. CI und Rückmeldung prüfen.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -228,7 +417,7 @@
    "text": "Kegelring · Orientierung und Stützebenen",
    "pr": "SX:2473",
    "wartet": "Ready. CI und Rückmeldung prüfen.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -236,7 +425,7 @@
    "text": "Gehrung und kurze Kante",
    "pr": "SX:2479",
    "wartet": "Ready. CI und Rückmeldung prüfen.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -244,7 +433,7 @@
    "text": "STEP · Entartete Platzierungen",
    "pr": "SX:2484",
    "wartet": "Ready. Funktionstests über CI.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -252,7 +441,7 @@
    "text": "Kettenrundung · CI",
    "pr": "SX:2474",
    "wartet": "Drei CI-Abweichungen an Brett gemeldet. Integration bei Maintainern.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -260,7 +449,7 @@
    "text": "Kegelschale · gerade Kante",
    "pr": "SX:2476",
    "wartet": "Ready. CI und Rückmeldung prüfen.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -268,7 +457,7 @@
    "text": "Editierbare Zahnradparameter",
    "pr": "SX:2321",
    "wartet": "Maintainer prüfen Neuaufbau und fehlerhafte Datensätze.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -276,7 +465,7 @@
    "text": "Rundung an geneigten Wänden",
    "pr": "SX:2446",
    "wartet": "Brett integriert nach #2445.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -284,7 +473,7 @@
    "text": "Mehrere Mittelflächen ersetzen",
    "pr": "SX:2445",
    "wartet": "Brett integriert nach #2398.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -292,7 +481,7 @@
    "text": "Dreiflächenrundung aus gekrümmter Spur",
    "pr": "SX:2444",
    "wartet": "Brett integriert nach #2398. CI meldet eine Abweichung von 1,33 × 10⁻⁹ am Zylinder. Im integrierten Stand prüfen.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -300,7 +489,7 @@
    "text": "Rundung zwischen Splinewänden",
    "pr": "SX:2442",
    "wartet": "Brett integriert gemeinsam mit #2443.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -308,7 +497,7 @@
    "text": "Veränderlicher Radius",
    "pr": "SX:2443",
    "wartet": "Bei Integration mit #2442 den offenen Befund zur Kerbe bei 35° prüfen.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -316,7 +505,7 @@
    "text": "Aufsatz auf Platte",
    "pr": "SX:2438",
    "wartet": "Maintainer ergänzen die Wahl zwischen Durchschneiden und Stopp an der Platte.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -324,7 +513,7 @@
    "text": "Geteilte Wände in mehreren Rundungen",
    "pr": "SX:2398",
    "wartet": "Brett hat zugestimmt. Erst nach Integration von #2398 auf diesem Stand beginnen.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -332,7 +521,7 @@
    "text": "Grenzfälle · 26 von 30 Issues abgeschlossen",
    "pr": "SX:635",
    "wartet": "Noch offen sind #649, #652, #741 und #743. Nach Integration die Originalprogramme prüfen. #640 ist mit #967 abgeschlossen.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -340,7 +529,7 @@
    "text": "Tangentiale Kontakte weit vom Ursprung prüfen",
    "pr": "SX:959",
    "wartet": "Maintainer haben die Zuordnung zum betroffenen Wandpaar eingegrenzt. Abschlusstests und erneutes Review bei ihnen",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -348,7 +537,7 @@
    "text": "Exakte Kegelschnitte und flache Kuppeln gegen die Körperauflösung prüfen",
    "pr": "SX:945",
    "wartet": "Stand 775807d29f liegt bei den Maintainern · Prüfung noch nicht begonnen",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -356,7 +545,7 @@
    "text": "Torusnut bei Bohrungskontakt",
    "pr": "SX:2389",
    "wartet": "Bei Brett in Prüfung nach 1.211 Vergleichsfällen. #2460 behandelt die hohe Genauigkeit separat.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -364,7 +553,7 @@
    "text": "Rotorabstand nach Referenzwechsel",
    "pr": "SX:2461",
    "wartet": "CI grün. Rückmeldung und Integration stehen aus.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -372,7 +561,7 @@
    "text": "Torusnut am Bohrungskontakt",
    "pr": "SX:2460",
    "wartet": "Gemeinsame Abnahme mit #2389 und Laufzeit der Vollprüfung offen.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -380,7 +569,7 @@
    "text": "STEP AP242 · zwölf Editionswechsel",
    "pr": "SX:2464",
    "wartet": "Ready. CI und Rückmeldung prüfen.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -388,7 +577,7 @@
    "text": "STEP AP242 · Instanzfarbe nach dem Verschieben",
    "pr": "SX:2465",
    "wartet": "Ready. CI und Rückmeldung prüfen.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -396,7 +585,7 @@
    "text": "STEP AP242 · Externe Referenzen in zwei Dateien",
    "pr": "SX:2466",
    "wartet": "Ready. Gemeinsamer Testlauf durch die Maintainer.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -404,7 +593,7 @@
    "text": "STEP AP242 · Nachfolger bearbeiteter Flächen",
    "pr": "SX:2467",
    "wartet": "Ready. Gemeinsamer Testlauf durch die Maintainer.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -412,7 +601,7 @@
    "text": "QIF · Studienplan und tatsächliche Stichprobe trennen",
    "pr": "SX:2549",
    "wartet": "#2551 und #2535 nach #2428 bei Brett. Gemeinsamer XML-Leerzeichenbefund, kein zweiter Push.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -420,7 +609,7 @@
    "text": "QIF · Pläne, Messmittel und Auswertung",
    "pr": "SX:941",
    "wartet": "Nächster eigenständiger Schritt ist #2549",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -428,7 +617,7 @@
    "text": "Ungleiche Radien an zwei oberen Rändern",
    "pr": "SX:649",
    "wartet": "Freigegeben nach #2504 · beide Radienfolgen und benachbarte Nahtpaare",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -436,7 +625,7 @@
    "text": "Auflösungsgrenze beim Neigen einer Fläche",
    "pr": "SX:741",
    "wartet": "Grenzfälle in #2550, zusammen mit der Korrektur der direkten Bearbeitung bei Brett.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -444,7 +633,7 @@
    "text": "STEP · Farbe einer Bohrung und Position gemeinsam prüfen",
    "pr": "SX:935",
    "wartet": "Freigegeben sobald #2420 und #2465 integriert sind",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -452,7 +641,7 @@
    "text": "Versetzte Dichtnut · Leistung",
    "pr": "SX:2385",
    "wartet": "Beide Teile bei den Maintainern zur gemeinsamen Prüfung",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -460,7 +649,7 @@
    "text": "QIF · Messberichte einer Studie",
    "pr": "SX:2534",
    "wartet": "Integration nach #2428 durch Maintainer",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -481,9 +670,81 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Track STEP AP242, PMI, JT, PRC and QIF",
+   "pr": "SX:436",
+   "wartet": "Offene STEP- und QIF-Integrationen, PRC zurückgestellt",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Track SCX robustness across solid modeling, surface checks, meshing and CAD exchange",
    "pr": "SX:704",
    "wartet": "Gemeinsame Akzeptanzfälle und Integration der restlichen Operationen offen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Dringend · Fase und Rundung an Lochrand und Tasche neben dünner Wand",
+   "pr": "SX:1085",
+   "wartet": "Fremdes Issue, nach den eigenen scx-Issues. Erst claimen und Zuteilung abwarten",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Dringend · Rundung, wo Würfel und Kugel sich gerade treffen",
+   "pr": "SX:1086",
+   "wartet": "Fremdes Issue, nach den eigenen scx-Issues. Erst claimen und Zuteilung abwarten",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Dringend · Fase an schmaler Nut in der Kugel",
+   "pr": "SX:1087",
+   "wartet": "Fremdes Issue, nach den eigenen scx-Issues. Erst claimen und Zuteilung abwarten",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Dringend · Rundung am Fuß eines flachen Quaders auf der Kugel",
+   "pr": "SX:1088",
+   "wartet": "Fremdes Issue, nach den eigenen scx-Issues. Erst claimen und Zuteilung abwarten",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Dringend · Volumen weit vom Ursprung, Mittelfläche mit Rippe",
+   "pr": "SX:1378",
+   "wartet": "Fremdes Issue, nach den eigenen scx-Issues. Erst claimen und Zuteilung abwarten",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Dringend · Ecken mit ungleichen Rundungen und Fasen",
+   "pr": "SX:1359",
+   "wartet": "Fremdes Issue, nach den eigenen scx-Issues. Erst claimen und Zuteilung abwarten",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Dringend · Case Lab, Fälle mit gleichem Namen trennen",
+   "pr": "SX:1482",
+   "wartet": "Fremdes Issue, nach den eigenen scx-Issues. Erst claimen und Zuteilung abwarten",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "QIF statistics: keep planned and reported subgroup sizes separate for simple studies",
+   "pr": "SX:2561",
+   "wartet": "Offene PRs prüfen · SX:2564",
    "wer": "offen",
    "wo": "offen"
   },
@@ -600,11 +861,19 @@
    "wo": "offen"
   },
   {
+   "thema": "scx, der neue Kernel",
+   "text": "Give PMI its own data crate and complete geometric tolerances",
+   "pr": "SX:423",
+   "wartet": "Offene PRs prüfen · SX:2351, SX:2563",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
    "thema": "PMI und Zeichnungen",
    "text": "Prüfmittelhistorie",
    "pr": "SC:42896",
    "wartet": "QIF-Grundlage und Freigabe für #36631 abwarten",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -612,7 +881,7 @@
    "text": "PMI-Hinweise für Ebenen und Bohrungen · Bilder ergänzen",
    "pr": "SC:42075",
    "wartet": "Freigegeben · Integration durch Maintainer, vorhandene Bilder prüfen",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -620,7 +889,7 @@
    "text": "Vorher-/Nachher-Bilder ergänzen · Vorschau der Toleranzzone",
    "pr": "SC:42072",
    "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -628,7 +897,7 @@
    "text": "Verknüpfte Zeichnungsblätter aus Modellansichten",
    "pr": "SC:36566",
    "wartet": "28672 von bherbruck",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -636,7 +905,7 @@
    "text": "Grenzmaße von Passungen wie H7 anzeigen",
    "pr": "SC:36550",
    "wartet": "Passungstabelle von CamWight",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -644,7 +913,7 @@
    "text": "PMI · Kombinierte STEP-Einträge mit widersprüchlichem Text prüfen",
    "pr": "SC:42932",
    "wartet": "7 Reader-Tests und 230 NIST-Texte bestätigt. Nur fehlende Integrationstests nach CI",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Intel-MacBook"
   },
   {
@@ -652,7 +921,7 @@
    "text": "PMI · Bezugsgruppen aus der Funktion der Flächen ableiten",
    "pr": "SC:36625",
    "wartet": "Gruppierung und Format in #36552 abwarten, Überschneidung mit #42072",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -660,7 +929,7 @@
    "text": "Messpunkte · Symmetrisches Profil mit festem Bezugssystem prüfen",
    "pr": "SC:36630",
    "wartet": "Freigabe nach #40812 und Reihenfolge mit #42072 angefragt",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -692,14 +961,6 @@
    "text": "PMI: Show when a checker update stops evaluating a requirement",
    "pr": "SC:42237",
    "wartet": "Offene PRs prüfen · SC:42882",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI: an angle dimension jumps from 33.7° to 326.3° when an edit tilts its edge the other way",
-   "pr": "SC:39568",
-   "wartet": "Offene PRs prüfen · SC:39703",
    "wer": "offen",
    "wo": "offen"
   },
@@ -876,7 +1137,7 @@
    "text": "Mehrere Zustände eines Bauteils",
    "pr": "SC:40823",
    "wartet": "Zuerst #40762, danach #40971",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Intel-MacBook"
   },
   {
@@ -884,7 +1145,7 @@
    "text": "STEP · Testdaten für importierte Bohrungen",
    "pr": "SC:40815",
    "wartet": "Neuer Test in main benötigt das Feld holes. Integration durch Maintainer ausstehend.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "offen"
   },
   {
@@ -892,7 +1153,7 @@
    "text": "Bohrungen beim STEP-Export prüfen",
    "pr": "SC:40996",
    "wartet": "Konflikt mit main und Abhängigkeit von #40815",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Intel-MacBook"
   },
   {
@@ -900,7 +1161,7 @@
    "text": "AP242: Tabelle der unterstützten Datensätze, Schritt 2",
    "pr": "SC:40821",
    "wartet": "Integration von #40678, #40831 und #40949 prüfen",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -908,7 +1169,7 @@
    "text": "Zeile „Holes“ im STEP-Exportfenster",
    "pr": "SC:36642",
    "wartet": "#40996 nach #40815 · beide noch offen",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -916,7 +1177,7 @@
    "text": "STEP-Tests mit gleichem Kernel bündeln",
    "pr": "SC:40970 SC:40971",
    "wartet": "Konflikte mit main · Integration durch Maintainer ausstehend",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Intel-MacBook"
   },
   {
@@ -924,7 +1185,7 @@
    "text": "STEP Edition 2 · Abbildungen der Exportauswahl sichern",
    "pr": "SC:41646",
    "wartet": "Freigegeben, Integration bei den Maintainern.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -932,7 +1193,7 @@
    "text": "AP242 · Anwendbarkeit der Hüllbedingung R27 prüfen",
    "pr": "SC:42353",
    "wartet": "Frei zugänglicher Primärbeleg zu Geltungsbereich und Ausnahmen fehlt",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Intel-MacBook"
   },
   {
@@ -940,7 +1201,7 @@
    "text": "QIF · Dokument, Teil und Nennanforderungen lesen",
    "pr": "SC:36631",
    "wartet": "Schnittstelle zum SCX-Modellleser und Reihenfolge mit #42580 angefragt",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -948,7 +1209,7 @@
    "text": "STEP · Maße eines gelieferten Trägheitstensors lesen",
    "pr": "SC:42367",
    "wartet": "Umfang und Profil für Vorzeichen und Achsen angefragt",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -956,7 +1217,7 @@
    "text": "Maßgleichungen und Referenzen",
    "pr": "SC:42361",
    "wartet": "Anfrage an Maintainer gestellt. Vor Draft Freigabe prüfen",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -964,7 +1225,7 @@
    "text": "Materialverbindungen je Einbauposition",
    "pr": "SC:42362",
    "wartet": "Anfrage an Maintainer gestellt. Vor Draft Freigabe prüfen",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -972,7 +1233,7 @@
    "text": "Freigaben in Lieferdaten",
    "pr": "SC:42368",
    "wartet": "Anfrage an Maintainer gestellt. Vor Draft Freigabe prüfen",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -980,7 +1241,7 @@
    "text": "Eigenständiges Part-28-XML",
    "pr": "SC:42355",
    "wartet": "Anfrage an Maintainer gestellt. Vor Draft Freigabe prüfen",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -988,7 +1249,7 @@
    "text": "Ältere XML-Baugruppen mit verschiedenen Einheiten",
    "pr": "SC:42357",
    "wartet": "Anfrage an Maintainer gestellt. Vor Draft Freigabe prüfen",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -1028,7 +1289,7 @@
    "text": "JT-Export",
    "pr": "SC:39235",
    "wartet": "Lizenz und Plugin für #36648 klären · SCX #432 bleibt blockiert",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -1036,7 +1297,7 @@
    "text": "Schweißnähte im Analysemodell",
    "pr": "SC:37879",
    "wartet": "Freigabe für optionales Nahtinventar angefragt",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -1044,7 +1305,7 @@
    "text": "Interaktive HTML-Ausgabe",
    "pr": "SC:37724",
    "wartet": "Entscheidung über eingebettete Daten und Offline-Ansicht in #36652",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -1052,7 +1313,7 @@
    "text": "Eigenständige STEP-XML-Datei",
    "pr": "SC:37706",
    "wartet": "Profil und Umfang für #42355 offen · vorhandene Frage abwarten",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -1060,7 +1321,7 @@
    "text": "JT-Baugruppen lesen",
    "pr": "SC:36648",
    "wartet": "Lizenz, Abhängigkeit und Plugin-Entscheidung angefragt",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -1068,7 +1329,7 @@
    "text": "3D-PDF und PRC lesen",
    "pr": "SC:36647",
    "wartet": "Formatumfang und Plugin-Entscheidung angefragt",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -1076,7 +1337,7 @@
    "text": "Alternative Formen in STEP",
    "pr": "SC:36644",
    "wartet": "Zuerst #40971 integrieren",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -1084,7 +1345,7 @@
    "text": "Skizzen und explizite Geometrie",
    "pr": "SC:36634",
    "wartet": "Produktentscheidung und Abgleich mit #39233",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -1092,7 +1353,7 @@
    "text": "Prüfmerkmale und Nachweise",
    "pr": "SC:36643",
    "wartet": "Umfang und Modell für Prüfdaten noch offen",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -1100,7 +1361,7 @@
    "text": "STEP XML · fehlende Messwerte erkennen",
    "pr": "SC:42873",
    "wartet": "Nach Integration von #43386 das übergeordnete Wertobjekt prüfen",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -1376,51 +1637,11 @@
    "wo": "offen"
   },
   {
-   "thema": "Transform, Move und Align",
-   "text": "Align · Platten mit der Maus ausrichten",
-   "pr": "SC:39559",
-   "wartet": "Linux-Testpaket für den aktuellen Stand fehlt",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Transform, Move und Align",
-   "text": "Scale: bodies of two parts scaled together land in the wrong place when one part was moved",
-   "pr": "SC:40872",
-   "wartet": "Offene PRs prüfen · SC:40874",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Transform, Move und Align",
-   "text": "Align: move, turn or flip the part along what the kept matches leave free",
-   "pr": "SC:39481",
-   "wartet": "Offene PRs prüfen · SC:39559",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Transform, Move und Align",
-   "text": "User guide: explain when to use Move/Copy, Align or a joint",
-   "pr": "SC:39475",
-   "wartet": "Offene PRs prüfen · SC:39548, SC:39554",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Transform, Move und Align",
-   "text": "Let Move/Copy stop a component at first contact or a chosen clearance",
-   "pr": "SC:37737",
-   "wartet": "Offene PRs prüfen · SC:40139",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
    "thema": "Inspect",
    "text": "Schnittanalyse · Grafikpfad auf Radeon Pro",
    "pr": "SC:43744",
    "wartet": "Ready. Neun CPU-Prüfungen bestanden. Hardwarewirkung offen. Kein GPU-Test auf Intel.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -1428,7 +1649,7 @@
    "text": "Gespeicherte Baugruppen vergleichen",
    "pr": "SC:36510",
    "wartet": "Freigabe des Strukturvergleichs und #37339 abwarten.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -1436,7 +1657,7 @@
    "text": "Richtungspfeil und Auswahl in der Analysekarte",
    "pr": "SC:38920",
    "wartet": "Restumfang und Toleranz bei #38920 angefragt.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -1444,7 +1665,7 @@
    "text": "Drehpunkt der Schnittebene beim Zoomen behalten",
    "pr": "SC:40895",
    "wartet": "Abstimmung zum Standardverhalten",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -1452,7 +1673,7 @@
    "text": "Mitte oder Rand je Messbezug wählen",
    "pr": "SC:41443",
    "wartet": "Freigabe der Wahl je Bezug separat von #43644",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -1460,7 +1681,7 @@
    "text": "Mehrere Abstände zur ersten Auswahl",
    "pr": "SC:41444",
    "wartet": "Freigabe und Abstimmung mit #40771",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -1468,7 +1689,7 @@
    "text": "Exakte Messung als schreibgeschützten Parameter nutzen",
    "pr": "SC:14145",
    "wartet": "Zustimmung und Integration von #40771",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -1476,7 +1697,7 @@
    "text": "Mit dem letzten Speicherstand vergleichen",
    "pr": "SC:39283",
    "wartet": "Entscheidung und #37339, #35710 integriert",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -1484,7 +1705,7 @@
    "text": "Measure: Fläche aus zwei Kanten, die eine Schleife schließen",
    "pr": "SC:40771",
    "wartet": "Maintainer übernehmen #40771. #40948 baut darauf auf",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -1492,7 +1713,7 @@
    "text": "Beschriftungen gespeicherter Messungen integrieren",
    "pr": "SC:39287",
    "wartet": "3D-Beschriftung nach #40771 und #40948",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -1500,7 +1721,7 @@
    "text": "Trägheit in einem gewählten Koordinatensystem integrieren",
    "pr": "SC:10998",
    "wartet": "Nach #31372 und #40231, Folgepatch vorbereitet",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -1508,7 +1729,7 @@
    "text": "Schnittbox · Integration und Nachweise abgleichen",
    "pr": "SC:41537",
    "wartet": "Neuer Konflikt mit main, keine Integrationsfreigabe. #40194 ist integriert. UI-Review offen.",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Intel-MacBook"
   },
   {
@@ -1516,7 +1737,7 @@
    "text": "Vorher-/Nachher-Bilder ergänzen · Messungen im Modellbaum",
    "pr": "SC:42213",
    "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen · Nach #40771 und #40948. Konflikt ohne Mergefreigabe",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -1524,7 +1745,7 @@
    "text": "Änderungslisten auf Zeichnungen prüfen",
    "pr": "SC:40806",
    "wartet": "Konflikt mit main und Entscheidung zu Plugin-Befehlen",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Intel-MacBook"
   },
   {
@@ -1780,7 +2001,7 @@
    "text": "Toleranzkette mit main abgleichen und die Messwerte prüfen",
    "pr": "SC:40281 SC:40292 SC:40297 SC:40295 SC:40296 SC:40359 SC:40360 SC:40361 SC:41536",
    "wartet": "In Abhängigkeitsreihenfolge ab 40280",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -1952,106 +2173,338 @@
    "wo": "offen"
   },
   {
-   "thema": "Richtige Zeichen",
-   "text": "Minuszeichen auf Zeichnungen",
-   "pr": "SC:40333",
-   "wartet": "Zeichnungen brauchen eine Entscheidung zum bisherigen Bindestrich, siehe #15539 und #43669.",
-   "wer": "Codex",
+   "thema": "3D-Kurven und Flächen",
+   "text": "Kurve an der Stelle eines Entformungswinkels",
+   "pr": "SC:40205",
+   "wartet": "Neues Werkzeug, braucht das Ja der Maintainer",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
-   "thema": "Richtige Zeichen",
-   "text": "Negative numbers are shown with a hyphen instead of a minus sign",
-   "pr": "SC:40332",
-   "wartet": "Offene PRs prüfen · SC:40366",
+   "thema": "3D-Kurven und Flächen",
+   "text": "3D curves, surfaces and Forms in one workflow: what works, what is in progress, what is missing",
+   "pr": "SC:40208",
+   "wartet": "Offene PRs prüfen · SC:40234, SC:40235, SC:40421",
    "wer": "offen",
    "wo": "offen"
   },
   {
-   "thema": "Richtige Zeichen",
-   "text": "A pasted minus sign is refused or misread in formulas and some fields",
-   "pr": "SC:40331",
-   "wartet": "Offene PRs prüfen · SC:40339",
+   "thema": "3D-Kurven und Flächen",
+   "text": "3D sketch: get one curve from a top view and a side view, also when they have several segments",
+   "pr": "SC:40198",
+   "wartet": "Offene PRs prüfen · SC:41509",
    "wer": "offen",
    "wo": "offen"
   },
   {
-   "thema": "Richtige Zeichen",
-   "text": "Proper signs everywhere: a real minus, ×, ±, ° and … wherever people read numbers",
-   "pr": "SC:40330",
-   "wartet": "Offene PRs prüfen · SC:40366, SC:41424",
+   "thema": "3D-Kurven und Flächen",
+   "text": "Continuity Analysis: measure the seam between two surface bodies before Stitch",
+   "pr": "SC:40197",
+   "wartet": "Offene PRs prüfen · SC:40234",
    "wer": "offen",
    "wo": "offen"
   },
   {
-   "thema": "Standards",
-   "text": "Mittellinien folgen der Norm der Zeichnung",
-   "pr": "SC:40775",
-   "wartet": "41535 fertig",
-   "wer": "Codex",
+   "thema": "3D-Kurven und Flächen",
+   "text": "IGES import: a spline curve or surface that uses only a part of its range is read in full",
+   "pr": "SC:39396",
+   "wartet": "Offene PRs prüfen · SC:39846",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
+   "text": "Surface Fillet: vary the radius along a tangent seam",
+   "pr": "SC:36768",
+   "wartet": "Offene PRs prüfen · SC:36770",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
+   "text": "Project To Surface with whole sketches, profiles, edges or faces and multiple target faces",
+   "pr": "SC:36473",
+   "wartet": "Offene PRs prüfen · SC:36475",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Konstruktionsgeometrie und Schwerpunkt",
+   "text": "Punkt und Normalachse auf einer gekrümmten Fläche",
+   "pr": "SC:36619",
+   "wartet": "Nach #36620, gleiche Dateien",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
-   "thema": "Standards",
-   "text": "ANSI-Zeichnungsvorlagen und Toleranzfelder",
-   "pr": "SC:40781",
-   "wartet": "Anfrage an Maintainer gestellt. Vor Draft Freigabe prüfen",
-   "wer": "Codex",
+   "thema": "Konstruktionsgeometrie und Schwerpunkt",
+   "text": "Construction geometry at the centre of mass and along principal inertia axes",
+   "pr": "SC:36623",
+   "wartet": "Offene PRs prüfen · SC:40308, SC:40309, SC:40310",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Konstruktionsgeometrie und Schwerpunkt",
+   "text": "Construction plane through a planar curve or model edge",
+   "pr": "SC:36622",
+   "wartet": "Offene PRs prüfen · SC:38800",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Konstruktionsgeometrie und Schwerpunkt",
+   "text": "Construction planes should offer both angle bisectors and both cylinder tangents through an outside point",
+   "pr": "SC:36621",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Konstruktionsgeometrie und Schwerpunkt",
+   "text": "Sketches and construction planes should follow a chosen origin and direction on their support",
+   "pr": "SC:36615",
+   "wartet": "Offene PRs prüfen · SC:36624",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Verrundungen mit weicherem Übergang weiterführen",
+   "pr": "SC:36580 SC:36770",
+   "wartet": "Freigabe nach 36465",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
-   "thema": "Standards",
-   "text": "Welds: the symbol standard also decides which acceptance limits are used",
-   "pr": "SC:40780",
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rippe · freie Oberkanten runden",
+   "pr": "SC:36671",
+   "wartet": "Nach #36517, gleiche Dateien",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rippe und Web · Bogen bis zur Wand fortsetzen",
+   "pr": "SC:36494",
+   "wartet": "Nach #36517, gleiche Dateien",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Hole · Wanddicke zu einer Rücktasche halten",
+   "pr": "SC:37693",
+   "wartet": "Nach #37694, gleiche Dateien",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Revolve und Sweep mit Dünnwandprofil",
+   "pr": "SC:36497",
+   "wartet": "Nach #36496",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Mirror, Pattern or one Fillet over several bodies: a round that should keep an edge swallows it, with no message",
+   "pr": "SC:39381",
+   "wartet": "Offene PRs prüfen · SC:39796",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Constrain a sketch line to the length along a circular arc",
+   "pr": "SC:37699",
+   "wartet": "Offene PRs prüfen · SC:42745",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Create a shaft keyseat and matching hub keyway from a standard size",
+   "pr": "SC:37696",
    "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
   {
-   "thema": "Standards",
-   "text": "Preferences: a start standard for new designs, also in settings profiles and company policy",
-   "pr": "SC:40779",
-   "wartet": "Offene PRs prüfen · SC:43954",
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rib and Web could use draggable handles for wall thickness, depth and ends",
+   "pr": "SC:36669",
+   "wartet": "Offene PRs prüfen · SC:36696",
    "wer": "offen",
    "wo": "offen"
   },
   {
-   "thema": "Standards",
-   "text": "Inch designs: holes, threads, sheet metal, plastic, frames and gears still start with metric sizes",
-   "pr": "SC:40778",
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rib and Web could offset the entire wall sideways from its sketch",
+   "pr": "SC:36668",
+   "wartet": "Offene PRs prüfen · SC:36695",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rib and Web could start at an offset and stop at a selected face or plane",
+   "pr": "SC:36667",
+   "wartet": "Offene PRs prüfen · SC:36694",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rib and Web could follow model edges or wire curves directly",
+   "pr": "SC:36518",
    "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
   {
-   "thema": "Standards",
-   "text": "Choose one standard for a whole design, with a preview before anything changes",
-   "pr": "SC:40777",
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Add a profile offset to Extrude for clearance and interference fits",
+   "pr": "SC:36512",
+   "wartet": "Offene PRs prüfen · SC:36952",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rib could start from a point and direction without a separate sketch",
+   "pr": "SC:36498",
    "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
   {
-   "thema": "Standards",
-   "text": "Drawings: a new drawing of an inch design starts with ISO tolerances and ISO numbers",
-   "pr": "SC:40776",
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Web could use curves from several sketches in one feature",
+   "pr": "SC:36495",
    "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
   {
-   "thema": "Standards",
-   "text": "Show in one place which standard applies to which part of a design",
-   "pr": "SC:40774",
-   "wartet": "Offene PRs prüfen · SC:40832",
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rib and Web should allow a different thickness on each side of the sketch",
+   "pr": "SC:36493",
+   "wartet": "Offene PRs prüfen · SC:36505",
    "wer": "offen",
    "wo": "offen"
   },
   {
-   "thema": "Standards",
-   "text": "Standards: one choice per design, and a clear answer to which standard applies where",
-   "pr": "SC:40773",
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rib and Web should let me choose which bodies stop the wall",
+   "pr": "SC:36491",
+   "wartet": "Offene PRs prüfen · SC:36501",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Fillet: place intermediate radii by distance or reference point",
+   "pr": "SC:36462",
+   "wartet": "Offene PRs prüfen · SC:36465",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Fillet: blend two faces of a solid across an intervening face",
+   "pr": "SC:36419",
+   "wartet": "Offene PRs prüfen · SC:41205",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Ersatz für fehlende Referenzen",
+   "pr": "SC:43307",
+   "wartet": "Konflikt. Keine Freigabe zur Integration von main.",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Messung mit letzter gültiger Referenz",
+   "pr": "SC:43306",
+   "wartet": "UI-Review",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Agent chat: distinguish a saved vertex pick from a corner that still exists",
+   "pr": "SC:43290",
+   "wartet": "Offene PRs prüfen · SC:43305",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Timeline: show a broken face or edge pick in the last state where it worked",
+   "pr": "SC:43281",
+   "wartet": "Offene PRs prüfen · SC:43306",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Deleting a placement hands its contacts, named selections and hidden state to another placement",
+   "pr": "SC:41583",
+   "wartet": "Offene PRs prüfen · SC:41585",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Export: one STEP file per part of an assembly, named by part number and revision",
+   "pr": "SC:39272",
+   "wartet": "Offene PRs prüfen · SC:42741",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "After an edit: list every lost face and edge, and replace one in all features at once",
+   "pr": "SC:39270",
+   "wartet": "Offene PRs prüfen · SC:43306, SC:43307",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Update Links on a linked STEP file moves a Shell or Fillet to another face, with no warning",
+   "pr": "SC:39268",
+   "wartet": "Offene PRs prüfen · SC:39506",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "After a late design change: keep references, screws and part files correct (tracking)",
+   "pr": "SC:39267",
    "wartet": "Teilaufgaben und Abschluss prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Assemblies: suggest another insertion direction or build order when a part is blocked",
+   "pr": "SC:37710",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Assemblies: open a lightweight view and load only the parts needed for editing or exact inspection",
+   "pr": "SC:36919",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2060,7 +2513,7 @@
    "text": "Englische Schreibregeln abgleichen",
    "pr": "SC:41408",
    "wartet": "Entscheidung der Maintainer",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -2068,7 +2521,7 @@
    "text": "Punktfang bei zwei Teilen an derselben Stelle",
    "pr": "SC:40141",
    "wartet": "40141 gelandet",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -2076,7 +2529,7 @@
    "text": "SC:39159 SC:40334 SC:28998",
    "pr": "SC:39159 SC:40334 SC:28998",
    "wartet": "Antwort der Maintainer",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Intel-MacBook"
   },
   {
@@ -2084,7 +2537,7 @@
    "text": "Vorzeichen und gemeinsame Eingabefelder im Leitfaden prüfen",
    "pr": "SC:41424",
    "wartet": "Entscheidung des Projekteigentümers zum Leitfaden",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -2100,7 +2553,7 @@
    "text": "Vorher-/Nachher-Bilder ergänzen · Drawings: finish placing dimensions from the shared tool panel",
    "pr": "SC:41405",
    "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -2121,33 +2574,9 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Extrude: handles for the offset of the start, the wall thickness and the taper on both sides",
-   "pr": "SC:41270",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Scale: pull a corner to change the factor",
-   "pr": "SC:41269",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Sweep, Pipe and Thread: handles for twist, end scale, diameter and length",
    "pr": "SC:41268",
    "wartet": "Offene PRs prüfen · SC:43649",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Plastic tools: pull width, diameter, thickness and catch in the model",
-   "pr": "SC:41267",
-   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2164,14 +2593,6 @@
    "text": "Sheet metal: turn the bend angle and pull offset, gap and width in the model",
    "pr": "SC:41265",
    "wartet": "Offene PRs prüfen · SC:43509",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Fillet and Chamfer: one handle for each radius, both distances and the angle",
-   "pr": "SC:41264",
-   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2352,11 +2773,115 @@
    "wo": "offen"
   },
   {
+   "thema": "Engineering Review und Maschinenelemente",
+   "text": "Machine Elements: link shaft connections, fasteners, springs and flexible drives to shared load cases",
+   "pr": "SC:36662",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Engineering Review und Maschinenelemente",
+   "text": "Machine Elements: check gear design candidates under load and deliver a dimensioned assembly",
+   "pr": "SC:36661",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Engineering Review und Maschinenelemente",
+   "text": "Machine Elements: carry reviewed design loads into shaft, bushing and bearing calculations",
+   "pr": "SC:36659",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Engineering Review und Maschinenelemente",
+   "text": "Engineering Review: keep large supplier files responsive during import, analysis and review",
+   "pr": "SC:36651",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Engineering Review und Maschinenelemente",
+   "text": "Engineering Review: keep orientation, selection and section context while reviewing multiple models",
+   "pr": "SC:36650",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Standards",
+   "text": "Mittellinien folgen der Norm der Zeichnung",
+   "pr": "SC:40775",
+   "wartet": "41535 fertig",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Standards",
+   "text": "ANSI-Zeichnungsvorlagen und Toleranzfelder",
+   "pr": "SC:40781",
+   "wartet": "Anfrage an Maintainer gestellt. Vor Draft Freigabe prüfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Standards",
+   "text": "Welds: the symbol standard also decides which acceptance limits are used",
+   "pr": "SC:40780",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Standards",
+   "text": "Preferences: a start standard for new designs, also in settings profiles and company policy",
+   "pr": "SC:40779",
+   "wartet": "Offene PRs prüfen · SC:43954",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Standards",
+   "text": "Inch designs: holes, threads, sheet metal, plastic, frames and gears still start with metric sizes",
+   "pr": "SC:40778",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Standards",
+   "text": "Choose one standard for a whole design, with a preview before anything changes",
+   "pr": "SC:40777",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Standards",
+   "text": "Show in one place which standard applies to which part of a design",
+   "pr": "SC:40774",
+   "wartet": "Offene PRs prüfen · SC:40832",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Standards",
+   "text": "Standards: one choice per design, and a clear answer to which standard applies where",
+   "pr": "SC:40773",
+   "wartet": "Teilaufgaben und Abschluss prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
    "thema": "Reverse Engineering",
    "text": "Streupunkte in Punktwolken finden",
    "pr": "SC:39298",
    "wartet": "PMI, STEP und Inspect zuerst",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -2496,290 +3021,74 @@
    "wo": "offen"
   },
   {
-   "thema": "3D-Kurven und Flächen",
-   "text": "3D curves, surfaces and Forms in one workflow: what works, what is in progress, what is missing",
-   "pr": "SC:40208",
-   "wartet": "Offene PRs prüfen · SC:40234, SC:40235, SC:40421",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
-   "text": "Offset Surface: a distance that changes along the surface",
-   "pr": "SC:40206",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
-   "text": "3D sketch: a linked curve where a face reaches a given draft angle",
-   "pr": "SC:40205",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
-   "text": "Sweep: keep the profile at a fixed angle to a surface along the path",
-   "pr": "SC:40204",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
-   "text": "Use a named selection of edges or faces as the input of a feature",
-   "pr": "SC:40203",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
-   "text": "Patch, Boundary and Match: let an edge continue smoothly across a mirror plane",
-   "pr": "SC:40202",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
-   "text": "Boundary Surface: Curvature on curves of both directions, so a patch can fit smoothly on all four sides",
-   "pr": "SC:40199",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
-   "text": "3D sketch: get one curve from a top view and a side view, also when they have several segments",
-   "pr": "SC:40198",
-   "wartet": "Offene PRs prüfen · SC:41509",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
-   "text": "Continuity Analysis: measure the seam between two surface bodies before Stitch",
-   "pr": "SC:40197",
-   "wartet": "Offene PRs prüfen · SC:40234",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
-   "text": "IGES import: a spline curve or surface that uses only a part of its range is read in full",
-   "pr": "SC:39396",
-   "wartet": "Offene PRs prüfen · SC:39846",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
-   "text": "Surface Fillet: vary the radius along a tangent seam",
-   "pr": "SC:36768",
-   "wartet": "Offene PRs prüfen · SC:36770",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
-   "text": "Project To Surface with whole sketches, profiles, edges or faces and multiple target faces",
-   "pr": "SC:36473",
-   "wartet": "Offene PRs prüfen · SC:36475",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Engineering Review und Maschinenelemente",
-   "text": "Machine Elements: link shaft connections, fasteners, springs and flexible drives to shared load cases",
-   "pr": "SC:36662",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Engineering Review und Maschinenelemente",
-   "text": "Machine Elements: check gear design candidates under load and deliver a dimensioned assembly",
-   "pr": "SC:36661",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Engineering Review und Maschinenelemente",
-   "text": "Machine Elements: carry reviewed design loads into shaft, bushing and bearing calculations",
-   "pr": "SC:36659",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Engineering Review und Maschinenelemente",
-   "text": "Engineering Review: keep large supplier files responsive during import, analysis and review",
-   "pr": "SC:36651",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Engineering Review und Maschinenelemente",
-   "text": "Engineering Review: keep orientation, selection and section context while reviewing multiple models",
-   "pr": "SC:36650",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Vorher-/Nachher-Bilder ergänzen · Ersatz für fehlende Referenzen",
-   "pr": "SC:43307",
-   "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen · Konflikt. Keine Freigabe zur Integration von main.",
-   "wer": "Codex",
+   "thema": "Transform, Move und Align",
+   "text": "Align · Platten mit der Maus ausrichten",
+   "pr": "SC:39559",
+   "wartet": "Linux-Testpaket für den aktuellen Stand fehlt",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Vorher-/Nachher-Bilder ergänzen · Messung mit letzter gültiger Referenz",
-   "pr": "SC:43306",
-   "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen · UI-Review",
-   "wer": "Codex",
+   "thema": "Transform, Move und Align",
+   "text": "Scale: bodies of two parts scaled together land in the wrong place when one part was moved",
+   "pr": "SC:40872",
+   "wartet": "Offene PRs prüfen · SC:40874",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Transform, Move und Align",
+   "text": "Align: move, turn or flip the part along what the kept matches leave free",
+   "pr": "SC:39481",
+   "wartet": "Offene PRs prüfen · SC:39559",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Transform, Move und Align",
+   "text": "User guide: explain when to use Move/Copy, Align or a joint",
+   "pr": "SC:39475",
+   "wartet": "Offene PRs prüfen · SC:39548, SC:39554",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Transform, Move und Align",
+   "text": "Let Move/Copy stop a component at first contact or a chosen clearance",
+   "pr": "SC:37737",
+   "wartet": "Offene PRs prüfen · SC:40139",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Richtige Zeichen",
+   "text": "Minuszeichen auf Zeichnungen",
+   "pr": "SC:40333",
+   "wartet": "Zeichnungen brauchen eine Entscheidung zum bisherigen Bindestrich, siehe #15539 und #43669.",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Agent chat: distinguish a saved vertex pick from a corner that still exists",
-   "pr": "SC:43290",
-   "wartet": "Offene PRs prüfen · SC:43305",
+   "thema": "Richtige Zeichen",
+   "text": "Negative numbers are shown with a hyphen instead of a minus sign",
+   "pr": "SC:40332",
+   "wartet": "Offene PRs prüfen · SC:40366",
    "wer": "offen",
    "wo": "offen"
   },
   {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Timeline: show a broken face or edge pick in the last state where it worked",
-   "pr": "SC:43281",
-   "wartet": "Offene PRs prüfen · SC:43306",
+   "thema": "Richtige Zeichen",
+   "text": "A pasted minus sign is refused or misread in formulas and some fields",
+   "pr": "SC:40331",
+   "wartet": "Offene PRs prüfen · SC:40339",
    "wer": "offen",
    "wo": "offen"
   },
   {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Deleting a placement hands its contacts, named selections and hidden state to another placement",
-   "pr": "SC:41583",
-   "wartet": "Offene PRs prüfen · SC:41585",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Export: one STEP file per part of an assembly, named by part number and revision",
-   "pr": "SC:39272",
-   "wartet": "Offene PRs prüfen · SC:42741",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Assembly: a component pattern that follows a hole pattern, so added holes get their screws",
-   "pr": "SC:39271",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "After an edit: list every lost face and edge, and replace one in all features at once",
-   "pr": "SC:39270",
-   "wartet": "Offene PRs prüfen · SC:43306, SC:43307",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Update Links on a linked STEP file moves a Shell or Fillet to another face, with no warning",
-   "pr": "SC:39268",
-   "wartet": "Offene PRs prüfen · SC:39506",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "After a late design change: keep references, screws and part files correct (tracking)",
-   "pr": "SC:39267",
-   "wartet": "Teilaufgaben und Abschluss prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Assemblies: suggest another insertion direction or build order when a part is blocked",
-   "pr": "SC:37710",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Assemblies: open a lightweight view and load only the parts needed for editing or exact inspection",
-   "pr": "SC:36919",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Konstruktionsgeometrie und Schwerpunkt",
-   "text": "Construction geometry at the centre of mass and along principal inertia axes",
-   "pr": "SC:36623",
-   "wartet": "Offene PRs prüfen · SC:40308, SC:40309, SC:40310",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Konstruktionsgeometrie und Schwerpunkt",
-   "text": "Construction plane through a planar curve or model edge",
-   "pr": "SC:36622",
-   "wartet": "Offene PRs prüfen · SC:38800",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Konstruktionsgeometrie und Schwerpunkt",
-   "text": "Construction planes should offer both angle bisectors and both cylinder tangents through an outside point",
-   "pr": "SC:36621",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Konstruktionsgeometrie und Schwerpunkt",
-   "text": "Construction points at the intersection of two curves or a curve and a curved face",
-   "pr": "SC:36620",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Konstruktionsgeometrie und Schwerpunkt",
-   "text": "Construction points and normal axes should follow a location on a curved face",
-   "pr": "SC:36619",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Konstruktionsgeometrie und Schwerpunkt",
-   "text": "Construction geometry along curves should support a tangent axis and control how a section turns",
-   "pr": "SC:36618",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Konstruktionsgeometrie und Schwerpunkt",
-   "text": "Sketches and construction planes should follow a chosen origin and direction on their support",
-   "pr": "SC:36615",
-   "wartet": "Offene PRs prüfen · SC:36624",
+   "thema": "Richtige Zeichen",
+   "text": "Proper signs everywhere: a real minus, ×, ±, ° and … wherever people read numbers",
+   "pr": "SC:40330",
+   "wartet": "Offene PRs prüfen · SC:40366, SC:41424",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2788,15 +3097,7 @@
    "text": "Look At · Zylindersegment, Vollzylinder und Bohrung dokumentieren",
    "pr": "SC:42090",
    "wartet": "Maintainer hat main integriert · Vergleichsbilder ergänzen",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Ansicht, Navigation und Farben",
-   "text": "Orbit around · Bildpaar mit Model center und View center",
-   "pr": "SC:36352",
-   "wartet": "Aufnahme auf einem Cloud-System mit UI-Cache und freiem Speicher nachreichen",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -2904,203 +3205,11 @@
    "wo": "offen"
   },
   {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Verrundungen mit weicherem Übergang weiterführen",
-   "pr": "SC:36580 SC:36770",
-   "wartet": "Freigabe nach 36465",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Mirror, Pattern or one Fillet over several bodies: a round that should keep an edge swallows it, with no message",
-   "pr": "SC:39381",
-   "wartet": "Offene PRs prüfen · SC:39796",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Constrain a sketch line to the length along a circular arc",
-   "pr": "SC:37699",
-   "wartet": "Offene PRs prüfen · SC:42745",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Create a shaft keyseat and matching hub keyway from a standard size",
-   "pr": "SC:37696",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Trim a sweep by independent distances from the start and end of its path",
-   "pr": "SC:37695",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Set a draft angle on a counterbore wall in Hole",
-   "pr": "SC:37694",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Keep a specified wall thickness between a blind hole and a rear recess",
-   "pr": "SC:37693",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Web could make a separate body for each disconnected group of walls",
-   "pr": "SC:36672",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Rib and Web could round the exposed top edges independently of the roots",
-   "pr": "SC:36671",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Rib and Web could use draggable handles for wall thickness, depth and ends",
-   "pr": "SC:36669",
-   "wartet": "Offene PRs prüfen · SC:36696",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Rib and Web could offset the entire wall sideways from its sketch",
-   "pr": "SC:36668",
-   "wartet": "Offene PRs prüfen · SC:36695",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Rib and Web could start at an offset and stop at a selected face or plane",
-   "pr": "SC:36667",
-   "wartet": "Offene PRs prüfen · SC:36694",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Rib and Web could follow model edges or wire curves directly",
-   "pr": "SC:36518",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Rib and Web could hold the specified thickness at the root of a drafted wall",
-   "pr": "SC:36517",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Add a profile offset to Extrude for clearance and interference fits",
-   "pr": "SC:36512",
-   "wartet": "Offene PRs prüfen · SC:36952",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Rib could start from a point and direction without a separate sketch",
-   "pr": "SC:36498",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Revolve and Sweep could use the same thin profiles as Thin Extrude",
-   "pr": "SC:36497",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Thin Extrude could offer round ends and a choice of corner joins",
-   "pr": "SC:36496",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Web could use curves from several sketches in one feature",
-   "pr": "SC:36495",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Rib and Web could continue an arc to the wall without straightening the end",
-   "pr": "SC:36494",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Rib and Web should allow a different thickness on each side of the sketch",
-   "pr": "SC:36493",
-   "wartet": "Offene PRs prüfen · SC:36505",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Rib and Web should let me choose which bodies stop the wall",
-   "pr": "SC:36491",
-   "wartet": "Offene PRs prüfen · SC:36501",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Fillet: place intermediate radii by distance or reference point",
-   "pr": "SC:36462",
-   "wartet": "Offene PRs prüfen · SC:36465",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Fillet: blend two faces of a solid across an intervening face",
-   "pr": "SC:36419",
-   "wartet": "Offene PRs prüfen · SC:41205",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
    "thema": "Skizze",
    "text": "Linie mit wählbarem nächsten Segment, letzte Ecke runden",
    "pr": "SC:41399 SC:41400",
    "wartet": "PR von Codex",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -3225,14 +3334,6 @@
   },
   {
    "thema": "Fehler aus der Code-Prüfung",
-   "text": "Tests: the nightly action matrix doesn't judge more than half of its results",
-   "pr": "SC:39371",
-   "wartet": "Offene PRs prüfen · SC:39771",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Fehler aus der Code-Prüfung",
    "text": "CI: pull requests that change only docs or packaging skip the tests that read those files",
    "pr": "SC:39370",
    "wartet": "Offene PRs prüfen · SC:39816",
@@ -3260,7 +3361,7 @@
    "text": "Beim Ändern einer Legendengrenze die andere in Millimetern erhalten",
    "pr": "FC:1917",
    "wartet": "Freigabe in #1916 angefragt, dann Claim und Draft",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -3268,7 +3369,7 @@
    "text": "In Add Node das Minuszeichen aus Eigenschaften auch im Exponenten lesen",
    "pr": "FC:1920",
    "wartet": "Freigabe in #1916 angefragt, dann Claim und Draft",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -3276,7 +3377,7 @@
    "text": "Kleine Legendengrenzen unterscheidbar anzeigen",
    "pr": "FC:1919",
    "wartet": "Nach Freigabe und #1917 im selben Steuerelement",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -3284,7 +3385,7 @@
    "text": "Temperatur und Druck bei der Berechnung des spezifischen Volumens erklären",
    "pr": "FC:1918",
    "wartet": "Freigabe in #1916 angefragt, dann Claim und Draft",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -3292,7 +3393,7 @@
    "text": "Minus in gespeicherten Ansichtsnamen nach hebräischem Text erhalten",
    "pr": "FC:1946",
    "wartet": "Freigabe in #1916 angefragt, dann Claim und Draft",
-   "wer": "Codex",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -3902,9 +4003,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 99,
-     "reset": "2026-12-29 18:00",
-     "stand": "2026-12-27 01:22"
+     "prozent": 4,
+     "reset": "2027-01-05 18:00",
+     "stand": "2026-12-29 18:39"
     }
    }
   },
@@ -3912,9 +4013,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 80,
+     "prozent": 86,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 17:08"
+     "stand": "2026-12-29 18:26"
     }
    },
    "anbieter": "OpenAI"

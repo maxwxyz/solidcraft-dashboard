@@ -8,12 +8,13 @@ OFFEN=KOPF+''' mergeable reviewDecision commits(last:1){nodes{commit{committedDa
  reviewThreads(last:100){nodes{isResolved comments(first:1){nodes{author{__typename login}}} letzter:comments(last:1){nodes{createdAt bodyText author{__typename login}}}}}'''
 ZU=KOPF+' closedAt commits(last:1){nodes{commit{committedDate}}} comments(last:10){nodes{createdAt author{__typename login}}}'
 def gq(q):
-    for _ in range(3):
+    for i in range(9):
         r=subprocess.run(['gh','api','graphql','-f','query='+q],capture_output=True,text=True)
         try:
             d=json.loads(r.stdout)['data']
             if d and all(v is not None for v in d.values()): return d
         except Exception: pass
+        time.sleep(1.5+i)  # GitHub meldet bei gleichzeitigen Abfragen kurz „rate limit“, obwohl Kontingent da ist
     print('ERR',r.stdout[:200],r.stderr[:200]); return {}
 def suche(typ):
     out=[];c=''

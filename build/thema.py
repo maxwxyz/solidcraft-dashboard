@@ -6,7 +6,7 @@ def r(s):
         a,_,b=p.partition('-'); o|=set(range(int(a),int(b or a)+1))
     return o
 T=collections.OrderedDict([
-('scx','scx, der neue Kernel'),('pmi','PMI und Zeichnungen'),('step','STEP AP242 und Austausch'),('move','Transform, Move und Align'),('insp','Inspect'),('tol','Toleranzrechnung'),('sign','Richtige Zeichen'),('norm','Standards'),('ds','UI: Design System, Eingabefelder und Ziehgriffe'),('re','Reverse Engineering'),('gsd','3D-Kurven und Flächen'),('eng','Engineering Review und Maschinenelemente'),('late','Späte Änderungen und Baugruppen'),('konst','Konstruktionsgeometrie und Schwerpunkt'),('view','Ansicht, Navigation und Farben'),('mod','Rippen, Rundungen und Formteile'),('skiz','Skizze'),('qual','Fehler aus der Code-Prüfung'),('fc','Fieldcraft · CAE und CAx'),('ca','Camcraft · CAM'),('pc','PCBcraft · Elektronik')])
+('scx','scx, der neue Kernel'),('pmi','PMI und Zeichnungen'),('step','STEP AP242 und Austausch'),('insp','Inspect'),('tol','Toleranzrechnung'),('gsd','3D-Kurven und Flächen'),('konst','Konstruktionsgeometrie und Schwerpunkt'),('mod','Rippen, Rundungen und Formteile'),('late','Späte Änderungen und Baugruppen'),('ds','UI: Design System, Eingabefelder und Ziehgriffe'),('eng','Engineering Review und Maschinenelemente'),('norm','Standards'),('re','Reverse Engineering'),('move','Transform, Move und Align'),('sign','Richtige Zeichen'),('view','Ansicht, Navigation und Farben'),('skiz','Skizze'),('qual','Fehler aus der Code-Prüfung'),('fc','Fieldcraft · CAE und CAx'),('ca','Camcraft · CAM'),('pc','PCBcraft · Elektronik')])
 SC='tangency-labs/solidcraft'; SX='tangency-labs/scx'; FC='tangency-labs/fieldcraft'; CM='cadmpeg/cadmpeg'
 CA='NeoTech/Camcraft'; PC='tangency-labs/pcbcraft'
 ANALYSE={FC:'fc',CA:'ca',PC:'pc'}
@@ -16,7 +16,7 @@ IM={SC:{
 'pmi':r('42896,42876,42373,42237,36548-36556,36558-36560,36566,36625-36630,36649,38801,39134,39544,39568,37702-37705,39424'),
 'tol':r('36583,36586-36588,36590-36593,36599-36601,36603-36606,36609-36612,36658,40190'),
 'norm':r('40773-40781'),
- 'insp':r('33461,14555,42209,5912,10998,14145,36183,36614,36653,41997,41441,41443,41444,36392,36508,36510,36652,37678,37679,37691,37701,37717-37720,37731,37732,37734,37735,37739,37750,39276-39278,39280-39291,39150,39158,38920,40153,40154,40207,40895,40896,40930'),
+ 'insp':r('33461,14555,42209,5912,10998,14145,36183,36614,36653,41997,41441,41443,41444,36392,36508,36510,36652,37678,37679,37691,37701,37717-37720,37731,37732,37734,37735,37739,37750,39276-39278,39280-39291,39150,39158,38920,40153,40154,40207,40895,40896,40930,44065'),
 'move':r('41665,36162,41464,41465,37728,37736-37738,39475,39481,40872'),
 're':r('36509,37754-37756,37825-37831,37833-37836,39293,39294,39296,39298'),
 'ds':r('34966,33802,26605,41423,39149,39151,39153-39157,39159,39161,39314-39321,40242,40243,40625,36466,38913,41195,41259-41270,41358,41397,41421,41422,41428'),
