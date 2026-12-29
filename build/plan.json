@@ -1,95 +1,86 @@
 {
- "stand": "29.12.2026, 09:10",
+ "stand": "29.12.2026, 09:47",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Umsetzung · Kegelschale · gekrümmte Kante",
-   "pr": "SX:2477",
-   "issue": "SX:2399",
+   "text": "Umsetzung · STEP · Arbeitsbudget",
+   "pr": "SX:2485",
+   "issue": "SX:1147",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 65
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Umsetzung · Kegelschale · gerade Kante",
-   "pr": "SX:2476",
-   "issue": "SX:2399",
+   "text": "Umsetzung · STEP · Entartete Platzierung",
+   "pr": "SX:2484",
+   "issue": "SX:1147",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 75
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Umsetzung · Verrundung · Führung auf glatter Kante",
-   "pr": "SX:2471",
-   "issue": "SX:2401",
+   "text": "CI · Drei Fehler bei verrundeten Ketten eingrenzen",
+   "pr": "SX:2474",
+   "issue": "SX:2400",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 75
+   "prozent": 25
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Umsetzung · Regressionen · Zylindergehrung und kurze Kante",
+   "text": "Gehrung und kurze Kante prüfen",
    "pr": "SX:2479",
    "issue": "SX:2403",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 35
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Umsetzung · Kegelring · Orientierung",
-   "pr": "SX:2473",
-   "issue": "SX:2463",
-   "wer": "Codex",
-   "wo": "Cloud",
    "prozent": 75
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Umsetzung · Kegelring · Volumen und Fehlergrenzen",
-   "pr": "SX:2475",
-   "issue": "SX:2463",
+   "text": "PR-Abgleich · Austausch und Abhängigkeiten",
+   "pr": "",
+   "issue": "SX:436",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 65
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Umsetzung · Schleifenprüfung · Verschachtelung vieler Bohrungen",
-   "pr": "SX:2472",
-   "issue": "SX:2468",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 65
-  },
-  {
-   "thema": "Inspect",
-   "text": "Review · Bogenketten, Mehrfachauswahl und Auswahlgrenze",
-   "pr": "SC:43688",
-   "issue": "SC:12490",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 85
-  },
-  {
-   "thema": "Inspect",
-   "text": "Vorprüfung · portables Review-Paket",
+   "text": "PR-Abgleich · Flächenrundungen",
    "pr": "",
-   "issue": "SC:36652",
+   "issue": "SX:669",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 10
   },
   {
-   "thema": "Inspect",
-   "text": "Vorprüfung · Offline-Hilfe und Beispiele",
+   "thema": "scx, der neue Kernel",
+   "text": "PR-Abgleich · Robustheit und Falltabellen",
    "pr": "",
-   "issue": "SC:36653",
+   "issue": "SX:704",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "PR-Abgleich · Austausch und Messwerte",
+   "pr": "",
+   "issue": "SX:705",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "PR-Abgleich · STEP, PMI und QIF",
+   "pr": "",
+   "issue": "SX:938",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -104,17 +95,105 @@
  "warteschlange": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Kegelstumpf als Loft-Fläche verdicken",
-   "pr": "SX:2470",
-   "wartet": "Ready. Funktionsergebnisse für beide Loft-Wege in CI prüfen.",
+   "text": "Kegelschale · gerade Kante",
+   "pr": "SX:2476",
+   "wartet": "Ready. CI und Rückmeldung prüfen.",
    "wer": "Codex",
    "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Verrundung zwischen Gerade und Ellipse",
-   "pr": "SX:2474",
-   "wartet": "Ready. Funktionsergebnisse für Keil und Grat in CI prüfen.",
+   "text": "Rundung über die Öffnung einer Kugelmulde",
+   "pr": "SX:2064",
+   "wartet": "Claim bestätigt eingetragen. Zuteilung bei SCX ausstehend.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Volle Rundung neben einer Bohrung",
+   "pr": "SX:1983",
+   "wartet": "Claim bestätigt eingetragen. Zuteilung bei SCX ausstehend.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Rundung zwischen Kegel und Pfosten",
+   "pr": "SX:1103",
+   "wartet": "Claim bestätigt eingetragen. Zuteilung bei SCX ausstehend.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Volumen eines verschobenen Prismas",
+   "pr": "SX:2217",
+   "wartet": "Nur Teil 1 angefragt, PF11244 betrifft Teil 2.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Verrundung beim Verschieben einer Wand",
+   "pr": "SX:1394",
+   "wartet": "Claim bestätigt eingetragen. Zuteilung bei SCX ausstehend.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vektoren und Rundungsgrenzen",
+   "pr": "SX:2215",
+   "wartet": "Claim bestätigt eingetragen. Zuteilung bei SCX ausstehend.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kegelschale · gekrümmte Kante",
+   "pr": "SX:2477",
+   "wartet": "Ready. CI und Rückmeldung prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kegelring · Volumen",
+   "pr": "SX:2475",
+   "wartet": "Ready. Sieben gemeinsame Lagen nach Integration beider Teile prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kegelring · Orientierung",
+   "pr": "SX:2473",
+   "wartet": "Ready. Sieben gemeinsame Lagen nach Integration beider Teile prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Schleifen auf Flächen mit vielen Löchern",
+   "pr": "SX:2472",
+   "wartet": "Ready. CI und Rückmeldung prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kontakt auf glatter Wand",
+   "pr": "SX:2471",
+   "wartet": "Ready. CI und Rückmeldung prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kegelstumpf als Loft-Fläche verdicken",
+   "pr": "SX:2470",
+   "wartet": "Ready. Funktionsergebnisse für beide Loft-Wege in CI prüfen.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -179,14 +258,6 @@
    "text": "Geteilte Wände in mehreren Rundungen",
    "pr": "SX:2398",
    "wartet": "Brett hat zugestimmt. Erst nach Integration von #2398 auf diesem Stand beginnen.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Verbleibende Fälle des Kernel-Sammlers abgleichen",
-   "pr": "SX:704",
-   "wartet": "Nachweise für #2383 und #2385 bis #2387 sowie #2391 und #2392 nach Integration prüfen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -285,6 +356,30 @@
    "wartet": "Ready. Gemeinsamer Testlauf durch die Maintainer.",
    "wer": "Codex",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Measure · Praxisbeispiel",
+   "pr": "SC:43734",
+   "wartet": "Ready. Gerenderte Buchansicht und Anwendung am Modell prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Portables Review-Paket",
+   "pr": "SC:36652",
+   "wartet": "Paketumfang abstimmen. Zugriff auf Markierungen gesondert prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Measure · Gesamtlänge von Kurven",
+   "pr": "SC:43688",
+   "wartet": "Drei Threads erledigt. UI-Filter bei 9313706ec7 nach dem laufenden Build.",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
   },
   {
    "thema": "Inspect",
@@ -456,14 +551,6 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "SolidCraft und Solidcore · PMI, Zeichnungen und Toleranzregeln umsetzen",
-   "pr": "",
-   "wartet": "Nach den bearbeitbaren SCX-Aufgaben",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
    "text": "PMI · Kombinierte STEP-Einträge mit widersprüchlichem Text prüfen",
    "pr": "SC:42932",
    "wartet": "7 Reader-Tests und 230 NIST-Texte bestätigt. Nur fehlende Integrationstests nach CI",
@@ -547,14 +634,6 @@
    "text": "STEP Edition 2 · Abbildungen der Exportauswahl sichern",
    "pr": "SC:41646",
    "wartet": "Integration und Konflikt bei den Maintainern · Bilder abholen",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP AP242 E1–4 · Import, Bearbeitung, Export und erneutes Lesen",
-   "pr": "",
-   "wartet": "Nach PMI in der Reihenfolge des Dashboards",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -823,9 +902,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 35,
+     "prozent": 40,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 08:56"
+     "stand": "2026-12-29 09:32"
     }
    },
    "anbieter": "OpenAI"
