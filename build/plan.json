@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 06:28",
+ "stand": "29.12.2026, 06:33",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -57,12 +57,48 @@
   },
   {
    "thema": "Inspect",
+   "text": "Vorprüfung · Vergleich gespeicherter Baugruppen nach #35710",
+   "pr": "",
+   "issue": "SC:36510",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorprüfung · Richtungswahl nach #39022 und #41167",
+   "pr": "",
+   "issue": "SC:38920",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorprüfung · Schnitt nach Done erhalten, aktuelles Verhalten prüfen",
+   "pr": "",
+   "issue": "SC:39150",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Inspect",
    "text": "Inspect · Abstand zur endlichen Kante statt zu ihrer Verlängerung",
    "pr": "SC:43644",
    "issue": "",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 6
+   "prozent": 90
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Zwei Reviewhinweise zu doppelten Blattnummern und Zuordnungen",
+   "pr": "SC:43632",
+   "issue": "SC:42360",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 85
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -445,14 +481,6 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "Blattkennungen und Revisionen prüfen",
-   "pr": "SC:43632",
-   "wartet": "Ready. Nur bei CI-Lücke und passendem Cache prüfen",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "Dreieckspaare nach Umnummerierung prüfen",
    "pr": "SC:43629",
    "wartet": "Ready. Nur bei CI-Lücke und passendem Cache prüfen",
@@ -644,9 +672,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 19,
+     "prozent": 20,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 06:19"
+     "stand": "2026-12-29 06:30"
     }
    },
    "anbieter": "OpenAI"
