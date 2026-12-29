@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 08:23",
+ "stand": "29.12.2026, 08:32",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -8,16 +8,52 @@
    "issue": "SX:1025",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 30
+   "prozent": 70
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP AP242 · externe Referenzen und ungenutzte Datensätze",
-   "pr": "SX:2466 SX:2467",
-   "issue": "SX:935",
+   "text": "Vorprüfung · Verrundung · Übergang von Gerade auf Ellipse",
+   "pr": "",
+   "issue": "SX:2400",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 55
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vorprüfung · Verrundung · Führung auf glatter Kante",
+   "pr": "",
+   "issue": "SX:2401",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vorprüfung · Loft · Kegelstumpf als Fläche verdicken",
+   "pr": "",
+   "issue": "SX:2453",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vorprüfung · Kegelring · Orientierung und Volumen nach Bewegung",
+   "pr": "",
+   "issue": "SX:2463",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vorprüfung · Schleifenprüfung · Verschachtelung vieler Bohrungen",
+   "pr": "",
+   "issue": "SX:2468",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
   },
   {
    "thema": "Inspect",
@@ -26,7 +62,7 @@
    "issue": "SC:39938",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 12
+   "prozent": 90
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -180,6 +216,22 @@
    "text": "STEP AP242 · Instanzfarbe nach dem Verschieben",
    "pr": "SX:2465",
    "wartet": "Ready. CI und Rückmeldung prüfen.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP AP242 · Externe Referenzen in zwei Dateien",
+   "pr": "SX:2466",
+   "wartet": "Ready. Gemeinsamer Testlauf durch die Maintainer.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP AP242 · Nachfolger bearbeiteter Flächen",
+   "pr": "SX:2467",
+   "wartet": "Ready. Gemeinsamer Testlauf durch die Maintainer.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -720,9 +772,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 29,
+     "prozent": 31,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 08:11"
+     "stand": "2026-12-29 08:30"
     }
    },
    "anbieter": "OpenAI"
