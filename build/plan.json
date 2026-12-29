@@ -1,11 +1,11 @@
 {
- "stand": "29.12.2026, 19:39",
+ "stand": "29.12.2026, 19:51",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Dialogs and form tools: read faces and edges through the kernel interface",
-   "pr": "SC:43857",
-   "issue": "SC:42580",
+   "text": "Blätter, die sich kreuzen oder nur berühren",
+   "pr": "SX:2575",
+   "issue": "SX:1059",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -42,6 +42,24 @@
    "text": "Rundung am Fuß eines flachen Quaders auf der Kugel",
    "pr": "SX:2572",
    "issue": "SX:1088",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Wände treffen sich vor der Höhe, auch auf Spline-Kopien",
+   "pr": "SX:2574",
+   "issue": "SX:1241",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Mittelfläche mit bündiger Rippe, Volumen je Genauigkeit",
+   "pr": "SX:2573",
+   "issue": "SX:1378",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -276,6 +294,24 @@
    "text": "3D view: show sharp edges while hiding lines along fillets",
    "pr": "SC:36373",
    "issue": "SC:23866",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Ansicht, Navigation und Farben",
+   "text": "Mark swapped visibility with a hatched viewport border",
+   "pr": "SC:36893",
+   "issue": "SC:36879",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Ansicht, Navigation und Farben",
+   "text": "Preview Selection: kleine runde Ecken",
+   "pr": "SC:36894",
+   "issue": "SC:36854",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -689,14 +725,6 @@
    "wartet": "Gemeinsame Akzeptanzfälle und Integration der restlichen Operationen offen",
    "wer": "offen",
    "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Dringend · Volumen weit vom Ursprung, Mittelfläche mit Rippe",
-   "pr": "SX:1378",
-   "wartet": "Fremdes Issue, nach den eigenen scx-Issues. Erst claimen und Zuteilung abwarten",
-   "wer": "Claude",
-   "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
@@ -3108,14 +3136,6 @@
   },
   {
    "thema": "Ansicht, Navigation und Farben",
-   "text": "Right-click a selection to inspect it in a separate 3D preview",
-   "pr": "SC:36854",
-   "wartet": "Offene PRs prüfen · SC:36894",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Ansicht, Navigation und Farben",
    "text": "3D view: give bodies different visual styles and temporarily show them all alike",
    "pr": "SC:36401",
    "wartet": "Offene PRs prüfen · SC:36402",
@@ -3931,7 +3951,7 @@
     "Woche": {
      "prozent": 1,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 19:35"
+     "stand": "2026-12-29 19:50"
     }
    }
   },
