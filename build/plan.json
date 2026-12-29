@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026, 20:39",
+ "stand": "29.12.2026, 20:50",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -99,15 +99,6 @@
    "wer": "Claude",
    "wo": "Intel-MacBook",
    "prozent": 0
-  },
-  {
-   "thema": "Inspect",
-   "text": "Schnittansicht · Marker nur bei aktivem Feld Plane",
-   "pr": "SC:44066",
-   "issue": "SC:44065",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 20
   },
   {
    "thema": "3D-Kurven und Flächen",
@@ -215,7 +206,7 @@
    "issue": "SC:37710",
    "wer": "Codex",
    "wo": "offen",
-   "prozent": 0
+   "prozent": 5
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -234,6 +225,15 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 60
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Timeline: show where a broken face or edge pick last worked (#43281)",
+   "pr": "SC:43306",
+   "issue": "SC:43281 SC:39270",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -308,13 +308,22 @@
    "prozent": 0
   },
   {
-   "thema": "Ansicht, Navigation und Farben",
-   "text": "Preview Selection: kleine runde Ecken",
-   "pr": "SC:36894",
-   "issue": "SC:36854",
+   "thema": "Fehler aus der Code-Prüfung",
+   "text": "Assemblies: check a removal path that needs a turn to pass through an opening",
+   "pr": "",
+   "issue": "SC:44138",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 85
+   "prozent": 0
+  },
+  {
+   "thema": "Fehler aus der Code-Prüfung",
+   "text": "Assemblies: check if a hole can be machined in place with the surrounding parts fitted",
+   "pr": "",
+   "issue": "SC:44143",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
   }
  ],
  "warteschlange": [
@@ -339,6 +348,22 @@
    "text": "Vorrang · Blätter, die sich kreuzen oder nur berühren",
    "pr": "SX:1059",
    "wartet": "Wartet auf neue Cloud-Sitzung",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Fehler aus der Code-Prüfung",
+   "text": "Vorrang · Baugruppen · Stütze und Griff je Schritt",
+   "pr": "SC:44141",
+   "wartet": "Nächste freie Sitzung, nach dem Bild für 36894",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Fehler aus der Code-Prüfung",
+   "text": "Vorrang · Baugruppen · Zeitfenster bewegter Teile",
+   "pr": "SC:44140",
+   "wartet": "Baut auf 44138 auf",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -994,7 +1019,7 @@
    "thema": "PMI und Zeichnungen",
    "text": "PMI: Set tolerances on sketch dimensions and feature values while modelling, and carry them to STEP and drawings",
    "pr": "SC:39134",
-   "wartet": "Offene PRs prüfen · SC:39140",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1768,6 +1793,14 @@
   },
   {
    "thema": "Inspect",
+   "text": "Section Analysis: pick markers and plane suggestions stay on while another field is active, even where the part is cut away",
+   "pr": "SC:44065",
+   "wartet": "Offene PRs prüfen · SC:44066",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
    "text": "Section Analysis: editing the plane by one slice thickness selects the opposite cut face",
    "pr": "SC:41997",
    "wartet": "Offene PRs prüfen · SC:42012",
@@ -2424,14 +2457,6 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Messung mit letzter gültiger Referenz",
-   "pr": "SC:43306",
-   "wartet": "UI-Review",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
    "text": "Agent chat: distinguish a saved vertex pick from a corner that still exists",
    "pr": "SC:43290",
    "wartet": "Offene PRs prüfen · SC:43305",
@@ -2491,6 +2516,14 @@
    "text": "Assemblies: open a lightweight view and load only the parts needed for editing or exact inspection",
    "pr": "SC:36919",
    "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Assemblies: find a clear insertion direction or a working build order (#37710)",
+   "pr": "SC:44148",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3152,6 +3185,14 @@
   },
   {
    "thema": "Ansicht, Navigation und Farben",
+   "text": "Right-click a selection to inspect it in a separate 3D preview",
+   "pr": "SC:36854",
+   "wartet": "Offene PRs prüfen · SC:36894",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Ansicht, Navigation und Farben",
    "text": "3D view: give bodies different visual styles and temporarily show them all alike",
    "pr": "SC:36401",
    "wartet": "Offene PRs prüfen · SC:36402",
@@ -3315,6 +3356,22 @@
    "text": "The licence list in the app is from 29 November, because the nightly job that updates it no longer finishes",
    "pr": "SC:39367",
    "wartet": "Offene PRs prüfen · SC:39770, SC:39782",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fehler aus der Code-Prüfung",
+   "text": "Assemblies: check if a hole can be machined with the surrounding parts fitted (#44143)",
+   "pr": "SC:44147",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fehler aus der Code-Prüfung",
+   "text": "Assemblies: check a removal path that turns a part to pass through an opening (#44138)",
+   "pr": "SC:44146",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3967,7 +4024,7 @@
     "Woche": {
      "prozent": 1,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 20:36"
+     "stand": "2026-12-29 20:49"
     }
    }
   },
