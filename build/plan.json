@@ -1,15 +1,6 @@
 {
- "stand": "29.12.2026, 13:36",
+ "stand": "29.12.2026, 13:44",
  "laeuft": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Dialoge · Ebenen und Ausrichtung",
-   "pr": "SC:43857",
-   "issue": "SC:42580",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 20
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Formwerkzeuge · Körper im Browser",
@@ -17,16 +8,25 @@
    "issue": "SC:42580",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 20
+   "prozent": 35
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Formwerkzeuge · Exakte Führungskurven",
+   "text": "Formwerkzeuge · Führungskurven und UV-Punkte",
    "pr": "SC:43857",
    "issue": "SC:42580",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 20
+   "prozent": 35
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kernel · Kurventyp und Punkt je Kantenverwendung",
+   "pr": "SC:43857",
+   "issue": "SC:42580",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 35
   },
   {
    "thema": "scx, der neue Kernel",
@@ -48,51 +48,40 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Vorprüfung · STEP · Rauheit und Härte",
-   "pr": "",
-   "issue": "SX:938",
+   "text": "Review prüfen · Gültigkeit beider Loft-Wege",
+   "pr": "SX:2470",
+   "issue": "SX:2453",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Vorprüfung · QIF · Nächster offener Prüfschritt",
-   "pr": "",
-   "issue": "SX:941",
+   "text": "Review prüfen · Überlappende Grenzen",
+   "pr": "SX:2472",
+   "issue": "SX:2468",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 5
-  },
-  {
-   "thema": "Inspect",
-   "text": "Vorprüfung · Inspect · Kontakt zwischen zwei Posen",
-   "pr": "",
-   "issue": "SC:36612",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 5
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Vorprüfung · QIF · Prüfmittelhistorie",
-   "pr": "",
-   "issue": "SC:42896",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 5
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Vorprüfung · PMI · Position und radiales Spiel",
-   "pr": "",
-   "issue": "SC:36604",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 5
+   "prozent": 10
   }
  ],
  "warteschlange": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Rauheit und Härte",
+   "pr": "SX:938",
+   "wartet": "Öffentliche Referenzdatei und unabhängiger Leser fehlen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "QIF · Referenzen einer statistischen Studie",
+   "pr": "SX:2534",
+   "wartet": "Antwort auf den Vorschlag nach #2428",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "QIF · Einheiten und Zuordnung der Lücken",
@@ -199,14 +188,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Schleifenprüfung · früher Abbruch",
-   "pr": "SX:2472",
-   "wartet": "Ready. CI und Rückmeldung prüfen.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Glatte Wand · Sample und Prove",
    "pr": "SX:2471",
    "wartet": "Ready. Funktionsergebnis nach 4cd641a019 prüfen.",
@@ -258,14 +239,6 @@
    "text": "Kegelschale · gerade Kante",
    "pr": "SX:2476",
    "wartet": "Ready. CI und Rückmeldung prüfen.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Kegelstumpf als Loft-Fläche verdicken",
-   "pr": "SX:2470",
-   "wartet": "Ready. Funktionsergebnisse für beide Loft-Wege in CI prüfen.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -415,6 +388,14 @@
   },
   {
    "thema": "Inspect",
+   "text": "Kontakt zwischen zwei Posen",
+   "pr": "SC:36612",
+   "wartet": "Rückgabe der Vorprüfung prüfen",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
    "text": "Letzte gültige Referenz",
    "pr": "SC:43306",
    "wartet": "UI-Review und Bildübertragung ausstehend.",
@@ -458,22 +439,6 @@
    "text": "Interferenz · beabsichtigte Kontakte",
    "pr": "SC:32922",
    "wartet": "Optionale Volumengrenze in mm³ angefragt. Entscheidung vor Code.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Measure · Praxisbeispiel",
-   "pr": "SC:43734",
-   "wartet": "Ready. Gerenderte Buchansicht und Anwendung am Modell prüfen.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Portables Review-Paket",
-   "pr": "SC:36652",
-   "wartet": "Paketumfang abstimmen. Zugriff auf Markierungen gesondert prüfen.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -580,6 +545,14 @@
    "wartet": "Nach #40771 und #40948. Konflikt ohne Mergefreigabe",
    "wer": "Codex",
    "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Prüfmittelhistorie",
+   "pr": "SC:42896",
+   "wartet": "QIF-Grundlage und Freigabe für #36631 abwarten",
+   "wer": "Codex",
+   "wo": "Cloud"
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -770,6 +743,14 @@
    "text": "Align · Platten mit der Maus ausrichten",
    "pr": "SC:39559",
    "wartet": "Linux-Testpaket für den aktuellen Stand fehlt",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Zylindrische Positionszone",
+   "pr": "SC:36604",
+   "wartet": "Nur festen Bezug vor der Studienintegration abgrenzen",
    "wer": "Codex",
    "wo": "Cloud"
   },
