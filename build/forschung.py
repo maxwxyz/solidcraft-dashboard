@@ -13,6 +13,7 @@ Topologienamen · SolidCraft|Frühere Auswahl, Bezug nach einem Schnitt im STEP-
 SCX · Geometrische Grenztests|531 Prozesse mit Kontrollen und Wiederholungen zu Flächenkurven, Ringnut, Vernähen, Historie und Feldern|SX:704|SX:2383 SX:2385-2387 SX:2391-2392
 SCX · Sweep und Verrundung|8 Sweeps mit geteilten Wänden und 36 Messungen zum vorzeitigen Abbruch der Näherung am Kugelrand. Zwei bestehende Sammelissues ergänzt.|SX:2250 SX:2245|
 SCX · Änderungshistorie|Geltungsbereich der Kennungen, Löschen vor dem Speichern und ungültige Teilstücke||SX:2374-2376
+Bedienwege für Commands|246 Befehle aus 406 Issues und 352 PRs, Dialoge und interaktive Prüfungen|33311|44717 44719 44722-44728 44730 44731 44733-44735
 CAD-Vergleich und späte Änderungen|Verweise bei Dateitausch und Mustern, Zeichnungsstände und Ausgabe je Bauteil|39267|39268-39272
 Codeprüfung|Fehler bei Befehlen, Dateiverarbeitung, Werkzeugen und Dokumentation||39367-39377 39381 39383-39391 39393-39414 39416
 Engineering Review|Baugruppen, Lieferantendaten, Vergleich und Übergabe von Befunden|36614|36650-36653 36919 36921 36854
