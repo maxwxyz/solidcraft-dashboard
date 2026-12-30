@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 15:20",
+ "stand": "30.12.2026, 15:48",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -8,7 +8,7 @@
    "issue": "SX:2385",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 12
+   "prozent": 58
   },
   {
    "thema": "scx, der neue Kernel",
@@ -35,7 +35,7 @@
    "issue": "SX:2996",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -53,13 +53,22 @@
    "issue": "SX:3336",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
    "text": "Unberührte Kanten behalten ihren Namen",
    "pr": "SX:3420",
    "issue": "SX:3373",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 60
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Hohlschale, wo ein Teil der Fase verschwindet",
+   "pr": "SX:3449",
+   "issue": "SX:3439",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
@@ -75,12 +84,21 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Neun vereinbarte Prüffälle als Tests",
+   "pr": "",
+   "issue": "SX:704",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Part 21: Verweise in mitgegebene Dateien auflösen",
    "pr": "SX:3435",
    "issue": "SX:931",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -93,12 +111,21 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP: verfeinerte Kurven und gemischte Grade",
-   "pr": "SX:3421",
-   "issue": "SX:939",
-   "wer": "Claude",
+   "text": "STEP AP242: keep a typed exchange graph through an edit and verify all four editions",
+   "pr": "",
+   "issue": "SX:935",
+   "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 15
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "QIF 3.0: carry plans, resources, rules, results and statistics through a typed edit",
+   "pr": "",
+   "issue": "SX:941",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 20
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -117,15 +144,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 90
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Zeichnung: Blattfolge im PDF und Auflösung je Export",
-   "pr": "SC:44745",
-   "issue": "SC:44728",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -161,7 +179,7 @@
    "issue": "SC:42358",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 52
+   "prozent": 74
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -170,7 +188,7 @@
    "issue": "SC:42361",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 52
+   "prozent": 64
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -224,7 +242,7 @@
    "issue": "SC:39287",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 84
   },
   {
    "thema": "Inspect",
@@ -308,19 +326,19 @@
    "prozent": 10
   },
   {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: one window for 1D, 2D and 3D studies, with a place for each part of the plan",
+   "pr": "",
+   "issue": "SC:40190",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 32
+  },
+  {
    "thema": "3D-Kurven und Flächen",
    "text": "3D-Skizze: Kurve bei gegebenem Entformwinkel",
    "pr": "SC:44805",
    "issue": "SC:40205",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
-   "text": "Flächenwerkzeuge · Griffe im Modell",
-   "pr": "SC:44506",
-   "issue": "SC:41263",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
@@ -363,12 +381,21 @@
   },
   {
    "thema": "3D-Kurven und Flächen",
+   "text": "Skizze: Abstand am kürzesten Punkt genau treffen",
+   "pr": "SC:44886",
+   "issue": "SC:44849",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
    "text": "Dünne Extrusion bleibt auf ihrem Profil",
    "pr": "SC:44881",
    "issue": "SC:44879",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 10
   },
   {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
@@ -551,6 +578,15 @@
    "prozent": 90
   },
   {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Kein Undo-Schritt ohne Änderung",
+   "pr": "SC:44887",
+   "issue": "SC:44885",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 68
+  },
+  {
    "thema": "Engineering Review und Maschinenelemente",
    "text": "The shaft check takes several loads and shoulders, and works out deflection, warm clearance, oil film and bearing life (#36659)",
    "pr": "SC:44594",
@@ -584,7 +620,7 @@
    "issue": "",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 74
+   "prozent": 84
   },
   {
    "thema": "Reverse Engineering",
@@ -611,7 +647,7 @@
    "issue": "SC:36919",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 60
   },
   {
    "thema": "Skizze",
@@ -683,14 +719,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Hohlschale, wo ein Teil der Fase verschwindet",
-   "pr": "SX:3439",
-   "wartet": "Beginnt nach #704",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Rauheit und Härte",
    "pr": "SX:938",
    "wartet": "Öffentliche Referenzdatei und unabhängiger Leser fehlen",
@@ -699,25 +727,9 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "QIF · Pläne, Messmittel und Auswertung",
-   "pr": "SX:941",
-   "wartet": "Nächster eigenständiger Schritt ist #2549",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Auflösungsgrenze beim Neigen einer Fläche",
    "pr": "SX:741",
    "wartet": "Grenzfälle in #2550, zusammen mit der Korrektur der direkten Bearbeitung bei Brett.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Farbe einer Bohrung und Position gemeinsam prüfen",
-   "pr": "SX:935",
-   "wartet": "Freigegeben sobald #2420 und #2465 integriert sind",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -859,6 +871,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "STEP: retain and evaluate locally refined splines without flattening the refinement",
+   "pr": "SX:939",
+   "wartet": "Offene PRs prüfen · SX:3421",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "AP242 E4: bind local layup instructions to the correct ply, region and occurrence",
    "pr": "SX:936",
    "wartet": "Offene PRs prüfen · SX:2565, SX:3394",
@@ -878,14 +898,6 @@
    "text": "Write solids by construction to STEP as an option, beside the exact body",
    "pr": "SX:705",
    "wartet": "Offene PRs prüfen · SX:3304, SX:3392",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Track SCX robustness across solid modeling, surface checks, meshing and CAD exchange",
-   "pr": "SX:704",
-   "wartet": "Teilaufgaben und Abschluss prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -982,6 +994,14 @@
    "text": "Model annotations: OK is refused when a frame or datum feature has an edge as its Feature",
    "pr": "SC:44825",
    "wartet": "Offene PRs prüfen · SC:44625",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Drawings: choose PDF sheet order and PNG resolution for one export",
+   "pr": "SC:44728",
+   "wartet": "Offene PRs prüfen · SC:44745",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1429,7 +1449,7 @@
    "thema": "STEP AP242 und Austausch",
    "text": "STEP E4: preserve task branches and operation dependencies without executing them",
    "pr": "SC:42369",
-   "wartet": "Freigabe und Belegung prüfen",
+   "wartet": "Offene PRs prüfen · SC:44860",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1978,14 +1998,6 @@
    "wo": "offen"
   },
   {
-   "thema": "Inspect",
-   "text": "Measure: keep readings visible on the model after closing Measure (#39287)",
-   "pr": "SC:44828",
-   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
    "thema": "Toleranzrechnung",
    "text": "Toleranzkette mit main abgleichen und die Messwerte prüfen",
    "pr": "SC:40281 SC:40292 SC:40297 SC:40295 SC:40296 SC:40359 SC:40360 SC:40361 SC:41536",
@@ -1998,14 +2010,6 @@
    "text": "Erster Kontakt geprüft · vollständige Bewegungswiedergabe offen",
    "pr": "SC:36612",
    "wartet": "Review #43886 erledigt · für Wiedergabe fehlt #36603",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Tolerance Analysis: one window for 1D, 2D and 3D studies, with a place for each part of the plan",
-   "pr": "SC:40190",
-   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2163,16 +2167,8 @@
   },
   {
    "thema": "3D-Kurven und Flächen",
-   "text": "Rippe in verschobener Komponente am richtigen Ort",
+   "text": "A Rib or Web of a sketch in a moved component is built where the sketch would be without the move",
    "pr": "SC:44880",
-   "wartet": "Beginnt nach #36619",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
-   "text": "Sketch: a distance at its shortest leaves the point up to 1e-4 mm off",
-   "pr": "SC:44849",
    "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
@@ -2611,9 +2607,9 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Kein Undo-Schritt ohne Änderung",
-   "pr": "SC:44885",
-   "wartet": "An Codex übergeben",
+   "text": "Statuspille verdeckt den Browser nicht mehr",
+   "pr": "SC:44905",
+   "wartet": "Beginnt nach #44803",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -2715,17 +2711,17 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Patterns: turn the angle, slide the spacing and pull the number of copies in the model",
-   "pr": "SC:41262",
-   "wartet": "Offene PRs prüfen · SC:41534",
+   "text": "Surface tools: pull thickness, offset, extension and angle in the model",
+   "pr": "SC:41263",
+   "wartet": "Offene PRs prüfen · SC:43483, SC:44506",
    "wer": "offen",
    "wo": "offen"
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Hole: pull the diameter, the counterbore and the countersink in the model",
-   "pr": "SC:41261",
-   "wartet": "Offene PRs prüfen · SC:41533",
+   "text": "Patterns: turn the angle, slide the spacing and pull the number of copies in the model",
+   "pr": "SC:41262",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2733,7 +2729,7 @@
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Shell, Dome, Emboss and Bounding Solid: pull the main size with an arrow in the model",
    "pr": "SC:41260",
-   "wartet": "Offene PRs prüfen · SC:41532",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2749,7 +2745,7 @@
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Pull a Box, Cylinder or other base shape to size with arrows in the model",
    "pr": "SC:41195",
-   "wartet": "Offene PRs prüfen · SC:41203, SC:44207",
+   "wartet": "Offene PRs prüfen · SC:44207",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4080,9 +4076,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 41,
+     "prozent": 44,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 14:50"
+     "stand": "2026-12-30 15:46"
     }
    }
   },
@@ -4090,9 +4086,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 48,
+     "prozent": 49,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-30 15:08"
+     "stand": "2026-12-30 15:28"
     }
    },
    "anbieter": "OpenAI"
