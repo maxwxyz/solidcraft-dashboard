@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 11:42",
+ "stand": "30.12.2026, 12:16",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -8,7 +8,7 @@
    "issue": "SX:2385",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 15
+   "prozent": 78
   },
   {
    "thema": "scx, der neue Kernel",
@@ -48,15 +48,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Two pieces of an edge chamfered together each lead to the other's new edges as well",
-   "pr": "",
-   "issue": "SX:2998",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 5
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Loft: gerader Querschnitt richtet sich nach der Führung",
    "pr": "SX:3247",
    "issue": "SX:3217",
@@ -93,12 +84,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Runde zwischen drei Flächen, geteilte Wände bei mehreren Runden",
-   "pr": "SX:3234",
-   "issue": "SX:669",
-   "wer": "Claude",
+   "text": "Grenzfälle · 26 von 30 Issues abgeschlossen",
+   "pr": "",
+   "issue": "SX:635",
+   "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 87
   },
   {
    "thema": "scx, der neue Kernel",
@@ -138,12 +129,12 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "Zeichnung: Blattfolge im PDF und Auflösung je Export",
-   "pr": "SC:44745",
+   "text": "Drawings: choose PDF sheet order and PNG resolution for one export",
+   "pr": "",
    "issue": "SC:44728",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 5
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -161,7 +152,7 @@
    "issue": "SC:37879",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 52
+   "prozent": 74
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -183,12 +174,30 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "Testdateien für den Kernwechsel, weitere Schritte nach den eigenen scx-Issues",
-   "pr": "SC:44669",
-   "issue": "SC:42580",
+   "text": "Platine einfügen: Rolle jeder Gerber-Datei wählen",
+   "pr": "SC:44775",
+   "issue": "SC:44733",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "FreeCAD-Import: Farben mit cadmpeg behalten",
+   "pr": "SC:44768",
+   "issue": "SC:44766",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 60
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "FreeCAD-Import: falsche Lochlage erkennen",
+   "pr": "SC:44769",
+   "issue": "SC:44767",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 60
   },
   {
    "thema": "Inspect",
@@ -225,6 +234,15 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 90
+  },
+  {
+   "thema": "Inspect",
+   "text": "Measure: Querschnittswerte für Skizze und Rahmenprofil",
+   "pr": "SC:44771",
+   "issue": "SC:44717",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
   },
   {
    "thema": "3D-Kurven und Flächen",
@@ -300,33 +318,6 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
-   "text": "Rippen oben runden",
-   "pr": "SC:44442",
-   "issue": "SC:36671",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Constrain a sketch line to the length along a circular arc",
-   "pr": "",
-   "issue": "SC:37699",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 68
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Hole: a draft angle for the counterbore wall (#37694)",
-   "pr": "SC:44056",
-   "issue": "SC:37694",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
    "text": "Review-Hinweise vorbereiten, Push erst auf Bitte",
    "pr": "SC:44292",
    "issue": "SC:37693",
@@ -351,6 +342,24 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 90
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rib: freie Richtung über einem kleinen Loch",
+   "pr": "SC:44760",
+   "issue": "SC:44749",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rib: symmetrische Wand an einer Seitenfläche",
+   "pr": "SC:44761",
+   "issue": "SC:44750",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -467,7 +476,7 @@
    "issue": "",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 55
+   "prozent": 74
   },
   {
    "thema": "Reverse Engineering",
@@ -477,6 +486,15 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Punktwolke: Punktgrenze vor dem Einfügen wählen",
+   "pr": "SC:44773",
+   "issue": "SC:44724",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
   },
   {
    "thema": "Transform, Move und Align",
@@ -492,6 +510,15 @@
    "text": "Abgelehnte Maßänderung: Vorschau der Auswege",
    "pr": "SC:44721",
    "issue": "SC:44694",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "Skizze",
+   "text": "3D-Skizze: kürzester Abstand als treibendes Maß",
+   "pr": "SC:44747",
+   "issue": "SC:44708",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
@@ -591,14 +618,6 @@
    "text": "Rauheit und Härte",
    "pr": "SX:938",
    "wartet": "Öffentliche Referenzdatei und unabhängiger Leser fehlen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Grenzfälle · 26 von 30 Issues abgeschlossen",
-   "pr": "SX:635",
-   "wartet": "Noch offen sind #649, #652, #741 und #743. Nach Integration die Originalprogramme prüfen. #640 ist mit #967 abgeschlossen.",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -729,6 +748,14 @@
    "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "scx-blend: proposal for a round between three faces that replaces the middle one",
+   "pr": "SX:669",
+   "wartet": "Offene PRs prüfen · SX:3234",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "scx, der neue Kernel",
@@ -979,6 +1006,14 @@
    "wo": "offen"
   },
   {
+   "thema": "PMI und Zeichnungen",
+   "text": "Drawings: choose PDF sheet order and PNG resolution for one export",
+   "pr": "SC:44745",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
    "thema": "STEP AP242 und Austausch",
    "text": "Mehrere Zustände eines Bauteils",
    "pr": "SC:40823",
@@ -1191,14 +1226,6 @@
    "text": "STEP AP242: exchange harness branches, cable routes, conductors and connector pins",
    "pr": "SC:36639",
    "wartet": "#36632 und Anschlusszuordnung in #32651. Elektrischer Austausch noch nicht freigegeben.",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Insert PCB: review Gerber layer assignments and correct unrecognized files before import",
-   "pr": "SC:44733",
-   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1516,14 +1543,6 @@
   },
   {
    "thema": "Inspect",
-   "text": "Measure: Fläche aus zwei Kanten, die eine Schleife schließen",
-   "pr": "SC:40771",
-   "wartet": "Maintainer übernehmen #40771. #40948 baut darauf auf",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
    "text": "Beschriftungen gespeicherter Messungen integrieren",
    "pr": "SC:39287",
    "wartet": "3D-Beschriftung nach #40771 und #40948",
@@ -1572,6 +1591,14 @@
   },
   {
    "thema": "Inspect",
+   "text": "Interference and clearance checks refuse with \"not enough available memory\" in a container whose memory is only filled with file cache",
+   "pr": "SC:44748",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
    "text": "Inspect: review machinability by setup, cutter size and wall thickness",
    "pr": "SC:44735",
    "wartet": "Freigabe und Belegung prüfen",
@@ -1590,14 +1617,6 @@
    "thema": "Inspect",
    "text": "Inspect: review individual holes and matching holes through an assembly in one table",
    "pr": "SC:44722",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Measure section properties of a sketch or library profile before making a frame member",
-   "pr": "SC:44717",
    "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
@@ -2004,14 +2023,6 @@
   },
   {
    "thema": "3D-Kurven und Flächen",
-   "text": "3D sketch: a 20 mm distance is refused as redundant even though the point can still move",
-   "pr": "SC:44708",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
    "text": "Boundary Surface: Join refuses a surface that starts at the end of a longer edge (\"shares no edge\")",
    "pr": "SC:44508",
    "wartet": "Offene PRs prüfen · SC:44509",
@@ -2191,6 +2202,14 @@
    "text": "Web could make a separate body for each disconnected group of walls",
    "pr": "SC:36672",
    "wartet": "Offene PRs prüfen · SC:44067",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rib and Web could round the exposed top edges independently of the roots",
+   "pr": "SC:36671",
+   "wartet": "Offene PRs prüfen · SC:44442",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2788,14 +2807,6 @@
   },
   {
    "thema": "Reverse Engineering",
-   "text": "Insert Point Cloud: choose the point limit and show how much of the scan was kept",
-   "pr": "SC:44724",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Reverse Engineering",
    "text": "Canvas: straighten a photo taken at an angle, from four points of a known rectangle",
    "pr": "SC:39296",
    "wartet": "Offene PRs prüfen · SC:40634",
@@ -3078,6 +3089,30 @@
    "thema": "Skizze",
    "text": "Sketch: choose Auto Constrain tolerances and preview which constraints will be added",
    "pr": "SC:44725",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fehler aus der Code-Prüfung",
+   "text": "Sketch: show when a small dimension edit moves an intersection far beyond the drawn lines",
+   "pr": "SC:44756",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fehler aus der Code-Prüfung",
+   "text": "Sketch: increasing two equal distances from exactly 12 mm is refused at the meeting point",
+   "pr": "SC:44755",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fehler aus der Code-Prüfung",
+   "text": "Sketch: a circular pattern of four tangent slots loses the last rotation of the seed",
+   "pr": "SC:44754",
    "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
@@ -3873,9 +3908,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 36,
+     "prozent": 38,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 11:39"
+     "stand": "2026-12-30 12:14"
     }
    }
   },
@@ -3883,9 +3918,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 33,
+     "prozent": 34,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-30 11:32"
+     "stand": "2026-12-30 11:46"
     }
    },
    "anbieter": "OpenAI"
