@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 17:38",
+ "stand": "30.12.2026, 17:48",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -12,21 +12,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Glatter Loft von einer Kantenkette, je Kante ein Streifen",
-   "pr": "SX:3205",
-   "issue": "SX:2742",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Rundung am Lochmund unabhängig von der Naht",
-   "pr": "",
+   "text": "Rundung an der Lochmündung über die eigene Naht",
+   "pr": "SX:3495",
    "issue": "SX:3391",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -44,25 +35,34 @@
    "issue": "SX:3439",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Flächennamen neben einer Bohrung bleiben erhalten",
-   "pr": "",
+   "text": "Rundung: Flächen an einer Öffnung behalten ihre Namen",
+   "pr": "SX:3494",
    "issue": "SX:3475",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "QIF results: keep the serial number and calibration records of the gauge used for a reading",
-   "pr": "",
-   "issue": "SX:3476",
-   "wer": "Codex",
+   "text": "scx-blend: a face an opening parts leads to what is left of it",
+   "pr": "SX:3494",
+   "issue": "SX:3475",
+   "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 60
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "scx-blend: a round over a wall's own seam keeps only the joints a sampled trace has",
+   "pr": "SX:3495",
+   "issue": "SX:3391",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -89,16 +89,7 @@
    "issue": "SX:741",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "QIF 3.0: carry plans, resources, rules, results and statistics through a typed edit",
-   "pr": "",
-   "issue": "SX:941",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 69
+   "prozent": 15
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -152,7 +143,7 @@
    "issue": "SC:36636",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 80
+   "prozent": 90
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -542,6 +533,15 @@
    "prozent": 10
   },
   {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Paste New: copy a component with a rib that runs in its sketch plane (#45002)",
+   "pr": "SC:45003",
+   "issue": "SC:45002",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
    "thema": "Späte Änderungen und Baugruppen",
    "text": "Assemblies: check if a hole can be machined with the surrounding parts fitted (#44143)",
    "pr": "SC:44147",
@@ -783,6 +783,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "QIF · Pläne, Messmittel und Auswertung",
+   "pr": "SX:941",
+   "wartet": "Nächster eigenständiger Schritt ist #2549",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "STEP · Farbe einer Bohrung und Position gemeinsam prüfen",
    "pr": "SX:935",
    "wartet": "Freigegeben sobald #2420 und #2465 integriert sind",
@@ -876,6 +884,14 @@
    "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "QIF results: keep the serial number and calibration records of the gauge used for a reading",
+   "pr": "SX:3476",
+   "wartet": "Offene PRs prüfen · SX:3477",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "scx, der neue Kernel",
@@ -2487,6 +2503,14 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
+   "text": "Paste New refuses a component with a rib that runs in its sketch plane: \"copy geometry differs\"",
+   "pr": "SC:45002",
+   "wartet": "Offene PRs prüfen · SC:45003",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
    "text": "Edit Feature of a rib with a root fillet shows an error instead of the preview",
    "pr": "SC:44720",
    "wartet": "Offene PRs prüfen · SC:44357",
@@ -3487,6 +3511,22 @@
   },
   {
    "thema": "Fehler aus der Code-Prüfung",
+   "text": "Bill of Materials: compare quantities and mass across two saved configurations",
+   "pr": "SC:45000",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fehler aus der Code-Prüfung",
+   "text": "Configuration guide: explain when a limit can reject an ordinary parameter edit",
+   "pr": "SC:44999",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fehler aus der Code-Prüfung",
    "text": "Configurations: let a rule suppress or require one placement of a linked component",
    "pr": "SC:44983",
    "wartet": "Freigabe und Belegung prüfen",
@@ -4294,7 +4334,7 @@
     "Woche": {
      "prozent": 48,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 17:36"
+     "stand": "2026-12-30 17:46"
     }
    }
   },
@@ -4302,9 +4342,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 54,
+     "prozent": 55,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-30 17:25"
+     "stand": "2026-12-30 17:46"
     }
    },
    "anbieter": "OpenAI"
