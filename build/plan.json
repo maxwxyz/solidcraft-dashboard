@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 23:17",
+ "stand": "30.12.2026, 23:47",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -30,15 +30,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP tests: move or heal a complete counterbored hole after reimport",
-   "pr": "",
-   "issue": "SX:3485",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 88
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "A pipe lofted along a rail that goes round it past a small corner comes out up to 30 % too thin or 20 % too thick, with no warning",
    "pr": "",
    "issue": "SX:3572",
@@ -62,7 +53,7 @@
    "issue": "SX:3575",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 80
+   "prozent": 94
   },
   {
    "thema": "scx, der neue Kernel",
@@ -80,7 +71,7 @@
    "issue": "SX:3629",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -102,8 +93,8 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Track SCX robustness across solid modeling, surface checks, meshing and CAD exchange",
-   "pr": "",
+   "text": "Tests: Faltgrenzen und verrundetes Kreuz",
+   "pr": "SX:3680",
    "issue": "SX:704",
    "wer": "Claude",
    "wo": "Cloud",
@@ -264,15 +255,6 @@
   },
   {
    "thema": "Inspect",
-   "text": "Measure: beim Zeigen auf Distance nur der Abstand",
-   "pr": "SC:44922",
-   "issue": "SC:44920",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "Inspect",
    "text": "Measure: Abstände in einem gewählten Bezug",
    "pr": "SC:44923",
    "issue": "SC:44921",
@@ -282,12 +264,12 @@
   },
   {
    "thema": "Inspect",
-   "text": "Measure: draw every reading on the model: length, angle, arc and area (#44972)",
+   "text": "Measure: a click on any result draws it on the model (#44972)",
    "pr": "SC:44974",
    "issue": "SC:44972",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 90
   },
   {
    "thema": "Inspect",
@@ -611,6 +593,14 @@
    "text": "Vorrang · Rauheit und Härte",
    "pr": "SX:938",
    "wartet": "Veröffentlichte Referenzdatei fehlt",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vorrang · STEP: Test für eine ganze Stufenbohrung nach dem Import",
+   "pr": "SX:3485",
+   "wartet": "Codex prüft und beansprucht",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -1051,14 +1041,6 @@
    "text": "Drawings: choose PDF sheet order and PNG resolution for one export",
    "pr": "SC:44728",
    "wartet": "Offene PRs prüfen · SC:44745",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Annotate: a double-click on a tolerance frame changes the face it controls to the one behind it",
-   "pr": "SC:44085",
-   "wartet": "Offene PRs prüfen · SC:44086",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1843,6 +1825,14 @@
    "text": "Measure: draw every reading on the model: length, angle, arc and area, not only distances",
    "pr": "SC:44972",
    "wartet": "Offene PRs prüfen · SC:44974",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Measure: pointing at the distance hides the X, Y and Z offsets, and a switch in the tool turns them off",
+   "pr": "SC:44920",
+   "wartet": "Offene PRs prüfen · SC:44922",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4445,9 +4435,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 57,
+     "prozent": 58,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 23:15"
+     "stand": "2026-12-30 23:45"
     }
    }
   },
@@ -4455,9 +4445,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 67,
+     "prozent": 68,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-30 22:52"
+     "stand": "2026-12-30 23:31"
     }
    },
    "anbieter": "OpenAI"
