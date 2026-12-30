@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 14:53",
+ "stand": "30.12.2026, 15:20",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -8,7 +8,7 @@
    "issue": "SX:2385",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 78
+   "prozent": 12
   },
   {
    "thema": "scx, der neue Kernel",
@@ -48,6 +48,15 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Fase bauen, wo die Kante nah am Bogen knickt",
+   "pr": "SX:3441",
+   "issue": "SX:3336",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Unberührte Kanten behalten ihren Namen",
    "pr": "SX:3420",
    "issue": "SX:3373",
@@ -66,12 +75,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP: Sweep mit Profil in gedrehter Ebene schreiben",
-   "pr": "SX:3392",
-   "issue": "SX:705",
+   "text": "Part 21: Verweise in mitgegebene Dateien auflösen",
+   "pr": "SX:3435",
+   "issue": "SX:931",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 5
   },
   {
    "thema": "scx, der neue Kernel",
@@ -193,11 +202,11 @@
   {
    "thema": "Inspect",
    "text": "Engineering Review: Ansicht und Schnitt beim Vergleichen behalten",
-   "pr": "",
+   "pr": "SC:44838",
    "issue": "SC:36650",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 10
   },
   {
    "thema": "Inspect",
@@ -206,7 +215,7 @@
    "issue": "SC:38920",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 78
+   "prozent": 94
   },
   {
    "thema": "Inspect",
@@ -215,7 +224,7 @@
    "issue": "SC:39287",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 90
   },
   {
    "thema": "Inspect",
@@ -269,7 +278,7 @@
    "issue": "SC:44734",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 89
+   "prozent": 93
   },
   {
    "thema": "Inspect",
@@ -351,6 +360,15 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
+   "text": "Dünne Extrusion bleibt auf ihrem Profil",
+   "pr": "SC:44881",
+   "issue": "SC:44879",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
   },
   {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
@@ -657,33 +675,17 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Fase bauen, wo die Kante nah am Bogen knickt",
-   "pr": "SX:3336",
-   "wartet": "Beginnt nach #3242",
+   "text": "Rohr entlang einer Leitkurve auf der Oberseite",
+   "pr": "SX:3438",
+   "wartet": "Beginnt nach #2672",
    "wer": "Claude",
    "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP · Scheibe entlang Ellipse und Spline",
-   "pr": "SX:1024",
-   "wartet": "Beginnt nach #2996",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Platzierungen aus einer zweiten Datei",
-   "pr": "SX:931",
-   "wartet": "Beginnt nach #932",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Robustheit · Neun vereinbarte Prüffälle",
-   "pr": "SX:704",
-   "wartet": "Beginnt nach #2628",
+   "text": "Hohlschale, wo ein Teil der Fase verschwindet",
+   "pr": "SX:3439",
+   "wartet": "Beginnt nach #704",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -841,6 +843,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "STEP import: sweep a disk along an elliptical or free-form directrix with a checked geometric bound",
+   "pr": "SX:1024",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "STEP: preserve curved triangles and test their boundaries against E4 hybrid faces",
    "pr": "SX:940",
    "wartet": "Freigabe und Belegung prüfen",
@@ -860,6 +870,22 @@
    "text": "STEP export: keep free curves and construction items separate from part bodies and PMI",
    "pr": "SX:933",
    "wartet": "Offene PRs prüfen · SX:3306",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Write solids by construction to STEP as an option, beside the exact body",
+   "pr": "SX:705",
+   "wartet": "Offene PRs prüfen · SX:3304, SX:3392",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Track SCX robustness across solid modeling, surface checks, meshing and CAD exchange",
+   "pr": "SX:704",
+   "wartet": "Teilaufgaben und Abschluss prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2137,6 +2163,14 @@
   },
   {
    "thema": "3D-Kurven und Flächen",
+   "text": "Rippe in verschobener Komponente am richtigen Ort",
+   "pr": "SC:44880",
+   "wartet": "Beginnt nach #36619",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
    "text": "Sketch: a distance at its shortest leaves the point up to 1e-4 mm off",
    "pr": "SC:44849",
    "wartet": "Freigabe und Belegung prüfen",
@@ -2577,6 +2611,14 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Kein Undo-Schritt ohne Änderung",
+   "pr": "SC:44885",
+   "wartet": "An Codex übergeben",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Englische Schreibregeln abgleichen",
    "pr": "SC:41408",
    "wartet": "Entscheidung der Maintainer",
@@ -2868,14 +2910,6 @@
    "text": "Engineering Review: keep large supplier files responsive during import, analysis and review",
    "pr": "SC:36651",
    "wartet": "Offene PRs prüfen · SC:44711",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Engineering Review und Maschinenelemente",
-   "text": "Section Analysis: walk the cut through the model step by step (#36650)",
-   "pr": "SC:44838",
-   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4056,9 +4090,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 46,
+     "prozent": 48,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-30 14:25"
+     "stand": "2026-12-30 15:08"
     }
    },
    "anbieter": "OpenAI"
