@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 19:49",
+ "stand": "30.12.2026, 20:17",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -102,48 +102,12 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "Exchange snapshot: let analysis tools tell which welds and cable routes a design contains",
-   "pr": "",
-   "issue": "SC:37879",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 91
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "Beschädigte STEP-Datei: sagen, was fehlt",
    "pr": "SC:44945",
    "issue": "SC:39295",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "MBE: deliver a revisioned product package and reconcile inspection results after an engineering change",
-   "pr": "",
-   "issue": "SC:42358",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 99
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Vorprüfung · Maßgleichungen und ihre expliziten Referenzen",
-   "pr": "",
-   "issue": "SC:42361",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 99
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP E4: preserve task branches and operation dependencies without executing them",
-   "pr": "",
-   "issue": "SC:42369",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 90
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -206,7 +170,7 @@
    "issue": "SC:39281",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 95
   },
   {
    "thema": "Inspect",
@@ -435,24 +399,6 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
-   "text": "Rib: freie Richtung über einem kleinen Loch",
-   "pr": "SC:44760",
-   "issue": "SC:44749",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Rib: symmetrische Wand an einer Seitenfläche",
-   "pr": "SC:44761",
-   "issue": "SC:44750",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
    "text": "Paste New: copy a component with a rib that runs in its sketch plane (#45002)",
    "pr": "SC:45003",
    "issue": "SC:45002",
@@ -606,15 +552,6 @@
   },
   {
    "thema": "Reverse Engineering",
-   "text": "Archivabgleich · Modellierung, 3D-Kurven und Reverse Engineering",
-   "pr": "",
-   "issue": "",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 98
-  },
-  {
-   "thema": "Reverse Engineering",
    "text": "Punktwolke: Punktgrenze vor dem Einfügen wählen",
    "pr": "SC:44773",
    "issue": "SC:44724",
@@ -760,6 +697,22 @@
    "text": "Dringend · Case Lab, Fälle mit gleichem Namen trennen",
    "pr": "SX:1482",
    "wartet": "Fremdes Issue, nach den eigenen scx-Issues. Erst claimen und Zuteilung abwarten",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Loft: Rohr an kleiner Ecke, wenn die Leitkurve herumläuft",
+   "pr": "SX:3572",
+   "wartet": "2672",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Runde mit mittlerem Radius neben runder Wand",
+   "pr": "SX:3573",
+   "wartet": "610",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -1325,6 +1278,14 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
+   "text": "Maßgleichungen und Referenzen",
+   "pr": "SC:42361",
+   "wartet": "Anfrage an Maintainer gestellt. Vor Draft Freigabe prüfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
    "text": "Materialverbindungen je Einbauposition",
    "pr": "SC:42362",
    "wartet": "Anfrage an Maintainer gestellt. Vor Draft Freigabe prüfen",
@@ -1357,6 +1318,14 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
+   "text": "Prüfbericht über Lieferrevisionen hinweg zuordnen",
+   "pr": "SC:42358",
+   "wartet": "Zustimmung zur neuen Funktion, QIF-Entscheidung #36631",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
    "text": "STEP · wiederholte Platzierungen beim Erstimport",
    "pr": "SC:36921",
    "wartet": "Dateiformat und Rundung nach #38438 klären · #43861 betrifft nur das Wiederöffnen",
@@ -1384,6 +1353,14 @@
    "text": "JT-Export",
    "pr": "SC:39235",
    "wartet": "Lizenz und Plugin für #36648 klären · SCX #432 bleibt blockiert",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Schweißnähte im Analysemodell",
+   "pr": "SC:37879",
+   "wartet": "Freigabe für optionales Nahtinventar angefragt",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -1512,6 +1489,14 @@
    "text": "STEP PMI: keep structured note tables and the scope of a default tolerance through editing",
    "pr": "SC:42370",
    "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP E4: preserve task branches and operation dependencies without executing them",
+   "pr": "SC:42369",
+   "wartet": "Offene PRs prüfen · SC:44860",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2429,9 +2414,33 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rib: Wand läuft durch ein kleines Loch zum Körper dahinter",
+   "pr": "SC:45094",
+   "wartet": "Entwürfe zuerst",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
    "text": "Paste New refuses a component with a rib that runs in its sketch plane: \"copy geometry differs\"",
    "pr": "SC:45002",
    "wartet": "Offene PRs prüfen · SC:45003",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rib: a symmetric wall rises half its thickness past its line when the line touches a side face",
+   "pr": "SC:44750",
+   "wartet": "Offene PRs prüfen · SC:44761",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rib: a wall in a chosen direction fails over a small hole in its support, with Normal it builds",
+   "pr": "SC:44749",
+   "wartet": "Offene PRs prüfen · SC:44760",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2695,7 +2704,7 @@
    "thema": "Späte Änderungen und Baugruppen",
    "text": "Timeline: show a broken face or edge pick in the last state where it worked",
    "pr": "SC:43281",
-   "wartet": "Offene PRs prüfen · SC:43306",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2727,7 +2736,7 @@
    "thema": "Späte Änderungen und Baugruppen",
    "text": "After an edit: list every lost face and edge, and replace one in all features at once",
    "pr": "SC:39270",
-   "wartet": "Offene PRs prüfen · SC:43306, SC:43307",
+   "wartet": "Offene PRs prüfen · SC:43307",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4282,9 +4291,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 51,
+     "prozent": 52,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 19:47"
+     "stand": "2026-12-30 20:15"
     }
    }
   },
@@ -4292,9 +4301,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 58,
+     "prozent": 60,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-30 19:20"
+     "stand": "2026-12-30 20:12"
     }
    },
    "anbieter": "OpenAI"
