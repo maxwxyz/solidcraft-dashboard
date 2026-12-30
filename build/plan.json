@@ -1,15 +1,6 @@
 {
- "stand": "30.12.2026, 20:45",
+ "stand": "30.12.2026, 21:03",
  "laeuft": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Splitting a body beside a closed hollow that holds a loose ball is refused",
-   "pr": "",
-   "issue": "SX:2716",
-   "wer": "Codex",
-   "wo": "offen",
-   "prozent": 5
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Fase am Lochrand neben gerundeter Ecke",
@@ -579,15 +570,71 @@
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
-   "text": "geometry.open: transfer an analysis setup to a similar part using a reviewed face map",
+   "text": "Recherche · Analytische Vorabschätzung und Ergebnisprüfung",
    "pr": "",
-   "issue": "FC:1878",
+   "issue": "FC:1792",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 95
+   "prozent": 12
   }
  ],
  "warteschlange": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vorrang · Rauheit und Härte",
+   "pr": "SX:938",
+   "wartet": "Veröffentlichte Referenzdatei fehlt",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vorrang · Loft: Rohr an kleiner Ecke, wenn die Leitkurve herumläuft",
+   "pr": "SX:3572",
+   "wartet": "Übergeben, baut auf 2672 auf",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vorrang · Runde mit mittlerem Radius neben runder Wand",
+   "pr": "SX:3573",
+   "wartet": "Übergeben, Abstimmung mit 610",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vorrang · Rundung am Loch neben der Kuppe einer Lappenwand",
+   "pr": "SX:3575",
+   "wartet": "Übergeben 30.12.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vorrang · STEP: Test für eine ganze Stufenbohrung nach dem Import",
+   "pr": "SX:3485",
+   "wartet": "Übergeben 30.12.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vorrang · STEP: Körper aus exakten und vernetzten Flächen",
+   "pr": "SX:940",
+   "wartet": "Entscheidung in scx zu Netzkörpern",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Publications und benannte Schnittstellen",
+   "text": "Vorrang · Insert Derived: ausgewählte Geometrie verknüpft übernehmen",
+   "pr": "SC:44409",
+   "wartet": "Nach 44937",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
   {
    "thema": "Fieldcraft · CAE und CAx",
    "text": "Vorrang · Ergebnisse · Minuszeichen nur in der Anzeige",
@@ -613,10 +660,58 @@
    "wo": "Cloud"
   },
   {
-   "thema": "scx, der neue Kernel",
-   "text": "Rauheit und Härte",
-   "pr": "SX:938",
-   "wartet": "Öffentliche Referenzdatei und unabhängiger Leser fehlen",
+   "thema": "PMI und Zeichnungen",
+   "text": "Vorrang · PMI: Angaben stapeln, Hinweislinien knicken",
+   "pr": "SC:36559",
+   "wartet": "Nach 44981",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Vorrang · PMI: Bezüge und Toleranzen aus der Funktion vorschlagen",
+   "pr": "SC:36625",
+   "wartet": "Nach 42075 und 44967",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Vorrang · PMI: Prüftabelle für jede Angabe",
+   "pr": "SC:36555",
+   "wartet": "Nach 44980",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Vorrang · Regelliste je Norm und JIS als Auswahl",
+   "pr": "SC:36548",
+   "wartet": "44626, 44979",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Vorrang · PMI: Toleranzzonen an Bohrungen, Kugeln, Profilen und Freiformflächen zeigen",
+   "pr": "SC:36626",
+   "wartet": "Nach den bisherigen Aufträgen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Vorrang · PMI: Lochmuster, gemeinsame Zonen und mehrzeilige Rahmen",
+   "pr": "SC:36552",
+   "wartet": "Nach 36626, Bezugssysteme aus 42913",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Vorrang · PMI: Toleranz an Mittelebene und Kugelmittelpunkt",
+   "pr": "SC:44968",
+   "wartet": "Nach 44625 und 44826",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -625,7 +720,7 @@
    "text": "QIF · Pläne, Messmittel und Auswertung",
    "pr": "SX:941",
    "wartet": "Nächster eigenständiger Schritt ist #2549",
-   "wer": "Claude",
+   "wer": "Codex",
    "wo": "Cloud"
   },
   {
@@ -633,7 +728,7 @@
    "text": "Auflösungsgrenze beim Neigen einer Fläche",
    "pr": "SX:741",
    "wartet": "Grenzfälle in #2550, zusammen mit der Korrektur der direkten Bearbeitung bei Brett.",
-   "wer": "Claude",
+   "wer": "Codex",
    "wo": "Cloud"
   },
   {
@@ -641,7 +736,7 @@
    "text": "STEP · Farbe einer Bohrung und Position gemeinsam prüfen",
    "pr": "SX:935",
    "wartet": "Freigegeben sobald #2420 und #2465 integriert sind",
-   "wer": "Claude",
+   "wer": "Codex",
    "wo": "Cloud"
   },
   {
@@ -649,7 +744,7 @@
    "text": "Versetzte Dichtnut · Leistung",
    "pr": "SX:2385",
    "wartet": "#2460 integriert, wartet auf #2389 und Bretts Signal",
-   "wer": "Claude",
+   "wer": "Codex",
    "wo": "Cloud"
   },
   {
@@ -698,38 +793,6 @@
    "pr": "SX:1482",
    "wartet": "Fremdes Issue, nach den eigenen scx-Issues. Erst claimen und Zuteilung abwarten",
    "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Loft: Rohr an kleiner Ecke, wenn die Leitkurve herumläuft",
-   "pr": "SX:3572",
-   "wartet": "2672",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Runde mit mittlerem Radius neben runder Wand",
-   "pr": "SX:3573",
-   "wartet": "610",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Rundung am Loch neben der Kuppe einer Lappenwand",
-   "pr": "SX:3575",
-   "wartet": "Entwürfe",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP tests: move or heal a complete counterbored hole after reimport",
-   "pr": "SX:3485",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
    "wo": "Cloud"
   },
   {
@@ -846,14 +909,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP: preserve curved triangles and test their boundaries against E4 hybrid faces",
-   "pr": "SX:940",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "STEP: retain and evaluate locally refined splines without flattening the refinement",
    "pr": "SX:939",
    "wartet": "Offene PRs prüfen · SX:3421",
@@ -926,30 +981,6 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "PMI: Angaben stapeln, Hinweislinien knicken",
-   "pr": "SC:36559",
-   "wartet": "Nach 44981",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI: Bezüge und Toleranzen aus der Funktion vorschlagen",
-   "pr": "SC:36625",
-   "wartet": "Nach 42075 und 44967",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI: Prüftabelle für jede Angabe",
-   "pr": "SC:36555",
-   "wartet": "Nach 44980",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
    "text": "Prüfmittelhistorie",
    "pr": "SC:42896",
    "wartet": "QIF-Grundlage und Freigabe für #36631 abwarten",
@@ -998,14 +1029,6 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "PMI: Toleranzzonen für Zylinder, Profile und Muster",
-   "pr": "SC:36626",
-   "wartet": "Nach den Entwürfen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
    "text": "PMI: arrange annotations so they don't overlap, on a plane or in a saved view",
    "pr": "SC:44981",
    "wartet": "Offene PRs prüfen · SC:44986",
@@ -1017,14 +1040,6 @@
    "text": "PMI: selecting an annotation lights its faces and datums on the model, and selecting a face lights its annotations",
    "pr": "SC:44980",
    "wartet": "Offene PRs prüfen · SC:44984",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI: put a 3D tolerance on a slot's middle plane or a sphere's centre",
-   "pr": "SC:44968",
-   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1190,14 +1205,6 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "PMI: Control hole patterns and profiles with linked tolerance zones and multi-row frames",
-   "pr": "SC:36552",
-   "wartet": "Offene PRs prüfen · SC:40681, SC:40943, SC:44826",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
    "text": "PMI: Define datum targets, common datums and reusable ordered datum systems on the model",
    "pr": "SC:36551",
    "wartet": "Offene PRs prüfen · SC:42913",
@@ -1209,14 +1216,6 @@
    "text": "PMI: Select a whole bore, axis, slot or pattern as the feature a 3D tolerance controls",
    "pr": "SC:36549",
    "wartet": "Offene PRs prüfen · SC:44625, SC:44826",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI: Keep unit-based ISO GPS and ASME defaults and add a JIS option for model annotations",
-   "pr": "SC:36548",
-   "wartet": "Offene PRs prüfen · SC:39564, SC:44626, SC:44979",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1729,7 +1728,7 @@
    "text": "Gespeicherte Baugruppen vergleichen",
    "pr": "SC:36510",
    "wartet": "Freigabe des Strukturvergleichs und #37339 abwarten.",
-   "wer": "Claude",
+   "wer": "Codex",
    "wo": "Cloud"
   },
   {
@@ -1806,17 +1805,17 @@
   },
   {
    "thema": "Inspect",
-   "text": "Section Analysis: jeder Schnitt mit eigenem Namen",
-   "pr": "SC:45043",
-   "wartet": "Nach den Entwürfen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
    "text": "Inspect: keep a decision on one machining warning and flag it when the part or shop rule changes",
    "pr": "SC:45085",
    "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Section Analysis: two cuts can both be called \"Section 1\" in the Browser",
+   "pr": "SC:45043",
+   "wartet": "Offene PRs prüfen · SC:45111",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2622,19 +2621,19 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Snapshot: durchsichtige Flächen zeichnen",
-   "pr": "SC:45042",
+   "text": "Paste New: keine doppelten Teile im Muster",
+   "pr": "SC:45064",
    "wartet": "Nach den Entwürfen",
    "wer": "Claude",
    "wo": "Cloud"
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Paste New: keine doppelten Teile im Muster",
-   "pr": "SC:45064",
-   "wartet": "Nach den Entwürfen",
-   "wer": "Claude",
-   "wo": "Cloud"
+   "text": "Snapshot: a part whose faces are transparent is drawn solid",
+   "pr": "SC:45042",
+   "wartet": "Offene PRs prüfen · SC:45110",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -2787,14 +2786,6 @@
    "wartet": "Offene PRs prüfen · SC:44148",
    "wer": "offen",
    "wo": "offen"
-  },
-  {
-   "thema": "Publications und benannte Schnittstellen",
-   "text": "Insert Derived: ausgewählte Geometrie verknüpft übernehmen",
-   "pr": "SC:44409",
-   "wartet": "Nach 44937",
-   "wer": "Claude",
-   "wo": "Cloud"
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -3502,11 +3493,11 @@
   },
   {
    "thema": "Skizze",
-   "text": "Skizze: Ebene ohne Ursprung liegt richtig",
+   "text": "Sketch: a plane given without an origin lands at the moved component's origin, not the world's",
    "pr": "SC:45065",
-   "wartet": "Nach den Entwürfen",
-   "wer": "Claude",
-   "wo": "Cloud"
+   "wartet": "Offene PRs prüfen · SC:45095",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Skizze",
@@ -4182,6 +4173,14 @@
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
+   "text": "geometry.open: transfer an analysis setup to a similar part using a reviewed face map",
+   "pr": "FC:1878",
+   "wartet": "Offene PRs prüfen · FC:2135",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
    "text": "study: sample uncertain inputs reproducibly and report uncertainty in the failure rate",
    "pr": "FC:1877",
    "wartet": "Offene PRs prüfen · FC:2134",
@@ -4201,14 +4200,6 @@
    "text": "model.boundary_condition: a one-sided support that blocks one direction and lets the part lift off in the other",
    "pr": "FC:1849",
    "wartet": "Offene PRs prüfen · FC:1863",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "From a solved model to a decision: what is missing for everyday strength checks, and a suggested order (tracking)",
-   "pr": "FC:1792",
-   "wartet": "Offene PRs prüfen · FC:2035, FC:2036, FC:2067, FC:2068",
    "wer": "offen",
    "wo": "offen"
   },
