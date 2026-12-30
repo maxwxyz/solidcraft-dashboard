@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 00:47",
+ "stand": "30.12.2026, 01:16",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -80,7 +80,7 @@
    "issue": "SX:1483",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 92
   },
   {
    "thema": "scx, der neue Kernel",
@@ -98,16 +98,25 @@
    "issue": "SX:2599",
    "wer": "Claude",
    "wo": "Cloud",
+   "prozent": 92
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Rohrfuß-Rundung über die Naht der Scheibe",
+   "pr": "",
+   "issue": "SX:2621",
+   "wer": "Claude",
+   "wo": "Cloud",
    "prozent": 0
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Pumpengehäuse mit Fußrundung am Rohr aushöhlen",
-   "pr": "SX:2577",
-   "issue": "SX:907",
+   "text": "Hülle nach außen: Rohr über den runden Rand",
+   "pr": "",
+   "issue": "SX:2622",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 88
+   "prozent": 0
   },
   {
    "thema": "scx, der neue Kernel",
@@ -219,6 +228,15 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rib aus Punkt und Richtung, ohne Skizze",
+   "pr": "SC:44357",
+   "issue": "SC:36498",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
    "text": "Rippe · Dicke am Wandfuß",
    "pr": "SC:44053",
    "issue": "SC:36517",
@@ -240,15 +258,6 @@
    "text": "Tasche gegenüber einer Sackbohrung hält die Wanddicke",
    "pr": "SC:44292",
    "issue": "SC:37693",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Grundkörper: Größe aus einem Parameter ziehen",
-   "pr": "SC:44207",
-   "issue": "SC:41195",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -339,15 +348,6 @@
    "text": "Extrude: pull the start offset, the wall thickness and the taper of both sides in the model (#41270)",
    "pr": "SC:44047",
    "issue": "SC:41270",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Scale: pull a grip on the box round the bodies to change the factor (#41269)",
-   "pr": "SC:44048",
-   "issue": "SC:41269",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -848,22 +848,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "scx-offset: An outward shell is built wrong where the pipe's outer wall reaches the disc's rounded rim",
-   "pr": "SX:2622",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "scx-blend: A pipe's foot round is refused where the seam of the disc runs through it",
-   "pr": "SX:2621",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Rounding two rims that touch in one point takes too much away without a warning",
    "pr": "SX:2585",
    "wartet": "Offene PRs prüfen · SX:2596",
@@ -1296,14 +1280,6 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP Edition 2 · Abbildungen der Exportauswahl sichern",
-   "pr": "SC:41646",
-   "wartet": "Freigegeben, Integration bei den Maintainern.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "AP242 · Anwendbarkeit der Hüllbedingung R27 prüfen",
    "pr": "SC:42353",
    "wartet": "Frei zugänglicher Primärbeleg zu Geltungsbereich und Ausnahmen fehlt",
@@ -1586,7 +1562,7 @@
    "thema": "STEP AP242 und Austausch",
    "text": "STEP export: offer AP242 Edition 2 for a receiver that requires the 2020 schema",
    "pr": "SC:41641",
-   "wartet": "Offene PRs prüfen · SC:41646",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1994,7 +1970,7 @@
    "thema": "Inspect",
    "text": "Interference: with one part selected the window says \"no interference\" although nothing was checked, and a group can't be checked against another",
    "pr": "SC:39277",
-   "wartet": "Offene PRs prüfen · SC:39311",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2496,14 +2472,6 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
-   "text": "Rib could start from a point and direction without a separate sketch",
-   "pr": "SC:36498",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
    "text": "Web could use curves from several sketches in one feature",
    "pr": "SC:36495",
    "wartet": "Freigabe und Belegung prüfen",
@@ -2787,6 +2755,14 @@
    "text": "Drag every size of a 3D tool in the model: which tool has a handle, which one still needs it",
    "pr": "SC:41259",
    "wartet": "Offene PRs prüfen · SC:44048, SC:44057",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Pull a Box, Cylinder or other base shape to size with arrows in the model",
+   "pr": "SC:41195",
+   "wartet": "Offene PRs prüfen · SC:41203, SC:44207",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3379,14 +3355,6 @@
    "text": "Web app: after a crash only one of several unsaved designs can be recovered, unless \"Keep unsaved work in this browser\" is on",
    "pr": "SC:39401",
    "wartet": "Offene PRs prüfen · SC:39774",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Fehler aus der Code-Prüfung",
-   "text": "Export during \"rebuilding\" says \"Exported\" before a file exists, and its warnings are lost",
-   "pr": "SC:39400",
-   "wartet": "Offene PRs prüfen · SC:39517",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4149,9 +4117,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 17,
+     "prozent": 18,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 00:45"
+     "stand": "2026-12-30 01:15"
     }
    }
   },
