@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 03:47",
+ "stand": "30.12.2026, 04:15",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -44,16 +44,7 @@
    "issue": "SX:1402",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Lofts mit verschieden beginnenden Kreisen und geteilter Seite",
-   "pr": "SX:2598",
-   "issue": "SX:1477",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 92
+   "prozent": 95
   },
   {
    "thema": "scx, der neue Kernel",
@@ -102,6 +93,15 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Shell eines Sechskantstabs mit geteilten Seiten",
+   "pr": "SX:2975",
+   "issue": "SX:2712",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Shell mit gerundetem Fuß am Aufsatz",
    "pr": "SX:2919",
    "issue": "SX:2736",
@@ -116,6 +116,15 @@
    "issue": "SC:36626",
    "wer": "Claude",
    "wo": "Intel-MacBook",
+   "prozent": 0
+  },
+  {
+   "thema": "Inspect",
+   "text": "Section Analysis: make a sketch of the cut",
+   "pr": "SC:40164",
+   "issue": "SC:17996",
+   "wer": "Claude",
+   "wo": "Cloud",
    "prozent": 0
   },
   {
@@ -135,6 +144,15 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 75
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
+   "text": "Surfaces: an edge can leave a mirror plane squarely, so the mirrored half joins without a line (#40202)",
+   "pr": "SC:44050",
+   "issue": "SC:40202",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
   },
   {
    "thema": "3D-Kurven und Flächen",
@@ -263,6 +281,24 @@
    "prozent": 0
   },
   {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rib and Web: a drafted wall can keep its thickness on the face it stands on (#36517)",
+   "pr": "SC:44053",
+   "issue": "SC:36517",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Extrude: round the ends and the corners of a thin wall, each on its own (#36496)",
+   "pr": "SC:44054",
+   "issue": "SC:36496",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
    "thema": "Späte Änderungen und Baugruppen",
    "text": "Zwei Bewegungen auf einer Uhr prüfen",
    "pr": "SC:44376",
@@ -321,6 +357,15 @@
    "text": "Schrauben folgen Mustern in verlinkten Teilen und auf Pfaden",
    "pr": "SC:44338",
    "issue": "SC:44337",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Boss, Rest, Lip and Snap Fit: pull their diameter, width, thickness and catch in the model (#41267)",
+   "pr": "SC:44046",
+   "issue": "SC:41267",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -1309,14 +1354,6 @@
    "text": "STEP import: a second identifier in the same schema string escapes strict diagnostics",
    "pr": "SC:42351",
    "wartet": "Offene PRs prüfen · SC:42491",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP import: a flatness of 0.02 in becomes 0.0508 mm and is exported at that value",
-   "pr": "SC:42346",
-   "wartet": "Offene PRs prüfen · SC:42434",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3887,9 +3924,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 23,
+     "prozent": 24,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 03:45"
+     "stand": "2026-12-30 04:14"
     }
    }
   },
@@ -3897,9 +3934,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 0,
+     "prozent": 1,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-30 02:55"
+     "stand": "2026-12-30 03:55"
     }
    },
    "anbieter": "OpenAI"
