@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 18:41",
+ "stand": "30.12.2026, 18:45",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -8,16 +8,7 @@
    "issue": "SX:2299",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 20
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "The case lab's edge list can miss an edge, and an arc path is read too loosely",
-   "pr": "",
-   "issue": "SX:2300",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 20
+   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -45,15 +36,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 5
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Hohlschale, wo ein Teil der Fase verschwindet",
-   "pr": "SX:3449",
-   "issue": "SX:3439",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -611,7 +593,7 @@
    "issue": "SC:44949",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 90
   },
   {
    "thema": "Engineering Review und Maschinenelemente",
@@ -794,14 +776,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Dringend · Rundung, wo Würfel und Kugel sich gerade treffen",
-   "pr": "SX:1086",
-   "wartet": "Fremdes Issue, nach den eigenen scx-Issues. Erst claimen und Zuteilung abwarten",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Dringend · Volumen weit vom Ursprung, Mittelfläche mit Rippe",
    "pr": "SX:1378",
    "wartet": "Fremdes Issue, nach den eigenen scx-Issues. Erst claimen und Zuteilung abwarten",
@@ -845,6 +819,14 @@
    "text": "QIF: keep the external document identifier when a study names a measurement report",
    "pr": "SX:3456",
    "wartet": "Offene PRs prüfen · SX:3461",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "A shell of a leaning, rounded and chamfered end is refused where a part of the chamfer has no room inside",
+   "pr": "SX:3439",
+   "wartet": "Offene PRs prüfen · SX:3449",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1154,14 +1136,6 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "PMI on the model: leaders end with the wrong sign, and the datum triangle stands on its tip",
-   "pr": "SC:39544",
-   "wartet": "Offene PRs prüfen · SC:39701",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
    "text": "PMI: Set tolerances on sketch dimensions and feature values while modelling, and carry them to STEP and drawings",
    "pr": "SC:39134",
    "wartet": "Freigabe und Belegung prüfen",
@@ -1236,7 +1210,7 @@
    "thema": "PMI und Zeichnungen",
    "text": "PMI: show actual tolerance-zone boundaries, sections and remaining datum motion",
    "pr": "SC:36626",
-   "wartet": "Offene PRs prüfen · SC:42072",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1564,7 +1538,7 @@
    "thema": "STEP AP242 und Austausch",
    "text": "STEP PMI: keep structured note tables and the scope of a default tolerance through editing",
    "pr": "SC:42370",
-   "wartet": "Offene PRs prüfen · SC:43590",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1842,14 +1816,6 @@
   },
   {
    "thema": "Inspect",
-   "text": "Schnittbox · Integration und Nachweise abgleichen",
-   "pr": "SC:41537",
-   "wartet": "Neuer Konflikt mit main, keine Integrationsfreigabe. #40194 ist integriert. UI-Review offen.",
-   "wer": "Claude",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "Inspect",
    "text": "Änderungslisten auf Zeichnungen prüfen",
    "pr": "SC:40806",
    "wartet": "Konflikt mit main und Entscheidung zu Plugin-Befehlen",
@@ -1997,14 +1963,6 @@
    "text": "Check a body in one step: geometry errors, open edges, tiny edges and faces, each shown in 3D",
    "pr": "SC:39289",
    "wartet": "Offene PRs prüfen · SC:40766, SC:41010, SC:44570",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Section Analysis: cut to a box around selected parts",
-   "pr": "SC:39286",
-   "wartet": "Offene PRs prüfen · SC:41537",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4321,7 +4279,7 @@
     "Woche": {
      "prozent": 48,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 18:37"
+     "stand": "2026-12-30 18:43"
     }
    }
   },
