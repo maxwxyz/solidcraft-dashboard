@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 10:08",
+ "stand": "30.12.2026, 10:11",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -57,9 +57,27 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Breite Fase an kurzer Platte neben einem Bogen",
-   "pr": "SX:3189",
+   "text": "A wide chamfer on a short plate beside an arc cuts off two separate pieces and leaves a faulty body",
+   "pr": "",
    "issue": "SX:3094",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "A standing strip lofted along a rail on its edge tips over in the turn",
+   "pr": "",
+   "issue": "SX:3217",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Fase an geteilter Kante nimmt zu viel weg",
+   "pr": "SX:3248",
+   "issue": "SX:3241",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -156,7 +174,7 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "Kleine FCStd-Prüfdateien für den Vergleich der Einlesewege",
+   "text": "Testdateien für den Kernwechsel, weitere Schritte nach den eigenen scx-Issues",
    "pr": "SC:44669",
    "issue": "SC:42580",
    "wer": "Claude",
@@ -218,15 +236,6 @@
    "prozent": 90
   },
   {
-   "thema": "Inspect",
-   "text": "Inspect: read thickness and overhang at a point",
-   "pr": "SC:44635",
-   "issue": "SC:39290",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
    "thema": "Toleranzrechnung",
    "text": "Tolerance Analysis: define the closing dimension and check both limits of a signed 1D chain",
    "pr": "",
@@ -242,7 +251,7 @@
    "issue": "SC:36606",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 10
   },
   {
    "thema": "3D-Kurven und Flächen",
@@ -300,15 +309,6 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
-   "text": "Web nimmt Kurven aus mehreren Skizzen",
-   "pr": "SC:44413",
-   "issue": "SC:36495",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
    "text": "Dünne Wände auch bei Revolve und Sweep",
    "pr": "SC:44441",
    "issue": "SC:36497",
@@ -350,7 +350,7 @@
    "issue": "SC:37699",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 48
+   "prozent": 60
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -417,6 +417,15 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
+   "text": "Assemblies: screws follow the hole pattern of a linked part or along a path, and Insert Part offers it (#44337)",
+   "pr": "SC:44338",
+   "issue": "SC:44337",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
    "text": "Assemblies: check two parts that move at the same time against each other (#44140)",
    "pr": "SC:44376",
    "issue": "SC:44140",
@@ -440,7 +449,7 @@
    "issue": "SC:39161",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 68
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -507,15 +516,6 @@
   },
   {
    "thema": "Standards",
-   "text": "Standards window: list what new parts are offered first, and open the place where each standard is set (#40774)",
-   "pr": "SC:44271",
-   "issue": "SC:40774",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Standards",
    "text": "Welds: choose the acceptance limits apart from the symbol standard (#40780)",
    "pr": "SC:44417",
    "issue": "SC:40780",
@@ -549,15 +549,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
-  },
-  {
-   "thema": "Reverse Engineering",
-   "text": "Scan to CAD: compare bearing seats on a common axis and preview nominal sizes",
-   "pr": "SC:44530",
-   "issue": "SC:37833",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 25
   },
   {
    "thema": "Transform, Move und Align",
@@ -729,14 +720,6 @@
    "pr": "SX:2565",
    "wartet": "Brett übernimmt den PR und behebt den letzten Fall selbst",
    "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "A standing strip lofted along a rail on its edge tips over in the turn",
-   "pr": "SX:3217",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
    "wo": "Cloud"
   },
   {
@@ -2269,6 +2252,14 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
+   "text": "Web could use curves from several sketches in one feature",
+   "pr": "SC:36495",
+   "wartet": "Offene PRs prüfen · SC:44413",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
    "text": "Rib and Web should allow a different thickness on each side of the sketch",
    "pr": "SC:36493",
    "wartet": "Offene PRs prüfen · SC:36505",
@@ -2296,6 +2287,14 @@
    "text": "Fillet: blend two faces of a solid across an intervening face",
    "pr": "SC:36419",
    "wartet": "Offene PRs prüfen · SC:41205",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Web can use curves from several sketches in one feature (#36495)",
+   "pr": "SC:44413",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3898,7 +3897,7 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 34,
+     "prozent": 35,
      "reset": "2027-01-05 18:00",
      "stand": "2026-12-30 09:44"
     }

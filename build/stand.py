@@ -46,6 +46,13 @@ def zeilen(projektdaten):
     return result
 
 diffs = zeilen(json.load(open('prs.json')))
+# Issues mit Code: Issues, eigene und fremde, zu denen ein eigener PR mit geänderten Zeilen gehört. Leere Claims zählen nicht.
+CODE=set(); ZU=json.load(open('titel.json'))['issues']
+for k,v in json.load(open('prs.json')).items():
+    kz=K.get(k.split('|')[0])
+    for p in v:
+        if kz and p['additions']+p['deletions']: CODE|=set(ZU.get(f"{kz}:{p['number']}",[]))
+EIGEN={f"{K[x['repo']]}:{x['n']}" for x in d['issues']}
 repos=[]
 for r in(SC,SX,FC,CA,PC):
     o=[x for x in d['issues'] if x['repo']==r and x['state']=='open']; p=collections.Counter(prst(x) for x in d['prs'] if x['repo']==r)
@@ -53,7 +60,7 @@ for r in(SC,SX,FC,CA,PC):
     loc = diffs[r]
     groups = ('merged','integriert','offen','geschlossen','alle')
     stats = {'loc_'+g+suffix:loc[g+suffix] for g in groups for suffix in ('','_plus','_minus')}
-    repos.append({**stats,'issues_gesamt':sum(x['repo']==r for x in d['issues']),'repo':r.split('/')[1],'issues':len(o),'mit_pr':L(lambda p:1),'mein_pr':L(lambda p:p['me']),'ohne_pr':len(o)-L(lambda p:1),
+    repos.append({**stats,'mit_code':sum(x[:2]==K[r] for x in CODE),'mit_code_eigen':sum(x[:2]==K[r] for x in CODE&EIGEN),'issues_gesamt':sum(x['repo']==r for x in d['issues']),'repo':r.split('/')[1],'issues':len(o),'mit_pr':L(lambda p:1),'mein_pr':L(lambda p:p['me']),'ohne_pr':len(o)-L(lambda p:1),
       'prs_offen':p['ready']+p['entwurf'],'prs_ready':p['ready'],'prs_entwurf':p['entwurf'],'prs_gelandet':p['gelandet'],'prs_zurueck':p['zurueck']})
 code=[{'label':'thema.py','value':open('thema.py').read(),'type':'code','lang':'python'},{'label':'stand.py','value':open('stand.py').read(),'type':'code','lang':'python'}]
 json.dump({'rows':themen,'meta':code},open('out/themen.json','w'),ensure_ascii=False)

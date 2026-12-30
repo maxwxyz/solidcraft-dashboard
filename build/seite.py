@@ -3,7 +3,7 @@
 import collections, datetime, html, json, os, sys
 ZIEL = os.path.abspath(sys.argv[1]); os.chdir(os.path.dirname(os.path.abspath(__file__)))
 ERLAUBT = {"themen": ("id", "thema", "issues", "fertig", "loest", "teil", "ohne", "prozent_fertig", "prozent_mit_pr", "prs", "prs_offen", "prs_entwurf", "prs_gelandet", "sammel"),
-  "repos": ("repo", "issues", "mit_pr", "mein_pr", "ohne_pr", "prs_offen", "prs_ready", "prs_entwurf", "prs_gelandet", "prs_zurueck", "issues_gesamt") + tuple(
+  "repos": ("repo", "issues", "mit_pr", "mein_pr", "ohne_pr", "prs_offen", "prs_ready", "prs_entwurf", "prs_gelandet", "prs_zurueck", "issues_gesamt", "mit_code", "mit_code_eigen") + tuple(
       "loc_"+g+suffix for g in ("merged","integriert","offen","geschlossen","alle") for suffix in ("","_plus","_minus")), "stand": ("zeit",),
   "prliste": ("id", "nr", "repo", "titel", "status", "thema", "loest", "teil", "prs", "ci", "review", "konflikt", "labels", "erstellt", "push", "kommentar", "kommentar_von", "letzte"),
   "uireview": ("id", "nr", "art", "titel", "autor", "status", "ci", "review", "konflikt", "labels", "erstellt", "push", "kommentar", "kommentar_von", "letzte"),

@@ -13,9 +13,11 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font:14px/1.5 -ap
 .sb p{margin:0}
 .sb-lead{margin-top:var(--cds-gap-xs)!important}
 .sb-mut{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
-.sb-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(122px,1fr));gap:var(--cds-gap-md)}
+.sb-kpis{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:var(--cds-gap-md)}
+@media(max-width:1300px){.sb-kpis{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:620px){.sb-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .sb-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
-#kpi-issues b,#kpi-offen b{font-size:clamp(20px,2.1vw,26px);white-space:nowrap}
+#kpi-offen b{font-size:clamp(20px,2.1vw,26px);white-space:nowrap}
 .sb-diff td,.sb-diff th{white-space:nowrap}
 .sb-diff tfoot{font-weight:600;border-top:var(--cds-border)}
 .sb-diff .plus{color:var(--color-ok)}
@@ -101,7 +103,9 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font:14px/1.5 -ap
   </header>
 
   <section class="sb-kpis" aria-label="Kennzahlen">
-    <div class="sb-card sb-kpi" id="kpi-issues" data-embeddable><b data-draw="k-issues" data-source="gesamt" data-field="issues" data-row="0">—</b><span>Issues von maxwxyz, offen / alle</span></div>
+    <div class="sb-card sb-kpi" id="kpi-alle" data-embeddable><b data-draw="k-alle" data-source="gesamt" data-field="issues_gesamt" data-row="0">—</b><span>Issues von maxwxyz gesamt</span></div>
+    <div class="sb-card sb-kpi" id="kpi-code" data-embeddable><b data-draw="k-code" data-source="gesamt" data-field="mit_code" data-row="0">—</b><span>Issues mit Code von maxwxyz, davon <span data-draw="k-codeeigen" data-source="gesamt" data-field="mit_code_eigen" data-row="0">—</span> eigene</span></div>
+    <div class="sb-card sb-kpi" id="kpi-issues" data-embeddable><b data-draw="k-issues" data-source="gesamt" data-field="issues" data-row="0">—</b><span>Offene Issues von maxwxyz</span></div>
     <div class="sb-card sb-kpi" id="kpi-mitpr" data-embeddable><b data-draw="k-mitpr" data-source="gesamt" data-field="mit_pr" data-row="0">—</b><span>davon mit PR</span></div>
     <div class="sb-card sb-kpi" id="kpi-meinpr" data-embeddable><b data-draw="k-meinpr" data-source="gesamt" data-field="mein_pr" data-row="0">—</b><span>davon mit eigenem PR</span></div>
     <div class="sb-card sb-kpi" id="kpi-offen" data-embeddable><b data-draw="k-offen" data-source="gesamt" data-field="prs_offen" data-row="0">—</b><span>PRs von maxwxyz, offen / alle</span></div>
@@ -126,7 +130,7 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font:14px/1.5 -ap
     <h2 id="repos">Issues und PRs je Repo</h2>
     <div class="sb-card sb-scroll">
       <table data-source="repos" data-row-key="repo">
-        <thead><tr><th data-field="repo">Repo</th><th class="sb-r" data-field="issues">Offen / gesamt</th><th class="sb-r" data-field="mit_pr">mit PR</th><th class="sb-r" data-field="mein_pr">mit eigenem PR</th><th class="sb-r" data-field="ohne_pr">ohne PR</th><th class="sb-r" data-field="prs_offen">Offene PRs</th><th class="sb-r" data-field="prs_ready">Ready</th><th class="sb-r" data-field="prs_entwurf">Entwurf</th><th class="sb-r" data-field="prs_gelandet">gelandet</th><th class="sb-r" data-field="prs_zurueck">zurückgezogen</th></tr></thead>
+        <thead><tr><th data-field="repo">Repo</th><th class="sb-r" data-field="issues">Offen / gesamt</th><th class="sb-r" data-field="mit_code">mit eigenem Code</th><th class="sb-r" data-field="mit_pr">mit PR</th><th class="sb-r" data-field="mein_pr">mit eigenem PR</th><th class="sb-r" data-field="ohne_pr">ohne PR</th><th class="sb-r" data-field="prs_offen">Offene PRs</th><th class="sb-r" data-field="prs_ready">Ready</th><th class="sb-r" data-field="prs_entwurf">Entwurf</th><th class="sb-r" data-field="prs_gelandet">gelandet</th><th class="sb-r" data-field="prs_zurueck">zurückgezogen</th></tr></thead>
         <tbody data-draw="t-repos"></tbody>
       </table>
     </div>
@@ -191,10 +195,10 @@ const url=x=>{const [r,n]=x.split(':'),e=eintrag(x);return REPO[r]&&/^\d+$/.test
 const verweis=(x,text)=>{const u=url(x);if(!u)return document.createTextNode(text);const a=el('a',null,text);a.href=u;a.target='_blank';a.rel='noopener';return a};
 const links=(box,s)=>{String(s||'').split(' ').filter(Boolean).forEach((x,i)=>{const [r,n]=x.split(':');if(!REPO[r]||!/^\d+$/.test(n))return;
   if(i)box.append(', ');const a=document.createElement('a');a.href=`https://github.com/${REPO[r][0]}/issues/${n}`;a.target='_blank';a.rel='noopener';a.textContent=REPO[r][1]+n;merke(a,x);box.append(a)})};
-dash.calc('gesamt',{inputs:['repos'],title:'Summen über alle Repos',description:'Zeilen der Repo-Tabelle addiert.',fn:(repos)=>{const s=k=>repos.reduce((a,r)=>a+Number(r[k]),0);return [{issues:s('issues'),issues_gesamt:s('issues_gesamt'),mit_pr:s('mit_pr'),mein_pr:s('mein_pr'),prs_offen:s('prs_offen'),prs_entwurf:s('prs_entwurf'),prs_gelandet:s('prs_gelandet'),prs_gesamt:s('prs_offen')+s('prs_gelandet')+s('prs_zurueck')}]}});
+dash.calc('gesamt',{inputs:['repos'],title:'Summen über alle Repos',description:'Zeilen der Repo-Tabelle addiert.',fn:(repos)=>{const s=k=>repos.reduce((a,r)=>a+Number(r[k]),0);return [{issues:s('issues'),issues_gesamt:s('issues_gesamt'),mit_code:s('mit_code'),mit_code_eigen:s('mit_code_eigen'),mit_pr:s('mit_pr'),mein_pr:s('mein_pr'),prs_offen:s('prs_offen'),prs_entwurf:s('prs_entwurf'),prs_gelandet:s('prs_gelandet'),prs_gesamt:s('prs_offen')+s('prs_gelandet')+s('prs_zurueck')}]}});
 const one=(name,id,f,s='')=>dash.draw(name,e=>{const d=ok(id);e.textContent=d&&d[0]?d[0][f]+s:'—'});
 const ratio=r=>r.issues+' / '+r.issues_gesamt;
-dash.draw('k-issues',e=>{const d=ok('gesamt');e.textContent=d?ratio(d[0]):'—'});
+one('k-alle','gesamt','issues_gesamt');one('k-code','gesamt','mit_code');one('k-codeeigen','gesamt','mit_code_eigen');one('k-issues','gesamt','issues');
 one('k-mitpr','gesamt','mit_pr');one('k-meinpr','gesamt','mein_pr');dash.draw('k-offen',e=>{const d=ok('gesamt');e.textContent=d?d[0].prs_offen+' / '+d[0].prs_gesamt:'—'});one('k-gelandet','gesamt','prs_gelandet');
 dash.draw('zeit',e=>{const d=ok('stand');if(!d){e.textContent='—';return}const m=/^(\d+)-(\d+)-(\d+) (.*)$/.exec(d[0].zeit);e.textContent=m?`${m[3]}.${m[2]}.${m[1]}, ${m[4]} Uhr`:d[0].zeit});
 let offen=null;
@@ -238,7 +242,7 @@ dash.draw('karten',e=>{const d=ok('themen'),s=ok('sitzungen')||[];e.replaceChild
     if(l.length){a.append('Läuft: ');links(a,l.map(x=>x.pr).filter(Boolean).join(' '));if(l.some(x=>!x.pr))a.append(l.some(x=>x.pr)?' und ein Testlauf':'ein Testlauf')}else a.hidden=true;
     f.append(a);c.append(f);e.append(c);if(offen&&offen.t===t.id){const s=S.find(x=>x[0]===offen.f);if(s)zeige(s[0],s[2])}})});
 const table=(name,id,row)=>dash.draw(name,e=>{const d=ok(id);e.replaceChildren();if(d)d.forEach(r=>{const tr=el('tr');row(r).forEach(td=>tr.append(td));e.append(tr)})});
-table('t-repos','repos',r=>['repo','issues','mit_pr','mein_pr','ohne_pr','prs_offen','prs_ready','prs_entwurf','prs_gelandet','prs_zurueck'].map((k,i)=>el('td',i?'sb-r':'sb-nw',k==='issues'?ratio(r):r[k])));
+table('t-repos','repos',r=>['repo','issues','mit_code','mit_pr','mein_pr','ohne_pr','prs_offen','prs_ready','prs_entwurf','prs_gelandet','prs_zurueck'].map((k,i)=>el('td',i?'sb-r':'sb-nw',k==='issues'?ratio(r):r[k])));
 const diffKeys=['merged','integriert','offen','geschlossen','alle'];
 const deZahl=new Intl.NumberFormat('de-DE');
 function diffRow(r){
