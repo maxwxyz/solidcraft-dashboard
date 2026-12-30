@@ -48,7 +48,10 @@ if fehlt:
     g={}
     for x in fehlt: g.setdefault(x[:2],[]).append(x[3:])
     q='{'+' '.join(f'{k}:repository(owner:"{R[k].split("/")[0]}",name:"{R[k].split("/")[1]}"){{'+' '.join(f'n{n}:issueOrPullRequest(number:{n}){{__typename ... on Issue{{title state stateReason}} ... on PullRequest{{title state isDraft}}}}' for n in v)+'}' for k,v in g.items())+'}'
-    a=json.loads(subprocess.run(['gh','api','graphql','-f','query='+q],capture_output=True,text=True).stdout or '{}').get('data') or {}
+    for warte in (0,15,30):      # GitHub meldet das Limit manchmal kurz zu früh
+        import time; time.sleep(warte)
+        a=json.loads(subprocess.run(['gh','api','graphql','-f','query='+q],capture_output=True,text=True).stdout or '{}').get('data') or {}
+        if a: break
     if not a: sys.exit('ERR Titel nicht geholt')
     for k,v in a.items():
         for n,o in (v or {}).items():

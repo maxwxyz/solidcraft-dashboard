@@ -8,19 +8,19 @@ OFFEN=KOPF+''' mergeable reviewDecision commits(last:1){nodes{commit{committedDa
  reviewThreads(last:100){nodes{isResolved comments(first:1){nodes{author{__typename login}}} letzter:comments(last:1){nodes{createdAt bodyText author{__typename login}}}}}'''
 ZU=KOPF+' closedAt commits(last:1){nodes{commit{committedDate}}} comments(last:10){nodes{createdAt author{__typename login}}}'
 def gq(q):
-    for i in range(9):
+    for i in range(5):
         r=subprocess.run(['gh','api','graphql','-f','query='+q],capture_output=True,text=True)
         try:
             d=json.loads(r.stdout)['data']
             if d and all(v is not None for v in d.values()): return d
         except Exception: pass
         time.sleep(1.5+i)  # GitHub meldet bei gleichzeitigen Abfragen kurz „rate limit“, obwohl Kontingent da ist
-    print('ERR',r.stdout[:200],r.stderr[:200]); return {}
+    print('Lücke',r.stdout[:120]); return {}
 def suche(typ):
     out=[];c=''
     while True:
         s=gq('{search(query:"org:tangency-labs label:needs-ui-review is:open is:%s",type:ISSUE,first:100%s){pageInfo{hasNextPage endCursor} nodes{... on PullRequest{number repository{nameWithOwner}} ... on Issue{number title state createdAt updatedAt author{login} labels(first:20){nodes{name}} repository{nameWithOwner} comments(last:10){nodes{createdAt author{__typename login}}}}}}}'%(typ,c)).get('search')
-        if not s: return out
+        if not s: print('ERR Suche unvollständig'); return out
         out+=s['nodes']
         if not s['pageInfo']['hasNextPage']: return out
         c=',after:"%s"'%s['pageInfo']['endCursor']
@@ -30,7 +30,7 @@ def block(a):
     return [(f'{rp}#{v["number"]}',v) for v in r.values() if v]
 if __name__=='__main__':
     P=json.load(open('prs.json'))
-    with ThreadPoolExecutor(14) as ex:
+    with ThreadPoolExecutor(6) as ex:
         ui=ex.submit(suche,'pr'); ui_i=ex.submit(suche,'issue'); ui=ui.result(); ui_i=ui_i.result()
         auf={};zu={}
         for k,v in P.items():
@@ -39,7 +39,13 @@ if __name__=='__main__':
             for p in v: (auf if p['state']=='OPEN' else zu).setdefault(rp,set()).add(p['number'])
         for x in ui: auf.setdefault(x['repository']['nameWithOwner'],set()).add(x['number'])
         J=[(rp,OFFEN,sorted(s)[i:i+12]) for rp,s in auf.items() for i in range(0,len(s),12)]+[(rp,ZU,sorted(s)[i:i+40]) for rp,s in zu.items() for i in range(0,len(s),40)]
-        E=dict(x for l in ex.map(block,J) for x in l)
+        # --rest: nur nachholen, was im letzten Lauf fehlte. Sonst bei Lücken eine Minute warten, so lange gilt die Kurzzeitsperre von GitHub.
+        E=json.load(open('details.json'))['prs'] if '--rest' in sys.argv else {}
+        for runde in range(3):
+            offen=[(rp,f,[n for n in ns if f'{rp}#{n}' not in E]) for rp,f,ns in J]; offen=[x for x in offen if x[2]]
+            if not offen: break
+            if runde: time.sleep(60)
+            E.update(x for l in ex.map(block,offen) for x in l)
         # „mergeable“ rechnet GitHub erst auf Nachfrage aus, deshalb die unklaren noch einmal
         u={}
         for k,v in E.items():

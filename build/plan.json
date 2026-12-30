@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 10:11",
+ "stand": "30.12.2026, 10:21",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -66,8 +66,8 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "A standing strip lofted along a rail on its edge tips over in the turn",
-   "pr": "",
+   "text": "Loft: gerader Querschnitt richtet sich nach der Führung",
+   "pr": "SX:3247",
    "issue": "SX:3217",
    "wer": "Claude",
    "wo": "Cloud",
@@ -720,6 +720,14 @@
    "pr": "SX:2565",
    "wartet": "Brett übernimmt den PR und behebt den letzten Fall selbst",
    "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "A chamfer beside a leaning cylinder leaves a bump outside the plate",
+   "pr": "SX:3242",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
    "wo": "Cloud"
   },
   {
@@ -2291,14 +2299,6 @@
    "wo": "offen"
   },
   {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Web can use curves from several sketches in one feature (#36495)",
-   "pr": "SC:44413",
-   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
    "thema": "Späte Änderungen und Baugruppen",
    "text": "Ersatz für fehlende Referenzen",
    "pr": "SC:43307",
@@ -3084,14 +3084,6 @@
   },
   {
    "thema": "Ansicht, Navigation und Farben",
-   "text": "3D view: give bodies different visual styles and temporarily show them all alike",
-   "pr": "SC:36401",
-   "wartet": "Offene PRs prüfen · SC:36402",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Ansicht, Navigation und Farben",
    "text": "Navigation: View center follows the model or the last middle click after a pan",
    "pr": "SC:36351",
    "wartet": "Offene PRs prüfen · SC:36352",
@@ -3105,6 +3097,14 @@
    "wartet": "PR von Codex",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Skizze",
+   "text": "Sketch: preview how to fix a refused change to an existing dimension",
+   "pr": "SC:44694",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Fehler aus der Code-Prüfung",
@@ -3899,7 +3899,7 @@
     "Woche": {
      "prozent": 35,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 09:44"
+     "stand": "2026-12-30 10:16"
     }
    }
   },
@@ -3907,9 +3907,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 28,
+     "prozent": 29,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-30 09:54"
+     "stand": "2026-12-30 10:20"
     }
    },
    "anbieter": "OpenAI"
