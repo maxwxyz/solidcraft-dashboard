@@ -15,7 +15,7 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font:14px/1.5 -ap
 .sb-mut{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
 .sb-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(122px,1fr));gap:var(--cds-gap-md)}
 .sb-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
-#kpi-issues b{font-size:clamp(20px,2.1vw,26px);white-space:nowrap}
+#kpi-issues b,#kpi-offen b{font-size:clamp(20px,2.1vw,26px);white-space:nowrap}
 .sb-diff td,.sb-diff th{white-space:nowrap}
 .sb-diff tfoot{font-weight:600;border-top:var(--cds-border)}
 .sb-diff .plus{color:var(--color-ok)}
@@ -101,10 +101,10 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font:14px/1.5 -ap
   </header>
 
   <section class="sb-kpis" aria-label="Kennzahlen">
-    <div class="sb-card sb-kpi" id="kpi-issues" data-embeddable><b data-draw="k-issues" data-source="gesamt" data-field="issues" data-row="0">—</b><span>offene Issues / gesamt</span></div>
+    <div class="sb-card sb-kpi" id="kpi-issues" data-embeddable><b data-draw="k-issues" data-source="gesamt" data-field="issues" data-row="0">—</b><span>Issues von maxwxyz, offen / alle</span></div>
     <div class="sb-card sb-kpi" id="kpi-mitpr" data-embeddable><b data-draw="k-mitpr" data-source="gesamt" data-field="mit_pr" data-row="0">—</b><span>davon mit PR</span></div>
     <div class="sb-card sb-kpi" id="kpi-meinpr" data-embeddable><b data-draw="k-meinpr" data-source="gesamt" data-field="mein_pr" data-row="0">—</b><span>davon mit eigenem PR</span></div>
-    <div class="sb-card sb-kpi" id="kpi-offen" data-embeddable><b data-draw="k-offen" data-source="gesamt" data-field="prs_offen" data-row="0">—</b><span>offene PRs</span></div>
+    <div class="sb-card sb-kpi" id="kpi-offen" data-embeddable><b data-draw="k-offen" data-source="gesamt" data-field="prs_offen" data-row="0">—</b><span>PRs von maxwxyz, offen / alle</span></div>
     <div class="sb-card sb-kpi" id="kpi-gelandet" data-embeddable><b data-draw="k-gelandet" data-source="gesamt" data-field="prs_gelandet" data-row="0">—</b><span>PRs gelandet</span></div>
   </section>
 
@@ -191,11 +191,11 @@ const url=x=>{const [r,n]=x.split(':'),e=eintrag(x);return REPO[r]&&/^\d+$/.test
 const verweis=(x,text)=>{const u=url(x);if(!u)return document.createTextNode(text);const a=el('a',null,text);a.href=u;a.target='_blank';a.rel='noopener';return a};
 const links=(box,s)=>{String(s||'').split(' ').filter(Boolean).forEach((x,i)=>{const [r,n]=x.split(':');if(!REPO[r]||!/^\d+$/.test(n))return;
   if(i)box.append(', ');const a=document.createElement('a');a.href=`https://github.com/${REPO[r][0]}/issues/${n}`;a.target='_blank';a.rel='noopener';a.textContent=REPO[r][1]+n;merke(a,x);box.append(a)})};
-dash.calc('gesamt',{inputs:['repos'],title:'Summen über alle Repos',description:'Zeilen der Repo-Tabelle addiert.',fn:(repos)=>{const s=k=>repos.reduce((a,r)=>a+Number(r[k]),0);return [{issues:s('issues'),issues_gesamt:s('issues_gesamt'),mit_pr:s('mit_pr'),mein_pr:s('mein_pr'),prs_offen:s('prs_offen'),prs_entwurf:s('prs_entwurf'),prs_gelandet:s('prs_gelandet')}]}});
+dash.calc('gesamt',{inputs:['repos'],title:'Summen über alle Repos',description:'Zeilen der Repo-Tabelle addiert.',fn:(repos)=>{const s=k=>repos.reduce((a,r)=>a+Number(r[k]),0);return [{issues:s('issues'),issues_gesamt:s('issues_gesamt'),mit_pr:s('mit_pr'),mein_pr:s('mein_pr'),prs_offen:s('prs_offen'),prs_entwurf:s('prs_entwurf'),prs_gelandet:s('prs_gelandet'),prs_gesamt:s('prs_offen')+s('prs_gelandet')+s('prs_zurueck')}]}});
 const one=(name,id,f,s='')=>dash.draw(name,e=>{const d=ok(id);e.textContent=d&&d[0]?d[0][f]+s:'—'});
 const ratio=r=>r.issues+' / '+r.issues_gesamt;
 dash.draw('k-issues',e=>{const d=ok('gesamt');e.textContent=d?ratio(d[0]):'—'});
-one('k-mitpr','gesamt','mit_pr');one('k-meinpr','gesamt','mein_pr');one('k-offen','gesamt','prs_offen');one('k-gelandet','gesamt','prs_gelandet');
+one('k-mitpr','gesamt','mit_pr');one('k-meinpr','gesamt','mein_pr');dash.draw('k-offen',e=>{const d=ok('gesamt');e.textContent=d?d[0].prs_offen+' / '+d[0].prs_gesamt:'—'});one('k-gelandet','gesamt','prs_gelandet');
 dash.draw('zeit',e=>{const d=ok('stand');if(!d){e.textContent='—';return}const m=/^(\d+)-(\d+)-(\d+) (.*)$/.exec(d[0].zeit);e.textContent=m?`${m[3]}.${m[2]}.${m[1]}, ${m[4]} Uhr`:d[0].zeit});
 let offen=null;
 const zu=()=>{offen=null;document.querySelectorAll('.sb-pop').forEach(p=>{p.hidden=true;p.replaceChildren()});document.querySelectorAll('.sb-cnt[aria-expanded]').forEach(b=>b.setAttribute('aria-expanded','false'))};
