@@ -1,33 +1,6 @@
 {
- "stand": "30.12.2026, 05:15",
+ "stand": "30.12.2026, 05:45",
  "laeuft": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Fase und Rundung am Rand neben einer Wand, Splineflächen",
-   "pr": "SX:2569",
-   "issue": "SX:1085",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 95
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Rundung am Fuß eines flachen Quaders auf der Kugel",
-   "pr": "SX:2572",
-   "issue": "SX:1088",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 95
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Wände treffen sich vor der Höhe, auch auf Spline-Kopien",
-   "pr": "SX:2574",
-   "issue": "SX:1241",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 95
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Rest von 1252 (geteilte Ringe) und elf Review-Hinweise zu scx",
@@ -120,15 +93,6 @@
   },
   {
    "thema": "Inspect",
-   "text": "Section Analysis: make a sketch of the cut",
-   "pr": "SC:40164",
-   "issue": "SC:17996",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Inspect",
    "text": "Messungen im Browser · Bilder für die UI-Freigabe",
    "pr": "SC:42213",
    "issue": "SC:42209",
@@ -159,15 +123,6 @@
    "text": "Surfaces: an edge can leave a mirror plane squarely, so the mirrored half joins without a line (#40202)",
    "pr": "SC:44050",
    "issue": "SC:40202",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
-   "text": "Sweep: stop short of the start and end of the path by a distance (#37695)",
-   "pr": "SC:44055",
-   "issue": "SC:37695",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -213,15 +168,6 @@
    "text": "Tangentialebene durch einen Punkt neben dem Zylinder",
    "pr": "SC:44277",
    "issue": "SC:36621",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Konstruktionsgeometrie und Schwerpunkt",
-   "text": "Construct: place points, tangent axes and planes at a distance along a path (#36618)",
-   "pr": "SC:44069",
-   "issue": "SC:36618",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -300,6 +246,33 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
+   "text": "Hole: a draft angle for the counterbore wall (#37694)",
+   "pr": "SC:44056",
+   "issue": "SC:37694",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Web: a separate body for each group of connected walls (#36672)",
+   "pr": "SC:44067",
+   "issue": "SC:36672",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Hole: a recess on the far side of a blind hole keeps a given wall thickness (#37693)",
+   "pr": "SC:44292",
+   "issue": "SC:37693",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
    "text": "Absturz beim OK im Web-Dialog",
    "pr": "SC:44491",
    "issue": "SC:44490",
@@ -362,15 +335,6 @@
    "prozent": 0
   },
   {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Base shapes: pull a size that is set by a parameter (#41195)",
-   "pr": "SC:44207",
-   "issue": "SC:41195",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
    "thema": "Engineering Review und Maschinenelemente",
    "text": "Welle und Buchse aus Lasten prüfen, erster Schritt",
    "pr": "SC:44429",
@@ -407,20 +371,20 @@
    "prozent": 0
   },
   {
-   "thema": "Standards",
-   "text": "Drawing: centre lines and the projection symbol follow the drawing's standard on any paper (#40775)",
-   "pr": "SC:44229",
-   "issue": "SC:40775",
+   "thema": "Reverse Engineering",
+   "text": "Netzkörper mit einer Ebene schneiden",
+   "pr": "SC:44311",
+   "issue": "SC:37755",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
   },
   {
    "thema": "Reverse Engineering",
-   "text": "Netzkörper mit einer Ebene schneiden",
-   "pr": "SC:44311",
-   "issue": "SC:37755",
-   "wer": "Claude",
+   "text": "Scan to CAD: build an open mesh from point samples and show gaps in the scan",
+   "pr": "",
+   "issue": "SC:37756",
+   "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
   },
@@ -434,6 +398,33 @@
    "prozent": 0
   },
   {
+   "thema": "Reverse Engineering",
+   "text": "Remesh and smooth a local mesh region while protecting creases, boundaries and bore sizes",
+   "pr": "",
+   "issue": "SC:37830",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Fit several scan regions together against common datums and preview nominal dimensions",
+   "pr": "",
+   "issue": "SC:37833",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Suggest editable primitive regions and freeform patch boundaries across a scan",
+   "pr": "",
+   "issue": "SC:37836",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
    "thema": "Ansicht, Navigation und Farben",
    "text": "Navigation: turn around the center of the viewport after panning",
    "pr": "SC:36352",
@@ -443,13 +434,40 @@
    "prozent": 95
   },
   {
-   "thema": "Fehler aus der Code-Prüfung",
-   "text": "Web: a separate body for each group of connected walls (#36672)",
-   "pr": "SC:44067",
-   "issue": "SC:36672",
-   "wer": "Claude",
+   "thema": "Übergreifend",
+   "text": "Cutting a bar with a crossing one that is 0.00001 to 0.0001 thinner and touches it from inside leaves a body the full check rejects",
+   "pr": "",
+   "issue": "SX:2660",
+   "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 5
+  },
+  {
+   "thema": "Übergreifend",
+   "text": "Offsetting a stepped top drops a ridge that is exactly 0.00001 wide",
+   "pr": "",
+   "issue": "SX:2683",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "Übergreifend",
+   "text": "Splitting a body beside a closed hollow that holds a loose ball is refused",
+   "pr": "",
+   "issue": "SX:2716",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "Übergreifend",
+   "text": "The full check rejects a sheet lofted between two arcs that ends in a flat corner, and every piece split from it",
+   "pr": "",
+   "issue": "SX:2995",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
   }
  ],
  "warteschlange": [
@@ -553,7 +571,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Torusnut bei Bohrungskontakt",
    "pr": "SX:2389",
-   "wartet": "Bei Brett in Prüfung nach 1.211 Vergleichsfällen. #2460 behandelt die hohe Genauigkeit separat.",
+   "wartet": "Brett nimmt #2389 in den Integrationsversuch für 0.5.0, volle Tests offen",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -601,7 +619,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Versetzte Dichtnut · Leistung",
    "pr": "SX:2385",
-   "wartet": "Beide Teile bei den Maintainern zur gemeinsamen Prüfung",
+   "wartet": "#2460 integriert, wartet auf #2389 und Bretts Signal",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -689,7 +707,7 @@
    "thema": "scx, der neue Kernel",
    "text": "STEP · Sperrfläche mit Lage, Umriss und Rahmen schreiben",
    "pr": "SX:2565",
-   "wartet": "Korrektur des Lesers in SCX #2337 durch die Maintainer",
+   "wartet": "Brett übernimmt den PR und behebt den letzten Fall selbst",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -2342,14 +2360,6 @@
    "wo": "offen"
   },
   {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Hole: a draft angle for the counterbore wall (#37694)",
-   "pr": "SC:44056",
-   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
    "thema": "Späte Änderungen und Baugruppen",
    "text": "Ersatz für fehlende Referenzen",
    "pr": "SC:43307",
@@ -2863,14 +2873,6 @@
   },
   {
    "thema": "Reverse Engineering",
-   "text": "Suggest editable primitive regions and freeform patch boundaries across a scan",
-   "pr": "SC:37836",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Reverse Engineering",
    "text": "Reconstruct an open 3D mesh from unordered scan points, including vertical and overhanging surfaces",
    "pr": "SC:37835",
    "wartet": "Freigabe und Belegung prüfen",
@@ -2887,24 +2889,8 @@
   },
   {
    "thema": "Reverse Engineering",
-   "text": "Fit several scan regions together against common datums and preview nominal dimensions",
-   "pr": "SC:37833",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Reverse Engineering",
    "text": "Join, cut and intersect closed mesh bodies and keep the result as a mesh",
    "pr": "SC:37831",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Reverse Engineering",
-   "text": "Remesh and smooth a local mesh region while protecting creases, boundaries and bore sizes",
-   "pr": "SC:37830",
    "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
@@ -2943,14 +2929,6 @@
   },
   {
    "thema": "Reverse Engineering",
-   "text": "Scan to CAD: build an open mesh from point samples and show gaps in the scan",
-   "pr": "SC:37756",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Reverse Engineering",
    "text": "Rebuild a prismatic STL as a sketch and extrusion with a choice of driving dimensions",
    "pr": "SC:37754",
    "wartet": "Freigabe und Belegung prüfen",
@@ -2962,6 +2940,14 @@
    "text": "Inspect a partial scan mesh against CAD with signed distances and a deviation map",
    "pr": "SC:36509",
    "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Scan to CAD: compare bearing seats on a common axis and preview nominal sizes",
+   "pr": "SC:44530",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3940,9 +3926,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 26,
+     "prozent": 27,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 05:14"
+     "stand": "2026-12-30 05:44"
     }
    }
   },
@@ -3950,9 +3936,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 1,
+     "prozent": 2,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-30 03:55"
+     "stand": "2026-12-30 05:39"
     }
    },
    "anbieter": "OpenAI"

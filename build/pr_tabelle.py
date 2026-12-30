@@ -57,11 +57,11 @@ def lage(id,v,b,g,aend,u):
     if b['review']=='Änderung verlangt' and (u or (aend[-1]['createdAt'],))[0]>max([x[0] for x in g if x[1]==ICH]+['']): return ['Wir','Änderung für '+(u[1] if u and u[3]=='nein' else wer(aend[-1]['author']))+' umsetzen']
     if id[:2]=='SX': return ['Maintainer','Übernahme in main']
     if b['ci']=='rot': return ['Wir','Rote Prüfung beheben']
-    if b['konflikt']=='ja': return ['Wir','Konflikt mit main lösen']
     if mensch and not ja: return ['Wir',f'{len(mensch)} Rückfrage'+('n' if len(mensch)>1 else '')+' beantworten']
     if fremd and fremd[-1][0]>ich and not fremd[-1][3]: return ['Wir','Kommentar von '+fremd[-1][1]+' ansehen']
     if ja: hin=[t for t in hin if t['letzter']['nodes'][-1]['createdAt']>seit]
     if hin: return ['Wir',f'{len(hin)} Bot-Hinweis'+('e' if len(hin)>1 else '')+' bearbeiten']
+    if b['konflikt']=='ja': return ['Maintainer','Maintainer lösen Konflikt'+(' und UI-Review' if 'needs-ui-review' in lab else '')]
     vor=[x for x in baut.get(id,[]) if x!=id and T.get(x,{}).get('art')=='PR' and T[x]['zustand'] in('offen','Entwurf')]
     ui=' und UI-Review' if 'needs-ui-review' in lab else ''
     if vor: return ['Maintainer','Erst '+' und '.join(x[3:] for x in dict.fromkeys(vor))+' landen']
