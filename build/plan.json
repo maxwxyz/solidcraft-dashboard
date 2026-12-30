@@ -1,6 +1,15 @@
 {
- "stand": "30.12.2026, 12:16",
+ "stand": "30.12.2026, 12:47",
  "laeuft": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "scx-blend: the round between a cone and a post is refused once it reaches the cone's rim, while a flat wall builds it (post R10, pin R5 with a 45° tip, r 2.35)",
+   "pr": "",
+   "issue": "SX:1103",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Profile the cost after cutting an eccentric seal groove at a 5 mm offset",
@@ -94,11 +103,20 @@
   {
    "thema": "scx, der neue Kernel",
    "text": "STEP · Boolesche Bäume und Kopien schreiben",
-   "pr": "",
+   "pr": "SX:3304",
    "issue": "SX:705",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 60
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Hilfsebenen und Kurven als Bezug für PMI",
+   "pr": "SX:3306",
+   "issue": "SX:933",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 60
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -129,12 +147,12 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "Drawings: choose PDF sheet order and PNG resolution for one export",
-   "pr": "",
+   "text": "Zeichnung: Blattfolge im PDF und Auflösung je Export",
+   "pr": "SC:44745",
    "issue": "SC:44728",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 10
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -179,7 +197,7 @@
    "issue": "SC:44733",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 60
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -240,6 +258,15 @@
    "text": "Measure: Querschnittswerte für Skizze und Rahmenprofil",
    "pr": "SC:44771",
    "issue": "SC:44717",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 15
+  },
+  {
+   "thema": "Inspect",
+   "text": "Inspect: fluchtende und einzelne Bohrungen finden",
+   "pr": "SC:44786",
+   "issue": "SC:44722",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 5
@@ -345,6 +372,24 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rib and Web: round the free top edges, by a radius or from side to side (#36671)",
+   "pr": "SC:44442",
+   "issue": "SC:36671",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 90
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Dialogs: OK no longer crashes the app on Linux and macOS when a larger edit is applied (#44490)",
+   "pr": "SC:44491",
+   "issue": "SC:44490",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 90
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
    "text": "Rib: freie Richtung über einem kleinen Loch",
    "pr": "SC:44760",
    "issue": "SC:44749",
@@ -425,6 +470,15 @@
    "prozent": 10
   },
   {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Compare Bodies and other menu commands ask for what they need (#39151)",
+   "pr": "SC:44573",
+   "issue": "SC:39151",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 90
+  },
+  {
    "thema": "Engineering Review und Maschinenelemente",
    "text": "Große Zulieferdateien: filtern, ausblenden und abbrechen ohne Neuladen",
    "pr": "SC:44711",
@@ -494,7 +548,7 @@
    "issue": "SC:44724",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 65
   },
   {
    "thema": "Transform, Move und Align",
@@ -522,6 +576,15 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
+  },
+  {
+   "thema": "Skizze",
+   "text": "Skizze: Auto Constrain mit Vorschau und Grenzen",
+   "pr": "SC:44776",
+   "issue": "SC:44725",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 60
   }
  ],
  "warteschlange": [
@@ -577,14 +640,6 @@
    "thema": "scx, der neue Kernel",
    "text": "STEP · Verfeinerte Kurven und gemischte Grade",
    "pr": "SX:939",
-   "wartet": "Beginnt nach #933",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Hilfsebenen und Kurven als Bezug für PMI",
-   "pr": "SX:933",
    "wartet": "Beginnt nach #705",
    "wer": "Claude",
    "wo": "Cloud"
@@ -1006,14 +1061,6 @@
    "wo": "offen"
   },
   {
-   "thema": "PMI und Zeichnungen",
-   "text": "Drawings: choose PDF sheet order and PNG resolution for one export",
-   "pr": "SC:44745",
-   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
    "thema": "STEP AP242 und Austausch",
    "text": "Mehrere Zustände eines Bauteils",
    "pr": "SC:40823",
@@ -1401,7 +1448,7 @@
    "thema": "STEP AP242 und Austausch",
    "text": "STEP AP242: open compressed STEP packages and distinguish XML exchange profiles",
    "pr": "SC:36646",
-   "wartet": "Offene PRs prüfen · SC:43961",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1609,14 +1656,6 @@
    "thema": "Inspect",
    "text": "Inspect: show the support polygon and tipping margin for an assembly and payload",
    "pr": "SC:44734",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Inspect: review individual holes and matching holes through an assembly in one table",
-   "pr": "SC:44722",
    "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
@@ -2305,7 +2344,7 @@
    "thema": "Späte Änderungen und Baugruppen",
    "text": "Configurations: pick a weld when creating the first suppression column",
    "pr": "SC:44731",
-   "wartet": "Freigabe und Belegung prüfen",
+   "wartet": "Offene PRs prüfen · SC:44779",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3087,35 +3126,27 @@
   },
   {
    "thema": "Skizze",
-   "text": "Sketch: choose Auto Constrain tolerances and preview which constraints will be added",
-   "pr": "SC:44725",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Fehler aus der Code-Prüfung",
-   "text": "Sketch: show when a small dimension edit moves an intersection far beyond the drawn lines",
-   "pr": "SC:44756",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Fehler aus der Code-Prüfung",
-   "text": "Sketch: increasing two equal distances from exactly 12 mm is refused at the meeting point",
+   "text": "Skizze: Abstände knapp über dem Grenzwert lösen",
    "pr": "SC:44755",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
+   "wartet": "Beginnt nach #44694",
+   "wer": "Claude",
+   "wo": "Cloud"
   },
   {
-   "thema": "Fehler aus der Code-Prüfung",
-   "text": "Sketch: a circular pattern of four tangent slots loses the last rotation of the seed",
+   "thema": "Skizze",
+   "text": "Skizze: Kreismuster behält seine Drehung",
    "pr": "SC:44754",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
+   "wartet": "Beginnt nach #44755",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Skizze",
+   "text": "Skizze: weit entfernten Schnittpunkt zeigen",
+   "pr": "SC:44756",
+   "wartet": "Beginnt nach #44708",
+   "wer": "Claude",
+   "wo": "Cloud"
   },
   {
    "thema": "Fehler aus der Code-Prüfung",
@@ -3910,7 +3941,7 @@
     "Woche": {
      "prozent": 38,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 12:14"
+     "stand": "2026-12-30 12:45"
     }
    }
   },
@@ -3918,9 +3949,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 34,
+     "prozent": 38,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-30 11:46"
+     "stand": "2026-12-30 12:41"
     }
    },
    "anbieter": "OpenAI"
