@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 21:03",
+ "stand": "30.12.2026, 21:19",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -21,12 +21,48 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Runde zwischen Flächen ohne Kante, die vier letzten Arten",
+   "text": "STEP tests: move or heal a complete counterbored hole after reimport",
    "pr": "",
+   "issue": "SX:3485",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "A pipe lofted along a rail that goes round it past a small corner comes out up to 30 % too thin or 20 % too thick, with no warning",
+   "pr": "",
+   "issue": "SX:3572",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "A smooth round of a given middle radius is refused beside a round wall though the radius is reachable",
+   "pr": "",
+   "issue": "SX:3573",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "scx-blend: the round at the mouth of a hole beside the crest of a lobed spline wall is refused for some positions of the hole's seam",
+   "pr": "",
+   "issue": "SX:3575",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Rundung zwischen zwei Flächen: Kegel neben Wand, mehrere Flächen, andere Querschnitte",
+   "pr": "SX:3592 SX:3593 SX:3594",
    "issue": "SX:610",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 90
   },
   {
    "thema": "scx, der neue Kernel",
@@ -45,6 +81,24 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 60
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP PMI: exchange typed surface texture and hardness separately from symbol text",
+   "pr": "",
+   "issue": "SX:938",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 35
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP: preserve curved triangles and test their boundaries against E4 hybrid faces",
+   "pr": "",
+   "issue": "SX:940",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -516,12 +570,12 @@
   },
   {
    "thema": "Standards",
-   "text": "PMI: say whether a toleranced size limits the form, by the standard or on the size itself (#36548)",
+   "text": "PMI: a toleranced size says whether it also limits the form, by the standard or on the dimension (#36548)",
    "pr": "SC:44979",
    "issue": "SC:36548",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 90
   },
   {
    "thema": "Reverse Engineering",
@@ -570,63 +624,15 @@
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
-   "text": "Recherche · Analytische Vorabschätzung und Ergebnisprüfung",
+   "text": "results.bolt_check: strength, separation and slip of bolted joints from the solved bolt forces",
    "pr": "",
-   "issue": "FC:1792",
+   "issue": "FC:1784",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 12
   }
  ],
  "warteschlange": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Vorrang · Rauheit und Härte",
-   "pr": "SX:938",
-   "wartet": "Veröffentlichte Referenzdatei fehlt",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Vorrang · Loft: Rohr an kleiner Ecke, wenn die Leitkurve herumläuft",
-   "pr": "SX:3572",
-   "wartet": "Übergeben, baut auf 2672 auf",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Vorrang · Runde mit mittlerem Radius neben runder Wand",
-   "pr": "SX:3573",
-   "wartet": "Übergeben, Abstimmung mit 610",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Vorrang · Rundung am Loch neben der Kuppe einer Lappenwand",
-   "pr": "SX:3575",
-   "wartet": "Übergeben 30.12.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Vorrang · STEP: Test für eine ganze Stufenbohrung nach dem Import",
-   "pr": "SX:3485",
-   "wartet": "Übergeben 30.12.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Vorrang · STEP: Körper aus exakten und vernetzten Flächen",
-   "pr": "SX:940",
-   "wartet": "Entscheidung in scx zu Netzkörpern",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
   {
    "thema": "Publications und benannte Schnittstellen",
    "text": "Vorrang · Insert Derived: ausgewählte Geometrie verknüpft übernehmen",
@@ -792,6 +798,22 @@
    "text": "Dringend · Case Lab, Fälle mit gleichem Namen trennen",
    "pr": "SX:1482",
    "wartet": "Fremdes Issue, nach den eigenen scx-Issues. Erst claimen und Zuteilung abwarten",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Zwei Rundungen neben der Bohrungsnaht werden abgelehnt",
+   "pr": "SX:3604",
+   "wartet": "Nach 649",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Fasen an Bohrung und Nachbarloch: Vorschlag 0 statt 0,35",
+   "pr": "SX:3605",
+   "wartet": "Nach 649",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -1088,14 +1110,6 @@
    "text": "PMI: changing a filtration condition must invalidate only the affected inspection requirement",
    "pr": "SC:42373",
    "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI: Show when a checker update stops evaluating a requirement",
-   "pr": "SC:42237",
-   "wartet": "Offene PRs prüfen · SC:42882",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1559,7 +1573,7 @@
    "thema": "STEP AP242 und Austausch",
    "text": "STEP XML: keep the bore, its size and its position tolerance linked across two occurrences",
    "pr": "SC:41642",
-   "wartet": "Offene PRs prüfen · SC:41647",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1805,6 +1819,14 @@
   },
   {
    "thema": "Inspect",
+   "text": "Hilfe ohne Netz: Vergleichsbeispiel, F1 und Starttest",
+   "pr": "SC:36653",
+   "wartet": "Nach den offenen Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
    "text": "Inspect: keep a decision on one machining warning and flag it when the part or shop rule changes",
    "pr": "SC:45085",
    "wartet": "Freigabe und Belegung prüfen",
@@ -2045,14 +2067,6 @@
   },
   {
    "thema": "Inspect",
-   "text": "Show a radius or diameter leader on a circular edge in Measure",
-   "pr": "SC:37719",
-   "wartet": "Offene PRs prüfen · SC:40717",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
    "text": "Choose which angle to read between two lines in Measure",
    "pr": "SC:37718",
    "wartet": "Offene PRs prüfen · SC:40811",
@@ -2064,14 +2078,6 @@
    "text": "Offer arrowheads at the ends of a temporary distance measurement",
    "pr": "SC:37701",
    "wartet": "Offene PRs prüfen · SC:40810",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Engineering Review: make review examples, offline help and package capabilities discoverable",
-   "pr": "SC:36653",
-   "wartet": "Offene PRs prüfen · SC:43734, SC:44856",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2096,14 +2102,6 @@
    "text": "Section Analysis: choose which bodies each plane cuts and keep that choice in saved sections",
    "pr": "SC:36392",
    "wartet": "Offene PRs prüfen · SC:36393",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Help: find review examples and what this build supports, also offline (#36653)",
-   "pr": "SC:44856",
-   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3551,7 +3549,7 @@
    "thema": "Fehler aus der Code-Prüfung",
    "text": "Flatpak: an interrupted save can destroy a design outside Documents, because the file is emptied first and no .bak is kept",
    "pr": "SC:39399",
-   "wartet": "Freigabe und Belegung prüfen",
+   "wartet": "Offene PRs prüfen · SC:45121",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3568,14 +3566,6 @@
    "text": "Designs in inches: the Parameters table shows one value for a count or an angle, and the model uses another",
    "pr": "SC:39395",
    "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Fehler aus der Code-Prüfung",
-   "text": "Drawings: a flat pattern view leaves out tear reliefs, formed beads and roll lines",
-   "pr": "SC:39391",
-   "wartet": "Offene PRs prüfen · SC:39710",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3682,6 +3672,30 @@
    "wartet": "Freigabe in #1916 angefragt, dann Claim und Draft",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Show whether numerical uncertainty can change a requirement decision",
+   "pr": "FC:2288",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Measure signed area-averaged displacement on a fixed physical surface",
+   "pr": "FC:2287",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Check that the physical load footprint stays fixed during a mesh convergence study",
+   "pr": "FC:2286",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
@@ -4205,6 +4219,14 @@
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
+   "text": "From a solved model to a decision: what is missing for everyday strength checks, and a suggested order (tracking)",
+   "pr": "FC:1792",
+   "wartet": "Offene PRs prüfen · FC:2035, FC:2036, FC:2067, FC:2068",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
    "text": "interaction.connector: joints whose axes turn with the parts in large-displacement steps",
    "pr": "FC:1791",
    "wartet": "Nur nachhalten",
@@ -4256,14 +4278,6 @@
    "text": "results.weld_fatigue: fatigue life at a weld toe from the structural hot-spot stress",
    "pr": "FC:1785",
    "wartet": "Offene PRs prüfen · FC:1817",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "results.bolt_check: strength, separation and slip of bolted joints from the solved bolt forces",
-   "pr": "FC:1784",
-   "wartet": "Offene PRs prüfen · FC:1864",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4322,9 +4336,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 52,
+     "prozent": 54,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 20:44"
+     "stand": "2026-12-30 21:17"
     }
    }
   },
@@ -4332,9 +4346,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 61,
+     "prozent": 63,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-30 20:33"
+     "stand": "2026-12-30 21:14"
     }
    },
    "anbieter": "OpenAI"
