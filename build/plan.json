@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 02:15",
+ "stand": "30.12.2026, 02:44",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -30,7 +30,7 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Fläche genau um ihre Höhe versetzen",
+   "text": "Rest von 1252 (geteilte Ringe) und elf Review-Hinweise zu scx",
    "pr": "SX:2620",
    "issue": "SX:1252",
    "wer": "Claude",
@@ -66,12 +66,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Loft an Schienen verliert eine ebene Seite",
-   "pr": "SX:2615",
-   "issue": "SX:1498",
-   "wer": "Claude",
+   "text": "STEP: write a no-splice area with its ply, outline and frame",
+   "pr": "SX:2565",
+   "issue": "SX:936",
+   "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 15
   },
   {
    "thema": "scx, der neue Kernel",
@@ -110,15 +110,6 @@
    "prozent": 0
   },
   {
-   "thema": "scx, der neue Kernel",
-   "text": "AP242 E4: bind local layup instructions to the correct ply, region and occurrence",
-   "pr": "",
-   "issue": "SX:936",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 98
-  },
-  {
    "thema": "PMI und Zeichnungen",
    "text": "Toleranzzone am Modell · Bilder für die UI-Freigabe",
    "pr": "SC:42072",
@@ -135,15 +126,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
-  },
-  {
-   "thema": "Inspect",
-   "text": "Schnitte · normalen Klick auf die zweite Ebene im Test prüfen",
-   "pr": "SC:43261",
-   "issue": "SC:33461",
-   "wer": "Codex",
-   "wo": "offen",
-   "prozent": 95
   },
   {
    "thema": "Inspect",
@@ -192,15 +174,6 @@
   },
   {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
-   "text": "Punkt, Achse und Schnitt entlang einer Kurve",
-   "pr": "SC:44069",
-   "issue": "SC:36618",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "Konstruktionsgeometrie und Schwerpunkt",
    "text": "Punkt und Normale auf gekrümmter Fläche",
    "pr": "SC:44319",
    "issue": "SC:36619",
@@ -213,6 +186,15 @@
    "text": "Tangentialebene durch einen Punkt neben dem Zylinder",
    "pr": "SC:44277",
    "issue": "SC:36621",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Web nimmt Kurven aus mehreren Skizzen",
+   "pr": "SC:44413",
+   "issue": "SC:36495",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -246,6 +228,15 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rib und Web folgen Modellkanten",
+   "pr": "SC:44404",
+   "issue": "SC:36518",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
    "text": "Web · eigener Körper je Wandgruppe",
    "pr": "SC:44067",
    "issue": "SC:36672",
@@ -261,15 +252,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Benannte Auswahl als Eingabe von Features",
-   "pr": "SC:44070",
-   "issue": "SC:40203",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 85
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -294,6 +276,15 @@
    "text": "Baugruppen · Bohrungen von Ort aus erreichbar",
    "pr": "SC:44147",
    "issue": "SC:44143",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Assemblies: check a removal path that turns a part to pass through an opening (#44138)",
+   "pr": "SC:44146",
+   "issue": "SC:44138",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -333,15 +324,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 88
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Extrude: pull the start offset, the wall thickness and the taper of both sides in the model (#41270)",
-   "pr": "SC:44047",
-   "issue": "SC:41270",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -624,14 +606,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP · Sperrfläche mit Lage, Umriss und Rahmen schreiben",
-   "pr": "SX:2565",
-   "wartet": "Korrektur des Lesers in SCX #2337 durch die Maintainer",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Rounding two rims that touch in one point takes too much away without a warning",
    "pr": "SX:2585",
    "wartet": "Offene PRs prüfen · SX:2596",
@@ -669,6 +643,14 @@
    "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "AP242 E4: bind local layup instructions to the correct ply, region and occurrence",
+   "pr": "SX:936",
+   "wartet": "Offene PRs prüfen · SX:2565",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "scx, der neue Kernel",
@@ -1258,7 +1240,7 @@
    "thema": "STEP AP242 und Austausch",
    "text": "STEP E4: preserve task branches and operation dependencies without executing them",
    "pr": "SC:42369",
-   "wartet": "Offene PRs prüfen · SC:42966",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2026,7 +2008,7 @@
    "thema": "3D-Kurven und Flächen",
    "text": "3D curves, surfaces and Forms in one workflow: what works, what is in progress, what is missing",
    "pr": "SC:40208",
-   "wartet": "Offene PRs prüfen · SC:40234, SC:40235, SC:40421",
+   "wartet": "Offene PRs prüfen · SC:40234, SC:40235, SC:40421, SC:44070",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2035,6 +2017,14 @@
    "text": "Sweep: keep the profile at a fixed angle to a surface along the path",
    "pr": "SC:40204",
    "wartet": "Offene PRs prüfen · SC:44058",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
+   "text": "Use a named selection of edges or faces as the input of a feature",
+   "pr": "SC:40203",
+   "wartet": "Offene PRs prüfen · SC:44070",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2107,6 +2097,14 @@
    "text": "Construction points at the intersection of two curves or a curve and a curved face",
    "pr": "SC:36620",
    "wartet": "Offene PRs prüfen · SC:44068",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Konstruktionsgeometrie und Schwerpunkt",
+   "text": "Construction geometry along curves should support a tangent axis and control how a section turns",
+   "pr": "SC:36618",
+   "wartet": "Offene PRs prüfen · SC:44069",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2208,25 +2206,9 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
-   "text": "Rib and Web could follow model edges or wire curves directly",
-   "pr": "SC:36518",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
    "text": "Add a profile offset to Extrude for clearance and interference fits",
    "pr": "SC:36512",
    "wartet": "Offene PRs prüfen · SC:36952",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Web could use curves from several sketches in one feature",
-   "pr": "SC:36495",
-   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3043,14 +3025,6 @@
    "text": "Let Combine carry the tool body's colour onto the faces it creates",
    "pr": "SC:37692",
    "wartet": "Offene PRs prüfen · SC:37711, SC:37875",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Ansicht, Navigation und Farben",
-   "text": "Indicate when shown and hidden geometry are swapped with a subtle tint or hatched border",
-   "pr": "SC:36879",
-   "wartet": "Offene PRs prüfen · SC:36893",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3877,9 +3851,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 20,
+     "prozent": 21,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 02:13"
+     "stand": "2026-12-30 02:43"
     }
    }
   },
