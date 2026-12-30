@@ -1,15 +1,6 @@
 {
- "stand": "30.12.2026, 14:18",
+ "stand": "30.12.2026, 14:53",
  "laeuft": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "scx-blend: the round between a cone and a post is refused once it reaches the cone's rim, while a flat wall builds it (post R10, pin R5 with a 45° tip, r 2.35)",
-   "pr": "",
-   "issue": "SX:1103",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 83
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Profile the cost after cutting an eccentric seal groove at a 5 mm offset",
@@ -26,7 +17,7 @@
    "issue": "SX:2724",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -36,15 +27,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Fußrundung über der Naht · Versatz und Shell",
-   "pr": "SX:3035",
-   "issue": "SX:2829",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -66,12 +48,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "NIST-Test an den gelesenen Stand anpassen",
-   "pr": "SX:3393",
-   "issue": "SX:3335",
+   "text": "Unberührte Kanten behalten ihren Namen",
+   "pr": "SX:3420",
+   "issue": "SX:3373",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
@@ -89,34 +71,25 @@
    "issue": "SX:705",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 90
   },
   {
    "thema": "scx, der neue Kernel",
    "text": "STEP: Abtastung mit mehreren Geräten und Punktwolken",
-   "pr": "",
+   "pr": "SX:3422",
    "issue": "SX:932",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
    "text": "STEP: verfeinerte Kurven und gemischte Grade",
-   "pr": "",
+   "pr": "SX:3421",
    "issue": "SX:939",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Geltende Norm im Fenster und in STEP-Dateien",
-   "pr": "SC:44626",
-   "issue": "SC:36548",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
+   "prozent": 10
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -129,18 +102,27 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "Drawings: tolerance choices look at the actual face, as on the model (#36558)",
+   "text": "Drawings: say why a PMI tolerance does not fit the face picked, by the same rules as on the model (#36558)",
    "pr": "SC:44627",
-   "issue": "SC:36558",
+   "issue": "SC:36566 SC:36558",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 90
   },
   {
    "thema": "PMI und Zeichnungen",
    "text": "Zeichnung: Blattfolge im PDF und Auflösung je Export",
    "pr": "SC:44745",
    "issue": "SC:44728",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Test zu chinesischen Zeichnungstexten",
+   "pr": "SC:44855",
+   "issue": "SC:44848",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
@@ -161,7 +143,7 @@
    "issue": "SC:37879",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 80
+   "prozent": 87
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -224,7 +206,7 @@
    "issue": "SC:38920",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 78
   },
   {
    "thema": "Inspect",
@@ -287,7 +269,7 @@
    "issue": "SC:44734",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 78
+   "prozent": 89
   },
   {
    "thema": "Inspect",
@@ -408,15 +390,6 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
-   "text": "Rib: start on a face from a point and a direction, without a sketch (#36498)",
-   "pr": "SC:44357",
-   "issue": "SC:44720 SC:36498",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
    "text": "Review-Hinweise vorbereiten, Push erst auf Bitte",
    "pr": "SC:44413",
    "issue": "SC:36495",
@@ -490,15 +463,6 @@
   {
    "thema": "Späte Änderungen und Baugruppen",
    "text": "Review-Hinweise vorbereiten, Push erst auf Bitte",
-   "pr": "SC:44306",
-   "issue": "SC:44185",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Review-Hinweise vorbereiten, Push erst auf Bitte",
    "pr": "SC:44338",
    "issue": "SC:44337",
    "wer": "Claude",
@@ -539,7 +503,7 @@
    "issue": "SC:44730",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 91
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -567,15 +531,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 90
-  },
-  {
-   "thema": "Engineering Review und Maschinenelemente",
-   "text": "Große Zulieferdateien: filtern, ausblenden und abbrechen ohne Neuladen",
-   "pr": "SC:44711",
-   "issue": "SC:36651",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
   },
   {
    "thema": "Engineering Review und Maschinenelemente",
@@ -642,15 +597,6 @@
   },
   {
    "thema": "Skizze",
-   "text": "Abgelehnte Maßänderung: Vorschau der Auswege",
-   "pr": "SC:44721",
-   "issue": "SC:44694",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "Skizze",
    "text": "3D-Skizze: kürzester Abstand als treibendes Maß",
    "pr": "SC:44747",
    "issue": "SC:44708",
@@ -695,17 +641,17 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Unberührte Kanten behalten ihren Namen",
-   "pr": "SX:3373",
-   "wartet": "Beginnt nach #936",
+   "text": "Rundung am Lochmund unabhängig von der Naht",
+   "pr": "SX:3391",
+   "wartet": "Beginnt nach #649",
    "wer": "Claude",
    "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Rundung am Lochmund unabhängig von der Naht",
-   "pr": "SX:3391",
-   "wartet": "Beginnt nach #649",
+   "text": "Lochrand neben Rundung in allen Größen",
+   "pr": "SX:3416",
+   "wartet": "Beginnt nach #932",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -847,6 +793,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "nist_ctc_01_is_a_drawing_and_a_curve fails on main where the NIST files are there",
+   "pr": "SX:3335",
+   "wartet": "Offene PRs prüfen · SX:3393",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "A chamfer takes too much where its edge is split in two near a curved end face",
    "pr": "SX:3241",
    "wartet": "Offene PRs prüfen · SX:3248",
@@ -921,7 +875,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Rounding both rims of an off-centre hole near the wall is refused as soon as the two rounds overlap",
    "pr": "SX:649",
-   "wartet": "Offene PRs prüfen · SX:3155",
+   "wartet": "Offene PRs prüfen · SX:3155, SX:3423",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1186,6 +1140,14 @@
    "text": "PMI: Define datum targets, common datums and reusable ordered datum systems on the model",
    "pr": "SC:36551",
    "wartet": "Offene PRs prüfen · SC:42913",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "PMI: Keep unit-based ISO GPS and ASME defaults and add a JIS option for model annotations",
+   "pr": "SC:36548",
+   "wartet": "Offene PRs prüfen · SC:39564, SC:44626",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1751,6 +1713,14 @@
   },
   {
    "thema": "Inspect",
+   "text": "Inspect: let Classify Points report a boundary at a drill tip without requiring a normal",
+   "pr": "SC:44841",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
    "text": "Inspect: check the wall under the drill point of a blind hole",
    "pr": "SC:44835",
    "wartet": "Freigabe und Belegung prüfen",
@@ -1945,7 +1915,7 @@
    "thema": "Inspect",
    "text": "Engineering Review: make review examples, offline help and package capabilities discoverable",
    "pr": "SC:36653",
-   "wartet": "Offene PRs prüfen · SC:43734",
+   "wartet": "Offene PRs prüfen · SC:43734, SC:44856",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1975,8 +1945,8 @@
   },
   {
    "thema": "Inspect",
-   "text": "Inspect: pick and preview a direction from the analysis card (#38920)",
-   "pr": "SC:44834",
+   "text": "Help: find review examples and what this build supports, also offline (#36653)",
+   "pr": "SC:44856",
    "wartet": "Zuständigkeit und nächsten Schritt prüfen",
    "wer": "offen",
    "wo": "offen"
@@ -2162,6 +2132,14 @@
    "text": "Tolerance Analysis: plan 1D, 2D and 3D studies for functional gaps, fits and assembly variation",
    "pr": "SC:36583",
    "wartet": "Offene PRs prüfen · SC:43886, SC:43888, SC:43889, SC:43890",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
+   "text": "Sketch: a distance at its shortest leaves the point up to 1e-4 mm off",
+   "pr": "SC:44849",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2482,6 +2460,14 @@
    "text": "Edit Scale: Base point says \"Select\" although a point is saved",
    "pr": "SC:44231",
    "wartet": "Offene PRs prüfen · SC:44243",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Motion: check whether a motor and its supply can deliver the requested torque throughout a cycle",
+   "pr": "SC:44185",
+   "wartet": "Offene PRs prüfen · SC:44306",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2878,6 +2864,22 @@
    "wo": "offen"
   },
   {
+   "thema": "Engineering Review und Maschinenelemente",
+   "text": "Engineering Review: keep large supplier files responsive during import, analysis and review",
+   "pr": "SC:36651",
+   "wartet": "Offene PRs prüfen · SC:44711",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Engineering Review und Maschinenelemente",
+   "text": "Section Analysis: walk the cut through the model step by step (#36650)",
+   "pr": "SC:44838",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
    "thema": "Standards",
    "text": "ANSI-Zeichnungsvorlagen und Toleranzfelder",
    "pr": "SC:40781",
@@ -3233,7 +3235,7 @@
    "thema": "Skizze",
    "text": "Skizze: Abstände knapp über dem Grenzwert lösen",
    "pr": "SC:44755",
-   "wartet": "Beginnt nach #44694",
+   "wartet": "Beginnt nach #44357",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -3244,6 +3246,14 @@
    "wartet": "Beginnt nach #44708",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Skizze",
+   "text": "Sketch: preview how to fix a refused change to an existing dimension",
+   "pr": "SC:44694",
+   "wartet": "Offene PRs prüfen · SC:44721",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Fehler aus der Code-Prüfung",
@@ -4038,7 +4048,7 @@
     "Woche": {
      "prozent": 41,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 14:15"
+     "stand": "2026-12-30 14:50"
     }
    }
   },
@@ -4046,9 +4056,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 45,
+     "prozent": 46,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-30 14:04"
+     "stand": "2026-12-30 14:25"
     }
    },
    "anbieter": "OpenAI"
