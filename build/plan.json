@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 03:20",
+ "stand": "30.12.2026, 03:47",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -53,32 +53,14 @@
    "issue": "SX:1477",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Prüffall Kugel und Kasten: Rundung genau halb so breit",
-   "pr": "SX:2597",
-   "issue": "SX:1483",
-   "wer": "Claude",
-   "wo": "Cloud",
    "prozent": 92
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Torusnut · Spaltnachweise bei 1e-10",
-   "pr": "SX:2460",
-   "issue": "SX:2385",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP: write a no-splice area with its ply, outline and frame",
-   "pr": "SX:2565",
-   "issue": "SX:936",
-   "wer": "Codex",
+   "text": "Loft hängt nur von der Kurve ab, nicht vom Startpunkt",
+   "pr": "SX:2920",
+   "issue": "SX:1497",
+   "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
   },
@@ -121,11 +103,11 @@
   {
    "thema": "scx, der neue Kernel",
    "text": "Shell mit gerundetem Fuß am Aufsatz",
-   "pr": "",
+   "pr": "SX:2919",
    "issue": "SX:2736",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 10
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -165,6 +147,15 @@
   },
   {
    "thema": "3D-Kurven und Flächen",
+   "text": "Named selections: a feature takes its edges or faces from one and follows it (#40203)",
+   "pr": "SC:44070",
+   "issue": "SC:40203",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
    "text": "Repair Part · fehlende ebene Fläche eben schließen",
    "pr": "SC:44263",
    "issue": "SC:44226",
@@ -186,6 +177,15 @@
    "text": "Tangentialebene durch einen Punkt neben dem Zylinder",
    "pr": "SC:44277",
    "issue": "SC:36621",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Konstruktionsgeometrie und Schwerpunkt",
+   "text": "Construct: place points, tangent axes and planes at a distance along a path (#36618)",
+   "pr": "SC:44069",
+   "issue": "SC:36618",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -309,6 +309,15 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
+   "text": "Assembly checks name the first installation step that needs a support or another grip (#44141)",
+   "pr": "SC:44187",
+   "issue": "SC:44141",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
    "text": "Schrauben folgen Mustern in verlinkten Teilen und auf Pfaden",
    "pr": "SC:44338",
    "issue": "SC:44337",
@@ -357,6 +366,15 @@
    "text": "Drawings: a new drawing of a design in inches starts with ASME tolerances and numbers (#40776)",
    "pr": "SC:44052",
    "issue": "SC:40781 SC:40776",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Standards",
+   "text": "Drawing: centre lines and the projection symbol follow the drawing's standard on any paper (#40775)",
+   "pr": "SC:44229",
+   "issue": "SC:40775",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -536,6 +554,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Versetzte Dichtnut · Leistung",
+   "pr": "SX:2385",
+   "wartet": "Beide Teile bei den Maintainern zur gemeinsamen Prüfung",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "QIF · Messberichte einer Studie",
    "pr": "SX:2534",
    "wartet": "Integration nach #2428 durch Maintainer",
@@ -611,6 +637,14 @@
    "text": "Dringend · Case Lab, Fälle mit gleichem Namen trennen",
    "pr": "SX:1482",
    "wartet": "Fremdes Issue, nach den eigenen scx-Issues. Erst claimen und Zuteilung abwarten",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Sperrfläche mit Lage, Umriss und Rahmen schreiben",
+   "pr": "SX:2565",
+   "wartet": "Korrektur des Lesers in SCX #2337 durch die Maintainer",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -760,14 +794,6 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "PMI · Kombinierte STEP-Einträge mit widersprüchlichem Text prüfen",
-   "pr": "SC:42932",
-   "wartet": "7 Reader-Tests und 230 NIST-Texte bestätigt. Nur fehlende Integrationstests nach CI",
-   "wer": "Claude",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
    "text": "PMI · Bezugsgruppen aus der Funktion der Flächen ableiten",
    "pr": "SC:36625",
    "wartet": "Gruppierung und Format in #36552 abwarten, Überschneidung mit #42072",
@@ -898,7 +924,7 @@
    "thema": "PMI und Zeichnungen",
    "text": "PMI: review graphical callouts and promote confirmed readings to semantic requirements",
    "pr": "SC:36627",
-   "wartet": "Offene PRs prüfen · SC:42932",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3861,9 +3887,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 22,
+     "prozent": 23,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 03:19"
+     "stand": "2026-12-30 03:45"
     }
    }
   },
