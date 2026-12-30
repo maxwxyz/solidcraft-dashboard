@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 06:47",
+ "stand": "30.12.2026, 07:37",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -21,6 +21,15 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "scx-blend: a round on an arc is refused once it covers the whole mouth of a dimple or hole (blend_consumed); on a full circle or a straight edge it builds",
+   "pr": "",
+   "issue": "SX:2064",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Loft hält die Ecke der Leitkurve",
    "pr": "SX:2672",
    "issue": "SX:2607",
@@ -30,18 +39,27 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Gestufter Grat genau an der Modellauflösung",
-   "pr": "SX:3103",
-   "issue": "SX:2683",
+   "text": "Moving a face by exactly 0.00001 on a body made by a cut can leave the body as it was",
+   "pr": "",
+   "issue": "SX:2653",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 5
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Fläche bis zur freien oder gemeinsamen Kante verlängern",
+   "text": "Intersecting two prisms is refused when one has two folds 0.00001 apart and one of them lies on the other prism's edge",
    "pr": "",
-   "issue": "SX:2702",
+   "issue": "SX:2667",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Extending a curved sheet that leans slightly up to another curved sheet is refused",
+   "pr": "",
+   "issue": "SX:2701",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 5
@@ -66,12 +84,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Schlanker Kegel · Netz ohne Risse bei grober Einstellung",
-   "pr": "SX:3158",
-   "issue": "SX:2729",
+   "text": "Mesh joined spheres when their shared rim crosses both poles",
+   "pr": "SX:2730",
+   "issue": "",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 0
   },
   {
    "thema": "scx, der neue Kernel",
@@ -84,9 +102,9 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Kontur mit einer Seite genau an der Längengrenze",
-   "pr": "SX:3157",
-   "issue": "SX:2753",
+   "text": "Patching the whole rim of a flat sheet is refused",
+   "pr": "",
+   "issue": "SX:2759",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 5
@@ -102,6 +120,33 @@
   },
   {
    "thema": "PMI und Zeichnungen",
+   "text": "Recherche · PMI · Normregeln und Zeichnungsableitungen",
+   "pr": "",
+   "issue": "SC:18275",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Geltende Norm im Fenster und in STEP-Dateien",
+   "pr": "SC:44626",
+   "issue": "SC:36548",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Lagetoleranz an einer am Modell gewählten Bohrung",
+   "pr": "SC:44625",
+   "issue": "SC:36549",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "PMI und Zeichnungen",
    "text": "Toleranzzone am Modell · Bilder für die UI-Freigabe",
    "pr": "SC:42072",
    "issue": "SC:36626",
@@ -110,20 +155,20 @@
    "prozent": 0
   },
   {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP Edition 2 · Export gegen das Schema prüfen",
-   "pr": "SC:44562",
-   "issue": "SC:41641",
-   "wer": "Codex",
+   "thema": "PMI und Zeichnungen",
+   "text": "Drawings: tolerance choices look at the actual face, as on the model (#36558)",
+   "pr": "SC:44627",
+   "issue": "SC:36558",
+   "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 0
   },
   {
    "thema": "Inspect",
-   "text": "Interference: keep decisions on clashes and show what changed since the last check",
-   "pr": "",
-   "issue": "SC:39281",
-   "wer": "Codex",
+   "text": "Interference gegen den Rest oder gewählte Teile",
+   "pr": "SC:44623",
+   "issue": "SC:39277",
+   "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
   },
@@ -173,6 +218,15 @@
    "prozent": 0
   },
   {
+   "thema": "Toleranzrechnung",
+   "text": "Check correlation tables in tolerance studies",
+   "pr": "SC:44565",
+   "issue": "SC:36592",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
    "thema": "3D-Kurven und Flächen",
    "text": "Offset mit veränderlichem Abstand",
    "pr": "SC:44059",
@@ -201,15 +255,6 @@
   },
   {
    "thema": "3D-Kurven und Flächen",
-   "text": "Sweep: stop short of the start and end of the path by a distance (#37695)",
-   "pr": "SC:44055",
-   "issue": "SC:37695",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
    "text": "Named selections: a feature takes its edges or faces from one and follows it (#40203)",
    "pr": "SC:44070",
    "issue": "SC:40203",
@@ -227,28 +272,10 @@
    "prozent": 0
   },
   {
-   "thema": "3D-Kurven und Flächen",
-   "text": "Boundary Surface · Join am Kantenende",
-   "pr": "SC:44509",
-   "issue": "SC:44508",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
    "text": "Punkt und Normale auf gekrümmter Fläche",
    "pr": "SC:44319",
    "issue": "SC:36619",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Konstruktionsgeometrie und Schwerpunkt",
-   "text": "Tangent Plane: through a point beside a cylinder, with a choice between both solutions (#36621)",
-   "pr": "SC:44277",
-   "issue": "SC:36621",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -354,15 +381,6 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Bewegung: zeigen, welche Gelenkwerte ein Lauf nutzt",
-   "pr": "SC:44287",
-   "issue": "SC:44183",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
    "text": "Motor und Versorgung gegen das Drehmoment prüfen",
    "pr": "SC:44306",
    "issue": "SC:44185",
@@ -425,6 +443,15 @@
    "prozent": 0
   },
   {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Swap Shown and Hidden: Status-Pille mit x statt Rahmen",
+   "pr": "SC:44617",
+   "issue": "SC:44276",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
    "thema": "Engineering Review und Maschinenelemente",
    "text": "Welle und Lager · mehrere Lasten, Durchbiegung, Lebensdauer",
    "pr": "SC:44594",
@@ -434,10 +461,19 @@
    "prozent": 0
   },
   {
+   "thema": "Engineering Review und Maschinenelemente",
+   "text": "Check a shaft on two supports and a bushing from their loads (#36659)",
+   "pr": "SC:44429",
+   "issue": "SC:36659",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
    "thema": "Standards",
-   "text": "Standards-Fenster · neue Teile und Sprung zur Einstellung",
-   "pr": "SC:44271",
-   "issue": "SC:40774",
+   "text": "Ein Standard für den ganzen Entwurf, mit Vorschau",
+   "pr": "SC:44608",
+   "issue": "SC:40777",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -471,15 +507,6 @@
   },
   {
    "thema": "Reverse Engineering",
-   "text": "Netz aus Scanpunkten mit Bericht über Lücken",
-   "pr": "SC:44536",
-   "issue": "SC:37756",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 5
-  },
-  {
-   "thema": "Reverse Engineering",
    "text": "Drehteil als Skizze und Revolve nachbauen",
    "pr": "SC:44443",
    "issue": "SC:37828",
@@ -495,6 +522,15 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 95
+  },
+  {
+   "thema": "Übergreifend",
+   "text": "Recherche · FCStd, STEP und B-Rep schneller und zuverlässig öffnen mit SCX",
+   "pr": "SC:4553",
+   "issue": "",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
   }
  ],
  "warteschlange": [
@@ -1054,7 +1090,7 @@
    "thema": "PMI und Zeichnungen",
    "text": "PMI: Guide tolerance choices from selected geometry and check the whole specification",
    "pr": "SC:36558",
-   "wartet": "Offene PRs prüfen · SC:42075",
+   "wartet": "Offene PRs prüfen · SC:42075, SC:44627",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1095,22 +1131,6 @@
    "text": "PMI: Define datum targets, common datums and reusable ordered datum systems on the model",
    "pr": "SC:36551",
    "wartet": "Offene PRs prüfen · SC:42913",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI: Select a whole bore, axis, slot or pattern as the feature a 3D tolerance controls",
-   "pr": "SC:36549",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI: Keep unit-based ISO GPS and ASME defaults and add a JIS option for model annotations",
-   "pr": "SC:36548",
-   "wartet": "Offene PRs prüfen · SC:39564",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1431,6 +1451,14 @@
    "text": "STEP XML: keep the bore, its size and its position tolerance linked across two occurrences",
    "pr": "SC:41642",
    "wartet": "Offene PRs prüfen · SC:41647",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP export: offer AP242 Edition 2 for a receiver that requires the 2020 schema",
+   "pr": "SC:41641",
+   "wartet": "Offene PRs prüfen · SC:44562",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1796,17 +1824,17 @@
   },
   {
    "thema": "Inspect",
-   "text": "Check Contact on the Inspect tab shows no result, even when parts collide",
-   "pr": "SC:39280",
-   "wartet": "Offene PRs prüfen · SC:39300",
+   "text": "Interference: keep decisions on clashes and show what changed since the last check",
+   "pr": "SC:39281",
+   "wartet": "Offene PRs prüfen · SC:40997, SC:44598",
    "wer": "offen",
    "wo": "offen"
   },
   {
    "thema": "Inspect",
-   "text": "Interference: with one part selected the window says \"no interference\" although nothing was checked, and a group can't be checked against another",
-   "pr": "SC:39277",
-   "wartet": "Freigabe und Belegung prüfen",
+   "text": "Check Contact on the Inspect tab shows no result, even when parts collide",
+   "pr": "SC:39280",
+   "wartet": "Offene PRs prüfen · SC:39300",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2089,6 +2117,14 @@
    "wartet": "Neues Werkzeug, braucht das Ja der Maintainer",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
+   "text": "Boundary Surface: Join refuses a surface that starts at the end of a longer edge (\"shares no edge\")",
+   "pr": "SC:44508",
+   "wartet": "Offene PRs prüfen · SC:44509",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "3D-Kurven und Flächen",
@@ -2375,6 +2411,14 @@
    "text": "Edit Scale: Base point says \"Select\" although a point is saved",
    "pr": "SC:44231",
    "wartet": "Offene PRs prüfen · SC:44243",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Motion: show which joint settings affect a run and which only travel with the exported assembly",
+   "pr": "SC:44183",
+   "wartet": "Offene PRs prüfen · SC:44287",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2812,14 +2856,6 @@
   },
   {
    "thema": "Standards",
-   "text": "Choose one standard for a whole design, with a preview before anything changes",
-   "pr": "SC:40777",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Standards",
    "text": "Drawings: a new drawing of an inch design starts with ISO tolerances and ISO numbers",
    "pr": "SC:40776",
    "wartet": "Offene PRs prüfen · SC:44052",
@@ -2831,6 +2867,14 @@
    "text": "Drawings: centre lines, weld symbols and tolerances of one drawing can follow different standards",
    "pr": "SC:40775",
    "wartet": "Offene PRs prüfen · SC:41535, SC:44229",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Standards",
+   "text": "Show in one place which standard applies to which part of a design",
+   "pr": "SC:40774",
+   "wartet": "Offene PRs prüfen · SC:40832, SC:44271",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2943,6 +2987,14 @@
    "text": "Reverse engineering roadmap: edit imported STEP features, rebuild timelines and turn meshes and scans into CAD",
    "pr": "SC:37825",
    "wartet": "Teilaufgaben und Abschluss prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Scan to CAD: build an open mesh from point samples and show gaps in the scan",
+   "pr": "SC:37756",
+   "wartet": "Offene PRs prüfen · SC:44536",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3937,9 +3989,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 28,
+     "prozent": 30,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 06:46"
+     "stand": "2026-12-30 07:36"
     }
    }
   },
@@ -3947,9 +3999,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 10,
+     "prozent": 16,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-30 06:37"
+     "stand": "2026-12-30 07:30"
     }
    },
    "anbieter": "OpenAI"
