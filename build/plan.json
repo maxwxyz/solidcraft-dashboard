@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 01:45",
+ "stand": "30.12.2026, 02:15",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -75,6 +75,15 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Loft hält die Ecke der Leitkurve",
+   "pr": "SX:2672",
+   "issue": "SX:2607",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Rohrfuß-Rundung über die Naht der Scheibe",
    "pr": "SX:2627",
    "issue": "SX:2621",
@@ -107,7 +116,7 @@
    "issue": "SX:936",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 95
+   "prozent": 98
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -126,6 +135,15 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
+  },
+  {
+   "thema": "Inspect",
+   "text": "Schnitte · normalen Klick auf die zweite Ebene im Test prüfen",
+   "pr": "SC:43261",
+   "issue": "SC:33461",
+   "wer": "Codex",
+   "wo": "offen",
+   "prozent": 95
   },
   {
    "thema": "Inspect",
@@ -246,15 +264,6 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Assemblies: suggest another insertion direction or build order when a part is blocked",
-   "pr": "",
-   "issue": "SC:37710",
-   "wer": "Codex",
-   "wo": "offen",
-   "prozent": 75
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
    "text": "Benannte Auswahl als Eingabe von Features",
    "pr": "SC:44070",
    "issue": "SC:40203",
@@ -330,6 +339,15 @@
    "text": "Extrude: pull the start offset, the wall thickness and the taper of both sides in the model (#41270)",
    "pr": "SC:44047",
    "issue": "SC:41270",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Base shapes: pull a size that is set by a parameter (#41195)",
+   "pr": "SC:44207",
+   "issue": "SC:41195",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -2142,14 +2160,6 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
-   "text": "Constrain a sketch line to the length along a circular arc",
-   "pr": "SC:37699",
-   "wartet": "Offene PRs prüfen · SC:42745",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
    "text": "Create a shaft keyseat and matching hub keyway from a standard size",
    "pr": "SC:37696",
    "wartet": "Freigabe und Belegung prüfen",
@@ -2353,6 +2363,14 @@
    "text": "After a late design change: keep references, screws and part files correct (tracking)",
    "pr": "SC:39267",
    "wartet": "Teilaufgaben und Abschluss prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Assemblies: suggest another insertion direction or build order when a part is blocked",
+   "pr": "SC:37710",
+   "wartet": "Offene PRs prüfen · SC:44148",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3859,9 +3877,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 19,
+     "prozent": 20,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 01:44"
+     "stand": "2026-12-30 02:13"
     }
    }
   },
@@ -3869,9 +3887,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 91,
+     "prozent": 92,
      "reset": "2027-01-05 00:23",
-     "stand": "2026-12-29 22:30"
+     "stand": "2026-12-30 02:01"
     }
    },
    "anbieter": "OpenAI"
