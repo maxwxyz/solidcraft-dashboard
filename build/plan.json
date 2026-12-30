@@ -1,20 +1,11 @@
 {
- "stand": "31.12.2026, 00:38",
+ "stand": "31.12.2026, 00:47",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
    "text": "Ring auf einem Spline versetzen",
    "pr": "SX:3662",
    "issue": "SX:1252",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Fase am Lochrand neben gerundeter Ecke",
-   "pr": "SX:3156",
-   "issue": "SX:2724",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 60
@@ -44,7 +35,16 @@
    "issue": "SX:3573",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 32
+   "prozent": 78
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "scx-blend: the round at the mouth of a hole beside the crest of a lobed spline wall is refused for some positions of the hole's seam",
+   "pr": "",
+   "issue": "SX:3575",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 95
   },
   {
    "thema": "scx, der neue Kernel",
@@ -54,15 +54,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Gerade Röhre mit Spline-Wänden wird beim Import abgelehnt",
-   "pr": "SX:3642",
-   "issue": "SX:3629",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -84,9 +75,9 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Tests: Faltgrenzen und verrundetes Kreuz",
-   "pr": "SX:3680",
-   "issue": "SX:704",
+   "text": "Runden an oberen und unteren Rändern zugleich",
+   "pr": "SX:3423",
+   "issue": "SX:649",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 60
@@ -399,12 +390,12 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
-   "text": "Paste New: copy a component with a rib that runs in its sketch plane (#45002)",
+   "text": "Paste New: copy components whose rib or web runs in its sketch plane (#45002)",
    "pr": "SC:45003",
    "issue": "SC:45002",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 90
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -589,14 +580,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Vorrang · Rundung am Loch neben der Kuppe einer Lappenwand",
-   "pr": "SX:3575",
-   "wartet": "Codex prüft und beansprucht",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Vorrang · STEP: Test für eine ganze Stufenbohrung nach dem Import",
    "pr": "SX:3485",
    "wartet": "Codex prüft und beansprucht",
@@ -701,6 +684,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Drei weitere Fälle aus 704",
+   "pr": "SX:704",
+   "wartet": "Beginnt nach #3439",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "QIF · Pläne, Messmittel und Auswertung",
    "pr": "SX:941",
    "wartet": "Nächster eigenständiger Schritt ist #2549",
@@ -789,11 +780,27 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Rundung neben einer früheren Rundung, Ende an der Deckfläche",
+   "pr": "SX:3696",
+   "wartet": "3156",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Offset or move one piece of a cut ring alone: build a step between curved faces",
    "pr": "SX:3663",
    "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "A straight tube whose walls are splines is refused on import, its volume's sign is left undecided",
+   "pr": "SX:3629",
+   "wartet": "Offene PRs prüfen · SX:3642",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "scx, der neue Kernel",
@@ -928,14 +935,6 @@
    "text": "scx-blend: proposal for a round between three faces that replaces the middle one",
    "pr": "SX:669",
    "wartet": "Offene PRs prüfen · SX:3234",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Rounding both rims of an off-centre hole near the wall is refused as soon as the two rounds overlap",
-   "pr": "SX:649",
-   "wartet": "Offene PRs prüfen · SX:3423",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2237,9 +2236,17 @@
   },
   {
    "thema": "3D-Kurven und Flächen",
+   "text": "Thin Extrude along a profile's outline fails when a side of the profile is drawn again",
+   "pr": "SC:45220",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
    "text": "A Rib or Web of a sketch in a moved component is built where the sketch would be without the move",
    "pr": "SC:44880",
-   "wartet": "Freigabe und Belegung prüfen",
+   "wartet": "Offene PRs prüfen · SC:45223",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2288,14 +2295,6 @@
    "text": "Use a named selection of edges or faces as the input of a feature",
    "pr": "SC:40203",
    "wartet": "Offene PRs prüfen · SC:44070",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
-   "text": "Boundary Surface: Curvature on curves of both directions, so a patch can fit smoothly on all four sides",
-   "pr": "SC:40199",
-   "wartet": "Offene PRs prüfen · SC:44049",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4436,7 +4435,7 @@
     "Woche": {
      "prozent": 58,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 00:13"
+     "stand": "2026-12-31 00:44"
     }
    }
   },
