@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 16:50",
+ "stand": "30.12.2026, 17:20",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -17,7 +17,7 @@
    "issue": "SX:2742",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -30,30 +30,21 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Fase neben schrägem Zylinder lässt einen Rest stehen",
-   "pr": "SX:3469",
-   "issue": "SX:3242",
+   "text": "Rundung am Lochmund unabhängig von der Naht",
+   "pr": "",
+   "issue": "SX:3391",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 5
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Fase bauen, wo die Kante nah am Bogen knickt",
-   "pr": "SX:3441",
-   "issue": "SX:3336",
+   "text": "Lochrand neben Rundung in allen Größen",
+   "pr": "",
+   "issue": "SX:3416",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Unberührte Kanten behalten ihren Namen",
-   "pr": "SX:3420",
-   "issue": "SX:3373",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
+   "prozent": 5
   },
   {
    "thema": "scx, der neue Kernel",
@@ -66,9 +57,18 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "QIF: keep the external document identifier when a study names a measurement report",
+   "text": "Flächennamen neben einer Bohrung bleiben erhalten",
    "pr": "",
-   "issue": "SX:3456",
+   "issue": "SX:3475",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "QIF results: keep the serial number and calibration records of the gauge used for a reading",
+   "pr": "",
+   "issue": "SX:3476",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 78
@@ -84,12 +84,21 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Sechs vereinbarte Grenzfälle als Tests",
-   "pr": "SX:3462",
+   "text": "Track SCX robustness across solid modeling, surface checks, meshing and CAD exchange",
+   "pr": "",
    "issue": "SX:704",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 60
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Turning or drafting a face until it reaches the opposite edge is refused, while lowering it there works",
+   "pr": "",
+   "issue": "SX:741",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 78
   },
   {
    "thema": "scx, der neue Kernel",
@@ -98,16 +107,7 @@
    "issue": "SX:932",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP AP242: keep a typed exchange graph through an edit and verify all four editions",
-   "pr": "",
-   "issue": "SX:935",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 78
+   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -116,16 +116,7 @@
    "issue": "SX:941",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 46
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI: Positionstoleranz aus STEP auf die Achse der Bohrung",
-   "pr": "SC:44826",
-   "issue": "SC:36549",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
+   "prozent": 69
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -135,6 +126,15 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 90
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "PMI check: say what a design's tolerances repeat or leave unused (#36558)",
+   "pr": "SC:44967",
+   "issue": "SC:36558",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 60
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -147,12 +147,21 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
+   "text": "STEP-Pakete: Hauptprodukt wählen und Verweise über Anker",
+   "pr": "SC:44957",
+   "issue": "SC:36646",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
    "text": "Exchange snapshot: let analysis tools tell which welds and cable routes a design contains",
    "pr": "",
    "issue": "SC:37879",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 72
+   "prozent": 80
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -170,7 +179,7 @@
    "issue": "SC:42358",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 74
+   "prozent": 86
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -179,7 +188,7 @@
    "issue": "SC:42361",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 64
+   "prozent": 76
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -188,22 +197,13 @@
    "issue": "SC:44733",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 78
+   "prozent": 93
   },
   {
    "thema": "STEP AP242 und Austausch",
    "text": "FreeCAD-Import: Farben mit cadmpeg behalten",
    "pr": "SC:44768",
    "issue": "SC:44766",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "FreeCAD-Import: falsche Lochlage erkennen",
-   "pr": "SC:44769",
-   "issue": "SC:44767",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 60
@@ -278,7 +278,7 @@
    "issue": "SC:44722",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 78
+   "prozent": 93
   },
   {
    "thema": "Inspect",
@@ -296,7 +296,7 @@
    "issue": "SC:44735",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 93
   },
   {
    "thema": "Inspect",
@@ -476,7 +476,7 @@
    "issue": "SC:44719",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 88
+   "prozent": 93
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -539,7 +539,7 @@
    "issue": "SC:44723",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 80
+   "prozent": 93
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -548,7 +548,7 @@
    "issue": "SC:44726",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 78
+   "prozent": 93
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -558,15 +558,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 93
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Gewählte Kante oder Fläche folgt dem Modell in jedem Werkzeug",
-   "pr": "SC:44644",
-   "issue": "SC:39321",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -594,6 +585,15 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 94
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Exporte und Bilder nicht verlieren, wenn ein Hintergrundfaden nicht startet",
+   "pr": "SC:44950",
+   "issue": "SC:44949",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 60
   },
   {
    "thema": "Engineering Review und Maschinenelemente",
@@ -638,7 +638,7 @@
    "issue": "",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 84
+   "prozent": 91
   },
   {
    "thema": "Reverse Engineering",
@@ -647,7 +647,7 @@
    "issue": "SC:44724",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 78
+   "prozent": 93
   },
   {
    "thema": "Transform, Move und Align",
@@ -674,25 +674,7 @@
    "issue": "SC:44725",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 88
-  },
-  {
-   "thema": "Übergreifend",
-   "text": "Recherche · Publications und benannte Schnittstellen",
-   "pr": "SC:3778",
-   "issue": "",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 95
-  },
-  {
-   "thema": "Übergreifend",
-   "text": "Recherche · Parametrische Kinematik, Gelenkgetriebe und Skelettmodelle",
-   "pr": "SC:40912",
-   "issue": "",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 90
+   "prozent": 93
   }
  ],
  "warteschlange": [
@@ -722,22 +704,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Rundung am Lochmund unabhängig von der Naht",
-   "pr": "SX:3391",
-   "wartet": "Beginnt nach #649",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Lochrand neben Rundung in allen Größen",
-   "pr": "SX:3416",
-   "wartet": "Beginnt nach #932",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Rohr entlang einer Leitkurve auf der Oberseite",
    "pr": "SX:3438",
    "wartet": "Beginnt nach #2672",
@@ -754,9 +720,9 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Auflösungsgrenze beim Neigen einer Fläche",
-   "pr": "SX:741",
-   "wartet": "Grenzfälle in #2550, zusammen mit der Korrektur der direkten Bearbeitung bei Brett.",
+   "text": "STEP · Farbe einer Bohrung und Position gemeinsam prüfen",
+   "pr": "SX:935",
+   "wartet": "Freigegeben sobald #2420 und #2465 integriert sind",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -842,9 +808,49 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "STEP tests: move or heal a complete counterbored hole after reimport",
+   "pr": "SX:3485",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "QIF: keep the external document identifier when a study names a measurement report",
+   "pr": "SX:3456",
+   "wartet": "Offene PRs prüfen · SX:3461",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Chamfering an edge past a bore leaves an edge it doesn't touch with two names",
+   "pr": "SX:3373",
+   "wartet": "Offene PRs prüfen · SX:3420",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "A chamfer is refused in a band of sizes where its edge turns close to a curved end face",
+   "pr": "SX:3336",
+   "wartet": "Offene PRs prüfen · SX:3441",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "nist_ctc_01_is_a_drawing_and_a_curve fails on main where the NIST files are there",
    "pr": "SX:3335",
    "wartet": "Offene PRs prüfen · SX:3393",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "A chamfer beside a leaning cylinder leaves a bump outside the plate",
+   "pr": "SX:3242",
+   "wartet": "Offene PRs prüfen · SX:3469",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1034,6 +1040,14 @@
   },
   {
    "thema": "PMI und Zeichnungen",
+   "text": "PMI: put a 3D tolerance on a slot's middle plane or a sphere's centre",
+   "pr": "SC:44968",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
    "text": "Test for Chinese drawing words fails where the computer's fallback font lacks some of the characters",
    "pr": "SC:44848",
    "wartet": "Offene PRs prüfen · SC:44855",
@@ -1044,7 +1058,7 @@
    "thema": "PMI und Zeichnungen",
    "text": "Model annotations: OK is refused when a frame or datum feature has an edge as its Feature",
    "pr": "SC:44825",
-   "wartet": "Offene PRs prüfen · SC:44625",
+   "wartet": "Offene PRs prüfen · SC:44625, SC:44947",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1196,7 +1210,7 @@
    "thema": "PMI und Zeichnungen",
    "text": "PMI: Guide tolerance choices from selected geometry and check the whole specification",
    "pr": "SC:36558",
-   "wartet": "Offene PRs prüfen · SC:42075, SC:44627",
+   "wartet": "Offene PRs prüfen · SC:42075, SC:44627, SC:44967",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1228,7 +1242,7 @@
    "thema": "PMI und Zeichnungen",
    "text": "PMI: Control hole patterns and profiles with linked tolerance zones and multi-row frames",
    "pr": "SC:36552",
-   "wartet": "Offene PRs prüfen · SC:40681, SC:40943",
+   "wartet": "Offene PRs prüfen · SC:40681, SC:40943, SC:44826",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1237,6 +1251,14 @@
    "text": "PMI: Define datum targets, common datums and reusable ordered datum systems on the model",
    "pr": "SC:36551",
    "wartet": "Offene PRs prüfen · SC:42913",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "PMI: Select a whole bore, axis, slot or pattern as the feature a 3D tolerance controls",
+   "pr": "SC:36549",
+   "wartet": "Offene PRs prüfen · SC:44625, SC:44826",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1466,11 +1488,11 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP: komprimierte Pakete schreiben, Reste nach #43961",
-   "pr": "SC:36646",
-   "wartet": "Beginnt nach #36549",
-   "wer": "Claude",
-   "wo": "Cloud"
+   "text": "FreeCAD import can put holes in the wrong place without saying so",
+   "pr": "SC:44767",
+   "wartet": "Offene PRs prüfen · SC:44769",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -2658,14 +2680,6 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Statuspille verdeckt den Browser nicht mehr",
-   "pr": "SC:44905",
-   "wartet": "Beginnt nach #44803",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Englische Schreibregeln abgleichen",
    "pr": "SC:41408",
    "wartet": "Entscheidung der Maintainer",
@@ -2695,6 +2709,14 @@
    "wartet": "Entscheidung des Projekteigentümers zum Leitfaden",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "In a small window the status pill covers the Browser panel's collapse button",
+   "pr": "SC:44905",
+   "wartet": "Offene PRs prüfen · SC:44938",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -2813,6 +2835,14 @@
    "text": "Sphere: an edge selected first fills the Point field, but the body stays at the origin",
    "pr": "SC:40243",
    "wartet": "Offene PRs prüfen · SC:40955",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Decide which picked references a feature follows when the model changes",
+   "pr": "SC:39321",
+   "wartet": "Offene PRs prüfen · SC:44644",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4129,7 +4159,7 @@
     "Woche": {
      "prozent": 47,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 16:47"
+     "stand": "2026-12-30 17:17"
     }
    }
   },
@@ -4137,9 +4167,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 52,
+     "prozent": 53,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-30 16:38"
+     "stand": "2026-12-30 17:05"
     }
    },
    "anbieter": "OpenAI"
