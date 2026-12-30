@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 04:15",
+ "stand": "30.12.2026, 04:45",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -39,15 +39,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Rundung neben einem geteilten Deckel",
-   "pr": "SX:2594",
-   "issue": "SX:1402",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 95
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Loft hängt nur von der Kurve ab, nicht vom Startpunkt",
    "pr": "SX:2920",
    "issue": "SX:1497",
@@ -71,7 +62,7 @@
    "issue": "SX:2621",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 95
   },
   {
    "thema": "scx, der neue Kernel",
@@ -108,6 +99,15 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Fußrundung über der Naht · Versatz und Shell",
+   "pr": "",
+   "issue": "SX:2829",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -264,15 +264,6 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
-   "text": "Web · eigener Körper je Wandgruppe",
-   "pr": "SC:44067",
-   "issue": "SC:36672",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 88
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
    "text": "Tasche gegenüber einer Sackbohrung hält die Wanddicke",
    "pr": "SC:44292",
    "issue": "SC:37693",
@@ -294,6 +285,15 @@
    "text": "Extrude: round the ends and the corners of a thin wall, each on its own (#36496)",
    "pr": "SC:44054",
    "issue": "SC:36496",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Absturz beim OK im Web-Dialog",
+   "pr": "SC:44491",
+   "issue": "SC:44490",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -2239,6 +2239,14 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
+   "text": "Web could make a separate body for each disconnected group of walls",
+   "pr": "SC:36672",
+   "wartet": "Offene PRs prüfen · SC:44067",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
    "text": "Rib and Web could use draggable handles for wall thickness, depth and ends",
    "pr": "SC:36669",
    "wartet": "Offene PRs prüfen · SC:36696",
@@ -3924,9 +3932,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 24,
+     "prozent": 25,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 04:14"
+     "stand": "2026-12-30 04:43"
     }
    }
   },
