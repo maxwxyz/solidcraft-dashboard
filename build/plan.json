@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 09:38",
+ "stand": "30.12.2026, 09:47",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -18,15 +18,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Shell mit gerundetem Fuß am Aufsatz",
-   "pr": "SX:2919",
-   "issue": "SX:2736",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
@@ -134,7 +125,7 @@
    "issue": "SC:36636",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 40
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -143,7 +134,7 @@
    "issue": "SC:37879",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 40
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -152,7 +143,7 @@
    "issue": "SC:42358",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 40
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -161,7 +152,7 @@
    "issue": "SC:42361",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 40
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -359,7 +350,7 @@
    "issue": "SC:37699",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 45
+   "prozent": 48
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -426,15 +417,6 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Schrauben folgen Mustern in verlinkten Teilen und auf Pfaden",
-   "pr": "SC:44338",
-   "issue": "SC:44337",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
    "text": "Assemblies: check two parts that move at the same time against each other (#44140)",
    "pr": "SC:44376",
    "issue": "SC:44140",
@@ -458,7 +440,7 @@
    "issue": "SC:39161",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 55
+   "prozent": 60
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -557,7 +539,7 @@
    "issue": "",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 40
   },
   {
    "thema": "Reverse Engineering",
@@ -575,7 +557,7 @@
    "issue": "SC:37833",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 15
+   "prozent": 25
   },
   {
    "thema": "Transform, Move und Align",
@@ -2335,6 +2317,14 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
+   "text": "Assembly: screws follow a hole pattern in a linked part, along a path, and from Insert Part",
+   "pr": "SC:44337",
+   "wartet": "Offene PRs prüfen · SC:44338",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
    "text": "Edit Scale: Base point says \"Select\" although a point is saved",
    "pr": "SC:44231",
    "wartet": "Offene PRs prüfen · SC:44243",
@@ -3908,9 +3898,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 33,
+     "prozent": 34,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 09:36"
+     "stand": "2026-12-30 09:44"
     }
    }
   },
