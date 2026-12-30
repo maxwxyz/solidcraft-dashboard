@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 02:44",
+ "stand": "30.12.2026, 03:20",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -66,12 +66,21 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Torusnut · Spaltnachweise bei 1e-10",
+   "pr": "SX:2460",
+   "issue": "SX:2385",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 90
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "STEP: write a no-splice area with its ply, outline and frame",
    "pr": "SX:2565",
    "issue": "SX:936",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 15
+   "prozent": 0
   },
   {
    "thema": "scx, der neue Kernel",
@@ -98,13 +107,22 @@
    "issue": "SX:2622",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 90
   },
   {
    "thema": "scx, der neue Kernel",
    "text": "Lochrand nach dem Hochziehen der Platte runden",
    "pr": "SX:2629",
    "issue": "SX:2623",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Shell mit gerundetem Fuß am Aufsatz",
+   "pr": "",
+   "issue": "SX:2736",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -119,15 +137,6 @@
    "prozent": 0
   },
   {
-   "thema": "PMI und Zeichnungen",
-   "text": "Mittellinien folgen der Norm der Zeichnung",
-   "pr": "SC:44229",
-   "issue": "SC:40775",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
    "thema": "Inspect",
    "text": "Messungen im Browser · Bilder für die UI-Freigabe",
    "pr": "SC:42213",
@@ -135,15 +144,6 @@
    "wer": "Claude",
    "wo": "Intel-MacBook",
    "prozent": 0
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
-   "text": "Glatter Übergang an der Spiegelebene",
-   "pr": "SC:44050",
-   "issue": "SC:40202",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
   },
   {
    "thema": "3D-Kurven und Flächen",
@@ -192,6 +192,15 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rippe führt einen Bogen bis zur Wand weiter",
+   "pr": "SC:44448",
+   "issue": "SC:36494",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
    "text": "Web nimmt Kurven aus mehreren Skizzen",
    "pr": "SC:44413",
    "issue": "SC:36495",
@@ -201,12 +210,12 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
-   "text": "Dünnwand · runde Enden und Ecken",
-   "pr": "SC:44054",
-   "issue": "SC:36496",
+   "text": "Dünne Wände auch bei Revolve und Sweep",
+   "pr": "SC:44441",
+   "issue": "SC:36497",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 0
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -219,18 +228,18 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
-   "text": "Rippe · Dicke am Wandfuß",
-   "pr": "SC:44053",
-   "issue": "SC:36517",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 65
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
    "text": "Rib und Web folgen Modellkanten",
    "pr": "SC:44404",
    "issue": "SC:36518",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rippen oben runden",
+   "pr": "SC:44442",
+   "issue": "SC:36671",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -261,15 +270,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Baugruppen · Halt und Greifstellen je Schritt",
-   "pr": "SC:44187",
-   "issue": "SC:44141",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 25
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -318,18 +318,18 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Griffe für Boss, Rest, Lip und Snap Fit",
-   "pr": "SC:44046",
-   "issue": "SC:41267",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 88
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Base shapes: pull a size that is set by a parameter (#41195)",
    "pr": "SC:44207",
    "issue": "SC:41195",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Engineering Review und Maschinenelemente",
+   "text": "Welle und Buchse aus Lasten prüfen, erster Schritt",
+   "pr": "SC:44429",
+   "issue": "SC:36659",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -339,6 +339,15 @@
    "text": "Standards-Fenster · neue Teile und Sprung zur Einstellung",
    "pr": "SC:44271",
    "issue": "SC:40774",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Standards",
+   "text": "Schweißgrenzen unabhängig von den Symbolen wählen",
+   "pr": "SC:44417",
+   "issue": "SC:40780",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -357,6 +366,15 @@
    "text": "Netzkörper mit einer Ebene schneiden",
    "pr": "SC:44311",
    "issue": "SC:37755",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Drehteil als Skizze und Revolve nachbauen",
+   "pr": "SC:44443",
+   "issue": "SC:37828",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -513,14 +531,6 @@
    "text": "STEP · Farbe einer Bohrung und Position gemeinsam prüfen",
    "pr": "SX:935",
    "wartet": "Freigegeben sobald #2420 und #2465 integriert sind",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Versetzte Dichtnut · Leistung",
-   "pr": "SX:2385",
-   "wartet": "Beide Teile bei den Maintainern zur gemeinsamen Prüfung",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -2030,6 +2040,14 @@
   },
   {
    "thema": "3D-Kurven und Flächen",
+   "text": "Patch, Boundary and Match: let an edge continue smoothly across a mirror plane",
+   "pr": "SC:40202",
+   "wartet": "Offene PRs prüfen · SC:44050",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
    "text": "Boundary Surface: Curvature on curves of both directions, so a patch can fit smoothly on all four sides",
    "pr": "SC:40199",
    "wartet": "Offene PRs prüfen · SC:44049",
@@ -2126,30 +2144,6 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
-   "text": "Rippe · freie Oberkanten runden",
-   "pr": "SC:36671",
-   "wartet": "Nach #36517, gleiche Dateien",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Rippe und Web · Bogen bis zur Wand fortsetzen",
-   "pr": "SC:36494",
-   "wartet": "Nach #36517, gleiche Dateien",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Revolve und Sweep mit Dünnwandprofil",
-   "pr": "SC:36497",
-   "wartet": "Nach #36496",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
    "text": "Mirror, Pattern or one Fillet over several bodies: a round that should keep an edge swallows it, with no message",
    "pr": "SC:39381",
    "wartet": "Offene PRs prüfen · SC:39796",
@@ -2206,9 +2200,25 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rib and Web could hold the specified thickness at the root of a drafted wall",
+   "pr": "SC:36517",
+   "wartet": "Offene PRs prüfen · SC:44053",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
    "text": "Add a profile offset to Extrude for clearance and interference fits",
    "pr": "SC:36512",
    "wartet": "Offene PRs prüfen · SC:36952",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Thin Extrude could offer round ends and a choice of corner joins",
+   "pr": "SC:36496",
+   "wartet": "Offene PRs prüfen · SC:44054",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2273,6 +2283,14 @@
    "text": "Edit Scale: Base point says \"Select\" although a point is saved",
    "pr": "SC:44231",
    "wartet": "Offene PRs prüfen · SC:44243",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Assemblies: show when an installation step needs a temporary support or a different grip",
+   "pr": "SC:44141",
+   "wartet": "Offene PRs prüfen · SC:44187",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2441,6 +2459,14 @@
    "text": "Scale: pull a corner to change the factor",
    "pr": "SC:41269",
    "wartet": "Offene PRs prüfen · SC:44048",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Plastic tools: pull width, diameter, thickness and catch in the model",
+   "pr": "SC:41267",
+   "wartet": "Offene PRs prüfen · SC:44046",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2662,14 +2688,6 @@
   },
   {
    "thema": "Engineering Review und Maschinenelemente",
-   "text": "Machine Elements: carry reviewed design loads into shaft, bushing and bearing calculations",
-   "pr": "SC:36659",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Engineering Review und Maschinenelemente",
    "text": "Engineering Review: keep large supplier files responsive during import, analysis and review",
    "pr": "SC:36651",
    "wartet": "Freigabe und Belegung prüfen",
@@ -2691,14 +2709,6 @@
    "wartet": "Anfrage an Maintainer gestellt. Vor Draft Freigabe prüfen",
    "wer": "Claude",
    "wo": "Cloud"
-  },
-  {
-   "thema": "Standards",
-   "text": "Welds: the symbol standard also decides which acceptance limits are used",
-   "pr": "SC:40780",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
   },
   {
    "thema": "Standards",
@@ -2729,6 +2739,14 @@
    "text": "Drawings: a new drawing of an inch design starts with ISO tolerances and ISO numbers",
    "pr": "SC:40776",
    "wartet": "Offene PRs prüfen · SC:44052",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Standards",
+   "text": "Drawings: centre lines, weld symbols and tolerances of one drawing can follow different standards",
+   "pr": "SC:40775",
+   "wartet": "Offene PRs prüfen · SC:41535, SC:44229",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2816,14 +2834,6 @@
    "thema": "Reverse Engineering",
    "text": "Select source triangles and split or merge fitted face groups in Convert Mesh",
    "pr": "SC:37829",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Reverse Engineering",
-   "text": "Rebuild a turned STEP or mesh as a dimensioned axial sketch and Revolve",
-   "pr": "SC:37828",
    "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
@@ -3055,7 +3065,7 @@
   {
    "thema": "Skizze",
    "text": "Linie mit wählbarem nächsten Segment, letzte Ecke runden",
-   "pr": "SC:41399 SC:41400",
+   "pr": "SC:41399",
    "wartet": "PR von Codex",
    "wer": "Claude",
    "wo": "Cloud"
@@ -3851,9 +3861,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 21,
+     "prozent": 22,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 02:43"
+     "stand": "2026-12-30 03:19"
     }
    }
   },
@@ -3861,9 +3871,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 92,
-     "reset": "2027-01-05 00:23",
-     "stand": "2026-12-30 02:01"
+     "prozent": 0,
+     "reset": "2027-01-06 02:47",
+     "stand": "2026-12-30 02:55"
     }
    },
    "anbieter": "OpenAI"
