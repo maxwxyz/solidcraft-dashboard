@@ -1,6 +1,15 @@
 {
- "stand": "30.12.2026, 21:47",
+ "stand": "30.12.2026, 22:21",
  "laeuft": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Ringe in Stücken versetzen, Korrekturen zur Flächenverschiebung",
+   "pr": "SX:3628",
+   "issue": "SX:1252",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 60
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Fase am Lochrand neben gerundeter Ecke",
@@ -26,7 +35,7 @@
    "issue": "SX:3485",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 15
+   "prozent": 80
   },
   {
    "thema": "scx, der neue Kernel",
@@ -35,7 +44,7 @@
    "issue": "SX:3572",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 15
+   "prozent": 65
   },
   {
    "thema": "scx, der neue Kernel",
@@ -53,7 +62,34 @@
    "issue": "SX:3575",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 15
+   "prozent": 35
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Fasen an Bohrung und Loch: passende Größe statt 0",
+   "pr": "",
+   "issue": "SX:3605",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Gerade Röhre mit Spline-Wänden wird beim Import abgelehnt",
+   "pr": "",
+   "issue": "SX:3629",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Schale an einem schrägen, gerundeten und gefasten Ende",
+   "pr": "",
+   "issue": "SX:3630",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
   },
   {
    "thema": "scx, der neue Kernel",
@@ -81,24 +117,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 60
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP PMI: exchange typed surface texture and hardness separately from symbol text",
-   "pr": "",
-   "issue": "SX:938",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 35
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP: preserve curved triangles and test their boundaries against E4 hybrid faces",
-   "pr": "",
-   "issue": "SX:940",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 45
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -252,15 +270,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 93
-  },
-  {
-   "thema": "Inspect",
-   "text": "Measure: Abstände beim Zeigen ausblenden, Schalter",
-   "pr": "SC:44922",
-   "issue": "SC:44920",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
   },
   {
    "thema": "Inspect",
@@ -579,15 +588,6 @@
   },
   {
    "thema": "Reverse Engineering",
-   "text": "Prismatisches STL als Skizze und Extrusion",
-   "pr": "SC:44915",
-   "issue": "SC:37754",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "Reverse Engineering",
    "text": "Punktwolke: Punktgrenze vor dem Einfügen wählen",
    "pr": "SC:44773",
    "issue": "SC:44724",
@@ -621,18 +621,25 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 93
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "results: compare a solve with test data, strain gauges, measured points and measured mode shapes",
-   "pr": "",
-   "issue": "FC:1786",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 25
   }
  ],
  "warteschlange": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vorrang · Rauheit und Härte",
+   "pr": "SX:938",
+   "wartet": "Veröffentlichte Referenzdatei fehlt",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vorrang · STEP: Körper aus exakten und vernetzten Flächen",
+   "pr": "SX:940",
+   "wartet": "Entscheidung in scx zu Netzkörpern",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
   {
    "thema": "Publications und benannte Schnittstellen",
    "text": "Vorrang · Insert Derived: ausgewählte Geometrie verknüpft übernehmen",
@@ -811,14 +818,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Fasen an Bohrung und Nachbarloch: Vorschlag 0 statt 0,35",
-   "pr": "SX:3605",
-   "wartet": "Nach 649",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "QIF results: keep the serial number and calibration records of the gauge used for a reading",
    "pr": "SX:3476",
    "wartet": "Offene PRs prüfen · SX:3477",
@@ -925,9 +924,9 @@
    "thema": "scx, der neue Kernel",
    "text": "STEP import: sweep a disk along an elliptical or free-form directrix with a checked geometric bound",
    "pr": "SX:1024",
-   "wartet": "Freigabe und Belegung prüfen",
+   "wartet": "Offene PRs prüfen · SX:3631",
    "wer": "offen",
-   "wo": "Cloud"
+   "wo": "offen"
   },
   {
    "thema": "scx, der neue Kernel",
@@ -1677,7 +1676,7 @@
    "thema": "STEP AP242 und Austausch",
    "text": "STEP AP242: exchange a revisioned assembly with linked parts, variants and external documents",
    "pr": "SC:36635",
-   "wartet": "Offene PRs prüfen · SC:43963",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1883,6 +1882,14 @@
   },
   {
    "thema": "Inspect",
+   "text": "Measure: pointing at the distance hides the X, Y and Z offsets, and a switch in the tool turns them off",
+   "pr": "SC:44920",
+   "wartet": "Offene PRs prüfen · SC:44922",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
    "text": "Inspect: let Classify Points report a boundary at a drill tip without requiring a normal",
    "pr": "SC:44841",
    "wartet": "Freigabe und Belegung prüfen",
@@ -2029,7 +2036,7 @@
    "thema": "Inspect",
    "text": "Inspect: one plan for measuring, sections, clash checks, comparison and shape checks",
    "pr": "SC:39276",
-   "wartet": "Offene PRs prüfen · SC:43734",
+   "wartet": "Offene PRs prüfen · SC:43734, SC:44922",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2275,6 +2282,14 @@
   },
   {
    "thema": "3D-Kurven und Flächen",
+   "text": "Surface Match: angepasste Fläche in eine andere Komponente verschieben",
+   "pr": "SC:45142",
+   "wartet": "Nach den offenen Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
    "text": "A Rib or Web of a sketch in a moved component is built where the sketch would be without the move",
    "pr": "SC:44880",
    "wartet": "Freigabe und Belegung prüfen",
@@ -2430,6 +2445,14 @@
    "text": "Rib: Wand läuft durch ein kleines Loch zum Körper dahinter",
    "pr": "SC:45094",
    "wartet": "Entwürfe zuerst",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Schweißnaht: falscher Hinweis auf ausgelassene Auswahl bei Kehlnaht an der Rückseite",
+   "pr": "SC:45143",
+   "wartet": "Nach den offenen Entwürfen",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -3315,6 +3338,14 @@
   },
   {
    "thema": "Reverse Engineering",
+   "text": "Rebuild a prismatic STL as a sketch and extrusion with a choice of driving dimensions",
+   "pr": "SC:37754",
+   "wartet": "Offene PRs prüfen · SC:44915",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Reverse Engineering",
    "text": "Inspect a partial scan mesh against CAD with signed distances and a deviation map",
    "pr": "SC:36509",
    "wartet": "Freigabe und Belegung prüfen",
@@ -3515,14 +3546,6 @@
   },
   {
    "thema": "Fehler aus der Code-Prüfung",
-   "text": "Surface Match: angepasste Fläche in eine andere Komponente verschieben",
-   "pr": "SC:45142",
-   "wartet": "Nach den offenen Entwürfen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Fehler aus der Code-Prüfung",
    "text": "Joints: the origin at the slanted end of an imported cone can sit a few millimetres too low",
    "pr": "SC:39413",
    "wartet": "Offene PRs prüfen · SC:39742",
@@ -3680,6 +3703,38 @@
    "wartet": "Freigabe in #1916 angefragt, dann Claim und Draft",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Fatigue: continue rainflow counting across consecutive history segments",
+   "pr": "FC:2302",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Strength checks: compare an intact and a damaged structure under the same reload protocol",
+   "pr": "FC:2301",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Explicit dynamics: report momentum and energy changes at a load-event boundary",
+   "pr": "FC:2300",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Explicit dynamics: settle a damaged structure before a static residual-load check",
+   "pr": "FC:2299",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
@@ -4339,6 +4394,14 @@
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
+   "text": "results: compare a solve with test data, strain gauges, measured points and measured mode shapes",
+   "pr": "FC:1786",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
    "text": "results.weld_fatigue: fatigue life at a weld toe from the structural hot-spot stress",
    "pr": "FC:1785",
    "wartet": "Offene PRs prüfen · FC:1817",
@@ -4410,7 +4473,7 @@
     "Woche": {
      "prozent": 55,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 21:44"
+     "stand": "2026-12-30 22:18"
     }
    }
   },
@@ -4418,9 +4481,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 65,
+     "prozent": 66,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-30 21:41"
+     "stand": "2026-12-30 22:11"
     }
    },
    "anbieter": "OpenAI"
