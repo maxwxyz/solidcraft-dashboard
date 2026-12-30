@@ -1,20 +1,20 @@
 {
- "stand": "30.12.2026, 20:17",
+ "stand": "30.12.2026, 20:45",
  "laeuft": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Splitting a body beside a closed hollow that holds a loose ball is refused",
+   "pr": "",
+   "issue": "SX:2716",
+   "wer": "Codex",
+   "wo": "offen",
+   "prozent": 5
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Fase am Lochrand neben gerundeter Ecke",
    "pr": "SX:3156",
    "issue": "SX:2724",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Rundung an der Lochmündung über die eigene Naht",
-   "pr": "SX:3495",
-   "issue": "SX:3391",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 60
@@ -336,15 +336,6 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
-   "text": "Rippe führt einen Bogen bis zur Wand weiter",
-   "pr": "SC:44448",
-   "issue": "SC:36494",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
    "text": "Rib und Web folgen Modellkanten",
    "pr": "SC:44404",
    "issue": "SC:36518",
@@ -585,6 +576,15 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 93
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "geometry.open: transfer an analysis setup to a similar part using a reviewed face map",
+   "pr": "",
+   "issue": "FC:1878",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 95
   }
  ],
  "warteschlange": [
@@ -718,6 +718,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Rundung am Loch neben der Kuppe einer Lappenwand",
+   "pr": "SX:3575",
+   "wartet": "Entwürfe",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "STEP tests: move or heal a complete counterbored hole after reimport",
    "pr": "SX:3485",
    "wartet": "Freigabe und Belegung prüfen",
@@ -761,6 +769,14 @@
    "text": "A pipe lofted round a corner along a rail on its top comes out up to 48 % too large",
    "pr": "SX:3438",
    "wartet": "Offene PRs prüfen · SX:2672",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "scx-blend: the round at the mouth of a hole in a closed spline wall is refused for some positions of the hole's own seam",
+   "pr": "SX:3391",
+   "wartet": "Offene PRs prüfen · SX:3495",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2472,7 +2488,7 @@
    "thema": "Rippen, Rundungen und Formteile",
    "text": "Create a shaft keyseat and matching hub keyway from a standard size",
    "pr": "SC:37696",
-   "wartet": "Freigabe und Belegung prüfen",
+   "wartet": "Offene PRs prüfen · SC:45114",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2558,6 +2574,14 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rib and Web could continue an arc to the wall without straightening the end",
+   "pr": "SC:36494",
+   "wartet": "Offene PRs prüfen · SC:44448",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
    "text": "Rib and Web should allow a different thickness on each side of the sketch",
    "pr": "SC:36493",
    "wartet": "Offene PRs prüfen · SC:36505",
@@ -2624,7 +2648,7 @@
    "thema": "Späte Änderungen und Baugruppen",
    "text": "Configuration guide: explain when a limit can reject an ordinary parameter edit",
    "pr": "SC:44999",
-   "wartet": "Freigabe und Belegung prüfen",
+   "wartet": "Offene PRs prüfen · SC:45113",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3670,6 +3694,30 @@
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
+   "text": "Keep a reference result when a design change reruns the same analysis step",
+   "pr": "FC:2285",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Review the point, axis and direction of existing loads when replacing a part",
+   "pr": "FC:2284",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Check both sides of a contact pair when remapping faces to a replacement part",
+   "pr": "FC:2283",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
    "text": "Loads: check impulse and moment when a force history changes time grid",
    "pr": "FC:2180",
    "wartet": "Offene PRs prüfen · FC:2270",
@@ -4134,14 +4182,6 @@
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
-   "text": "geometry.open: transfer an analysis setup to a similar part using a reviewed face map",
-   "pr": "FC:1878",
-   "wartet": "Offene PRs prüfen · FC:2135",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
    "text": "study: sample uncertain inputs reproducibly and report uncertainty in the failure rate",
    "pr": "FC:1877",
    "wartet": "Offene PRs prüfen · FC:2134",
@@ -4293,7 +4333,7 @@
     "Woche": {
      "prozent": 52,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 20:15"
+     "stand": "2026-12-30 20:44"
     }
    }
   },
@@ -4301,9 +4341,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 60,
+     "prozent": 61,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-30 20:12"
+     "stand": "2026-12-30 20:33"
     }
    },
    "anbieter": "OpenAI"
