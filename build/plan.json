@@ -1,15 +1,6 @@
 {
- "stand": "30.12.2026, 01:16",
+ "stand": "30.12.2026, 01:45",
  "laeuft": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Körper, die sich um genau die Auflösung überlappen",
-   "pr": "SX:2576",
-   "issue": "SX:1052",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 85
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Fase und Rundung am Rand neben einer Wand, Splineflächen",
@@ -45,15 +36,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 15
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Mittelfläche mit bündiger Rippe, Volumen je Genauigkeit",
-   "pr": "SX:2573",
-   "issue": "SX:1378",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 50
   },
   {
    "thema": "scx, der neue Kernel",
@@ -93,17 +75,8 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Rundung in der Ecke zweier Spline-Wände zwischen zwei Kehlen",
-   "pr": "SX:2616",
-   "issue": "SX:2599",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 92
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Rohrfuß-Rundung über die Naht der Scheibe",
-   "pr": "",
+   "pr": "SX:2627",
    "issue": "SX:2621",
    "wer": "Claude",
    "wo": "Cloud",
@@ -112,8 +85,17 @@
   {
    "thema": "scx, der neue Kernel",
    "text": "Hülle nach außen: Rohr über den runden Rand",
-   "pr": "",
+   "pr": "SX:2628",
    "issue": "SX:2622",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Lochrand nach dem Hochziehen der Platte runden",
+   "pr": "SX:2629",
+   "issue": "SX:2623",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -125,7 +107,7 @@
    "issue": "SX:936",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 95
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -282,12 +264,12 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Baugruppen · Ausbauweg mit Drehungen",
-   "pr": "SC:44146",
-   "issue": "SC:44138",
+   "text": "Zwei Bewegungen auf einer Uhr prüfen",
+   "pr": "SC:44376",
+   "issue": "SC:44140",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 35
+   "prozent": 0
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -391,14 +373,6 @@
  ],
  "warteschlange": [
   {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Vorrang · Baugruppen · Zeitfenster bewegter Teile",
-   "pr": "SC:44140",
-   "wartet": "Baut auf 44138 auf",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
    "thema": "Fieldcraft · CAE und CAx",
    "text": "Vorrang · Ergebnisse · Minuszeichen nur in der Anzeige",
    "pr": "FC:1916",
@@ -419,22 +393,6 @@
    "text": "Vorrang · Feature Graph · Durchmesserzeichen und Fallback",
    "pr": "FC:1921",
    "wartet": "Zuweisung angefragt. Vorprüfung abgeschlossen.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Suche in verschachtelten Schleifen",
-   "pr": "SX:2472",
-   "wartet": "Integrationsprüfung der Maintainer",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Loft mit offenen Enden",
-   "pr": "SX:2470",
-   "wartet": "Integrationsprüfung der Maintainer",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -464,54 +422,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "QIF · Einheiten und Zuordnung der Lücken",
-   "pr": "SX:2508",
-   "wartet": "Integration durch Maintainer. Drei Korrekturen vorbereitet, noch nicht gepusht.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Offene kubische Flächen",
-   "pr": "SX:2507",
-   "wartet": "CI grün. Gemeinsame STEP-Integration durch die Maintainer begonnen.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Externe Richtungsangaben",
-   "pr": "SX:2505",
-   "wartet": "CI grün. Gemeinsame STEP-Integration durch die Maintainer begonnen.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Integration am inneren Knoten",
-   "pr": "SX:2498",
-   "wartet": "CI grün. Integration bei den Maintainern.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Ungleiche Ränder",
-   "pr": "SX:2504",
-   "wartet": "CI grün. Integration bei den Maintainern.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Fehlerschätzung am Kegelring",
-   "pr": "SX:2475",
-   "wartet": "Schätzung 34,2 % über der Grenze. Brett integriert.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Rundung am Rillenrand",
    "pr": "SX:2477",
    "wartet": "Fünf Fehler beim Integrationstest. Brett hat die Prüfung übernommen.",
@@ -528,22 +438,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP · Ansichten reiner Kurvenmodelle",
-   "pr": "SX:2506",
-   "wartet": "CI grün. Gemeinsame STEP-Integration durch die Maintainer begonnen.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Rundung über einer Vertiefung",
-   "pr": "SX:2502",
-   "wartet": "CI grün. Rückmeldung der Maintainer abwarten.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Verrundung beim Verschieben einer Wand",
    "pr": "SX:2499",
    "wartet": "CI grün. Rückmeldung der Maintainer abwarten.",
@@ -552,129 +446,9 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP · Offene kubische Pfade",
-   "pr": "SX:2491",
-   "wartet": "CI grün. Rückmeldung der Maintainer abwarten.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Abschlussprüfung des Arbeitsbudgets",
-   "pr": "SX:2485",
-   "wartet": "Ready. CI und Rückmeldung prüfen.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Glatte Wand · Sample und Prove",
    "pr": "SX:2471",
    "wartet": "Ready. Funktionsergebnis nach 4cd641a019 prüfen.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Abbruch bei der Scanausgabe",
-   "pr": "SX:2489",
-   "wartet": "Ready. CI und Rückmeldung prüfen.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Kegelring · Orientierung und Stützebenen",
-   "pr": "SX:2473",
-   "wartet": "Ready. CI und Rückmeldung prüfen.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Gehrung und kurze Kante",
-   "pr": "SX:2479",
-   "wartet": "Ready. CI und Rückmeldung prüfen.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Entartete Platzierungen",
-   "pr": "SX:2484",
-   "wartet": "Ready. Funktionstests über CI.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Kettenrundung · CI",
-   "pr": "SX:2474",
-   "wartet": "Drei CI-Abweichungen an Brett gemeldet. Integration bei Maintainern.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Kegelschale · gerade Kante",
-   "pr": "SX:2476",
-   "wartet": "Ready. CI und Rückmeldung prüfen.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Editierbare Zahnradparameter",
-   "pr": "SX:2321",
-   "wartet": "Maintainer prüfen Neuaufbau und fehlerhafte Datensätze.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Rundung an geneigten Wänden",
-   "pr": "SX:2446",
-   "wartet": "Brett integriert nach #2445.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Mehrere Mittelflächen ersetzen",
-   "pr": "SX:2445",
-   "wartet": "Brett integriert nach #2398.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Dreiflächenrundung aus gekrümmter Spur",
-   "pr": "SX:2444",
-   "wartet": "Brett integriert nach #2398. CI meldet eine Abweichung von 1,33 × 10⁻⁹ am Zylinder. Im integrierten Stand prüfen.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Rundung zwischen Splinewänden",
-   "pr": "SX:2442",
-   "wartet": "Brett integriert gemeinsam mit #2443.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Veränderlicher Radius",
-   "pr": "SX:2443",
-   "wartet": "Bei Integration mit #2442 den offenen Befund zur Kerbe bei 35° prüfen.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Aufsatz auf Platte",
-   "pr": "SX:2438",
-   "wartet": "Maintainer ergänzen die Wahl zwischen Durchschneiden und Stopp an der Platte.",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -696,25 +470,9 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Exakte Kegelschnitte und flache Kuppeln gegen die Körperauflösung prüfen",
-   "pr": "SX:945",
-   "wartet": "Stand 775807d29f liegt bei den Maintainern · Prüfung noch nicht begonnen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Torusnut bei Bohrungskontakt",
    "pr": "SX:2389",
    "wartet": "Bei Brett in Prüfung nach 1.211 Vergleichsfällen. #2460 behandelt die hohe Genauigkeit separat.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Torusnut am Bohrungskontakt",
-   "pr": "SX:2460",
-   "wartet": "Gemeinsame Abnahme mit #2389 und Laufzeit der Vollprüfung offen.",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -824,6 +582,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Dringend · Volumen weit vom Ursprung, Mittelfläche mit Rippe",
+   "pr": "SX:1378",
+   "wartet": "Fremdes Issue, nach den eigenen scx-Issues. Erst claimen und Zuteilung abwarten",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Dringend · Ecken mit ungleichen Rundungen und Fasen",
    "pr": "SX:1359",
    "wartet": "Fremdes Issue, nach den eigenen scx-Issues. Erst claimen und Zuteilung abwarten",
@@ -864,27 +630,11 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP: carry an imported mesh face’s exact link through a checked conversion",
-   "pr": "SX:2346",
-   "wartet": "Offene PRs prüfen · SX:2419",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Define ownership and a round-trip contract for editable gear feature parameters",
-   "pr": "SX:1025",
-   "wartet": "Offene PRs prüfen · SX:2321",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "STEP import: sweep a disk along an elliptical or free-form directrix with a checked geometric bound",
    "pr": "SX:1024",
-   "wartet": "Offene PRs prüfen · SX:2358, SX:2491",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
-   "wo": "offen"
+   "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
@@ -898,23 +648,23 @@
    "thema": "scx, der neue Kernel",
    "text": "STEP: retain and evaluate locally refined splines without flattening the refinement",
    "pr": "SX:939",
-   "wartet": "Offene PRs prüfen · SX:2507",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
-   "wo": "offen"
+   "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
    "text": "STEP export: keep free curves and construction items separate from part bodies and PMI",
    "pr": "SX:933",
-   "wartet": "Offene PRs prüfen · SX:2506",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
-   "wo": "offen"
+   "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
    "text": "STEP: write scan point sets with their channels and coordinate frames",
    "pr": "SX:932",
-   "wartet": "Offene PRs prüfen · SX:2489, SX:2562",
+   "wartet": "Offene PRs prüfen · SX:2562",
    "wer": "offen",
    "wo": "offen"
   },
@@ -922,17 +672,9 @@
    "thema": "scx, der neue Kernel",
    "text": "Part 21: resolve ANCHOR and REFERENCE targets in caller-supplied exchanges",
    "pr": "SX:931",
-   "wartet": "Offene PRs prüfen · SX:2505",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "The full check calls long, slim ellipses and flat domes faulty, although they are far above the resolution",
-   "pr": "SX:743",
-   "wartet": "Offene PRs prüfen · SX:945",
-   "wer": "offen",
-   "wo": "offen"
+   "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
@@ -946,9 +688,9 @@
    "thema": "scx, der neue Kernel",
    "text": "scx-blend: proposal for a round between three faces that replaces the middle one",
    "pr": "SX:669",
-   "wartet": "Offene PRs prüfen · SX:2444, SX:2445, SX:2446",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
-   "wo": "offen"
+   "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
@@ -962,15 +704,15 @@
    "thema": "scx, der neue Kernel",
    "text": "scx-blend: a round between two faces that share no edge, such as the walls of two bosses",
    "pr": "SX:610",
-   "wartet": "Offene PRs prüfen · SX:2442, SX:2443",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
-   "wo": "offen"
+   "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
    "text": "Give PMI its own data crate and complete geometric tolerances",
    "pr": "SX:423",
-   "wartet": "Offene PRs prüfen · SX:2351, SX:2563",
+   "wartet": "Offene PRs prüfen · SX:2351",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2544,6 +2286,14 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
+   "text": "Assemblies: check a removal path that needs a turn to pass through an opening",
+   "pr": "SC:44138",
+   "wartet": "Offene PRs prüfen · SC:44146",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
    "text": "Agent chat: distinguish a saved vertex pick from a corner that still exists",
    "pr": "SC:43290",
    "wartet": "Offene PRs prüfen · SC:43305",
@@ -2570,7 +2320,7 @@
    "thema": "Späte Änderungen und Baugruppen",
    "text": "Export: one STEP file per part of an assembly, named by part number and revision",
    "pr": "SC:39272",
-   "wartet": "Offene PRs prüfen · SC:42741",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3323,14 +3073,6 @@
    "text": "Joints: the origin at the slanted end of an imported cone can sit a few millimetres too low",
    "pr": "SC:39413",
    "wartet": "Offene PRs prüfen · SC:39742",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Fehler aus der Code-Prüfung",
-   "text": "`parameters.change` ignores `unit` for a feature's own size and sets another value without a message",
-   "pr": "SC:39410",
-   "wartet": "Offene PRs prüfen · SC:39471",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4117,9 +3859,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 18,
+     "prozent": 19,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 01:15"
+     "stand": "2026-12-30 01:44"
     }
    }
   },
