@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 12:47",
+ "stand": "30.12.2026, 13:39",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -8,7 +8,7 @@
    "issue": "SX:1103",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 75
   },
   {
    "thema": "scx, der neue Kernel",
@@ -71,7 +71,7 @@
    "issue": "SX:3241",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -89,7 +89,7 @@
    "issue": "SX:610",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -98,7 +98,7 @@
    "issue": "SX:635",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 87
+   "prozent": 90
   },
   {
    "thema": "scx, der neue Kernel",
@@ -107,16 +107,7 @@
    "issue": "SX:705",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Hilfsebenen und Kurven als Bezug für PMI",
-   "pr": "SX:3306",
-   "issue": "SX:933",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
+   "prozent": 90
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -197,7 +188,7 @@
    "issue": "SC:44733",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 78
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -269,16 +260,52 @@
    "issue": "SC:44722",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 78
+  },
+  {
+   "thema": "Inspect",
+   "text": "Inspect: Standfläche und Kippreserve zeigen",
+   "pr": "",
+   "issue": "SC:44734",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 78
+  },
+  {
+   "thema": "Inspect",
+   "text": "Inspect: review machinability by setup, cutter size and wall thickness",
+   "pr": "",
+   "issue": "SC:44735",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 85
+  },
+  {
+   "thema": "Inspect",
+   "text": "Interferenz: Speicherprüfung in Containern",
+   "pr": "SC:44793",
+   "issue": "SC:44748",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "Inspect",
+   "text": "Schnittanalyse: Auswahl zeigen, solange die Ebene fehlt",
+   "pr": "SC:44804",
+   "issue": "SC:44803",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "3D-Kurven und Flächen",
-   "text": "Offset mit veränderlichem Abstand",
-   "pr": "SC:44059",
-   "issue": "SC:40206",
+   "text": "3D-Skizze: Kurve bei gegebenem Entformwinkel",
+   "pr": "SC:44805",
+   "issue": "SC:40205",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 75
+   "prozent": 10
   },
   {
    "thema": "3D-Kurven und Flächen",
@@ -308,6 +335,15 @@
    "prozent": 90
   },
   {
+   "thema": "3D-Kurven und Flächen",
+   "text": "Continuity Analysis: Grenzen für G3 und G4",
+   "pr": "SC:44799",
+   "issue": "SC:44727",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
    "text": "Punkt und Normale auf gekrümmter Fläche",
    "pr": "SC:44319",
@@ -321,15 +357,6 @@
    "text": "Rippe führt einen Bogen bis zur Wand weiter",
    "pr": "SC:44448",
    "issue": "SC:36494",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Dünne Wände auch bei Revolve und Sweep",
-   "pr": "SC:44441",
-   "issue": "SC:36497",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 60
@@ -390,6 +417,15 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
+   "text": "Sheet Metal: form a stiffening bead along sketch lines from the window",
+   "pr": "",
+   "issue": "SC:44719",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 85
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
    "text": "Rib: freie Richtung über einem kleinen Loch",
    "pr": "SC:44760",
    "issue": "SC:44749",
@@ -443,6 +479,33 @@
    "prozent": 90
   },
   {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Parameters: compare trial values and rebuild results without changing the model",
+   "pr": "",
+   "issue": "SC:44723",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Bill of Materials: change one placement’s BOM type and see what the table includes",
+   "pr": "",
+   "issue": "SC:44726",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 78
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Components: create virtual items and show material quantity separately from placement count",
+   "pr": "",
+   "issue": "SC:44730",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Gewählte Kante oder Fläche folgt dem Modell in jedem Werkzeug",
    "pr": "SC:44644",
@@ -459,15 +522,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 90
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Swap Shown and Hidden: Status-Pille mit x statt Rahmen",
-   "pr": "SC:44617",
-   "issue": "SC:44276",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -516,15 +570,6 @@
   },
   {
    "thema": "Reverse Engineering",
-   "text": "Netzkörper mit einer Ebene schneiden",
-   "pr": "SC:44311",
-   "issue": "SC:37755",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "Reverse Engineering",
    "text": "Archivabgleich · Modellierung, 3D-Kurven und Reverse Engineering",
    "pr": "",
    "issue": "",
@@ -548,7 +593,7 @@
    "issue": "SC:44724",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 65
+   "prozent": 78
   },
   {
    "thema": "Transform, Move und Align",
@@ -584,7 +629,7 @@
    "issue": "SC:44725",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 88
   }
  ],
  "warteschlange": [
@@ -630,6 +675,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Fase bauen, wo die Kante nah am Bogen knickt",
+   "pr": "SX:3336",
+   "wartet": "Beginnt nach #3242",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "STEP · Scheibe entlang Ellipse und Spline",
    "pr": "SX:1024",
    "wartet": "Beginnt nach #2996",
@@ -640,6 +693,14 @@
    "thema": "scx, der neue Kernel",
    "text": "STEP · Verfeinerte Kurven und gemischte Grade",
    "pr": "SX:939",
+   "wartet": "Beginnt nach #705",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "NIST-Test an den gelesenen Stand anpassen",
+   "pr": "SX:3335",
    "wartet": "Beginnt nach #705",
    "wer": "Claude",
    "wo": "Cloud"
@@ -803,6 +864,14 @@
    "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP export: keep free curves and construction items separate from part bodies and PMI",
+   "pr": "SX:933",
+   "wartet": "Offene PRs prüfen · SX:3306",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "scx, der neue Kernel",
@@ -1278,6 +1347,14 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
+   "text": "STEP: komprimierte Pakete schreiben, Reste nach #43961",
+   "pr": "SC:36646",
+   "wartet": "Beginnt nach #36549",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
    "text": "Open standalone BREP text files with explicit units and version checks",
    "pr": "SC:44646",
    "wartet": "Freigabe und Belegung prüfen",
@@ -1441,14 +1518,6 @@
    "text": "STEP import: name the kinds of information that were not used",
    "pr": "SC:39233",
    "wartet": "Offene PRs prüfen · SC:40678",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP AP242: open compressed STEP packages and distinguish XML exchange profiles",
-   "pr": "SC:36646",
-   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1638,35 +1707,11 @@
   },
   {
    "thema": "Inspect",
-   "text": "Interference and clearance checks refuse with \"not enough available memory\" in a container whose memory is only filled with file cache",
-   "pr": "SC:44748",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Inspect: review machinability by setup, cutter size and wall thickness",
-   "pr": "SC:44735",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Inspect: show the support polygon and tipping margin for an assembly and payload",
-   "pr": "SC:44734",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Section Analysis: pick markers and plane suggestions stay on while another field is active, even where the part is cut away",
-   "pr": "SC:44065",
-   "wartet": "Offene PRs prüfen · SC:44066",
-   "wer": "offen",
-   "wo": "offen"
+   "text": "Break-Link-Test: nur die Arbeit eines Schritts vergleichen",
+   "pr": "SC:44809",
+   "wartet": "Beginnt nach #44791",
+   "wer": "Claude",
+   "wo": "Cloud"
   },
   {
    "thema": "Inspect",
@@ -2046,22 +2091,6 @@
   },
   {
    "thema": "3D-Kurven und Flächen",
-   "text": "Kurve an der Stelle eines Entformungswinkels",
-   "pr": "SC:40205",
-   "wartet": "Neues Werkzeug, braucht das Ja der Maintainer",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
-   "text": "Continuity Analysis: set G3 and G4 limits and locate the first failing station",
-   "pr": "SC:44727",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
    "text": "Boundary Surface: Join refuses a surface that starts at the end of a longer edge (\"shares no edge\")",
    "pr": "SC:44508",
    "wartet": "Offene PRs prüfen · SC:44509",
@@ -2073,6 +2102,14 @@
    "text": "3D curves, surfaces and Forms in one workflow: what works, what is in progress, what is missing",
    "pr": "SC:40208",
    "wartet": "Offene PRs prüfen · SC:40234, SC:40235, SC:40421, SC:44070",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
+   "text": "Offset Surface: a distance that changes along the surface",
+   "pr": "SC:40206",
+   "wartet": "Offene PRs prüfen · SC:44059",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2190,14 +2227,6 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
-   "text": "Sheet Metal: form a stiffening bead along sketch lines from the window",
-   "pr": "SC:44719",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
    "text": "Edit Web: OK can end the app with a stack overflow on Linux",
    "pr": "SC:44490",
    "wartet": "Offene PRs prüfen · SC:44491",
@@ -2286,6 +2315,14 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
+   "text": "Revolve and Sweep could use the same thin profiles as Thin Extrude",
+   "pr": "SC:36497",
+   "wartet": "Offene PRs prüfen · SC:44441",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
    "text": "Thin Extrude could offer round ends and a choice of corner joins",
    "pr": "SC:36496",
    "wartet": "Offene PRs prüfen · SC:44054",
@@ -2342,33 +2379,17 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
+   "text": "Tests: zwei CLI-Tests in Containern überspringen",
+   "pr": "SC:44791",
+   "wartet": "Beginnt nach #44748",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
    "text": "Configurations: pick a weld when creating the first suppression column",
    "pr": "SC:44731",
    "wartet": "Offene PRs prüfen · SC:44779",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Components: create virtual items and show material quantity separately from placement count",
-   "pr": "SC:44730",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Bill of Materials: change one placement’s BOM type and see what the table includes",
-   "pr": "SC:44726",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Parameters: compare trial values and rebuild results without changing the model",
-   "pr": "SC:44723",
-   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2481,6 +2502,22 @@
    "text": "Assemblies: suggest another insertion direction or build order when a part is blocked",
    "pr": "SC:37710",
    "wartet": "Offene PRs prüfen · SC:44148",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Components: add virtual items and show quantities in the bill of materials (#44730)",
+   "pr": "SC:44812",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Parameters: compare trial values before changing the design (#44723)",
+   "pr": "SC:44811",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2945,6 +2982,14 @@
    "text": "Scan to CAD: build an open mesh from point samples and show gaps in the scan",
    "pr": "SC:37756",
    "wartet": "Offene PRs prüfen · SC:44536",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Cut a mesh body with a plane and keep either side or both as meshes",
+   "pr": "SC:37755",
+   "wartet": "Offene PRs prüfen · SC:44311",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3939,9 +3984,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 38,
+     "prozent": 40,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 12:45"
+     "stand": "2026-12-30 13:37"
     }
    }
   },
@@ -3949,9 +3994,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 38,
+     "prozent": 43,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-30 12:41"
+     "stand": "2026-12-30 13:35"
     }
    },
    "anbieter": "OpenAI"
