@@ -1,15 +1,6 @@
 {
- "stand": "30.12.2026, 22:21",
+ "stand": "30.12.2026, 22:46",
  "laeuft": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Ringe in Stücken versetzen, Korrekturen zur Flächenverschiebung",
-   "pr": "SX:3628",
-   "issue": "SX:1252",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Fase am Lochrand neben gerundeter Ecke",
@@ -44,7 +35,7 @@
    "issue": "SX:3572",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 65
+   "prozent": 90
   },
   {
    "thema": "scx, der neue Kernel",
@@ -62,34 +53,34 @@
    "issue": "SX:3575",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 35
+   "prozent": 50
   },
   {
    "thema": "scx, der neue Kernel",
    "text": "Fasen an Bohrung und Loch: passende Größe statt 0",
-   "pr": "",
+   "pr": "SX:3641",
    "issue": "SX:3605",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
    "text": "Gerade Röhre mit Spline-Wänden wird beim Import abgelehnt",
-   "pr": "",
+   "pr": "SX:3642",
    "issue": "SX:3629",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
    "text": "Schale an einem schrägen, gerundeten und gefasten Ende",
-   "pr": "",
+   "pr": "SX:3643",
    "issue": "SX:3630",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
@@ -378,15 +369,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
-  },
-  {
-   "thema": "Konstruktionsgeometrie und Schwerpunkt",
-   "text": "Punkt und Normale auf gekrümmter Fläche",
-   "pr": "SC:44319",
-   "issue": "SC:36619",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -2421,6 +2403,14 @@
    "text": "Construction points at the intersection of two curves or a curve and a curved face",
    "pr": "SC:36620",
    "wartet": "Offene PRs prüfen · SC:44068",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Konstruktionsgeometrie und Schwerpunkt",
+   "text": "Construction points and normal axes should follow a location on a curved face",
+   "pr": "SC:36619",
+   "wartet": "Offene PRs prüfen · SC:44319",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4471,9 +4461,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 55,
+     "prozent": 56,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 22:18"
+     "stand": "2026-12-30 22:44"
     }
    }
   },
