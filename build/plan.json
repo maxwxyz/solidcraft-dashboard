@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 21:19",
+ "stand": "30.12.2026, 21:47",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -26,7 +26,7 @@
    "issue": "SX:3485",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 15
   },
   {
    "thema": "scx, der neue Kernel",
@@ -35,7 +35,7 @@
    "issue": "SX:3572",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 15
   },
   {
    "thema": "scx, der neue Kernel",
@@ -44,7 +44,7 @@
    "issue": "SX:3573",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 15
   },
   {
    "thema": "scx, der neue Kernel",
@@ -53,7 +53,7 @@
    "issue": "SX:3575",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 15
   },
   {
    "thema": "scx, der neue Kernel",
@@ -98,7 +98,7 @@
    "issue": "SX:940",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 45
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -624,12 +624,12 @@
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
-   "text": "results.bolt_check: strength, separation and slip of bolted joints from the solved bolt forces",
+   "text": "results: compare a solve with test data, strain gauges, measured points and measured mode shapes",
    "pr": "",
-   "issue": "FC:1784",
+   "issue": "FC:1786",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 12
+   "prozent": 25
   }
  ],
  "warteschlange": [
@@ -3515,6 +3515,14 @@
   },
   {
    "thema": "Fehler aus der Code-Prüfung",
+   "text": "Surface Match: angepasste Fläche in eine andere Komponente verschieben",
+   "pr": "SC:45142",
+   "wartet": "Nach den offenen Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Fehler aus der Code-Prüfung",
    "text": "Joints: the origin at the slanted end of an imported cone can sit a few millimetres too low",
    "pr": "SC:39413",
    "wartet": "Offene PRs prüfen · SC:39742",
@@ -3672,6 +3680,70 @@
    "wartet": "Freigabe in #1916 angefragt, dann Claim und Draft",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Evaluate a group of measurement residuals with shared uncertainty sources",
+   "pr": "FC:2298",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Compare measured force–travel cycles with a nonlinear solve while preserving loading and unloading",
+   "pr": "FC:2297",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Preserve sensor range and overrange flags when comparing measurements",
+   "pr": "FC:2296",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Require an unambiguous part and surface match before comparing a measured point",
+   "pr": "FC:2295",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Compare the preload retained by each bolt after successive tightening operations",
+   "pr": "FC:2294",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Keep irreversible sliding history when a frictional joint sticks again",
+   "pr": "FC:2293",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Report the force, moment and load distribution transmitted through a frictional contact pair",
+   "pr": "FC:2292",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Estimate the signed change in bolt preload from grip stiffness and differential thermal expansion",
+   "pr": "FC:2291",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
@@ -4267,17 +4339,17 @@
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
-   "text": "results: compare a solve with test data, strain gauges, measured points and measured mode shapes",
-   "pr": "FC:1786",
-   "wartet": "Nur nachhalten",
+   "text": "results.weld_fatigue: fatigue life at a weld toe from the structural hot-spot stress",
+   "pr": "FC:1785",
+   "wartet": "Offene PRs prüfen · FC:1817",
    "wer": "offen",
    "wo": "offen"
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
-   "text": "results.weld_fatigue: fatigue life at a weld toe from the structural hot-spot stress",
-   "pr": "FC:1785",
-   "wartet": "Offene PRs prüfen · FC:1817",
+   "text": "results.bolt_check: strength, separation and slip of bolted joints from the solved bolt forces",
+   "pr": "FC:1784",
+   "wartet": "Offene PRs prüfen · FC:1864",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4336,9 +4408,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 54,
+     "prozent": 55,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 21:17"
+     "stand": "2026-12-30 21:44"
     }
    }
   },
@@ -4346,9 +4418,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 63,
+     "prozent": 65,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-30 21:14"
+     "stand": "2026-12-30 21:41"
     }
    },
    "anbieter": "OpenAI"
