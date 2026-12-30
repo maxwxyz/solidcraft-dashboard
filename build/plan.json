@@ -1,15 +1,6 @@
 {
- "stand": "30.12.2026, 16:17",
+ "stand": "30.12.2026, 16:50",
  "laeuft": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Profile the cost after cutting an eccentric seal groove at a 5 mm offset",
-   "pr": "",
-   "issue": "SX:2385",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 85
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Fase am Lochrand neben gerundeter Ecke",
@@ -40,11 +31,11 @@
   {
    "thema": "scx, der neue Kernel",
    "text": "Fase neben schrägem Zylinder lässt einen Rest stehen",
-   "pr": "",
+   "pr": "SX:3469",
    "issue": "SX:3242",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -53,7 +44,7 @@
    "issue": "SX:3336",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -80,7 +71,7 @@
    "issue": "SX:3456",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 32
+   "prozent": 78
   },
   {
    "thema": "scx, der neue Kernel",
@@ -116,7 +107,7 @@
    "issue": "SX:935",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 32
+   "prozent": 78
   },
   {
    "thema": "scx, der neue Kernel",
@@ -125,7 +116,7 @@
    "issue": "SX:941",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 32
+   "prozent": 46
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -161,7 +152,16 @@
    "issue": "SC:37879",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 65
+   "prozent": 72
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Beschädigte STEP-Datei: sagen, was fehlt",
+   "pr": "SC:44945",
+   "issue": "SC:39295",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -233,7 +233,7 @@
    "issue": "SC:39287",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 89
+   "prozent": 95
   },
   {
    "thema": "Inspect",
@@ -485,7 +485,7 @@
    "issue": "SC:44749",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 60
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -557,7 +557,7 @@
    "issue": "SC:44730",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 91
+   "prozent": 93
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -675,6 +675,24 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 88
+  },
+  {
+   "thema": "Übergreifend",
+   "text": "Recherche · Publications und benannte Schnittstellen",
+   "pr": "SC:3778",
+   "issue": "",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 95
+  },
+  {
+   "thema": "Übergreifend",
+   "text": "Recherche · Parametrische Kinematik, Gelenkgetriebe und Skelettmodelle",
+   "pr": "SC:40912",
+   "issue": "",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 90
   }
  ],
  "warteschlange": [
@@ -739,6 +757,14 @@
    "text": "Auflösungsgrenze beim Neigen einer Fläche",
    "pr": "SX:741",
    "wartet": "Grenzfälle in #2550, zusammen mit der Korrektur der direkten Bearbeitung bei Brett.",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Versetzte Dichtnut · Leistung",
+   "pr": "SX:2385",
+   "wartet": "#2460 integriert, wartet auf #2389 und Bretts Signal",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -1221,14 +1247,6 @@
    "wartet": "Offene PRs prüfen · SC:39564, SC:44626",
    "wer": "offen",
    "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Beschädigte STEP-Dateien: fehlende Teile in Meldung und Browser nennen",
-   "pr": "SC:39295",
-   "wartet": "Nächster freier Platz",
-   "wer": "Claude",
-   "wo": "Cloud"
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -2615,6 +2633,30 @@
    "wo": "offen"
   },
   {
+   "thema": "Kinematik und Gelenkgetriebe",
+   "text": "Linkages: fit a four-bar to ordered target points and check the motion between them",
+   "pr": "SC:44942",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Kinematik und Gelenkgetriebe",
+   "text": "Assemblies: test a linkage layout, then fit real parts without rebuilding the joints and motion study",
+   "pr": "SC:44939",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Publications und benannte Schnittstellen",
+   "text": "Assemblies: pass a named reference through a subassembly and check it when a part is replaced",
+   "pr": "SC:44937",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Statuspille verdeckt den Browser nicht mehr",
    "pr": "SC:44905",
@@ -3272,19 +3314,19 @@
   },
   {
    "thema": "Skizze",
-   "text": "Skizze: Abstände knapp über dem Grenzwert lösen",
-   "pr": "SC:44755",
-   "wartet": "Beginnt nach #44357",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Skizze",
    "text": "Skizze: weit entfernten Schnittpunkt zeigen",
    "pr": "SC:44756",
    "wartet": "Beginnt nach #44708",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Skizze",
+   "text": "Sketch: increasing two equal distances from exactly 12 mm is refused at the meeting point",
+   "pr": "SC:44755",
+   "wartet": "Offene PRs prüfen · SC:44815",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Skizze",
@@ -4085,9 +4127,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 45,
+     "prozent": 47,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 16:15"
+     "stand": "2026-12-30 16:47"
     }
    }
   },
@@ -4095,9 +4137,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 51,
+     "prozent": 52,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-30 16:17"
+     "stand": "2026-12-30 16:38"
     }
    },
    "anbieter": "OpenAI"
