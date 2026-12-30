@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 10:21",
+ "stand": "30.12.2026, 10:49",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -143,7 +143,7 @@
    "issue": "SC:36636",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 40
+   "prozent": 52
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -152,7 +152,7 @@
    "issue": "SC:37879",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 40
+   "prozent": 52
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -161,7 +161,7 @@
    "issue": "SC:42358",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 40
+   "prozent": 52
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -170,7 +170,7 @@
    "issue": "SC:42361",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 40
+   "prozent": 52
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -350,7 +350,7 @@
    "issue": "SC:37699",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 68
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -384,15 +384,6 @@
    "text": "Assemblies: screws take their places from the pattern of their holes (#39271)",
    "pr": "SC:44051",
    "issue": "SC:39271",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Assemblies: check if a hole can be machined with the surrounding parts fitted (#44143)",
-   "pr": "SC:44147",
-   "issue": "SC:44143",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -449,7 +440,7 @@
    "issue": "SC:39161",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 68
+   "prozent": 77
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -489,9 +480,9 @@
   },
   {
    "thema": "Engineering Review und Maschinenelemente",
-   "text": "Welle und Lager · mehrere Lasten, Durchbiegung, Lebensdauer",
-   "pr": "SC:44594",
-   "issue": "SC:36659",
+   "text": "Große Zulieferdateien: filtern, ausblenden und abbrechen ohne Neuladen",
+   "pr": "SC:44711",
+   "issue": "SC:36651",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -539,7 +530,7 @@
    "issue": "",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 40
+   "prozent": 52
   },
   {
    "thema": "Reverse Engineering",
@@ -2036,6 +2027,14 @@
   },
   {
    "thema": "3D-Kurven und Flächen",
+   "text": "3D sketch: a 20 mm distance is refused as redundant even though the point can still move",
+   "pr": "SC:44708",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
    "text": "Boundary Surface: Join refuses a surface that starts at the end of a longer edge (\"shares no edge\")",
    "pr": "SC:44508",
    "wartet": "Offene PRs prüfen · SC:44509",
@@ -2724,9 +2723,9 @@
   },
   {
    "thema": "Engineering Review und Maschinenelemente",
-   "text": "Engineering Review: keep large supplier files responsive during import, analysis and review",
-   "pr": "SC:36651",
-   "wartet": "Freigabe und Belegung prüfen",
+   "text": "Machine Elements: carry reviewed design loads into shaft, bushing and bearing calculations",
+   "pr": "SC:36659",
+   "wartet": "Offene PRs prüfen · SC:44429, SC:44594",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3897,9 +3896,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 35,
+     "prozent": 36,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 10:16"
+     "stand": "2026-12-30 10:43"
     }
    }
   },
@@ -3907,9 +3906,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 29,
+     "prozent": 31,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-30 10:20"
+     "stand": "2026-12-30 10:40"
     }
    },
    "anbieter": "OpenAI"
