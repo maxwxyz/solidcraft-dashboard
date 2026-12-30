@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 19:25",
+ "stand": "30.12.2026, 19:49",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -30,21 +30,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "scx-blend: a face an opening parts leads to what is left of it",
-   "pr": "SX:3494",
-   "issue": "SX:3475",
+   "text": "Runde zwischen Flächen ohne Kante, die vier letzten Arten",
+   "pr": "",
+   "issue": "SX:610",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "scx-blend: a round over a wall's own seam keeps only the joints a sampled trace has",
-   "pr": "SX:3495",
-   "issue": "SX:3391",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
+   "prozent": 5
   },
   {
    "thema": "scx, der neue Kernel",
@@ -134,7 +125,7 @@
    "issue": "SC:42358",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 92
+   "prozent": 99
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -143,7 +134,16 @@
    "issue": "SC:42361",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 93
+   "prozent": 99
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP E4: preserve task branches and operation dependencies without executing them",
+   "pr": "",
+   "issue": "SC:42369",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 90
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -159,15 +159,6 @@
    "text": "STEP export: write each PMI annotation as data and as a drawing linked to it (#36564)",
    "pr": "SC:44985",
    "issue": "SC:36564",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "Inspect",
-   "text": "Engineering Review: Ansicht und Schnitt beim Vergleichen behalten",
-   "pr": "SC:44838",
-   "issue": "SC:36650",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
@@ -526,29 +517,29 @@
   {
    "thema": "Kinematik und Gelenkgetriebe",
    "text": "Gelenkgerüst prüfen, dann echte Teile einsetzen",
-   "pr": "",
+   "pr": "SC:45076",
    "issue": "SC:44939",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 2
   },
   {
    "thema": "Kinematik und Gelenkgetriebe",
-   "text": "Linkages: fit a four-bar to ordered target points and check the motion between them",
-   "pr": "",
+   "text": "Viergelenk: Maße so finden, dass ein Punkt die Zielpunkte trifft",
+   "pr": "SC:45077",
    "issue": "SC:44942",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 1
   },
   {
    "thema": "Publications und benannte Schnittstellen",
    "text": "Benannter Bezug durch eine Unterbaugruppe, geprüft beim Teiletausch",
-   "pr": "",
+   "pr": "SC:45075",
    "issue": "SC:44937",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 10
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -953,14 +944,6 @@
    "text": "Rounding both rims of an off-centre hole near the wall is refused as soon as the two rounds overlap",
    "pr": "SX:649",
    "wartet": "Offene PRs prüfen · SX:3423",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "scx-blend: a round between two faces that share no edge, such as the walls of two bosses",
-   "pr": "SX:610",
-   "wartet": "Offene PRs prüfen · SX:3235",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1534,14 +1517,6 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP E4: preserve task branches and operation dependencies without executing them",
-   "pr": "SC:42369",
-   "wartet": "Offene PRs prüfen · SC:44860",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "STEP: write an attributed shape-quality finding and a scoped comparison of two revisions",
    "pr": "SC:42366",
    "wartet": "Freigabe und Belegung prüfen",
@@ -1835,6 +1810,14 @@
    "wartet": "Nach den Entwürfen",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Inspect: keep a decision on one machining warning and flag it when the part or shop rule changes",
+   "pr": "SC:45085",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Inspect",
@@ -2662,14 +2645,6 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Edit Scale: Base point says \"Select\" although a point is saved",
-   "pr": "SC:44231",
-   "wartet": "Offene PRs prüfen · SC:44243",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
    "text": "Motion: check whether a motor and its supply can deliver the requested torque throughout a cycle",
    "pr": "SC:44185",
    "wartet": "Offene PRs prüfen · SC:44306",
@@ -3083,6 +3058,14 @@
    "wartet": "Offene PRs prüfen · SC:38914",
    "wer": "offen",
    "wo": "offen"
+  },
+  {
+   "thema": "Engineering Review und Maschinenelemente",
+   "text": "Prüfansichten: Kamera vor und zurück, Kameras koppeln",
+   "pr": "SC:36650",
+   "wartet": "Nach den Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
   },
   {
    "thema": "Engineering Review und Maschinenelemente",
@@ -4299,9 +4282,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 50,
+     "prozent": 51,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 19:16"
+     "stand": "2026-12-30 19:47"
     }
    }
   },
