@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 23:47",
+ "stand": "31.12.2026, 00:16",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -44,16 +44,7 @@
    "issue": "SX:3573",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 30
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "scx-blend: the round at the mouth of a hole beside the crest of a lobed spline wall is refused for some positions of the hole's seam",
-   "pr": "",
-   "issue": "SX:3575",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 94
+   "prozent": 32
   },
   {
    "thema": "scx, der neue Kernel",
@@ -593,6 +584,14 @@
    "text": "Vorrang · Rauheit und Härte",
    "pr": "SX:938",
    "wartet": "Veröffentlichte Referenzdatei fehlt",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vorrang · Rundung am Loch neben der Kuppe einer Lappenwand",
+   "pr": "SX:3575",
+   "wartet": "Codex prüft und beansprucht",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -4437,7 +4436,7 @@
     "Woche": {
      "prozent": 58,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 23:45"
+     "stand": "2026-12-31 00:13"
     }
    }
   },
