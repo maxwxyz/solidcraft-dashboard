@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 06:39",
+ "stand": "30.12.2026, 06:47",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -44,7 +44,7 @@
    "issue": "SX:2702",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 5
   },
   {
    "thema": "scx, der neue Kernel",
@@ -101,15 +101,6 @@
    "prozent": 0
   },
   {
-   "thema": "scx, der neue Kernel",
-   "text": "Loft-Fläche · flache Ecken nur dort prüfen, wo sie genutzt wird",
-   "pr": "SX:3101",
-   "issue": "SX:2995",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 5
-  },
-  {
    "thema": "PMI und Zeichnungen",
    "text": "Toleranzzone am Modell · Bilder für die UI-Freigabe",
    "pr": "SC:42072",
@@ -125,7 +116,16 @@
    "issue": "SC:41641",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 90
+  },
+  {
+   "thema": "Inspect",
+   "text": "Interference: keep decisions on clashes and show what changed since the last check",
+   "pr": "",
+   "issue": "SC:39281",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
   },
   {
    "thema": "Inspect",
@@ -161,6 +161,15 @@
    "issue": "SC:42209",
    "wer": "Claude",
    "wo": "Intel-MacBook",
+   "prozent": 0
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: define the closing dimension and check both limits of a signed 1D chain",
+   "pr": "",
+   "issue": "SC:36586",
+   "wer": "Codex",
+   "wo": "Cloud",
    "prozent": 0
   },
   {
@@ -236,6 +245,15 @@
    "prozent": 0
   },
   {
+   "thema": "Konstruktionsgeometrie und Schwerpunkt",
+   "text": "Tangent Plane: through a point beside a cylinder, with a choice between both solutions (#36621)",
+   "pr": "SC:44277",
+   "issue": "SC:36621",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
    "thema": "Rippen, Rundungen und Formteile",
    "text": "Rippe führt einen Bogen bis zur Wand weiter",
    "pr": "SC:44448",
@@ -285,24 +303,6 @@
    "text": "Rippen oben runden",
    "pr": "SC:44442",
    "issue": "SC:36671",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Rib and Web: a drafted wall can keep its thickness on the face it stands on (#36517)",
-   "pr": "SC:44053",
-   "issue": "SC:36517",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Extrude: round the ends and the corners of a thin wall, each on its own (#36496)",
-   "pr": "SC:44054",
-   "issue": "SC:36496",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -380,6 +380,15 @@
    "prozent": 0
   },
   {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Assemblies: check two parts that move at the same time against each other (#44140)",
+   "pr": "SC:44376",
+   "issue": "SC:44140",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Compare Bodies und zwei Spline-Befehle fragen nach Eingaben",
    "pr": "SC:44573",
@@ -399,6 +408,15 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Shell, Dome and Bounding Solid: pull the size at an arrow in the model",
+   "pr": "SC:41532",
+   "issue": "SC:41260",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Boss, Rest, Lip and Snap Fit: pull their diameter, width, thickness and catch in the model (#41267)",
    "pr": "SC:44046",
    "issue": "SC:41267",
@@ -408,8 +426,8 @@
   },
   {
    "thema": "Engineering Review und Maschinenelemente",
-   "text": "Welle und Buchse aus Lasten prüfen, erster Schritt",
-   "pr": "SC:44429",
+   "text": "Welle und Lager · mehrere Lasten, Durchbiegung, Lebensdauer",
+   "pr": "SC:44594",
    "issue": "SC:36659",
    "wer": "Claude",
    "wo": "Cloud",
@@ -1778,14 +1796,6 @@
   },
   {
    "thema": "Inspect",
-   "text": "Interference: keep decisions on clashes and show what changed since the last check",
-   "pr": "SC:39281",
-   "wartet": "Offene PRs prüfen · SC:40997",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
    "text": "Check Contact on the Inspect tab shows no result, even when parts collide",
    "pr": "SC:39280",
    "wartet": "Offene PRs prüfen · SC:39300",
@@ -2061,14 +2071,6 @@
    "text": "Tolerance Analysis: save named studies, scenarios and live dimension references with the design",
    "pr": "SC:36587",
    "wartet": "Offene PRs prüfen · SC:40357, SC:40358, SC:40292",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Tolerance Analysis: define the closing dimension and check both limits of a signed 1D chain",
-   "pr": "SC:36586",
-   "wartet": "Offene PRs prüfen · SC:40280, SC:40281",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3937,7 +3939,7 @@
     "Woche": {
      "prozent": 28,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 06:38"
+     "stand": "2026-12-30 06:46"
     }
    }
   },
