@@ -19,7 +19,7 @@ def g(q):
         c=d['pageInfo']['endCursor']
 repos=['tangency-labs/solidcraft','tangency-labs/scx','tangency-labs/fieldcraft','NeoTech/Camcraft','tangency-labs/pcbcraft']
 jobs={(r,s):f'repo:{r} is:pr author:maxwxyz is:{s}' for r in repos for s in ('open','merged','unmerged is:closed')}
-with ThreadPoolExecutor(8) as ex: res=dict(zip(jobs,ex.map(g,jobs.values())))
+with ThreadPoolExecutor(2) as ex: res=dict(zip(jobs,ex.map(g,jobs.values())))
 # SCX schließt PRs auch nach separater Integration. Nur die bestätigte PR als gelandet zählen.
 for (r,s),v in res.items():
     for p in v:

@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 07:37",
+ "stand": "30.12.2026, 08:16",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -39,30 +39,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Moving a face by exactly 0.00001 on a body made by a cut can leave the body as it was",
-   "pr": "",
-   "issue": "SX:2653",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 5
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Intersecting two prisms is refused when one has two folds 0.00001 apart and one of them lies on the other prism's edge",
    "pr": "",
    "issue": "SX:2667",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 5
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Extending a curved sheet that leans slightly up to another curved sheet is refused",
-   "pr": "",
-   "issue": "SX:2701",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 5
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
@@ -84,12 +66,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Mesh joined spheres when their shared rim crosses both poles",
-   "pr": "SX:2730",
-   "issue": "",
+   "text": "Two joined balls get no display mesh when their common rim runs through the balls' poles",
+   "pr": "",
+   "issue": "SX:2730",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 5
   },
   {
    "thema": "scx, der neue Kernel",
@@ -102,15 +84,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Patching the whole rim of a flat sheet is refused",
-   "pr": "",
-   "issue": "SX:2759",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 5
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Fußrundung über der Naht · Versatz und Shell",
    "pr": "SX:3035",
    "issue": "SX:2829",
@@ -119,11 +92,11 @@
    "prozent": 0
   },
   {
-   "thema": "PMI und Zeichnungen",
-   "text": "Recherche · PMI · Normregeln und Zeichnungsableitungen",
-   "pr": "",
-   "issue": "SC:18275",
-   "wer": "Codex",
+   "thema": "scx, der neue Kernel",
+   "text": "Breite Fase an kurzer Platte neben einem Bogen",
+   "pr": "SX:3189",
+   "issue": "SX:3094",
+   "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
   },
@@ -164,6 +137,15 @@
    "prozent": 0
   },
   {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP export: check AP242 Edition 2 records before replacing a file",
+   "pr": "SC:44562",
+   "issue": "SC:41641",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
    "thema": "Inspect",
    "text": "Interference gegen den Rest oder gewählte Teile",
    "pr": "SC:44623",
@@ -174,30 +156,12 @@
   },
   {
    "thema": "Inspect",
-   "text": "Netzkörper · offene und mehrfach belegte Kanten prüfen",
-   "pr": "SC:44570",
-   "issue": "SC:39289",
+   "text": "Show the value under the pointer in the Draft, Thickness, Curvature and Overhang colours",
+   "pr": "",
+   "issue": "SC:39290",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 5
-  },
-  {
-   "thema": "Inspect",
-   "text": "Zebra-Analyse · Lichtrichtung und parallele Linien",
-   "pr": "SC:44568",
-   "issue": "SC:39291",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 5
-  },
-  {
-   "thema": "Inspect",
-   "text": "Schnittansicht · Ebene direkt mit der Maus ziehen",
-   "pr": "SC:44542",
-   "issue": "SC:40896",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
   },
   {
    "thema": "Inspect",
@@ -206,6 +170,15 @@
    "issue": "SC:42209",
    "wer": "Claude",
    "wo": "Intel-MacBook",
+   "prozent": 0
+  },
+  {
+   "thema": "Inspect",
+   "text": "Review: create a markup from a clash finding",
+   "pr": "SC:44598",
+   "issue": "SC:39281",
+   "wer": "Codex",
+   "wo": "Cloud",
    "prozent": 0
   },
   {
@@ -224,7 +197,7 @@
    "issue": "SC:36592",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 90
   },
   {
    "thema": "3D-Kurven und Flächen",
@@ -390,6 +363,15 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
+   "text": "Motion: a run and the OpenUSD export say which joint settings they use (#44183)",
+   "pr": "SC:44287",
+   "issue": "SC:44183",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
    "text": "Schrauben folgen Mustern in verlinkten Teilen und auf Pfaden",
    "pr": "SC:44338",
    "issue": "SC:44337",
@@ -420,6 +402,15 @@
    "text": "Render-Arbeitsbereich · ein Render-Knopf, Schritte nur einmal",
    "pr": "SC:44574",
    "issue": "SC:39157",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Gewählte Kante oder Fläche folgt dem Modell in jedem Werkzeug",
+   "pr": "SC:44644",
+   "issue": "SC:39321",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -497,6 +488,15 @@
    "prozent": 0
   },
   {
+   "thema": "Standards",
+   "text": "Standards window: list what new parts are offered first, and open the place where each standard is set (#40774)",
+   "pr": "SC:44271",
+   "issue": "SC:40774",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
    "thema": "Reverse Engineering",
    "text": "Netzkörper mit einer Ebene schneiden",
    "pr": "SC:44311",
@@ -511,6 +511,15 @@
    "pr": "SC:44443",
    "issue": "SC:37828",
    "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Point clouds: build an open mesh from height samples and show gaps",
+   "pr": "SC:44536",
+   "issue": "SC:37756",
+   "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
   },
@@ -530,7 +539,7 @@
    "issue": "",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 65
   }
  ],
  "warteschlange": [
@@ -1386,7 +1395,7 @@
    "thema": "STEP AP242 und Austausch",
    "text": "STEP AP242: check relationships across records before accepting an imported or edited file",
    "pr": "SC:42895",
-   "wartet": "Offene PRs prüfen · SC:42967",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1760,9 +1769,9 @@
   },
   {
    "thema": "Inspect",
-   "text": "Measure: the endpoints of the minimum and maximum gaps between two circles disagree with the distances",
-   "pr": "SC:41441",
-   "wartet": "Offene PRs prüfen · SC:43823, SC:43842, SC:43843, SC:43846",
+   "text": "Section Analysis: move the cut while looking straight at it",
+   "pr": "SC:40896",
+   "wartet": "Offene PRs prüfen · SC:40926, SC:44542",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1784,9 +1793,17 @@
   },
   {
    "thema": "Inspect",
-   "text": "Show the value under the pointer in the Draft, Thickness, Curvature and Overhang colours",
-   "pr": "SC:39290",
-   "wartet": "Freigabe und Belegung prüfen",
+   "text": "Zebra: add highlight lines and isophotes that stay in place when the view turns",
+   "pr": "SC:39291",
+   "wartet": "Offene PRs prüfen · SC:40885, SC:44568",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Check a body in one step: geometry errors, open edges, tiny edges and faces, each shown in 3D",
+   "pr": "SC:39289",
+   "wartet": "Offene PRs prüfen · SC:40766, SC:41010, SC:44570",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1939,6 +1956,14 @@
    "text": "Section Analysis: choose which bodies each plane cuts and keep that choice in saved sections",
    "pr": "SC:36392",
    "wartet": "Offene PRs prüfen · SC:36393",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Inspect: read thickness and overhang at a point",
+   "pr": "SC:44635",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2307,14 +2332,6 @@
    "text": "Web could make a separate body for each disconnected group of walls",
    "pr": "SC:36672",
    "wartet": "Offene PRs prüfen · SC:44067",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Rib and Web could use draggable handles for wall thickness, depth and ends",
-   "pr": "SC:36669",
-   "wartet": "Offene PRs prüfen · SC:36696",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2691,14 +2708,6 @@
    "text": "Sphere: an edge selected first fills the Point field, but the body stays at the origin",
    "pr": "SC:40243",
    "wartet": "Offene PRs prüfen · SC:40955",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Decide which picked references a feature follows when the model changes",
-   "pr": "SC:39321",
-   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3197,6 +3206,14 @@
    "wartet": "PR von Codex",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Fehler aus der Code-Prüfung",
+   "text": "Open standalone BREP text files with explicit units and version checks",
+   "pr": "SC:44646",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Fehler aus der Code-Prüfung",
@@ -3989,9 +4006,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 30,
+     "prozent": 31,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 07:36"
+     "stand": "2026-12-30 08:14"
     }
    }
   },
@@ -3999,9 +4016,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 16,
+     "prozent": 22,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-30 07:30"
+     "stand": "2026-12-30 08:13"
     }
    },
    "anbieter": "OpenAI"
