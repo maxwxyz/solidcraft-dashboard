@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 04:45",
+ "stand": "30.12.2026, 05:15",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -48,6 +48,15 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Loft tiny segments and shared sides by one rule, and say where walls cross",
+   "pr": "SX:2598",
+   "issue": "SX:1477",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Loft hält die Ecke der Leitkurve",
    "pr": "SX:2672",
    "issue": "SX:2607",
@@ -63,15 +72,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 95
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Hülle nach außen: Rohr über den runden Rand",
-   "pr": "SX:2628",
-   "issue": "SX:2622",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
   },
   {
    "thema": "scx, der neue Kernel",
@@ -103,7 +103,7 @@
   {
    "thema": "scx, der neue Kernel",
    "text": "Fußrundung über der Naht · Versatz und Shell",
-   "pr": "",
+   "pr": "SX:3035",
    "issue": "SX:2829",
    "wer": "Claude",
    "wo": "Cloud",
@@ -147,6 +147,15 @@
   },
   {
    "thema": "3D-Kurven und Flächen",
+   "text": "Flächenwerkzeuge · Griffe im Modell",
+   "pr": "SC:44506",
+   "issue": "SC:41263",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
    "text": "Surfaces: an edge can leave a mirror plane squarely, so the mirrored half joins without a line (#40202)",
    "pr": "SC:44050",
    "issue": "SC:40202",
@@ -177,6 +186,15 @@
    "text": "Repair Part · fehlende ebene Fläche eben schließen",
    "pr": "SC:44263",
    "issue": "SC:44226",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
+   "text": "Boundary Surface · Join am Kantenende",
+   "pr": "SC:44509",
+   "issue": "SC:44508",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -264,15 +282,6 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
-   "text": "Tasche gegenüber einer Sackbohrung hält die Wanddicke",
-   "pr": "SC:44292",
-   "issue": "SC:37693",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
    "text": "Rib and Web: a drafted wall can keep its thickness on the face it stands on (#36517)",
    "pr": "SC:44053",
    "issue": "SC:36517",
@@ -318,15 +327,6 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Assemblies: check a removal path that turns a part to pass through an opening (#44138)",
-   "pr": "SC:44146",
-   "issue": "SC:44138",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
    "text": "Bewegung: zeigen, welche Gelenkwerte ein Lauf nutzt",
    "pr": "SC:44287",
    "issue": "SC:44183",
@@ -339,15 +339,6 @@
    "text": "Motor und Versorgung gegen das Drehmoment prüfen",
    "pr": "SC:44306",
    "issue": "SC:44185",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Assembly checks name the first installation step that needs a support or another grip (#44141)",
-   "pr": "SC:44187",
-   "issue": "SC:44141",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -450,6 +441,15 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 95
+  },
+  {
+   "thema": "Fehler aus der Code-Prüfung",
+   "text": "Web: a separate body for each group of connected walls (#36672)",
+   "pr": "SC:44067",
+   "issue": "SC:36672",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
   }
  ],
  "warteschlange": [
@@ -692,6 +692,14 @@
    "wartet": "Korrektur des Lesers in SCX #2337 durch die Maintainer",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "scx-offset: An outward shell is built wrong where the pipe's outer wall reaches the disc's rounded rim",
+   "pr": "SX:2622",
+   "wartet": "Offene PRs prüfen · SX:2628",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "scx, der neue Kernel",
@@ -2239,6 +2247,14 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
+   "text": "Keep a specified wall thickness between a blind hole and a rear recess",
+   "pr": "SC:37693",
+   "wartet": "Offene PRs prüfen · SC:44292",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
    "text": "Web could make a separate body for each disconnected group of walls",
    "pr": "SC:36672",
    "wartet": "Offene PRs prüfen · SC:44067",
@@ -2570,14 +2586,6 @@
    "text": "Patterns: turn the angle, slide the spacing and pull the number of copies in the model",
    "pr": "SC:41262",
    "wartet": "Offene PRs prüfen · SC:41534",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Surface tools: pull thickness, offset, extension and angle in the model",
-   "pr": "SC:41263",
-   "wartet": "Offene PRs prüfen · SC:43483",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3932,9 +3940,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 25,
+     "prozent": 26,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 04:43"
+     "stand": "2026-12-30 05:14"
     }
    }
   },
