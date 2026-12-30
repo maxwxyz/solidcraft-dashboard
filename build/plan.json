@@ -1,6 +1,24 @@
 {
- "stand": "30.12.2026, 17:48",
+ "stand": "30.12.2026, 18:41",
  "laeuft": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Moving a face says \"unsupported\" when it has only run out of work",
+   "pr": "",
+   "issue": "SX:2299",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 20
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "The case lab's edge list can miss an edge, and an arc path is read too loosely",
+   "pr": "",
+   "issue": "SX:2300",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 20
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Fase am Lochrand neben gerundeter Ecke",
@@ -83,15 +101,6 @@
    "prozent": 60
   },
   {
-   "thema": "scx, der neue Kernel",
-   "text": "Turning or drafting a face until it reaches the opposite edge is refused, while lowering it there works",
-   "pr": "",
-   "issue": "SX:741",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 15
-  },
-  {
    "thema": "PMI und Zeichnungen",
    "text": "Drawings: say why a PMI tolerance does not fit the face picked, by the same rules as on the model (#36558)",
    "pr": "SC:44627",
@@ -99,15 +108,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 90
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI check: say what a design's tolerances repeat or leave unused (#36558)",
-   "pr": "SC:44967",
-   "issue": "SC:36558",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -138,15 +138,6 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP AP242: exchange assembly mates, kinematic links, motion limits and mechanism states",
-   "pr": "",
-   "issue": "SC:36636",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "STEP-Pakete: Hauptprodukt wählen und Verweise über Anker",
    "pr": "SC:44957",
    "issue": "SC:36646",
@@ -161,7 +152,7 @@
    "issue": "SC:37879",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 80
+   "prozent": 91
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -198,15 +189,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 93
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "FreeCAD-Import: Farben mit cadmpeg behalten",
-   "pr": "SC:44768",
-   "issue": "SC:44766",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -278,7 +260,7 @@
    "issue": "SC:44717",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 65
+   "prozent": 90
   },
   {
    "thema": "Inspect",
@@ -312,15 +294,6 @@
    "text": "Interferenz: Speicherprüfung in Containern",
    "pr": "SC:44793",
    "issue": "SC:44748",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "Inspect",
-   "text": "Schnittanalyse: Auswahl zeigen, solange die Ebene fehlt",
-   "pr": "SC:44804",
-   "issue": "SC:44803",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
@@ -366,6 +339,15 @@
    "text": "Properties: keep the centre of mass, centre of volume and inertia as values that follow the model (#44982)",
    "pr": "SC:44988",
    "issue": "SC:44982",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "Inspect",
+   "text": "Measure: use a kept measurement as a parameter in later features (#14145)",
+   "pr": "SC:44989",
+   "issue": "SC:14145",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
@@ -420,15 +402,6 @@
    "text": "Skizze: Kreismuster aus Langlöchern behält seine Drehung",
    "pr": "SC:44831",
    "issue": "SC:44754",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
-   "text": "Skizze: Abstand am kürzesten Punkt genau treffen",
-   "pr": "SC:44886",
-   "issue": "SC:44849",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
@@ -530,7 +503,7 @@
    "issue": "SC:44750",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 60
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -651,15 +624,6 @@
   },
   {
    "thema": "Standards",
-   "text": "Ein Standard für den ganzen Entwurf, mit Vorschau",
-   "pr": "SC:44608",
-   "issue": "SC:40777",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "Standards",
    "text": "Review-Hinweise vorbereiten, Push erst auf Bitte",
    "pr": "SC:44417",
    "issue": "SC:40780",
@@ -692,7 +656,7 @@
    "issue": "",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 91
+   "prozent": 98
   },
   {
    "thema": "Reverse Engineering",
@@ -729,15 +693,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 93
-  },
-  {
-   "thema": "Fehler aus der Code-Prüfung",
-   "text": "Measure: use a kept measurement as a parameter in later features (#14145)",
-   "pr": "SC:44989",
-   "issue": "SC:14145",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
   }
  ],
  "warteschlange": [
@@ -791,6 +746,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Auflösungsgrenze beim Neigen einer Fläche",
+   "pr": "SX:741",
+   "wartet": "Grenzfälle in #2550, zusammen mit der Korrektur der direkten Bearbeitung bei Brett.",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "STEP · Farbe einer Bohrung und Position gemeinsam prüfen",
    "pr": "SX:935",
    "wartet": "Freigegeben sobald #2420 und #2465 integriert sind",
@@ -839,14 +802,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Dringend · Fase an schmaler Nut in der Kugel",
-   "pr": "SX:1087",
-   "wartet": "Fremdes Issue, nach den eigenen scx-Issues. Erst claimen und Zuteilung abwarten",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Dringend · Volumen weit vom Ursprung, Mittelfläche mit Rippe",
    "pr": "SX:1378",
    "wartet": "Fremdes Issue, nach den eigenen scx-Issues. Erst claimen und Zuteilung abwarten",
@@ -866,14 +821,6 @@
    "text": "Dringend · Case Lab, Fälle mit gleichem Namen trennen",
    "pr": "SX:1482",
    "wartet": "Fremdes Issue, nach den eigenen scx-Issues. Erst claimen und Zuteilung abwarten",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Sperrfläche mit Lage, Umriss und Rahmen schreiben",
-   "pr": "SX:2565",
-   "wartet": "Brett übernimmt den PR und behebt den letzten Fall selbst",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -951,25 +898,9 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "scx-offset: An outward shell is built wrong where the pipe's outer wall reaches the disc's rounded rim",
-   "pr": "SX:2622",
-   "wartet": "Offene PRs prüfen · SX:2628",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "scx-blend: A pipe's foot round is refused where the seam of the disc runs through it",
    "pr": "SX:2621",
    "wartet": "Offene PRs prüfen · SX:2627",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Rounding two rims that touch in one point takes too much away without a warning",
-   "pr": "SX:2585",
-   "wartet": "Offene PRs prüfen · SX:2596",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1001,7 +932,7 @@
    "thema": "scx, der neue Kernel",
    "text": "AP242 E4: bind local layup instructions to the correct ply, region and occurrence",
    "pr": "SX:936",
-   "wartet": "Offene PRs prüfen · SX:2565, SX:3394",
+   "wartet": "Offene PRs prüfen · SX:3394",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1049,7 +980,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Rounding both rims of an off-centre hole near the wall is refused as soon as the two rounds overlap",
    "pr": "SX:649",
-   "wartet": "Offene PRs prüfen · SX:3155, SX:3423",
+   "wartet": "Offene PRs prüfen · SX:3423",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1591,9 +1522,25 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
+   "text": "STEP AP242: exchange assembly mates, kinematic links, motion limits and mechanism states",
+   "pr": "SC:36636",
+   "wartet": "Mit #42362 und #36565 abstimmen. Kinematikprofil und Freigabe offen.",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
    "text": "FreeCAD import can put holes in the wrong place without saying so",
    "pr": "SC:44767",
    "wartet": "Offene PRs prüfen · SC:44769",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "FreeCAD import with the cadmpeg reader loses all colours without a warning",
+   "pr": "SC:44766",
+   "wartet": "Offene PRs prüfen · SC:44768",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1927,6 +1874,22 @@
   },
   {
    "thema": "Inspect",
+   "text": "Inspect: check whether a print cavity has a large enough opening to remove powder",
+   "pr": "SC:45016",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Inspect: check whether a turning insert fits a shaft groove",
+   "pr": "SC:45010",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
    "text": "Properties: keep the centre of mass, centre of volume and inertia as values that follow the model and can drive parameters",
    "pr": "SC:44982",
    "wartet": "Offene PRs prüfen · SC:44988",
@@ -1970,6 +1933,14 @@
    "text": "Test: break_link_runs_off_thread compares a running total with the work of one step and fails",
    "pr": "SC:44809",
    "wartet": "Offene PRs prüfen · SC:44819",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Section Analysis: the view offers no picks after a click into Distance while there is no plane yet",
+   "pr": "SC:44803",
+   "wartet": "Offene PRs prüfen · SC:44804",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2367,6 +2338,14 @@
   },
   {
    "thema": "3D-Kurven und Flächen",
+   "text": "Sketch: a distance at its shortest leaves the point up to 1e-4 mm off",
+   "pr": "SC:44849",
+   "wartet": "Offene PRs prüfen · SC:44886",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
    "text": "Boundary Surface: Join refuses a surface that starts at the end of a longer edge (\"shares no edge\")",
    "pr": "SC:44508",
    "wartet": "Offene PRs prüfen · SC:44509",
@@ -2660,6 +2639,38 @@
    "wartet": "Beginnt nach #44748",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Bill of Materials: compare quantities and mass across two saved configurations",
+   "pr": "SC:45000",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Configuration guide: explain when a limit can reject an ordinary parameter edit",
+   "pr": "SC:44999",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Configurations: let a rule suppress or require one placement of a linked component",
+   "pr": "SC:44983",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Parameters: compare design variants under several loads and rerun a single failed case",
+   "pr": "SC:44971",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -3167,6 +3178,14 @@
   },
   {
    "thema": "Standards",
+   "text": "Choose one standard for a whole design, with a preview before anything changes",
+   "pr": "SC:40777",
+   "wartet": "Offene PRs prüfen · SC:44608",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Standards",
    "text": "Drawings: centre lines, weld symbols and tolerances of one drawing can follow different standards",
    "pr": "SC:40775",
    "wartet": "Offene PRs prüfen · SC:41535, SC:44229",
@@ -3209,7 +3228,7 @@
    "thema": "Reverse Engineering",
    "text": "Repair Part with Patch holes calls a part closed although its loose lid was only covered from both sides",
    "pr": "SC:39294",
-   "wartet": "Offene PRs prüfen · SC:43994",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3506,38 +3525,6 @@
    "text": "Sketch: preview how to fix a refused change to an existing dimension",
    "pr": "SC:44694",
    "wartet": "Offene PRs prüfen · SC:44721",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Fehler aus der Code-Prüfung",
-   "text": "Bill of Materials: compare quantities and mass across two saved configurations",
-   "pr": "SC:45000",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Fehler aus der Code-Prüfung",
-   "text": "Configuration guide: explain when a limit can reject an ordinary parameter edit",
-   "pr": "SC:44999",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Fehler aus der Code-Prüfung",
-   "text": "Configurations: let a rule suppress or require one placement of a linked component",
-   "pr": "SC:44983",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Fehler aus der Code-Prüfung",
-   "text": "Parameters: compare design variants under several loads and rerun a single failed case",
-   "pr": "SC:44971",
-   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4334,7 +4321,7 @@
     "Woche": {
      "prozent": 48,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 17:46"
+     "stand": "2026-12-30 18:37"
     }
    }
   },
@@ -4342,9 +4329,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 55,
+     "prozent": 56,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-30 17:46"
+     "stand": "2026-12-30 18:33"
     }
    },
    "anbieter": "OpenAI"
