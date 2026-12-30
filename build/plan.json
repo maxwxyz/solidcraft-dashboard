@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026, 05:45",
+ "stand": "30.12.2026, 06:39",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -21,15 +21,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Loft tiny segments and shared sides by one rule, and say where walls cross",
-   "pr": "SX:2598",
-   "issue": "SX:1477",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Loft hält die Ecke der Leitkurve",
    "pr": "SX:2672",
    "issue": "SX:2607",
@@ -39,19 +30,19 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Rohrfuß-Rundung über die Naht der Scheibe",
-   "pr": "SX:2627",
-   "issue": "SX:2621",
-   "wer": "Claude",
+   "text": "Gestufter Grat genau an der Modellauflösung",
+   "pr": "SX:3103",
+   "issue": "SX:2683",
+   "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 95
+   "prozent": 90
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Lochrand nach dem Hochziehen der Platte runden",
-   "pr": "SX:2629",
-   "issue": "SX:2623",
-   "wer": "Claude",
+   "text": "Fläche bis zur freien oder gemeinsamen Kante verlängern",
+   "pr": "",
+   "issue": "SX:2702",
+   "wer": "Codex",
    "wo": "Cloud",
    "prozent": 0
   },
@@ -66,12 +57,39 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Fase am Lochrand neben gerundeter Ecke",
+   "pr": "SX:3156",
+   "issue": "SX:2724",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Schlanker Kegel · Netz ohne Risse bei grober Einstellung",
+   "pr": "SX:3158",
+   "issue": "SX:2729",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Shell mit gerundetem Fuß am Aufsatz",
    "pr": "SX:2919",
    "issue": "SX:2736",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kontur mit einer Seite genau an der Längengrenze",
+   "pr": "SX:3157",
+   "issue": "SX:2753",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
   },
   {
    "thema": "scx, der neue Kernel",
@@ -83,12 +101,57 @@
    "prozent": 0
   },
   {
+   "thema": "scx, der neue Kernel",
+   "text": "Loft-Fläche · flache Ecken nur dort prüfen, wo sie genutzt wird",
+   "pr": "SX:3101",
+   "issue": "SX:2995",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
    "thema": "PMI und Zeichnungen",
    "text": "Toleranzzone am Modell · Bilder für die UI-Freigabe",
    "pr": "SC:42072",
    "issue": "SC:36626",
    "wer": "Claude",
    "wo": "Intel-MacBook",
+   "prozent": 0
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP Edition 2 · Export gegen das Schema prüfen",
+   "pr": "SC:44562",
+   "issue": "SC:41641",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "Inspect",
+   "text": "Netzkörper · offene und mehrfach belegte Kanten prüfen",
+   "pr": "SC:44570",
+   "issue": "SC:39289",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "Inspect",
+   "text": "Zebra-Analyse · Lichtrichtung und parallele Linien",
+   "pr": "SC:44568",
+   "issue": "SC:39291",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "Inspect",
+   "text": "Schnittansicht · Ebene direkt mit der Maus ziehen",
+   "pr": "SC:44542",
+   "issue": "SC:40896",
+   "wer": "Claude",
+   "wo": "Cloud",
    "prozent": 0
   },
   {
@@ -129,6 +192,15 @@
   },
   {
    "thema": "3D-Kurven und Flächen",
+   "text": "Sweep: stop short of the start and end of the path by a distance (#37695)",
+   "pr": "SC:44055",
+   "issue": "SC:37695",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
    "text": "Named selections: a feature takes its edges or faces from one and follows it (#40203)",
    "pr": "SC:44070",
    "issue": "SC:40203",
@@ -159,15 +231,6 @@
    "text": "Punkt und Normale auf gekrümmter Fläche",
    "pr": "SC:44319",
    "issue": "SC:36619",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Konstruktionsgeometrie und Schwerpunkt",
-   "text": "Tangentialebene durch einen Punkt neben dem Zylinder",
-   "pr": "SC:44277",
-   "issue": "SC:36621",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -282,16 +345,7 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Zwei Bewegungen auf einer Uhr prüfen",
-   "pr": "SC:44376",
-   "issue": "SC:44140",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Baugruppen · Bohrungen von Ort aus erreichbar",
+   "text": "Assemblies: check if a hole can be machined with the surrounding parts fitted (#44143)",
    "pr": "SC:44147",
    "issue": "SC:44143",
    "wer": "Claude",
@@ -321,6 +375,24 @@
    "text": "Schrauben folgen Mustern in verlinkten Teilen und auf Pfaden",
    "pr": "SC:44338",
    "issue": "SC:44337",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Compare Bodies und zwei Spline-Befehle fragen nach Eingaben",
+   "pr": "SC:44573",
+   "issue": "SC:39151",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 0
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Render-Arbeitsbereich · ein Render-Knopf, Schritte nur einmal",
+   "pr": "SC:44574",
+   "issue": "SC:39157",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 0
@@ -381,12 +453,12 @@
   },
   {
    "thema": "Reverse Engineering",
-   "text": "Scan to CAD: build an open mesh from point samples and show gaps in the scan",
-   "pr": "",
+   "text": "Netz aus Scanpunkten mit Bericht über Lücken",
+   "pr": "SC:44536",
    "issue": "SC:37756",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 0
+   "prozent": 5
   },
   {
    "thema": "Reverse Engineering",
@@ -398,33 +470,6 @@
    "prozent": 0
   },
   {
-   "thema": "Reverse Engineering",
-   "text": "Remesh and smooth a local mesh region while protecting creases, boundaries and bore sizes",
-   "pr": "",
-   "issue": "SC:37830",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
-   "thema": "Reverse Engineering",
-   "text": "Fit several scan regions together against common datums and preview nominal dimensions",
-   "pr": "",
-   "issue": "SC:37833",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 5
-  },
-  {
-   "thema": "Reverse Engineering",
-   "text": "Suggest editable primitive regions and freeform patch boundaries across a scan",
-   "pr": "",
-   "issue": "SC:37836",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 0
-  },
-  {
    "thema": "Ansicht, Navigation und Farben",
    "text": "Navigation: turn around the center of the viewport after panning",
    "pr": "SC:36352",
@@ -432,42 +477,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 95
-  },
-  {
-   "thema": "Übergreifend",
-   "text": "Cutting a bar with a crossing one that is 0.00001 to 0.0001 thinner and touches it from inside leaves a body the full check rejects",
-   "pr": "",
-   "issue": "SX:2660",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 5
-  },
-  {
-   "thema": "Übergreifend",
-   "text": "Offsetting a stepped top drops a ridge that is exactly 0.00001 wide",
-   "pr": "",
-   "issue": "SX:2683",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 5
-  },
-  {
-   "thema": "Übergreifend",
-   "text": "Splitting a body beside a closed hollow that holds a loose ball is refused",
-   "pr": "",
-   "issue": "SX:2716",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 5
-  },
-  {
-   "thema": "Übergreifend",
-   "text": "The full check rejects a sheet lofted between two arcs that ends in a flat corner, and every piece split from it",
-   "pr": "",
-   "issue": "SX:2995",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 5
   }
  ],
  "warteschlange": [
@@ -593,14 +602,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Ungleiche Radien an zwei oberen Rändern",
-   "pr": "SX:649",
-   "wartet": "Freigegeben nach #2504 · beide Radienfolgen und benachbarte Nahtpaare",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Auflösungsgrenze beim Neigen einer Fläche",
    "pr": "SX:741",
    "wartet": "Grenzfälle in #2550, zusammen mit der Korrektur der direkten Bearbeitung bei Brett.",
@@ -721,6 +722,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "scx-blend: A pipe's foot round is refused where the seam of the disc runs through it",
+   "pr": "SX:2621",
+   "wartet": "Offene PRs prüfen · SX:2627",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Rounding two rims that touch in one point takes too much away without a warning",
    "pr": "SX:2585",
    "wartet": "Offene PRs prüfen · SX:2596",
@@ -817,6 +826,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Rounding both rims of an off-centre hole near the wall is refused as soon as the two rounds overlap",
+   "pr": "SX:649",
+   "wartet": "Offene PRs prüfen · SX:3155",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "scx-blend: a round between two faces that share no edge, such as the walls of two bosses",
    "pr": "SX:610",
    "wartet": "Freigabe und Belegung prüfen",
@@ -907,7 +924,7 @@
    "thema": "PMI und Zeichnungen",
    "text": "PMI: changing a filtration condition must invalidate only the affected inspection requirement",
    "pr": "SC:42373",
-   "wartet": "Offene PRs prüfen · SC:43180",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1401,14 +1418,6 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP export: offer AP242 Edition 2 for a receiver that requires the 2020 schema",
-   "pr": "SC:41641",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "STEP import: a part that only serves as a template comes in as an extra body at the origin",
    "pr": "SC:41584",
    "wartet": "Offene PRs prüfen · SC:41587, SC:41585",
@@ -1713,14 +1722,6 @@
   },
   {
    "thema": "Inspect",
-   "text": "Section Analysis: move the cut while looking straight at it",
-   "pr": "SC:40896",
-   "wartet": "Offene PRs prüfen · SC:40926",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
    "text": "Compare Bodies: show the distance between two surfaces as colours, with the largest value marked",
    "pr": "SC:40207",
    "wartet": "Offene PRs prüfen · SC:40235, SC:40421",
@@ -1737,25 +1738,9 @@
   },
   {
    "thema": "Inspect",
-   "text": "Zebra: add highlight lines and isophotes that stay in place when the view turns",
-   "pr": "SC:39291",
-   "wartet": "Offene PRs prüfen · SC:40885",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
    "text": "Show the value under the pointer in the Draft, Thickness, Curvature and Overhang colours",
    "pr": "SC:39290",
    "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Check a body in one step: geometry errors, open edges, tiny edges and faces, each shown in 3D",
-   "pr": "SC:39289",
-   "wartet": "Offene PRs prüfen · SC:40766, SC:41010",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2043,7 +2028,7 @@
    "thema": "Toleranzrechnung",
    "text": "Tolerance Analysis: account for shared process variation and correlated contributors",
    "pr": "SC:36592",
-   "wartet": "Offene PRs prüfen · SC:40360",
+   "wartet": "Offene PRs prüfen · SC:40360, SC:44565",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2196,6 +2181,14 @@
    "text": "Construction plane through a planar curve or model edge",
    "pr": "SC:36622",
    "wartet": "Offene PRs prüfen · SC:38800",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Konstruktionsgeometrie und Schwerpunkt",
+   "text": "Construction planes should offer both angle bisectors and both cylinder tangents through an outside point",
+   "pr": "SC:36621",
+   "wartet": "Offene PRs prüfen · SC:44277",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2385,9 +2378,25 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
+   "text": "Assemblies: check if a hole can be machined in place with the surrounding parts fitted",
+   "pr": "SC:44143",
+   "wartet": "Offene PRs prüfen · SC:44147",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
    "text": "Assemblies: show when an installation step needs a temporary support or a different grip",
    "pr": "SC:44141",
    "wartet": "Offene PRs prüfen · SC:44187",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Assemblies: check when a moving part leaves enough time to insert or remove another part",
+   "pr": "SC:44140",
+   "wartet": "Offene PRs prüfen · SC:44376",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2510,14 +2519,6 @@
    "wartet": "Entscheidung des Projekteigentümers zum Leitfaden",
    "wer": "Claude",
    "wo": "Cloud"
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Befehle ohne Auswahl · Compare Bodies",
-   "pr": "SC:39151",
-   "wartet": "Vier Fälle erledigt. Compare Bodies wird in #36514 bearbeitet.",
-   "wer": "offen",
-   "wo": "offen"
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -2705,14 +2706,6 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Render workspace: three Render buttons, two panels called Scene, and settings that touch the panel edge",
-   "pr": "SC:39157",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Review, Bill of Materials and tool panels open on top of each other, and Esc does not close all of them",
    "pr": "SC:39156",
    "wartet": "Offene PRs prüfen · SC:41404",
@@ -2873,6 +2866,14 @@
   },
   {
    "thema": "Reverse Engineering",
+   "text": "Suggest editable primitive regions and freeform patch boundaries across a scan",
+   "pr": "SC:37836",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Reverse Engineering",
    "text": "Reconstruct an open 3D mesh from unordered scan points, including vertical and overhanging surfaces",
    "pr": "SC:37835",
    "wartet": "Freigabe und Belegung prüfen",
@@ -2889,8 +2890,24 @@
   },
   {
    "thema": "Reverse Engineering",
+   "text": "Fit several scan regions together against common datums and preview nominal dimensions",
+   "pr": "SC:37833",
+   "wartet": "Offene PRs prüfen · SC:44530",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Reverse Engineering",
    "text": "Join, cut and intersect closed mesh bodies and keep the result as a mesh",
    "pr": "SC:37831",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Remesh and smooth a local mesh region while protecting creases, boundaries and bore sizes",
+   "pr": "SC:37830",
    "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
@@ -2940,14 +2957,6 @@
    "text": "Inspect a partial scan mesh against CAD with signed distances and a deviation map",
    "pr": "SC:36509",
    "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Reverse Engineering",
-   "text": "Scan to CAD: compare bearing seats on a common axis and preview nominal sizes",
-   "pr": "SC:44530",
-   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3926,9 +3935,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 27,
+     "prozent": 28,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 05:44"
+     "stand": "2026-12-30 06:38"
     }
    }
   },
@@ -3936,9 +3945,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 2,
+     "prozent": 10,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-30 05:39"
+     "stand": "2026-12-30 06:37"
     }
    },
    "anbieter": "OpenAI"
