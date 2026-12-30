@@ -48,11 +48,24 @@ if fehlt:
     g={}
     for x in fehlt: g.setdefault(x[:2],[]).append(x[3:])
     q='{'+' '.join(f'{k}:repository(owner:"{R[k].split("/")[0]}",name:"{R[k].split("/")[1]}"){{'+' '.join(f'n{n}:issueOrPullRequest(number:{n}){{__typename ... on Issue{{title state stateReason}} ... on PullRequest{{title state isDraft}}}}' for n in v)+'}' for k,v in g.items())+'}'
-    for warte in (0,15,30):      # GitHub meldet das Limit manchmal kurz zu früh
+    for warte in (0,5):      # GitHub meldet das Limit manchmal kurz zu früh
         import time; time.sleep(warte)
         a=json.loads(subprocess.run(['gh','api','graphql','-f','query='+q],capture_output=True,text=True).stdout or '{}').get('data') or {}
         if a: break
-    if not a: sys.exit('ERR Titel nicht geholt')
+    if not a:                    # GraphQL-Kontingent leer: einzeln über REST, das zählt getrennt
+        from concurrent.futures import ThreadPoolExecutor
+        def rest(x):
+            k,n=x.split(':'); r=subprocess.run(['gh','api',f'repos/{R[k]}/issues/{n}'],capture_output=True,text=True)
+            try: o=json.loads(r.stdout)
+            except ValueError: return x,'?'
+            if 'title' not in o: return x,None
+            p=o.get('pull_request')
+            if p: return x,{'__typename':'PullRequest','title':o['title'],'state':'MERGED' if p.get('merged_at') else o['state'].upper(),'isDraft':o.get('draft',False)}
+            return x,{'__typename':'Issue','title':o['title'],'state':o['state'].upper(),'stateReason':(o.get('state_reason') or '').upper()}
+        if len(fehlt)>400: sys.exit('ERR Titel nicht geholt')
+        with ThreadPoolExecutor(8) as e: erg=list(e.map(rest,fehlt))
+        if any(o=='?' for _,o in erg): sys.exit('ERR Titel nicht geholt')
+        for x,o in erg: a.setdefault(x[:2],{})['n'+x[3:]]=o
     for k,v in a.items():
         for n,o in (v or {}).items():
             if not o: continue

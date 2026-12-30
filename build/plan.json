@@ -1,15 +1,6 @@
 {
- "stand": "30.12.2026, 18:45",
+ "stand": "30.12.2026, 19:25",
  "laeuft": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Moving a face says \"unsupported\" when it has only run out of work",
-   "pr": "",
-   "issue": "SX:2299",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 60
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Fase am Lochrand neben gerundeter Ecke",
@@ -39,21 +30,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Rundung: Flächen an einer Öffnung behalten ihre Namen",
-   "pr": "SX:3494",
-   "issue": "SX:3475",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "scx-blend: a face an opening parts leads to what is left of it",
    "pr": "SX:3494",
    "issue": "SX:3475",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 90
   },
   {
    "thema": "scx, der neue Kernel",
@@ -161,7 +143,7 @@
    "issue": "SC:42361",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 91
+   "prozent": 93
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -242,7 +224,7 @@
    "issue": "SC:44717",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 94
   },
   {
    "thema": "Inspect",
@@ -270,15 +252,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 93
-  },
-  {
-   "thema": "Inspect",
-   "text": "Interferenz: Speicherprüfung in Containern",
-   "pr": "SC:44793",
-   "issue": "SC:44748",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
   },
   {
    "thema": "Inspect",
@@ -507,15 +480,6 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Motion: a run and the OpenUSD export say which joint settings they use (#44183)",
-   "pr": "SC:44287",
-   "issue": "SC:44183",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
    "text": "Review-Hinweise vorbereiten, Push erst auf Bitte",
    "pr": "SC:44338",
    "issue": "SC:44337",
@@ -560,6 +524,33 @@
    "prozent": 93
   },
   {
+   "thema": "Kinematik und Gelenkgetriebe",
+   "text": "Gelenkgerüst prüfen, dann echte Teile einsetzen",
+   "pr": "",
+   "issue": "SC:44939",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "Kinematik und Gelenkgetriebe",
+   "text": "Linkages: fit a four-bar to ordered target points and check the motion between them",
+   "pr": "",
+   "issue": "SC:44942",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "Publications und benannte Schnittstellen",
+   "text": "Benannter Bezug durch eine Unterbaugruppe, geprüft beim Teiletausch",
+   "pr": "",
+   "issue": "SC:44937",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Review-Hinweise vorbereiten, Push erst auf Bitte",
    "pr": "SC:44046",
@@ -585,15 +576,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 94
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Exporte und Bilder nicht verlieren, wenn ein Hintergrundfaden nicht startet",
-   "pr": "SC:44950",
-   "issue": "SC:44949",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
   },
   {
    "thema": "Engineering Review und Maschinenelemente",
@@ -704,14 +686,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Rohr entlang einer Leitkurve auf der Oberseite",
-   "pr": "SX:3438",
-   "wartet": "Beginnt nach #2672",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Rauheit und Härte",
    "pr": "SX:938",
    "wartet": "Öffentliche Referenzdatei und unabhängiger Leser fehlen",
@@ -816,6 +790,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Chamfering an edge past a bore mixes up the names of the front faces, and the bore's wall loses its name",
+   "pr": "SX:3475",
+   "wartet": "Offene PRs prüfen · SX:3494",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "QIF: keep the external document identifier when a study names a measurement report",
    "pr": "SX:3456",
    "wartet": "Offene PRs prüfen · SX:3461",
@@ -827,6 +809,14 @@
    "text": "A shell of a leaning, rounded and chamfered end is refused where a part of the chamfer has no room inside",
    "pr": "SX:3439",
    "wartet": "Offene PRs prüfen · SX:3449",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "A pipe lofted round a corner along a rail on its top comes out up to 48 % too large",
+   "pr": "SX:3438",
+   "wartet": "Offene PRs prüfen · SX:2672",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1056,6 +1046,14 @@
   },
   {
    "thema": "PMI und Zeichnungen",
+   "text": "PMI: Toleranzzonen für Zylinder, Profile und Muster",
+   "pr": "SC:36626",
+   "wartet": "Nach den Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
    "text": "PMI: arrange annotations so they don't overlap, on a plane or in a saved view",
    "pr": "SC:44981",
    "wartet": "Offene PRs prüfen · SC:44986",
@@ -1202,14 +1200,6 @@
    "thema": "PMI und Zeichnungen",
    "text": "PMI: review graphical callouts and promote confirmed readings to semantic requirements",
    "pr": "SC:36627",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI: show actual tolerance-zone boundaries, sections and remaining datum motion",
-   "pr": "SC:36626",
    "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
@@ -1840,6 +1830,14 @@
   },
   {
    "thema": "Inspect",
+   "text": "Section Analysis: jeder Schnitt mit eigenem Namen",
+   "pr": "SC:45043",
+   "wartet": "Nach den Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
    "text": "Inspect: check whether a print cavity has a large enough opening to remove powder",
    "pr": "SC:45016",
    "wartet": "Freigabe und Belegung prüfen",
@@ -1907,6 +1905,14 @@
    "text": "Section Analysis: the view offers no picks after a click into Distance while there is no plane yet",
    "pr": "SC:44803",
    "wartet": "Offene PRs prüfen · SC:44804",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Interference and clearance checks refuse with \"not enough available memory\" in a container whose memory is only filled with file cache",
+   "pr": "SC:44748",
+   "wartet": "Offene PRs prüfen · SC:44793",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2600,6 +2606,22 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
+   "text": "Snapshot: durchsichtige Flächen zeichnen",
+   "pr": "SC:45042",
+   "wartet": "Nach den Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Paste New: keine doppelten Teile im Muster",
+   "pr": "SC:45064",
+   "wartet": "Nach den Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
    "text": "Bill of Materials: compare quantities and mass across two saved configurations",
    "pr": "SC:45000",
    "wartet": "Freigabe und Belegung prüfen",
@@ -2759,34 +2781,10 @@
    "wo": "offen"
   },
   {
-   "thema": "Kinematik und Gelenkgetriebe",
-   "text": "Linkages: fit a four-bar to ordered target points and check the motion between them",
-   "pr": "SC:44942",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Kinematik und Gelenkgetriebe",
-   "text": "Assemblies: test a linkage layout, then fit real parts without rebuilding the joints and motion study",
-   "pr": "SC:44939",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
    "thema": "Publications und benannte Schnittstellen",
-   "text": "Assemblies: pass a named reference through a subassembly and check it when a part is replaced",
-   "pr": "SC:44937",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Dunkler Fleck an Flächen auf Höhe Z = 0",
-   "pr": "SC:44977",
-   "wartet": "Nächste freie Sitzung",
+   "text": "Insert Derived: ausgewählte Geometrie verknüpft übernehmen",
+   "pr": "SC:44409",
+   "wartet": "Nach 44937",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -2821,6 +2819,22 @@
    "wartet": "Entscheidung des Projekteigentümers zum Leitfaden",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "A dark spot shows on a surface where it touches Z = 0",
+   "pr": "SC:44977",
+   "wartet": "Offene PRs prüfen · SC:45021",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Exports and pictures are lost without a message when their background thread can't start",
+   "pr": "SC:44949",
+   "wartet": "Offene PRs prüfen · SC:44950",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -3226,7 +3240,7 @@
    "thema": "Reverse Engineering",
    "text": "Join, cut and intersect closed mesh bodies and keep the result as a mesh",
    "pr": "SC:37831",
-   "wartet": "Freigabe und Belegung prüfen",
+   "wartet": "Offene PRs prüfen · SC:45057",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3467,6 +3481,14 @@
    "text": "Skizze: weit entfernten Schnittpunkt zeigen",
    "pr": "SC:44756",
    "wartet": "Beginnt nach #44708",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Skizze",
+   "text": "Skizze: Ebene ohne Ursprung liegt richtig",
+   "pr": "SC:45065",
+   "wartet": "Nach den Entwürfen",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -4277,9 +4299,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 48,
+     "prozent": 50,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-30 18:43"
+     "stand": "2026-12-30 19:16"
     }
    }
   },
@@ -4287,9 +4309,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 56,
+     "prozent": 58,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-30 18:33"
+     "stand": "2026-12-30 19:20"
     }
    },
    "anbieter": "OpenAI"
