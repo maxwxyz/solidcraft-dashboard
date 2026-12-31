@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 10:46",
+ "stand": "31.12.2026, 11:23",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -8,7 +8,7 @@
    "issue": "SX:2385",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 85
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
@@ -21,12 +21,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Fasen an Bohrung und Loch: passende Größe statt 0",
-   "pr": "SX:3641",
-   "issue": "SX:3605",
+   "text": "Fase am Stangenrand unter einem Zapfen auf Spline-Körpern",
+   "pr": "SX:3984",
+   "issue": "SX:3841",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 5
   },
   {
    "thema": "scx, der neue Kernel",
@@ -53,7 +53,7 @@
    "issue": "SC:38920",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 88
+   "prozent": 90
   },
   {
    "thema": "Inspect",
@@ -62,7 +62,7 @@
    "issue": "SC:39287",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 87
+   "prozent": 91
   },
   {
    "thema": "Inspect",
@@ -225,6 +225,15 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 38
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP-Pakete: Browser-Bau und Hinweise beheben",
+   "pr": "SC:44957",
+   "issue": "SC:36646",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 60
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -477,6 +486,33 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 60
+  },
+  {
+   "thema": "Richtige Zeichen",
+   "text": "Echtes Minus in Meldungen und Zeichnungspanels",
+   "pr": "SC:45455",
+   "issue": "SC:40332",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 60
+  },
+  {
+   "thema": "Richtige Zeichen",
+   "text": "Echtes Minus auf Zeichnungen",
+   "pr": "SC:45453",
+   "issue": "SC:40333",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "Richtige Zeichen",
+   "text": "Richtige Zeichen in Texten im Code",
+   "pr": "SC:45454",
+   "issue": "SC:40334",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "Skizze",
@@ -899,9 +935,9 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Fase am Stangenrand unter einem Zapfen auf Spline-Körpern",
-   "pr": "SX:3841",
-   "wartet": "Nach 3605",
+   "text": "Zapfenfuß breiter als die Platte neben zweiter Fase",
+   "pr": "SX:3981",
+   "wartet": "Freigabe im scx-Projekt",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -911,6 +947,14 @@
    "pr": "SX:3975",
    "wartet": "CI von 3923",
    "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Shell refuses a rotated half-ball at two translations but succeeds in between",
+   "pr": "SX:3982",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
    "wo": "Cloud"
   },
   {
@@ -942,6 +986,14 @@
    "text": "A straight tube whose walls are splines is refused on import, its volume's sign is left undecided",
    "pr": "SX:3629",
    "wartet": "Offene PRs prüfen · SX:3642",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "scx-blend: Chamfers on a bore and a hole beside it are refused with `fits: 0` at one seam of the bore",
+   "pr": "SX:3605",
+   "wartet": "Offene PRs prüfen · SX:3641",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2035,14 +2087,6 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP als XML: korrigierte Edition 1 und Edition 4 lesen",
-   "pr": "SC:36646",
-   "wartet": "nach Inspect, PMI und Toleranzrechnung",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "FreeCAD import: open a file the way FreeCAD shows it (overview)",
    "pr": "SC:45396",
    "wartet": "Teilaufgaben und Abschluss prüfen",
@@ -2867,11 +2911,11 @@
   },
   {
    "thema": "Publications und benannte Schnittstellen",
-   "text": "Paste New: kopierter Gelenkursprung bleibt an der Ebene des Originals",
+   "text": "Paste New: a copied component's joint origin on a construction plane stays on the original's plane",
    "pr": "SC:45437",
-   "wartet": "45075 muss zuerst landen",
-   "wer": "Claude",
-   "wo": "Cloud"
+   "wartet": "Offene PRs prüfen · SC:45440",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Publications und benannte Schnittstellen",
@@ -2883,8 +2927,8 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "SC:39159 SC:40334 SC:28998",
-   "pr": "SC:39159 SC:40334 SC:28998",
+   "text": "SC:39159 SC:28998",
+   "pr": "SC:39159 SC:28998",
    "wartet": "Antwort der Maintainer",
    "wer": "Claude",
    "wo": "Intel-MacBook"
@@ -3411,22 +3455,6 @@
   },
   {
    "thema": "Richtige Zeichen",
-   "text": "Minuszeichen auf Zeichnungen",
-   "pr": "SC:40333",
-   "wartet": "Zeichnungen brauchen eine Entscheidung zum bisherigen Bindestrich, siehe #15539 und #43669.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Richtige Zeichen",
-   "text": "Negative numbers are shown with a hyphen instead of a minus sign",
-   "pr": "SC:40332",
-   "wartet": "Offene PRs prüfen · SC:40366",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Richtige Zeichen",
    "text": "A pasted minus sign is refused or misread in formulas and some fields",
    "pr": "SC:40331",
    "wartet": "Offene PRs prüfen · SC:40339",
@@ -3437,7 +3465,7 @@
    "thema": "Richtige Zeichen",
    "text": "Proper signs everywhere: a real minus, ×, ±, ° and … wherever people read numbers",
    "pr": "SC:40330",
-   "wartet": "Offene PRs prüfen · SC:40366",
+   "wartet": "Offene PRs prüfen · SC:40366, SC:45453, SC:45454, SC:45455",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3451,11 +3479,11 @@
   },
   {
    "thema": "Ansicht, Navigation und Farben",
-   "text": "Benannte Ansichten: Änderung während des Neuaufbaus geht verloren",
+   "text": "Named views saved, renamed or deleted while a design is still being rebuilt are lost",
    "pr": "SC:45421",
-   "wartet": "nach Inspect, PMI und Toleranzrechnung",
-   "wer": "Claude",
-   "wo": "Cloud"
+   "wartet": "Offene PRs prüfen · SC:45443",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Ansicht, Navigation und Farben",
@@ -4506,7 +4534,7 @@
     "Woche": {
      "prozent": 66,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 10:44"
+     "stand": "2026-12-31 11:21"
     }
    }
   },
