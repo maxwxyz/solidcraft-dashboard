@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 05:48",
+ "stand": "31.12.2026, 06:16",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -35,7 +35,7 @@
    "issue": "SX:3605",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -4395,7 +4395,7 @@
     "Woche": {
      "prozent": 62,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 05:45"
+     "stand": "2026-12-31 06:14"
     }
    }
   },
