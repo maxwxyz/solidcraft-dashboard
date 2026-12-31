@@ -1,6 +1,15 @@
 {
- "stand": "31.12.2026, 14:38",
+ "stand": "31.12.2026, 14:45",
  "laeuft": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Schale eines Lofts ab Wand 1,5 abgelehnt",
+   "pr": "SX:4051",
+   "issue": "SX:3728",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Fase am Stangenrand unter einem Zapfen auf Spline-Körpern",
@@ -9,6 +18,24 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 5
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Schale um eine gedrehte Halbkugel an zwei Lagen verweigert",
+   "pr": "SX:4050",
+   "issue": "SX:3982",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Zu große Rundung neben einer Schräge schnell ablehnen",
+   "pr": "SX:4052",
+   "issue": "SX:4037",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
@@ -27,15 +54,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 90
-  },
-  {
-   "thema": "Inspect",
-   "text": "Kurve mit fester Entformschräge · Hinweise beheben",
-   "pr": "SC:44805",
-   "issue": "SC:40205",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
   },
   {
    "thema": "Inspect",
@@ -809,14 +827,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Zu große Rundung neben einer Schräge schnell ablehnen",
-   "pr": "SX:4037",
-   "wartet": "Nach 3711",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "QIF · Pläne, Messmittel und Auswertung",
    "pr": "SX:941",
    "wartet": "Nächster eigenständiger Schritt ist #2549",
@@ -905,14 +915,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Schale eines Lofts ab Wand 1,5 abgelehnt",
-   "pr": "SX:3728",
-   "wartet": "Entwürfe 3641 und 3711",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Randrundungen mit der Naht direkt an der Kreuzung",
    "pr": "SX:3935",
    "wartet": "Freigabe im scx-Projekt",
@@ -924,14 +926,6 @@
    "text": "Zapfenfuß breiter als die Platte neben zweiter Fase",
    "pr": "SX:3981",
    "wartet": "Entwurf 3984",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Schale um eine gedrehte Halbkugel an zwei Lagen verweigert",
-   "pr": "SX:3982",
-   "wartet": "Entwurf 3711",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -2377,6 +2371,14 @@
   },
   {
    "thema": "3D-Kurven und Flächen",
+   "text": "3D sketch: a linked curve where a face reaches a given draft angle",
+   "pr": "SC:40205",
+   "wartet": "Offene PRs prüfen · SC:44805",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
    "text": "Use a named selection of edges or faces as the input of a feature",
    "pr": "SC:40203",
    "wartet": "Offene PRs prüfen · SC:44070",
@@ -2860,6 +2862,22 @@
    "text": "Klick auf den Lochrand trifft manchmal nicht die Mitte",
    "pr": "SC:45268",
    "wartet": "vorherige Schritte",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Kinematik und Gelenkgetriebe",
+   "text": "Helix und Offset Curve im verschobenen Bauteil bearbeiten",
+   "pr": "SC:45515",
+   "wartet": "Nach 44805",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Kinematik und Gelenkgetriebe",
+   "text": "Kurve auf der zweiten Lage eines Teils: Einfügen und Zeitachse",
+   "pr": "SC:45516",
+   "wartet": "Nach 44805",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -4379,7 +4397,7 @@
    "thema": "Fieldcraft · CAE und CAx",
    "text": "model.load: take pressure, wall shear and wall temperature from a solved fluid step onto a structure",
    "pr": "FC:1789",
-   "wartet": "Offene PRs prüfen · FC:1812",
+   "wartet": "Nur nachhalten",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4433,14 +4451,6 @@
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
-   "text": "model.mass: mass, centre of gravity and inertia of the model before solving, compared with the design",
-   "pr": "FC:1782",
-   "wartet": "Offene PRs prüfen · FC:1794",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
    "text": "results: stresses and displacements in cylindrical and local axes, from named coordinate systems",
    "pr": "FC:1781",
    "wartet": "Offene PRs prüfen · FC:1806",
@@ -4480,7 +4490,7 @@
     "Woche": {
      "prozent": 69,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 14:14"
+     "stand": "2026-12-31 14:43"
     }
    }
   },
