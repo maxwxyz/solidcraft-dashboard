@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 22:06",
+ "stand": "31.12.2026, 22:31",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -117,6 +117,15 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 60
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Bezüge und Toleranzen aus der Funktion der Flächen vorschlagen",
+   "pr": "SC:45842",
+   "issue": "SC:36625",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -1390,14 +1399,6 @@
    "wartet": "Offene PRs prüfen · SC:44625, SC:44826",
    "wer": "offen",
    "wo": "offen"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Bezüge und Toleranzen aus der Funktion der Flächen vorschlagen",
-   "pr": "SC:45842",
-   "wartet": "wartet auf einen freien Cloud-Platz",
-   "wer": "Claude",
-   "wo": "Cloud"
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -4646,9 +4647,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 78,
+     "prozent": 79,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 22:02"
+     "stand": "2026-12-31 22:28"
     }
    }
   },
