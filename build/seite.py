@@ -9,7 +9,15 @@ ERLAUBT = {"themen": ("id", "thema", "issues", "fertig", "loest", "teil", "ohne"
   "uireview": ("id", "nr", "art", "titel", "autor", "status", "ci", "review", "konflikt", "labels", "erstellt", "push", "kommentar", "kommentar_von", "letzte"),
   "aufmerksam": ("id", "nr", "repo", "titel", "grund", "wartet", "schritt", "auch", "seit", "tage", "gefragt", "rang"),
   "eintraege": ("id", "art", "titel", "zustand", "t", "prs", "stufe")}
-daten = {n: [{k: r[k] for k in F if k in r} for r in json.load(open(f"out/{n}.json"))["rows"]] for n, F in ERLAUBT.items()}
+def zeilen(n):
+    """Rows of a table. The hourly run on GitHub does not compute every table: it keeps the rows of the present page, without what has landed or closed since."""
+    if os.path.exists(f"out/{n}.json"): return json.load(open(f"out/{n}.json"))["rows"]
+    print(f"{n}: not computed here, rows of the present page kept")
+    try: alt = json.JSONDecoder().raw_decode(open(ZIEL).read().split("window.DATEN=", 1)[1])[0].get(n, [])
+    except (OSError, IndexError, ValueError): return []
+    offen = {r["id"] for r in json.load(open("out/prliste.json"))["rows"] if r["status"] in ("Ready", "Entwurf")}; pr = {r["id"] for r in json.load(open("out/prliste.json"))["rows"]}
+    return [r for r in alt if r.get("id") not in pr or r["id"] in offen]
+daten = {n: [{k: r[k] for k in F if k in r} for r in zeilen(n)] for n, F in ERLAUBT.items()}
 G = []
 for key, L in json.load(open("prs.json")).items():
     for x in L:
