@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 19:16",
+ "stand": "31.12.2026, 19:50",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -39,15 +39,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Schale um eine gedrehte Halbkugel an zwei Lagen verweigert",
-   "pr": "SX:4050",
-   "issue": "SX:3982",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Zu große Rundung neben einer Schräge schnell ablehnen",
    "pr": "SX:4052",
    "issue": "SX:4037",
@@ -62,7 +53,7 @@
    "issue": "SX:4102",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -84,12 +75,48 @@
   },
   {
    "thema": "Inspect",
+   "text": "Wandstärke unter der Bohrspitze prüfen",
+   "pr": "SC:45805",
+   "issue": "SC:44835",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "Inspect",
+   "text": "Classify Points erkennt die Bohrspitze als Rand",
+   "pr": "SC:45804",
+   "issue": "SC:44841",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "Inspect",
    "text": "Properties: keep the centre of mass, centre of volume and inertia as values that follow the model (#44982)",
    "pr": "SC:44988",
    "issue": "SC:44982",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 60
+  },
+  {
+   "thema": "Inspect",
+   "text": "Properties: einzelnen Wert kopieren",
+   "pr": "SC:45806",
+   "issue": "SC:45709",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "Inspect",
+   "text": "Properties: Hauptachse zum Trägheitsmoment zeigen",
+   "pr": "SC:45807",
+   "issue": "SC:45711",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -134,7 +161,7 @@
    "issue": "SC:45375",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 85
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -186,6 +213,15 @@
    "text": "Kennfarben: freie Farbe, mehrere Features und Körper, Unmarkiertes behält seine Oberfläche",
    "pr": "SC:45759",
    "issue": "SC:45740",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "Skizze",
+   "text": "Skizze: Punkt weit hinter seinen Linien zeigen, wird auf den neuesten Stand gebracht",
+   "pr": "SC:45803",
+   "issue": "SC:44756",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
@@ -253,22 +289,6 @@
    "text": "Vorrang · Schnittfläche behalten und als Parameter verwenden",
    "pr": "SC:45318",
    "wartet": "Nach 44989",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Vorrang · Wand unter der Bohrspitze eines Sacklochs prüfen",
-   "pr": "SC:44835",
-   "wartet": "nach den Entwürfen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Vorrang · Classify Points: Rand an einer Bohrspitze ohne Zusatzangabe",
-   "pr": "SC:44841",
-   "wartet": "nach den Entwürfen",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -618,6 +638,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "The round of an upright edge is cut under a boss that stands over it",
+   "pr": "SX:4194",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "scx-offset: a turned half cone is hollowed or refused depending on where its seam lies",
    "pr": "SX:4164",
    "wartet": "Freigabe und Belegung prüfen",
@@ -631,6 +659,14 @@
    "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Shell refuses a rotated half-ball at two translations but succeeds in between",
+   "pr": "SX:3982",
+   "wartet": "Offene PRs prüfen · SX:4050",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "scx, der neue Kernel",
@@ -762,6 +798,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Intersecting two prisms is refused when one has two folds 0.00001 apart and one of them lies on the other prism's edge",
+   "pr": "SX:2667",
+   "wartet": "scx pausiert",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "A pipe lofted along a rail that runs almost straight past a corner is still up to 10 % too small, with no warning",
    "pr": "SX:3975",
    "wartet": "Review",
@@ -847,22 +891,6 @@
    "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
    "wer": "Claude",
    "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Properties: highlight the principal axis that belongs to a moment of inertia",
-   "pr": "SC:45711",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Properties: copy one coordinate or size without dragging the window",
-   "pr": "SC:45709",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
   },
   {
    "thema": "Inspect",
@@ -2202,14 +2230,6 @@
   },
   {
    "thema": "3D-Kurven und Flächen",
-   "text": "3D sketch: a 20 mm distance is refused as redundant even though the point can still move",
-   "pr": "SC:44708",
-   "wartet": "Offene PRs prüfen · SC:44747",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
    "text": "Boundary Surface: Join refuses a surface that starts at the end of a longer edge (\"shares no edge\")",
    "pr": "SC:44508",
    "wartet": "Offene PRs prüfen · SC:44509",
@@ -2898,14 +2918,6 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "In a small window the status pill covers the Browser panel's collapse button",
-   "pr": "SC:44905",
-   "wartet": "Offene PRs prüfen · SC:44938",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Extrude: handles for the offset of the start, the wall thickness and the taper on both sides",
    "pr": "SC:41270",
    "wartet": "Offene PRs prüfen · SC:44047",
@@ -3417,14 +3429,6 @@
    "wo": "offen"
   },
   {
-   "thema": "Transform, Move und Align",
-   "text": "Let Move/Copy stop a component at first contact or a chosen clearance",
-   "pr": "SC:37737",
-   "wartet": "Offene PRs prüfen · SC:40139",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
    "thema": "Richtige Zeichen",
    "text": "Negative numbers are shown with a hyphen instead of a minus sign",
    "pr": "SC:40332",
@@ -3701,14 +3705,6 @@
    "text": "Linie mit wählbarem nächsten Segment, letzte Ecke runden",
    "pr": "SC:41399",
    "wartet": "PR von Codex",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Skizze",
-   "text": "Skizze: weit entfernten Schnittpunkt zeigen",
-   "pr": "SC:44756",
-   "wartet": "Code fertig",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -4665,7 +4661,7 @@
     "Woche": {
      "prozent": 73,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 19:13"
+     "stand": "2026-12-31 19:48"
     }
    }
   },
@@ -4673,9 +4669,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 89,
+     "prozent": 90,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-31 18:48"
+     "stand": "2026-12-31 19:31"
     }
    },
    "anbieter": "OpenAI"
