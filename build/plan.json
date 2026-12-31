@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 20:20",
+ "stand": "31.12.2026, 20:31",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -45,15 +45,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Beide Enden einer Stange in einem Aufruf fasen",
-   "pr": "SX:4114",
-   "issue": "SX:4102",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -180,6 +171,51 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 90
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Scan-Netz gegen CAD · Abweichung als Karte im Modell",
+   "pr": "SC:45839",
+   "issue": "SC:36509",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Aus einem importierten Körper eine bearbeitbare Timeline vorschlagen und prüfen",
+   "pr": "SC:45840",
+   "issue": "SC:37827",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Convert Mesh · Dreiecke hinter jeder Fläche zeigen, Gruppen teilen und verbinden",
+   "pr": "SC:45838",
+   "issue": "SC:37829",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Repair Part · lose Flächen weglassen und nennen",
+   "pr": "SC:45836",
+   "issue": "SC:39294",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Punktwolken · Streupunkte finden und weglassen",
+   "pr": "SC:45837",
+   "issue": "SC:39298",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
   },
   {
    "thema": "Transform, Move und Align",
@@ -355,6 +391,22 @@
    "pr": "SC:36650",
    "wartet": "Nach den Entwürfen",
    "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Vorrang · Flächenbereiche in einem Scan vorschlagen",
+   "pr": "SC:37836",
+   "wartet": "vorherige Schritte",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Vorrang · Offenes Netz aus ungeordneten Scanpunkten",
+   "pr": "SC:37835",
+   "wartet": "vorherige Schritte",
+   "wer": "Codex",
    "wo": "Cloud"
   },
   {
@@ -636,6 +688,14 @@
    "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "scx-blend: Both ends of a bar in one call are refused on planes where a boss stands over the first rim's chamfer",
+   "pr": "SX:4102",
+   "wartet": "Offene PRs prüfen · SX:4114",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "scx, der neue Kernel",
@@ -3247,41 +3307,9 @@
   },
   {
    "thema": "Reverse Engineering",
-   "text": "Streupunkte in Punktwolken finden",
-   "pr": "SC:39298",
-   "wartet": "PMI, STEP und Inspect zuerst",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Reverse Engineering",
    "text": "Canvas: straighten a photo taken at an angle, from four points of a known rectangle",
    "pr": "SC:39296",
    "wartet": "Offene PRs prüfen · SC:40634",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Reverse Engineering",
-   "text": "Repair Part with Patch holes calls a part closed although its loose lid was only covered from both sides",
-   "pr": "SC:39294",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Reverse Engineering",
-   "text": "Suggest editable primitive regions and freeform patch boundaries across a scan",
-   "pr": "SC:37836",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Reverse Engineering",
-   "text": "Reconstruct an open 3D mesh from unordered scan points, including vertical and overhanging surfaces",
-   "pr": "SC:37835",
-   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3319,25 +3347,9 @@
   },
   {
    "thema": "Reverse Engineering",
-   "text": "Select source triangles and split or merge fitted face groups in Convert Mesh",
-   "pr": "SC:37829",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Reverse Engineering",
    "text": "Rebuild a turned STEP or mesh as a dimensioned axial sketch and Revolve",
    "pr": "SC:37828",
    "wartet": "Offene PRs prüfen · SC:44443",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Reverse Engineering",
-   "text": "Generate and test an editable timeline from a whole imported solid in a separate design",
-   "pr": "SC:37827",
-   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3378,14 +3390,6 @@
    "text": "Rebuild a prismatic STL as a sketch and extrusion with a choice of driving dimensions",
    "pr": "SC:37754",
    "wartet": "Offene PRs prüfen · SC:44915",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Reverse Engineering",
-   "text": "Inspect a partial scan mesh against CAD with signed distances and a deviation map",
-   "pr": "SC:36509",
-   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
