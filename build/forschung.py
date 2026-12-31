@@ -48,6 +48,10 @@ Fieldcraft · Betriebsfestigkeit|Rainflow, Miner, Weibull und Mehrkanallasten|FC
 3D-Kurven und Flächen|Kurven erzeugen und prüfen, Flächen aufbauen und verbinden|40208|40197-40207 36473
 Linienzüge in Skizzen|Geraden, Tangentialbögen und Übergänge im fortlaufenden Zeichnen||41399 41400
 JT, PRC, QIF und STEP-XML|Modell- und Messdatenaustausch, Struktur und Prüfung|36614 13736|36631 36646-36648 37706 39235 39236
+Measure · Bezüge und Ablesen|Abstände, Winkel und Flächen am Modell zeigen, Versatz entlang eines gewählten Rahmens und behaltene Messungen|39276|44920 44921 44972 44973
+Baugruppen · Montagewege|Drehen durch eine Öffnung, Zeitfenster beim Einbau, Abstützung und Bearbeitung im eingebauten Zustand||44138 44140 44141 44143
+Newton · Antrieb|Wirksame Gelenkwerte und Auslegung von Motor und Versorgung über einen Zyklus||44183 44185
+Fieldcraft · Newton|Impuls starrer Wände und Lastverläufe auf anderem Zeitraster|FC:1792|FC:2179-2180
 Inspect|Modelle prüfen und vergleichen, Abweichungen und Analyseergebnisse nutzen|39276|39277 39278 39280-39291 36508-36510 37710 37750 38920 40930
 Messen|Einzelobjekte und Bezugsgruppen, Fangpunkte, abgeleitete Geometrie und Messanzeigen|39276|42209 41441 41443 41444 37717-37720 37731 37732 37739 37701
 Konstruktionsgeometrie|Bezugselemente und parametrierbare Grundkörper||36615 36618-36622
