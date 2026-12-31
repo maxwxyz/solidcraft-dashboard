@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 12:16",
+ "stand": "31.12.2026, 12:46",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -152,7 +152,7 @@
    "issue": "SC:44982",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 60
   },
   {
    "thema": "Inspect",
@@ -233,7 +233,7 @@
    "issue": "SC:44733",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 94
+   "prozent": 96
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -282,9 +282,9 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
-   "text": "Rib and Web: round the free top edges, by a radius or from side to side (#36671)",
+   "text": "Text-IDs in den Auswahlfeldern berichtigen",
    "pr": "SC:44442",
-   "issue": "SC:36671",
+   "issue": "SC:44442",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 90
@@ -1237,14 +1237,6 @@
   },
   {
    "thema": "Inspect",
-   "text": "Section Analysis: editing the plane by one slice thickness selects the opposite cut face",
-   "pr": "SC:41997",
-   "wartet": "Offene PRs prüfen · SC:42012",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
    "text": "Compare Bodies: show the distance between two surfaces as colours, with the largest value marked",
    "pr": "SC:40207",
    "wartet": "Offene PRs prüfen · SC:40235, SC:40421",
@@ -2037,14 +2029,6 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "FreeCAD: Extrusion wird je nach Namen nachgebaut oder nicht",
-   "pr": "SC:45429",
-   "wartet": "nach Inspect, PMI und Toleranzrechnung",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "FreeCAD: Skizzenmaß zu einer Modellkante verliert den Bezug",
    "pr": "SC:45431",
    "wartet": "nach Inspect, PMI und Toleranzrechnung",
@@ -2082,6 +2066,14 @@
    "wartet": "nach Inspect, PMI und Toleranzrechnung",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "FreeCAD import: an extrusion from the Part workbench is rebuilt or not, depending on its name",
+   "pr": "SC:45429",
+   "wartet": "Offene PRs prüfen · SC:45462",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -3180,14 +3172,6 @@
    "wo": "offen"
   },
   {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Value fields: make the arrow buttons easy to find and let the mouse wheel scroll independently",
-   "pr": "SC:38913",
-   "wartet": "Offene PRs prüfen · SC:38914",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
    "thema": "Engineering Review und Maschinenelemente",
    "text": "Machine Elements: link shaft connections, fasteners, springs and flexible drives to shared load cases",
    "pr": "SC:36662",
@@ -3581,11 +3565,11 @@
   },
   {
    "thema": "Skizze",
-   "text": "Maß zur fernen Seite eines Bogens",
+   "text": "Sketch: a dimension to the far side of an arc is refused when the arc's centre lies on or behind the line",
    "pr": "SC:45442",
-   "wartet": "Entwürfe zuerst",
-   "wer": "Claude",
-   "wo": "Cloud"
+   "wartet": "Offene PRs prüfen · SC:45465",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Skizze",
@@ -4540,7 +4524,7 @@
     "Woche": {
      "prozent": 68,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 12:13"
+     "stand": "2026-12-31 12:44"
     }
    }
   },
