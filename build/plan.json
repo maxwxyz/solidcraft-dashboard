@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 04:09",
+ "stand": "31.12.2026, 04:16",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -44,7 +44,7 @@
    "issue": "SX:3630",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 95
   },
   {
    "thema": "scx, der neue Kernel",
@@ -84,12 +84,12 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "PMI: choose which saved views show an annotation (#36554)",
+   "text": "PMI: choose item by item which named views show a dimension, frame or datum (#36554)",
    "pr": "SC:44987",
    "issue": "SC:36554",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 90
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -210,6 +210,15 @@
   },
   {
    "thema": "Inspect",
+   "text": "Fehlende Übersetzungen im Measure-Fenster ergänzen",
+   "pr": "SC:44922 SC:44923",
+   "issue": "SC:44921",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 60
+  },
+  {
+   "thema": "Inspect",
    "text": "Measure: a click on any result draws it on the model (#44972)",
    "pr": "SC:44974",
    "issue": "SC:44972",
@@ -287,7 +296,7 @@
    "issue": "SC:44727",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 60
   },
   {
    "thema": "3D-Kurven und Flächen",
@@ -354,21 +363,12 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
-   "text": "Paste New: Kopie eines Bauteils, das schon eine Kopie enthält",
-   "pr": "SC:45003",
-   "issue": "SC:45002",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
    "text": "Paste New: copy components whose rib or web runs in its sketch plane (#45002)",
    "pr": "SC:45003",
    "issue": "SC:45002",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 90
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -977,6 +977,14 @@
   },
   {
    "thema": "PMI und Zeichnungen",
+   "text": "Schnitte und Vorschaubilder je Ansicht",
+   "pr": "SC:36554",
+   "wartet": "nach 38951 und 44987",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
    "text": "PMI: arrange annotations so they don't overlap, on a plane or in a saved view",
    "pr": "SC:44981",
    "wartet": "Offene PRs prüfen · SC:44986",
@@ -1124,14 +1132,6 @@
    "text": "PMI: Preview and repair broken 3D annotation references without recreating dimensions",
    "pr": "SC:36556",
    "wartet": "Offene PRs prüfen · SC:40677",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI: Save annotated model views with selected requirements, section cuts and visibility",
-   "pr": "SC:36554",
-   "wartet": "Offene PRs prüfen · SC:38951, SC:44987",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1801,14 +1801,6 @@
   },
   {
    "thema": "Inspect",
-   "text": "Measure: give the offsets along a frame picked in the view or the Browser",
-   "pr": "SC:44921",
-   "wartet": "Offene PRs prüfen · SC:44923",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
    "text": "Measure: pointing at the distance hides the X, Y and Z offsets, and a switch in the tool turns them off",
    "pr": "SC:44920",
    "wartet": "Offene PRs prüfen · SC:44922",
@@ -2382,6 +2374,14 @@
    "wartet": "Nach den offenen Entwürfen",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Paste New refuses a component with a rib that runs in its sketch plane: \"copy geometry differs\"",
+   "pr": "SC:45002",
+   "wartet": "Offene PRs prüfen · SC:45003",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -4400,7 +4400,7 @@
     "Woche": {
      "prozent": 61,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 03:43"
+     "stand": "2026-12-31 04:14"
     }
    }
   },
