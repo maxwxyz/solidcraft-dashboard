@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 13:02",
+ "stand": "31.12.2026, 13:15",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -30,15 +30,6 @@
   },
   {
    "thema": "Inspect",
-   "text": "Gehaltene Maße als Parameter auch bei Export und Bild",
-   "pr": "SC:44989",
-   "issue": "SC:14145",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "Inspect",
    "text": "Codex: Klicks und Legende der Analysekarte, wartet auf Test am Intel-Mac",
    "pr": "SC:44834",
    "issue": "SC:38920",
@@ -53,7 +44,7 @@
    "issue": "SC:39287",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 91
+   "prozent": 94
   },
   {
    "thema": "Inspect",
@@ -161,7 +152,7 @@
    "issue": "SC:14145",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 90
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -233,7 +224,7 @@
    "issue": "SC:44733",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 96
+   "prozent": 98
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -1112,6 +1103,14 @@
    "text": "Drehpunkt der Schnittebene beim Zoomen behalten",
    "pr": "SC:40895",
    "wartet": "Abstimmung zum Standardverhalten",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Exakte Messung als schreibgeschützten Parameter nutzen",
+   "pr": "SC:14145",
+   "wartet": "Zustimmung und Integration von #40771",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -3135,7 +3134,7 @@
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Ribbon: neighbouring buttons share one icon, and the View tab's Select group is empty",
    "pr": "SC:39155",
-   "wartet": "Offene PRs prüfen · SC:39934, SC:40219",
+   "wartet": "Offene PRs prüfen · SC:39934",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3616,14 +3615,6 @@
    "text": "URDF with options and SDF exports hold the window while they are written",
    "pr": "SC:39406",
    "wartet": "Offene PRs prüfen · SC:39744",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Fehler aus der Code-Prüfung",
-   "text": "MCP over HTTP: when the server runs out of file handles, it ends without a message, and unsaved designs go with it",
-   "pr": "SC:39403",
-   "wartet": "Offene PRs prüfen · SC:39509",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4524,7 +4515,7 @@
     "Woche": {
      "prozent": 68,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 12:44"
+     "stand": "2026-12-31 13:13"
     }
    }
   },
