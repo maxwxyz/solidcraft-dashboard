@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 01:15",
+ "stand": "31.12.2026, 01:45",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -27,6 +27,15 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 95
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "A smooth round of a given middle radius is refused beside a round wall though the radius is reachable",
+   "pr": "",
+   "issue": "SX:3573",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 90
   },
   {
    "thema": "scx, der neue Kernel",
@@ -314,7 +323,7 @@
    "issue": "SC:36518",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 60
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -562,14 +571,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Vorrang · Runde mit mittlerem Radius neben runder Wand",
-   "pr": "SX:3573",
-   "wartet": "Übergeben, Abstimmung mit 610",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Vorrang · Rundung am Loch neben der Kuppe einer Lappenwand",
    "pr": "SX:3575",
    "wartet": "Codex prüft und beansprucht",
@@ -786,6 +787,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Schale eines Lofts ab Wand 1,5 abgelehnt",
+   "pr": "SX:3728",
+   "wartet": "vorherige Schritte",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Offset or move one piece of a cut ring alone: build a step between curved faces",
    "pr": "SX:3663",
    "wartet": "Freigabe und Belegung prüfen",
@@ -802,25 +811,9 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "QIF results: keep the serial number and calibration records of the gauge used for a reading",
-   "pr": "SX:3476",
-   "wartet": "Offene PRs prüfen · SX:3477",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Chamfering an edge past a bore mixes up the names of the front faces, and the bore's wall loses its name",
    "pr": "SX:3475",
    "wartet": "Offene PRs prüfen · SX:3494",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "QIF: keep the external document identifier when a study names a measurement report",
-   "pr": "SX:3456",
-   "wartet": "Offene PRs prüfen · SX:3461",
    "wer": "offen",
    "wo": "offen"
   },
@@ -890,14 +883,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "scx-blend: A pipe's foot round is refused where the seam of the disc runs through it",
-   "pr": "SX:2621",
-   "wartet": "Offene PRs prüfen · SX:2627",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "STEP import: sweep a disk along an elliptical or free-form directrix with a checked geometric bound",
    "pr": "SX:1024",
    "wartet": "Offene PRs prüfen · SX:3631",
@@ -909,14 +894,6 @@
    "text": "STEP export: keep free curves and construction items separate from part bodies and PMI",
    "pr": "SX:933",
    "wartet": "Offene PRs prüfen · SX:3306",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP: write scan point sets with their channels and coordinate frames",
-   "pr": "SX:932",
-   "wartet": "Offene PRs prüfen · SX:3422",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4433,7 +4410,7 @@
     "Woche": {
      "prozent": 59,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 01:13"
+     "stand": "2026-12-31 01:43"
     }
    }
   },
