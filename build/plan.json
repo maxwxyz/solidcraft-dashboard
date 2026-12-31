@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 06:45",
+ "stand": "31.12.2026, 07:15",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -255,15 +255,6 @@
   },
   {
    "thema": "3D-Kurven und Flächen",
-   "text": "3D-Skizze: Kurve bei gegebenem Entformwinkel",
-   "pr": "SC:44805",
-   "issue": "SC:40205",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 92
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
    "text": "Review-Hinweise und main, vom Maintainer erbeten",
    "pr": "SC:44050",
    "issue": "SC:40202",
@@ -279,6 +270,15 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 90
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
+   "text": "Continuity Analysis: Galerie der Bedienelemente nachziehen, kleine Hinweise",
+   "pr": "SC:44799",
+   "issue": "SC:44727",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 60
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -1356,6 +1356,14 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
+   "text": "STEP-Import meldet eine verlorene Bedingung an „all around“",
+   "pr": "SC:36561",
+   "wartet": "Nach den offenen Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
    "text": "FreeCAD import can put holes in the wrong place without saying so",
    "pr": "SC:44767",
    "wartet": "Offene PRs prüfen · SC:44769",
@@ -1591,14 +1599,6 @@
    "text": "PMI: STEP AP242 export should target Edition 3 or 4 and report what survives a round trip",
    "pr": "SC:36562",
    "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "PMI: STEP AP242 import should keep dimensions, every referenced face and unsupported requirements",
-   "pr": "SC:36561",
-   "wartet": "Offene PRs prüfen · SC:39072",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2212,14 +2212,6 @@
   },
   {
    "thema": "3D-Kurven und Flächen",
-   "text": "Continuity Analysis: set G3 and G4 limits and locate the first failing station",
-   "pr": "SC:44727",
-   "wartet": "Offene PRs prüfen · SC:44799",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
    "text": "3D sketch: a 20 mm distance is refused as redundant even though the point can still move",
    "pr": "SC:44708",
    "wartet": "Offene PRs prüfen · SC:44747",
@@ -2247,6 +2239,14 @@
    "text": "Offset Surface: a distance that changes along the surface",
    "pr": "SC:40206",
    "wartet": "Offene PRs prüfen · SC:44059",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
+   "text": "3D sketch: a linked curve where a face reaches a given draft angle",
+   "pr": "SC:40205",
+   "wartet": "Offene PRs prüfen · SC:44805",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4411,7 +4411,7 @@
     "Woche": {
      "prozent": 63,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 06:43"
+     "stand": "2026-12-31 07:13"
     }
    }
   },
