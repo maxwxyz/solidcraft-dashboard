@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 15:17",
+ "stand": "31.12.2026, 15:46",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -267,15 +267,6 @@
    "text": "Text-IDs in den Auswahlfeldern berichtigen",
    "pr": "SC:44442",
    "issue": "SC:44442",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Dialogs: OK no longer crashes the app on Linux and macOS when a larger edit is applied (#44490)",
-   "pr": "SC:44491",
-   "issue": "SC:44490",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 90
@@ -3653,7 +3644,7 @@
    "thema": "Fehler aus der Code-Prüfung",
    "text": "The licence list in the app is from 29 November, because the nightly job that updates it no longer finishes",
    "pr": "SC:39367",
-   "wartet": "Offene PRs prüfen · SC:39770, SC:39782",
+   "wartet": "Offene PRs prüfen · SC:39770, SC:39782, SC:45594",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4456,9 +4447,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 69,
+     "prozent": 70,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 15:14"
+     "stand": "2026-12-31 15:43"
     }
    }
   },
