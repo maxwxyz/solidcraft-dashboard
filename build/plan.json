@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 05:16",
+ "stand": "31.12.2026, 05:48",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -22,11 +22,11 @@
   {
    "thema": "scx, der neue Kernel",
    "text": "Zwei sich kreuzende Randrundungen neben einer Naht",
-   "pr": "",
+   "pr": "SX:3825",
    "issue": "SX:3604",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
@@ -75,12 +75,12 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "PMI: arrange annotations so they don't overlap (#44981)",
+   "text": "Arrange Annotations: PMI on the model that doesn't overlap (#44981)",
    "pr": "SC:44986",
-   "issue": "SC:44981",
+   "issue": "SC:44981 SC:18275",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 90
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -126,15 +126,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
-  },
-  {
-   "thema": "Inspect",
-   "text": "Inspect: pick and reverse a direction from model geometry in Draft, Accessibility and Overhang",
-   "pr": "",
-   "issue": "SC:38920",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 94
   },
   {
    "thema": "Inspect",
@@ -207,15 +198,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 93
-  },
-  {
-   "thema": "Inspect",
-   "text": "Fehlende Übersetzungen im Measure-Fenster ergänzen",
-   "pr": "SC:44922 SC:44923",
-   "issue": "SC:44921",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
   },
   {
    "thema": "Inspect",
@@ -300,12 +282,12 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
-   "text": "Rib und Web folgen Modellkanten",
-   "pr": "SC:44404",
-   "issue": "SC:36518",
-   "wer": "Claude",
+   "text": "Codex: Mausklick, Legende und Vorschau bei der Entformungsprüfung",
+   "pr": "SC:44834",
+   "issue": "SC:38920",
+   "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 80
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -417,18 +399,18 @@
   },
   {
    "thema": "Kinematik und Gelenkgetriebe",
-   "text": "Gelenkgerüst prüfen, dann echte Teile einsetzen",
-   "pr": "SC:45076",
-   "issue": "SC:44939",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 2
-  },
-  {
-   "thema": "Kinematik und Gelenkgetriebe",
    "text": "Koppelgetriebe durch Punkte · Hinweise beheben",
    "pr": "SC:45077",
    "issue": "SC:44942",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 60
+  },
+  {
+   "thema": "Publications und benannte Schnittstellen",
+   "text": "Teiletausch: nichts außerhalb des Bauteils still löschen",
+   "pr": "SC:45075",
+   "issue": "SC:44937",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 60
@@ -750,6 +732,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Fase am Stangenrand unter einem Zapfen auf Spline-Körpern",
+   "pr": "SX:3841",
+   "wartet": "Nach 3605",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Offset or move one piece of a cut ring alone: build a step between curved faces",
    "pr": "SX:3663",
    "wartet": "Freigabe und Belegung prüfen",
@@ -1056,7 +1046,7 @@
    "thema": "PMI und Zeichnungen",
    "text": "PMI: reconcile supplier PDF annotations with the 3D model across views and sheets",
    "pr": "SC:36629",
-   "wartet": "Offene PRs prüfen · SC:42074",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1710,6 +1700,14 @@
   },
   {
    "thema": "Inspect",
+   "text": "Schnittfläche behalten und als Parameter verwenden",
+   "pr": "SC:45318",
+   "wartet": "Nach 44989",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
    "text": "Inspect: keep a decision on one machining warning and flag it when the part or shop rule changes",
    "pr": "SC:45085",
    "wartet": "Freigabe und Belegung prüfen",
@@ -1761,6 +1759,14 @@
    "text": "Measure: draw every reading on the model: length, angle, arc and area, not only distances",
    "pr": "SC:44972",
    "wartet": "Offene PRs prüfen · SC:44974",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Measure: give the offsets along a frame picked in the view or the Browser",
+   "pr": "SC:44921",
+   "wartet": "Offene PRs prüfen · SC:44923",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1856,7 +1862,7 @@
    "thema": "Inspect",
    "text": "Show the value under the pointer in the Draft, Thickness, Curvature and Overhang colours",
    "pr": "SC:39290",
-   "wartet": "Offene PRs prüfen · SC:44635",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2462,6 +2468,14 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rib and Web could follow model edges or wire curves directly",
+   "pr": "SC:36518",
+   "wartet": "Offene PRs prüfen · SC:44404",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
    "text": "Rib and Web could hold the specified thickness at the root of a drafted wall",
    "pr": "SC:36517",
    "wartet": "Offene PRs prüfen · SC:44053",
@@ -2638,14 +2652,6 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Agent chat: distinguish a saved vertex pick from a corner that still exists",
-   "pr": "SC:43290",
-   "wartet": "Offene PRs prüfen · SC:43305",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
    "text": "Timeline: show a broken face or edge pick in the last state where it worked",
    "pr": "SC:43281",
    "wartet": "Freigabe und Belegung prüfen",
@@ -2709,10 +2715,10 @@
    "wo": "Cloud"
   },
   {
-   "thema": "Publications und benannte Schnittstellen",
-   "text": "Assemblies: pass a named reference through a subassembly and check it when a part is replaced",
-   "pr": "SC:44937",
-   "wartet": "Offene PRs prüfen · SC:45075",
+   "thema": "Kinematik und Gelenkgetriebe",
+   "text": "Assemblies: test a linkage layout, then fit real parts without rebuilding the joints and motion study",
+   "pr": "SC:44939",
+   "wartet": "Offene PRs prüfen · SC:45076",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4389,7 +4395,7 @@
     "Woche": {
      "prozent": 62,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 05:13"
+     "stand": "2026-12-31 05:45"
     }
    }
   },
@@ -4397,9 +4403,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 70,
+     "prozent": 71,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-31 01:54"
+     "stand": "2026-12-31 05:32"
     }
    },
    "anbieter": "OpenAI"
