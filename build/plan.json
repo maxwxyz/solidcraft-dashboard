@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 08:26",
+ "stand": "31.12.2026, 08:44",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -36,6 +36,15 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 60
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Offset or move one piece of a cut ring alone: build a step between curved faces",
+   "pr": "",
+   "issue": "SX:3663",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
   },
   {
    "thema": "scx, der neue Kernel",
@@ -443,6 +452,33 @@
    "prozent": 94
   },
   {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Helix and Coil: turn the start around the axis with a handle in the model",
+   "pr": "",
+   "issue": "SC:45374",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Surface Extrude: drag the start offset separately from the length",
+   "pr": "",
+   "issue": "SC:45375",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Extrude: pull the profile offset in the sketch plane to adjust clearance",
+   "pr": "",
+   "issue": "SC:45376",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
    "thema": "Engineering Review und Maschinenelemente",
    "text": "The shaft check takes several loads and shoulders, and works out deflection, warm clearance, oil film and bearing life (#36659)",
    "pr": "SC:44594",
@@ -495,42 +531,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 93
-  },
-  {
-   "thema": "Fehler aus der Code-Prüfung",
-   "text": "Helix and Coil: turn the start around the axis with a handle in the model",
-   "pr": "",
-   "issue": "SC:45374",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 5
-  },
-  {
-   "thema": "Fehler aus der Code-Prüfung",
-   "text": "Surface Extrude: drag the start offset separately from the length",
-   "pr": "",
-   "issue": "SC:45375",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 5
-  },
-  {
-   "thema": "Fehler aus der Code-Prüfung",
-   "text": "Extrude: pull the profile offset in the sketch plane to adjust clearance",
-   "pr": "",
-   "issue": "SC:45376",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 5
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "Recherche · Analytische Vorabschätzung und Ergebnisprüfung",
-   "pr": "",
-   "issue": "FC:1792",
-   "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 5
   }
  ],
  "warteschlange": [
@@ -555,14 +555,6 @@
    "text": "Vorrang · STEP: Körper aus exakten und vernetzten Flächen",
    "pr": "SX:940",
    "wartet": "Entscheidung in scx zu Netzkörpern",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Vorrang · Stufen zwischen gekrümmten Ringstücken bauen",
-   "pr": "SX:3663",
-   "wartet": "nach den Entwürfen",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -1282,7 +1274,7 @@
    "thema": "Inspect",
    "text": "Inspect: one plan for measuring, sections, clash checks, comparison and shape checks",
    "pr": "SC:39276",
-   "wartet": "Offene PRs prüfen · SC:43734, SC:44922, SC:44923",
+   "wartet": "Offene PRs prüfen · SC:44922, SC:44923",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1338,7 +1330,7 @@
    "thema": "Inspect",
    "text": "Engineering Review: track model review, inspection and machine design gaps across imported files",
    "pr": "SC:36614",
-   "wartet": "Offene PRs prüfen · SC:43734",
+   "wartet": "Teilaufgaben und Abschluss prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3095,6 +3087,30 @@
    "wo": "offen"
   },
   {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Extrude: pull an outline in its plane to set profile offset",
+   "pr": "SC:45381",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Surface Extrude: pull the start offset along the sketch normal",
+   "pr": "SC:45379",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Helix and Coil: turn the start around the axis in the model",
+   "pr": "SC:45378",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
    "thema": "Engineering Review und Maschinenelemente",
    "text": "Machine Elements: link shaft connections, fasteners, springs and flexible drives to shared load cases",
    "pr": "SC:36662",
@@ -3643,30 +3659,6 @@
    "text": "The licence list in the app is from 29 November, because the nightly job that updates it no longer finishes",
    "pr": "SC:39367",
    "wartet": "Offene PRs prüfen · SC:39770, SC:39782",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Fehler aus der Code-Prüfung",
-   "text": "Extrude: pull an outline in its plane to set profile offset",
-   "pr": "SC:45381",
-   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Fehler aus der Code-Prüfung",
-   "text": "Surface Extrude: pull the start offset along the sketch normal",
-   "pr": "SC:45379",
-   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Fehler aus der Code-Prüfung",
-   "text": "Helix and Coil: turn the start around the axis in the model",
-   "pr": "SC:45378",
-   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4352,6 +4344,14 @@
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
+   "text": "From a solved model to a decision: what is missing for everyday strength checks, and a suggested order (tracking)",
+   "pr": "FC:1792",
+   "wartet": "Offene PRs prüfen · FC:2035, FC:2036, FC:2067, FC:2068",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
    "text": "interaction.connector: joints whose axes turn with the parts in large-displacement steps",
    "pr": "FC:1791",
    "wartet": "Nur nachhalten",
@@ -4471,7 +4471,7 @@
     "Woche": {
      "prozent": 64,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 08:24"
+     "stand": "2026-12-31 08:41"
     }
    }
   },

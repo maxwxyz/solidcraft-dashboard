@@ -7,6 +7,7 @@ ERLAUBT = {"themen": ("id", "thema", "issues", "fertig", "loest", "teil", "ohne"
       "loc_"+g+suffix for g in ("merged","integriert","offen","geschlossen","alle") for suffix in ("","_plus","_minus")), "stand": ("zeit",),
   "prliste": ("id", "nr", "repo", "titel", "status", "thema", "loest", "teil", "prs", "ci", "review", "konflikt", "labels", "erstellt", "push", "kommentar", "kommentar_von", "letzte"),
   "uireview": ("id", "nr", "art", "titel", "autor", "status", "ci", "review", "konflikt", "labels", "erstellt", "push", "kommentar", "kommentar_von", "letzte"),
+  "aufmerksam": ("id", "nr", "repo", "titel", "grund", "wartet", "schritt", "auch", "seit", "tage", "gefragt", "rang"),
   "eintraege": ("id", "art", "titel", "zustand", "t", "prs", "stufe")}
 daten = {n: [{k: r[k] for k in F if k in r} for r in json.load(open(f"out/{n}.json"))["rows"]] for n, F in ERLAUBT.items()}
 G = []

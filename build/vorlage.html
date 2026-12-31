@@ -87,6 +87,7 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font:14px/1.5 -ap
 [aria-sort="descending"] .sb-sort::after{content:" ↓";opacity:1}
 .sb-f{font:inherit;color:var(--color-fg);background-color:var(--color-bg);border:1px solid var(--color-border-line);border-radius:4px;padding:3px 6px;width:100%;min-width:74px;max-width:190px}
 .sb-titel{min-width:260px}
+.sb-gruende{display:flex;flex-wrap:wrap;gap:6px var(--cds-gap-lg);margin-bottom:var(--cds-gap-sm);font-size:var(--cds-font-size-caption)}
 .sb-big .sb-refs{min-width:120px}
 .sb-big .sb-refs div{display:inline-block;margin-right:8px}
 .sb-big td:first-child::before,.sb-big th:first-child::before{content:"";position:absolute;top:0;bottom:0;left:-4px;width:4px;background:var(--color-panel)}
@@ -110,6 +111,19 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font:14px/1.5 -ap
     <div class="sb-card sb-kpi" id="kpi-meinpr" data-embeddable><b data-draw="k-meinpr" data-source="gesamt" data-field="mein_pr" data-row="0">—</b><span>davon mit eigenem PR</span></div>
     <div class="sb-card sb-kpi" id="kpi-offen" data-embeddable><b data-draw="k-offen" data-source="gesamt" data-field="prs_offen" data-row="0">—</b><span>PRs von maxwxyz, offen / alle</span></div>
     <div class="sb-card sb-kpi" id="kpi-gelandet" data-embeddable><b data-draw="k-gelandet" data-source="gesamt" data-field="prs_gelandet" data-row="0">—</b><span>PRs gelandet</span></div>
+  </section>
+
+  <section>
+    <h2 id="aufmerksamkeit">Braucht Aufmerksamkeit</h2>
+    <div class="sb-zeile"><p class="sb-mut">Offene PRs und Issues, die hängen geblieben sind. Das Dringendste steht oben. Ein Klick auf einen Grund zeigt nur diese Einträge.</p>
+      <p class="sb-mut"><span data-draw="n-aufmerksam">—</span> <button type="button" class="sb-cnt" data-reset="aufmerksam"><u>Filter zurücksetzen</u></button></p></div>
+    <div class="sb-gruende" data-draw="gruende"></div>
+    <div class="sb-card sb-scroll sb-big">
+      <table data-source="aufmerksam" data-row-key="id">
+        <thead><tr><th data-field="nr" data-spalte="nr"><button type="button" class="sb-sort" data-tab="aufmerksam" data-spalte="nr">Nr.</button></th><th data-field="repo" data-spalte="repo"><button type="button" class="sb-sort" data-tab="aufmerksam" data-spalte="repo">Repo</button></th><th data-field="titel" data-spalte="titel"><button type="button" class="sb-sort" data-tab="aufmerksam" data-spalte="titel">Titel</button></th><th data-field="grund" data-spalte="grund"><button type="button" class="sb-sort" data-tab="aufmerksam" data-spalte="grund">Was hängt</button></th><th data-field="tage" data-spalte="tage"><button type="button" class="sb-sort" data-tab="aufmerksam" data-spalte="tage">Tage</button></th><th data-field="wartet" data-spalte="wartet"><button type="button" class="sb-sort" data-tab="aufmerksam" data-spalte="wartet">Wer ist dran</button></th><th data-field="schritt" data-spalte="schritt"><button type="button" class="sb-sort" data-tab="aufmerksam" data-spalte="schritt">Nächster Schritt</button></th><th data-field="auch" data-spalte="auch"><button type="button" class="sb-sort" data-tab="aufmerksam" data-spalte="auch">Außerdem</button></th><th data-field="seit" data-spalte="seit"><button type="button" class="sb-sort" data-tab="aufmerksam" data-spalte="seit">Seit</button></th><th data-field="gefragt" data-spalte="gefragt"><button type="button" class="sb-sort" data-tab="aufmerksam" data-spalte="gefragt">Zuletzt nachgefragt</button></th></tr><tr><th><input type="search" class="sb-f" data-tab="aufmerksam" data-spalte="nr" placeholder="Filtern" aria-label="Nr. filtern"></th><th><select class="sb-f" data-draw="f-wahl" data-tab="aufmerksam" data-spalte="repo" aria-label="Repo filtern"></select></th><th><input type="search" class="sb-f" data-tab="aufmerksam" data-spalte="titel" placeholder="Filtern" aria-label="Titel filtern"></th><th><select class="sb-f" data-draw="f-wahl" data-tab="aufmerksam" data-spalte="grund" aria-label="Was hängt filtern"></select></th><th><input type="search" class="sb-f" data-tab="aufmerksam" data-spalte="tage" placeholder="Filtern" aria-label="Tage filtern"></th><th><select class="sb-f" data-draw="f-wahl" data-tab="aufmerksam" data-spalte="wartet" aria-label="Wer ist dran filtern"></select></th><th><input type="search" class="sb-f" data-tab="aufmerksam" data-spalte="schritt" placeholder="Filtern" aria-label="Nächster Schritt filtern"></th><th><input type="search" class="sb-f" data-tab="aufmerksam" data-spalte="auch" placeholder="Filtern" aria-label="Außerdem filtern"></th><th><input type="search" class="sb-f" data-tab="aufmerksam" data-spalte="seit" placeholder="Filtern" aria-label="Seit filtern"></th><th><input type="search" class="sb-f" data-tab="aufmerksam" data-spalte="gefragt" placeholder="Filtern" aria-label="Zuletzt nachgefragt filtern"></th></tr></thead>
+        <tbody data-draw="t-aufmerksam"></tbody>
+      </table>
+    </div>
   </section>
 
   <section>
@@ -174,6 +188,7 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font:14px/1.5 -ap
 
   <details class="sb-mut"><summary>So wird gezählt</summary>
     <p>Gezählt sind nur Issues, die maxwxyz angelegt hat, und PRs von maxwxyz. Ein PR gilt als verlinkt, wenn er das Issue im Titel nennt oder als gelöst oder als Teil davon angibt. Eine bloße Erwähnung zählt nicht. In den Prozenten fehlen die Sammelissues selbst und Issues, die nicht umgesetzt werden sollen. Jedes Issue und jeder PR steht in genau einem Thema, die Zuordnung ist von mir. In scx übernimmt der Maintainer PRs von Hand, dort zählt „Merged into main“ als gelandet. Fortschritt und Uhrzeiten sind Schätzungen.</p>
+    <p>„Braucht Aufmerksamkeit“ prüft bei jedem Lauf: Design freigegeben, aber Label noch da (ab 4 Stunden), offene Entscheidungen, Freigaben mit Konflikt oder ohne Label für die Tests, Kommentare und Fragen ohne Antwort (ab 12 und 24 Stunden), Wartezeit auf andere PRs, rote Prüfungen, UI-Review und Review ohne Reaktion (ab 2 und 3 Tagen), Entwürfe ohne neuen Commit (ab 2 Tagen) und Issues, deren PRs alle gelandet sind. Freigaben und Entscheidungen erkennt es am Wortlaut der Kommentare.</p>
   </details>
   <div class="sb-tip sb-link" data-draw="tip" role="tooltip"></div>
 </div>
@@ -271,19 +286,21 @@ keyed('t-warte','warteschlange',r=>[thema(r),mit(r.was,r.pr,'sb-w'),el('td',null
 dash.calc('prsumme',{inputs:['prliste'],title:'Offene PRs und wer dran ist',description:'Offene PRs gezählt, getrennt danach, auf wen sie warten.',fn:(prliste)=>{const o=prliste.filter(r=>r.status==='Ready'||r.status==='Entwurf');return [{offen:o.length,wir:o.filter(r=>r.wartet==='Wir').length,maintainer:o.filter(r=>r.wartet==='Maintainer').length}]}});
 dash.calc('uisumme',{inputs:['uireview'],title:'UI-Reviews gezählt',description:'Alles mit „needs-ui-review“ und der Teil von maxwxyz.',fn:(uireview)=>[{alle:uireview.length,eigene:uireview.filter(r=>r.autor==='maxwxyz').length}]});
 one('u-alle','uisumme','alle');one('u-eigene','uisumme','eigene');one('p-offen','prsumme','offen');one('p-wir','prsumme','wir');one('p-maint','prsumme','maintainer');
-const START={prliste:()=>({status:'offen'}),uireview:()=>({})},TAB={};Object.keys(START).forEach(t=>{TAB[t]={k:'letzte',r:-1,f:START[t]()}});
-const DATUM=['erstellt','push','kommentar','letzte'],REFS=['loest','teil','prs'];
+const START={aufmerksam:()=>({}),prliste:()=>({status:'offen'}),uireview:()=>({})},TAB={};Object.keys(START).forEach(t=>{TAB[t]={k:t==='aufmerksam'?'rang':'letzte',r:t==='aufmerksam'?1:-1,f:START[t]()}});
+const DATUM=['erstellt','push','kommentar','letzte','seit','gefragt'],ZAHL=['nr','hinweise','tage','rang'],REFS=['loest','teil','prs'];
 const zeit=s=>{const d=new Date(s);return s&&!isNaN(d)?d.toLocaleString('de-DE',{day:'2-digit',month:'2-digit',year:'2-digit',hour:'2-digit',minute:'2-digit'}):''};
 const worte=(r,k)=>DATUM.includes(k)?zeit(r[k])+(k==='kommentar'?' '+r.kommentar_von:''):REFS.includes(k)?r[k].split(' ').filter(Boolean).map(x=>{const e=eintrag(x);return REPO[x.slice(0,2)][1]+x.slice(3)+' '+(e?e.titel:'')}).join(' '):String(r[k]??'');
 const passt=(r,k,v,wahl)=>{if(!v)return true;if(k==='status'&&v==='offen')return r.status==='Ready'||r.status==='Entwurf'||r.status==='offen';
   if(k==='hinweise')return v==='mit'?Number(r.hinweise)>0:Number(r.hinweise)===0;if(k==='labels')return v==='ohne Label'?!r.labels:r.labels.split(', ').includes(v);
   if(wahl)return String(r[k])===v;const w=worte(r,k).toLowerCase();return v.toLowerCase().split(/\s+/).filter(Boolean).every(x=>w.includes(x))};
-const WAHL=new Set(['art','autor','status','ci','konflikt','labels','repo','wartet','thema','review','hinweise']);
-const rang=(r,k)=>k==='nr'||k==='hinweise'?Number(r[k]):REFS.includes(k)?(r[k]?Number(r[k].split(' ')[0].slice(3)):''):String(r[k]??'');
+const WAHL=new Set(['art','autor','status','ci','konflikt','labels','repo','wartet','thema','review','hinweise','grund']);
+const rang=(r,k)=>ZAHL.includes(k)?(r[k]===''?'':Number(r[k])):REFS.includes(k)?(r[k]?Number(r[k].split(' ')[0].slice(3)):''):String(r[k]??'');
+const k0=s=>s.k==='rang';
 const zeilen=t=>{const s=TAB[t],d=ok(t);if(!d)return null;const f=Object.entries(s.f);
   return d.filter(r=>f.every(([k,v])=>passt(r,k,v,WAHL.has(k)))).sort((a,b)=>{const x=rang(a,s.k),y=rang(b,s.k);if(x===''||y==='')return x===y?b.nr-a.nr:x===''?1:-1;
-    const c=typeof x==='number'?x-y:DATUM.includes(s.k)?(x<y?-1:x>y?1:0):x.localeCompare(y,'de');return c?c*s.r:b.nr-a.nr})};
-const neu=t=>{dash.draw('t-'+t);dash.draw('n-'+t)};
+    if(k0(s)&&x===y)return (Number(b.tage)||0)-(Number(a.tage)||0)||b.nr-a.nr;const c=typeof x==='number'?x-y:DATUM.includes(s.k)?(x<y?-1:x>y?1:0):x.localeCompare(y,'de');return c?c*s.r:b.nr-a.nr})};
+const neu=t=>{dash.draw('t-'+t);dash.draw('n-'+t);if(t==='aufmerksam')dash.draw('gruende')};
+dash.draw('gruende',e=>{const d=ok('aufmerksam')||[],n=new Map();d.slice().sort((a,b)=>a.rang-b.rang).forEach(r=>n.set(r.grund,(n.get(r.grund)||0)+1));e.replaceChildren(...[...n].map(([g,z])=>{const an=TAB.aufmerksam.f.grund===g,b=el('button','sb-cnt');b.type='button';b.setAttribute('aria-pressed',String(an));b.append(el('b',null,z),' ',el('u',null,g));if(an)b.style.fontWeight='600';b.addEventListener('click',()=>{TAB.aufmerksam.f.grund=an?'':g;dash.draw('f-wahl');neu('aufmerksam')});return b}));if(!d.length)e.textContent='Nichts hängt.'});
 const PUNKT={'grün':'sb-gut','rot':'sb-schlecht','läuft':'sb-achtung','ja':'sb-schlecht','nein':'sb-gut','angenommen':'sb-gut','angenommen, neuer Stand':'sb-achtung','Änderung verlangt':'sb-schlecht'};
 const zelle=(r,k)=>{const x=el('td');
   if(k==='nr'){x.append(verweis(r.id,String(r.nr)));return x}
@@ -293,7 +310,7 @@ const zelle=(r,k)=>{const x=el('td');
   if(k==='wartet'){if(r.wartet)x.append(el('span','sb-chip'+(r.wartet==='Wir'?' sb-wir':''),r.wartet));return x}
   if(k==='ci'||k==='konflikt'||k==='review'){x.className='sb-nw';if(r[k]){if(PUNKT[r[k]])x.append(el('span','sb-pkt '+PUNKT[r[k]]));x.append(r[k])}return x}
   if(DATUM.includes(k)){x.className='sb-nw';x.append(zeit(r[k]));if(k==='kommentar'&&r.kommentar_von)x.append(el('div','sb-mut',r.kommentar_von));return x}
-  if(k==='schritt')x.className='sb-w';if(k==='hinweise'){x.className='sb-r';x.textContent=r.status==='Ready'||r.status==='Entwurf'?r.hinweise:'';return x}
+  if(k==='schritt'||k==='auch'||k==='grund')x.className='sb-w';if(k==='tage')x.className='sb-r';if(k==='hinweise'){x.className='sb-r';x.textContent=r.status==='Ready'||r.status==='Entwurf'?r.hinweise:'';return x}
   x.append(String(r[k]??''));return x};
 Object.keys(TAB).forEach(t=>{
   dash.draw('t-'+t,e=>{const l=zeilen(t);e.replaceChildren();if(!l)return;const tab=e.closest('table'),K=[...tab.querySelectorAll('th[data-spalte]')].map(h=>h.dataset.spalte);
@@ -308,7 +325,7 @@ dash.draw('f-wahl',e=>{const {tab:t,spalte:k}=e.dataset,d=ok(t)||[],w=TAB[t].f[k
   e.replaceChildren(new Option('alle',''),...q);e.value=w;e.onchange=()=>{TAB[t].f[k]=e.value;neu(t)}});
 let warte=0;
 document.querySelectorAll('input.sb-f').forEach(i=>i.addEventListener('input',()=>{clearTimeout(warte);warte=setTimeout(()=>{TAB[i.dataset.tab].f[i.dataset.spalte]=i.value.trim();neu(i.dataset.tab)},120)}));
-document.querySelectorAll('.sb-sort').forEach(b=>b.addEventListener('click',()=>{const s=TAB[b.dataset.tab],k=b.dataset.spalte;if(s.k===k)s.r=-s.r;else{s.k=k;s.r=DATUM.includes(k)||k==='nr'||k==='hinweise'?-1:1}
+document.querySelectorAll('.sb-sort').forEach(b=>b.addEventListener('click',()=>{const s=TAB[b.dataset.tab],k=b.dataset.spalte;if(s.k===k)s.r=-s.r;else{s.k=k;s.r=DATUM.includes(k)||ZAHL.includes(k)?-1:1}
   const h=b.closest('tr');if(h)h.querySelectorAll('th').forEach(x=>{if(x.dataset.spalte===s.k)x.setAttribute('aria-sort',s.r>0?'ascending':'descending');else x.removeAttribute('aria-sort')});neu(b.dataset.tab)}));
 document.querySelectorAll('[data-reset]').forEach(b=>b.addEventListener('click',()=>{const t=b.dataset.reset;TAB[t].f=START[t]();document.querySelectorAll(`input.sb-f[data-tab="${t}"]`).forEach(i=>{i.value=''});dash.draw('f-wahl');neu(t)}));
 let kopfruf=0;
