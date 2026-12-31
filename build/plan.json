@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 11:45",
+ "stand": "31.12.2026, 12:16",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -261,15 +261,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 90
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
-   "text": "Continuity Analysis: Galerie der Bedienelemente nachziehen, kleine Hinweise",
-   "pr": "SC:44799",
-   "issue": "SC:44727",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -1025,6 +1016,14 @@
    "text": "A shell of a leaning, rounded and chamfered end is refused where a part of the chamfer has no room inside",
    "pr": "SX:3439",
    "wartet": "Offene PRs prüfen · SX:3449",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "scx-blend: the round at the mouth of a hole in a closed spline wall is refused for some positions of the hole's own seam",
+   "pr": "SX:3391",
+   "wartet": "Offene PRs prüfen · SX:3495",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2361,6 +2360,14 @@
    "text": "Sketch: a distance at its shortest leaves the point up to 1e-4 mm off",
    "pr": "SC:44849",
    "wartet": "Offene PRs prüfen · SC:44886",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
+   "text": "Continuity Analysis: set G3 and G4 limits and locate the first failing station",
+   "pr": "SC:44727",
+   "wartet": "Offene PRs prüfen · SC:44799",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4531,9 +4538,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 67,
+     "prozent": 68,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 11:43"
+     "stand": "2026-12-31 12:13"
     }
    }
   },
@@ -4541,9 +4548,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 80,
+     "prozent": 81,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-31 11:30"
+     "stand": "2026-12-31 11:53"
     }
    },
    "anbieter": "OpenAI"
