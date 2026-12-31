@@ -1,15 +1,6 @@
 {
- "stand": "31.12.2026, 11:23",
+ "stand": "31.12.2026, 11:45",
  "laeuft": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Profile the cost after cutting an eccentric seal groove at a 5 mm offset",
-   "pr": "",
-   "issue": "SX:2385",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Lochrand neben verrundeter Kante, abgelehnter Größenbereich",
@@ -863,6 +854,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Versetzte Dichtnut · Leistung",
+   "pr": "SX:2385",
+   "wartet": "Restzeit bei 5 mm Kontakt, Abgrenzung zu #2582",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Read and write PRC, the model inside a 3D PDF",
    "pr": "SX:433",
    "wartet": "PRC durch Entscheidung in #436 zurückgestellt. Erst zulässige Formatquelle klären.",
@@ -937,7 +936,15 @@
    "thema": "scx, der neue Kernel",
    "text": "Zapfenfuß breiter als die Platte neben zweiter Fase",
    "pr": "SX:3981",
-   "wartet": "Freigabe im scx-Projekt",
+   "wartet": "Entwurf 3984",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Schale um eine gedrehte Halbkugel an zwei Lagen verweigert",
+   "pr": "SX:3982",
+   "wartet": "Entwurf 3711",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -947,14 +954,6 @@
    "pr": "SX:3975",
    "wartet": "CI von 3923",
    "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Shell refuses a rotated half-ball at two translations but succeeds in between",
-   "pr": "SX:3982",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
    "wo": "Cloud"
   },
   {
@@ -4532,9 +4531,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 66,
+     "prozent": 67,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 11:21"
+     "stand": "2026-12-31 11:43"
     }
    }
   },
@@ -4542,9 +4541,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 79,
+     "prozent": 80,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-31 10:39"
+     "stand": "2026-12-31 11:30"
     }
    },
    "anbieter": "OpenAI"
