@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 01:45",
+ "stand": "31.12.2026, 02:16",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -450,15 +450,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 2
-  },
-  {
-   "thema": "Kinematik und Gelenkgetriebe",
-   "text": "Viergelenk: Maße so finden, dass ein Punkt die Zielpunkte trifft",
-   "pr": "SC:45077",
-   "issue": "SC:44942",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 1
   },
   {
    "thema": "Publications und benannte Schnittstellen",
@@ -1187,9 +1178,9 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "AP242: Tabelle der unterstützten Datensätze, Schritt 2",
+   "text": "AP242: Seite für Nutzer, dann Abgleich mit der Importmeldung",
    "pr": "SC:40821",
-   "wartet": "Integration von #40678, #40831 und #40949 prüfen",
+   "wartet": "Schritt 2 auf #40678",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -2738,6 +2729,14 @@
    "wo": "offen"
   },
   {
+   "thema": "Kinematik und Gelenkgetriebe",
+   "text": "Linkages: fit a four-bar to ordered target points and check the motion between them",
+   "pr": "SC:44942",
+   "wartet": "Offene PRs prüfen · SC:45077",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Englische Schreibregeln abgleichen",
    "pr": "SC:41408",
@@ -3099,17 +3098,17 @@
   },
   {
    "thema": "Standards",
-   "text": "Drawings: a new drawing of an inch design starts with ISO tolerances and ISO numbers",
-   "pr": "SC:40776",
-   "wartet": "Offene PRs prüfen · SC:44052",
+   "text": "Choose one standard for a whole design, with a preview before anything changes",
+   "pr": "SC:40777",
+   "wartet": "Offene PRs prüfen · SC:44608",
    "wer": "offen",
    "wo": "offen"
   },
   {
    "thema": "Standards",
-   "text": "Choose one standard for a whole design, with a preview before anything changes",
-   "pr": "SC:40777",
-   "wartet": "Offene PRs prüfen · SC:44608",
+   "text": "Drawings: a new drawing of an inch design starts with ISO tolerances and ISO numbers",
+   "pr": "SC:40776",
+   "wartet": "Offene PRs prüfen · SC:44052",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4410,7 +4409,7 @@
     "Woche": {
      "prozent": 59,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 01:43"
+     "stand": "2026-12-31 02:14"
     }
    }
   },
@@ -4418,9 +4417,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 69,
+     "prozent": 70,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-31 00:21"
+     "stand": "2026-12-31 01:54"
     }
    },
    "anbieter": "OpenAI"
