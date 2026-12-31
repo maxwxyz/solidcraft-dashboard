@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 18:48",
+ "stand": "31.12.2026, 19:16",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -44,7 +44,7 @@
    "issue": "SX:3982",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -75,7 +75,7 @@
   },
   {
    "thema": "Inspect",
-   "text": "Codex: Klicks und Legende der Analysekarte, wartet auf Test am Intel-Mac",
+   "text": "Inspect: Richtung in der Analysekarte wählen, zwei Kartentests in der Cloud",
    "pr": "SC:44834",
    "issue": "SC:38920",
    "wer": "Codex",
@@ -111,12 +111,30 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Kein Undo-Schritt ohne Änderung, vier Tests auf dem Intel-Mac",
+   "pr": "SC:44887",
+   "issue": "SC:44885",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 90
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Helix und Coil: Start im Modell drehen",
    "pr": "SC:45378",
    "issue": "SC:45374",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 90
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Surface Extrude: Startabstand ziehen, wartet auf Test am Intel-Mac",
+   "pr": "SC:45379",
+   "issue": "SC:45375",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 60
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -600,6 +618,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "scx-offset: a turned half cone is hollowed or refused depending on where its seam lies",
+   "pr": "SX:4164",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "scx-blend: On nets a bore's rim blended just past a wall beside it gives a wrong body, without a refusal or a finding",
    "pr": "SX:4101",
    "wartet": "Freigabe und Belegung prüfen",
@@ -733,14 +759,6 @@
    "wartet": "Umsetzung und Abschluss prüfen",
    "wer": "offen",
    "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Intersecting two prisms is refused when one has two folds 0.00001 apart and one of them lies on the other prism's edge",
-   "pr": "SX:2667",
-   "wartet": "offene Entwürfe zuerst",
-   "wer": "Codex",
-   "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
@@ -2864,14 +2882,6 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Surface Extrude: drag the start offset separately from the length",
-   "pr": "SC:45375",
-   "wartet": "Offene PRs prüfen · SC:45379",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "A dark spot shows on a surface where it touches Z = 0",
    "pr": "SC:44977",
    "wartet": "Offene PRs prüfen · SC:45021",
@@ -2891,14 +2901,6 @@
    "text": "In a small window the status pill covers the Browser panel's collapse button",
    "pr": "SC:44905",
    "wartet": "Offene PRs prüfen · SC:44938",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Edit Feature: OK without a change adds an undo step that takes nothing back",
-   "pr": "SC:44885",
-   "wartet": "Offene PRs prüfen · SC:44887",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4661,9 +4663,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 72,
+     "prozent": 73,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 18:44"
+     "stand": "2026-12-31 19:13"
     }
    }
   },
@@ -4671,9 +4673,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 88,
+     "prozent": 89,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-31 17:58"
+     "stand": "2026-12-31 18:48"
     }
    },
    "anbieter": "OpenAI"
