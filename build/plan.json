@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 02:16",
+ "stand": "31.12.2026, 02:45",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -27,15 +27,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 95
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "A smooth round of a given middle radius is refused beside a round wall though the radius is reachable",
-   "pr": "",
-   "issue": "SX:3573",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 90
   },
   {
    "thema": "scx, der neue Kernel",
@@ -105,15 +96,6 @@
    "text": "STEP-Pakete: Hauptprodukt wählen und Verweise über Anker",
    "pr": "SC:44957",
    "issue": "SC:36646",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Beschädigte STEP-Datei: sagen, was fehlt",
-   "pr": "SC:44945",
-   "issue": "SC:39295",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
@@ -557,6 +539,14 @@
    "text": "Vorrang · Rauheit und Härte",
    "pr": "SX:938",
    "wartet": "Veröffentlichte Referenzdatei fehlt",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Vorrang · Runde mit mittlerem Radius neben runder Wand",
+   "pr": "SX:3573",
+   "wartet": "Übergeben, Abstimmung mit 610",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -1549,6 +1539,14 @@
    "text": "STEP import: an extra part, a lost assembly or a lost position with some assembly records",
    "pr": "SC:40820",
    "wartet": "Offene PRs prüfen · SC:40829",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP import: open the readable part of a cut-off or partly unreadable file and say what is missing",
+   "pr": "SC:39295",
+   "wartet": "Offene PRs prüfen · SC:44945",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2727,6 +2725,14 @@
    "wartet": "Offene PRs prüfen · SC:44148",
    "wer": "offen",
    "wo": "offen"
+  },
+  {
+   "thema": "Kinematik und Gelenkgetriebe",
+   "text": "Klick auf den Lochrand trifft manchmal nicht die Mitte",
+   "pr": "SC:45268",
+   "wartet": "vorherige Schritte",
+   "wer": "Claude",
+   "wo": "Cloud"
   },
   {
    "thema": "Kinematik und Gelenkgetriebe",
@@ -4407,9 +4413,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 59,
+     "prozent": 60,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 02:14"
+     "stand": "2026-12-31 02:43"
     }
    }
   },
