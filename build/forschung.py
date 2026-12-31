@@ -67,7 +67,7 @@ MBD · Normregeln, Merkmalsmodell, Bedienung und Konformitätsprüfungen|30 Rege
 PMI · Prüfabläufe|Einzelstudien zu Prüfmerkmalen, Maßketten und Auswertung|18275|36627-36630 36649
 PMI · Regeln und Beratung|Toleranzzonen, Bezüge, Normprofile und Rückmeldungen|18275|36548-36553 36555 36556 36558 36625 36626
 PMI · STEP|Toleranzen, Bezug und Bauteilzuordnung beim Austausch|18275 13736|36561 36562 36564 36565 38932-38934
-Render · Produktfoto bis Animation|Reflexe und Lichtformer, HDR, Kamera, Aufstellung, Aussehen, Ausgabe und Bewegung|29681|45621-45625 45633 45646-45651 45653 45656
+Render · Produktfoto bis Animation|Reflexe und Lichtformer, HDR mit Export, Kamera, Aufstellung, Materialien, Textursätze, Relief, Transparenz, Ausgabe, Bewegung und Shader-Animation|29681|45621-45625 45633 45646-45651 45653 45656 45677 45679-45682
 Reverse Engineering|Aus STEP und Netzen wieder editierbare Geometrie und Historie ableiten|37825|37754-37756 37826-37831 37833-37836 39293-39296 39298
 Rippen und Stege|Endbedingungen, Wandaufbau und Ecken||36490-36498 36517 36518 36666-36672
 Verrundung und Formteile|Übergänge, Formschrägen und Fertigungsgeometrie||36397 36419 36462 36557 36768 37693-37695

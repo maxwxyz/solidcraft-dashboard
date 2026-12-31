@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 17:19",
+ "stand": "31.12.2026, 17:47",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -44,7 +44,7 @@
    "issue": "SX:3975",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 35
+   "prozent": 97
   },
   {
    "thema": "scx, der neue Kernel",
@@ -69,6 +69,24 @@
    "text": "Zu große Rundung neben einer Schräge schnell ablehnen",
    "pr": "SX:4052",
    "issue": "SX:4037",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Beide Enden einer Stange in einem Aufruf fasen",
+   "pr": "SX:4114",
+   "issue": "SX:4102",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Zwei Fasen, die sich in einem Punkt berühren",
+   "pr": "SX:4115",
+   "issue": "SX:4103",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
@@ -234,15 +252,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 38
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP-Pakete: Browser-Bau und Hinweise beheben",
-   "pr": "SC:44957",
-   "issue": "SC:36646",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -468,15 +477,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 80
-  },
-  {
-   "thema": "Richtige Zeichen",
-   "text": "Echtes Minus in Meldungen und Zeichnungspanels",
-   "pr": "SC:45455",
-   "issue": "SC:40332",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
   },
   {
    "thema": "Richtige Zeichen",
@@ -904,22 +904,6 @@
    "text": "Dringend · Case Lab, Fälle mit gleichem Namen trennen",
    "pr": "SX:1482",
    "wartet": "Fremdes Issue, nach den eigenen scx-Issues. Erst claimen und Zuteilung abwarten",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Beide Enden einer Stange in einem Aufruf verweigert",
-   "pr": "SX:4102",
-   "wartet": "Annahme",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Zwei Fasen, die sich in einem Punkt berühren",
-   "pr": "SX:4103",
-   "wartet": "Annahme",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -2007,6 +1991,14 @@
    "thema": "STEP AP242 und Austausch",
    "text": "FreeCAD: Geschosse, Gruppen und Materialien gehen verloren",
    "pr": "SC:45428",
+   "wartet": "nach Inspect, PMI und Toleranzrechnung",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP als XML: korrigierte Edition 1 und Edition 4 lesen",
+   "pr": "SC:36646",
    "wartet": "nach Inspect, PMI und Toleranzrechnung",
    "wer": "Claude",
    "wo": "Cloud"
@@ -3437,6 +3429,14 @@
   },
   {
    "thema": "Richtige Zeichen",
+   "text": "Negative numbers are shown with a hyphen instead of a minus sign",
+   "pr": "SC:40332",
+   "wartet": "Offene PRs prüfen · SC:40366, SC:45455",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Richtige Zeichen",
    "text": "A pasted minus sign is refused or misread in formulas and some fields",
    "pr": "SC:40331",
    "wartet": "Offene PRs prüfen · SC:40339",
@@ -3536,6 +3536,46 @@
    "text": "Navigation: View center follows the model or the last middle click after a pan",
    "pr": "SC:36351",
    "wartet": "Offene PRs prüfen · SC:36352",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Render: composite crossing transparent surfaces in depth order in CPU raster images",
+   "pr": "SC:45682",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Render: show which product finishes actually work with the selected renderer",
+   "pr": "SC:45681",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Render: control fine surface relief in millimeters using a height map",
+   "pr": "SC:45680",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Render: import a texture set together and check how each channel is used",
+   "pr": "SC:45679",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Render: export the studio lights as an HDR environment map",
+   "pr": "SC:45677",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4610,9 +4650,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 70,
+     "prozent": 71,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 17:15"
+     "stand": "2026-12-31 17:43"
     }
    }
   },
