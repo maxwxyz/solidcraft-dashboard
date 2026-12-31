@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 16:47",
+ "stand": "31.12.2026, 17:19",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -9,6 +9,15 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Intersecting two prisms is refused when one has two folds 0.00001 apart and one of them lies on the other prism's edge",
+   "pr": "",
+   "issue": "SX:2667",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 90
   },
   {
    "thema": "scx, der neue Kernel",
@@ -35,7 +44,7 @@
    "issue": "SX:3975",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 32
+   "prozent": 35
   },
   {
    "thema": "scx, der neue Kernel",
@@ -308,15 +317,6 @@
    "prozent": 90
   },
   {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Export aus dem Browser: zwei Korrekturen",
-   "pr": "SC:45415",
-   "issue": "SC:45414",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
    "thema": "Späte Änderungen und Baugruppen",
    "text": "Assemblies: check if a hole can be machined with the surrounding parts fitted (#44143)",
    "pr": "SC:44147",
@@ -503,16 +503,7 @@
    "issue": "SC:44725",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 95
-  },
-  {
-   "thema": "Übergreifend",
-   "text": "Penumbra, Rendering & Animation integration roadmap",
-   "pr": "",
-   "issue": "SC:29681",
-   "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 5
+   "prozent": 97
   }
  ],
  "warteschlange": [
@@ -918,14 +909,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Bohrungsrand neben einer Wand: falscher Körper ohne Meldung",
-   "pr": "SX:4101",
-   "wartet": "Annahme",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Beide Enden einer Stange in einem Aufruf verweigert",
    "pr": "SX:4102",
    "wartet": "Annahme",
@@ -954,6 +937,14 @@
    "pr": "SX:3935",
    "wartet": "Freigabe im scx-Projekt",
    "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "scx-blend: On nets a bore's rim blended just past a wall beside it gives a wrong body, without a refusal or a finding",
+   "pr": "SX:4101",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
    "wo": "Cloud"
   },
   {
@@ -2046,6 +2037,14 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
+   "text": "Browser: Export… on the Bodies folder, on groups and on saved selections, and a mixed selection exported whole",
+   "pr": "SC:45414",
+   "wartet": "Offene PRs prüfen · SC:45415",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
    "text": "FreeCAD import: open a file the way FreeCAD shows it (overview)",
    "pr": "SC:45396",
    "wartet": "Teilaufgaben und Abschluss prüfen",
@@ -2510,6 +2509,14 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
+   "text": "Physical Material nimmt bei sehr vielen Körpern einen fremden mit",
+   "pr": "SC:45672",
+   "wartet": "vorherige Schritte",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
    "text": "Welds: a bevel groove weld with a fillet at its back says that two picks were left out, although both sides are built",
    "pr": "SC:45143",
    "wartet": "Offene PRs prüfen · SC:45214",
@@ -2870,17 +2877,17 @@
   },
   {
    "thema": "Kinematik und Gelenkgetriebe",
-   "text": "A linked curve on a second placement of a part: the assembly can't be pasted into another design, and the timeline misses the part",
-   "pr": "SC:45516",
-   "wartet": "Offene PRs prüfen · SC:45560",
+   "text": "Edit Helix and Edit Offset Curve lose the picked face in a component that has been moved",
+   "pr": "SC:45515",
+   "wartet": "Offene PRs prüfen · SC:45551",
    "wer": "offen",
    "wo": "offen"
   },
   {
    "thema": "Kinematik und Gelenkgetriebe",
-   "text": "Edit Helix and Edit Offset Curve lose the picked face in a component that has been moved",
-   "pr": "SC:45515",
-   "wartet": "Offene PRs prüfen · SC:45551",
+   "text": "A linked curve on a second placement of a part: the assembly can't be pasted into another design, and the timeline misses the part",
+   "pr": "SC:45516",
+   "wartet": "Offene PRs prüfen · SC:45560",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3529,6 +3536,70 @@
    "text": "Navigation: View center follows the model or the last middle click after a pan",
    "pr": "SC:36351",
    "wartet": "Offene PRs prüfen · SC:36352",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Render: apply optical finishes for glass, clear plastics and liquids from the library",
+   "pr": "SC:45656",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Render: keep measured surface data and show the limits of an approximate finish",
+   "pr": "SC:45653",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Render: save image styles and compare several finishes of the same rendered frame",
+   "pr": "SC:45651",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Render: make woven fabric, velvet and soft trim usable as native finishes",
+   "pr": "SC:45650",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Render: match a product to a background photo and keep the lighting independent",
+   "pr": "SC:45649",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Render: use an image mask for perforations and cutouts without turning the part into glass",
+   "pr": "SC:45648",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Render: animate appearance parameters and image textures on the timeline",
+   "pr": "SC:45647",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Render: start from the design material and compare finish variants in saved shots",
+   "pr": "SC:45646",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4541,7 +4612,7 @@
     "Woche": {
      "prozent": 70,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 16:45"
+     "stand": "2026-12-31 17:15"
     }
    }
   },
@@ -4549,9 +4620,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 85,
+     "prozent": 87,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-31 16:40"
+     "stand": "2026-12-31 17:18"
     }
    },
    "anbieter": "OpenAI"
