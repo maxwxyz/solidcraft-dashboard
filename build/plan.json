@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 22:31",
+ "stand": "31.12.2026, 23:00",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -39,12 +39,12 @@
   },
   {
    "thema": "Inspect",
-   "text": "Inspect: ganzer Testlauf des PRs in der Cloud",
+   "text": "Stückliste: Korrektur ist drin, es fehlen nur noch die Bilder",
    "pr": "SC:44801",
    "issue": "SC:44726",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 85
+   "prozent": 95
   },
   {
    "thema": "Inspect",
@@ -207,15 +207,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
-  },
-  {
-   "thema": "Transform, Move und Align",
-   "text": "Große Baugruppe zum Ansehen öffnen, nur gebrauchte Teile laden",
-   "pr": "SC:44671",
-   "issue": "SC:36919",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 80
   },
   {
    "thema": "Transform, Move und Align",
@@ -722,14 +713,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Offset or move one piece of a cut ring alone: build a step between curved faces",
-   "pr": "SX:3663",
-   "wartet": "Offene PRs prüfen · SX:3923",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "A shell of a leaning, rounded and chamfered end is refused where a part of the chamfer has no room inside",
    "pr": "SX:3630",
    "wartet": "Offene PRs prüfen · SX:3643",
@@ -757,14 +740,6 @@
    "text": "A hole's rim beside a rounded edge cannot be blended in a range of sizes",
    "pr": "SX:3416",
    "wartet": "Offene PRs prüfen · SX:3711",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "scx-blend: the round at the mouth of a hole in a closed spline wall is refused for some positions of the hole's own seam",
-   "pr": "SX:3391",
-   "wartet": "Offene PRs prüfen · SX:3495",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2818,6 +2793,14 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
+   "text": "Assemblies: open a lightweight view and load only the parts needed for editing or exact inspection",
+   "pr": "SC:36919",
+   "wartet": "Offene PRs prüfen · SC:44671",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
    "text": "Assemblies: check if a hole can be machined with the surrounding parts fitted (#44143)",
    "pr": "SC:44147",
    "wartet": "Korrektur bereit, wartet auf Maintainer",
@@ -4649,7 +4632,7 @@
     "Woche": {
      "prozent": 79,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 22:28"
+     "stand": "2026-12-31 22:58"
     }
    }
   },
