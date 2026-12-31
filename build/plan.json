@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 13:15",
+ "stand": "31.12.2026, 13:45",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -156,15 +156,6 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "STEP-Import und -Export: überall PMI statt GD&T",
-   "pr": "SC:44985",
-   "issue": "SC:36564",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "PMI und Zeichnungen",
    "text": "Drawings: say why a PMI tolerance does not fit the face picked, by the same rules as on the model (#36558)",
    "pr": "SC:44627",
    "issue": "SC:36566 SC:36558",
@@ -233,7 +224,7 @@
    "issue": "SC:36564",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 90
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -378,15 +369,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 90
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Kein Undo-Schritt ohne Änderung",
-   "pr": "SC:44887",
-   "issue": "SC:44885",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 94
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -727,6 +709,14 @@
    "text": "Vorrang · Regelliste je Norm und JIS als Auswahl",
    "pr": "SC:36548",
    "wartet": "44626, 44979",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Vorrang · STEP: gespeicherte Ansichten und Schnitte schreiben, gezeichnete PMI aus Dateien behalten",
+   "pr": "SC:36564",
+   "wartet": "nach 44985 und 44987",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -1284,14 +1274,6 @@
   },
   {
    "thema": "Inspect",
-   "text": "Show how to hold the current snap points while picking in Measure",
-   "pr": "SC:37739",
-   "wartet": "Offene PRs prüfen · SC:37752",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
    "text": "Calculate section properties from a custom frame profile sketch before building a member",
    "pr": "SC:37735",
    "wartet": "Offene PRs prüfen · SC:40282",
@@ -1359,14 +1341,6 @@
    "text": "Prüfmittelhistorie",
    "pr": "SC:42896",
    "wartet": "QIF-Grundlage und Freigabe für #36631 abwarten",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI-Hinweise für Ebenen und Bohrungen · Bilder ergänzen",
-   "pr": "SC:42075",
-   "wartet": "Freigegeben · Integration durch Maintainer, vorhandene Bilder prüfen",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -1550,7 +1524,7 @@
    "thema": "PMI und Zeichnungen",
    "text": "PMI: Guide tolerance choices from selected geometry and check the whole specification",
    "pr": "SC:36558",
-   "wartet": "Offene PRs prüfen · SC:42075, SC:44627, SC:44967",
+   "wartet": "Offene PRs prüfen · SC:44627, SC:44967",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1566,7 +1540,7 @@
    "thema": "PMI und Zeichnungen",
    "text": "PMI: Define datum targets, common datums and reusable ordered datum systems on the model",
    "pr": "SC:36551",
-   "wartet": "Offene PRs prüfen · SC:42913",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2796,14 +2770,6 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Motion: show which joint settings affect a run and which only travel with the exported assembly",
-   "pr": "SC:44183",
-   "wartet": "Offene PRs prüfen · SC:44287",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
    "text": "Assemblies: check if a hole can be machined in place with the surrounding parts fitted",
    "pr": "SC:44143",
    "wartet": "Offene PRs prüfen · SC:44147",
@@ -2956,6 +2922,14 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Edit Feature: OK without a change adds an undo step that takes nothing back",
+   "pr": "SC:44885",
+   "wartet": "Offene PRs prüfen · SC:44887",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Extrude: handles for the offset of the start, the wall thickness and the taper on both sides",
    "pr": "SC:41270",
    "wartet": "Offene PRs prüfen · SC:44047",
@@ -3102,7 +3076,7 @@
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Give every pick field a purpose, so the same purpose takes the same picks",
    "pr": "SC:39314",
-   "wartet": "Offene PRs prüfen · SC:40136, SC:40150, SC:40162, SC:40220",
+   "wartet": "Offene PRs prüfen · SC:40150, SC:40162, SC:40220, SC:40221",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3607,14 +3581,6 @@
    "text": "Joints: the origin at the slanted end of an imported cone can sit a few millimetres too low",
    "pr": "SC:39413",
    "wartet": "Offene PRs prüfen · SC:39742",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Fehler aus der Code-Prüfung",
-   "text": "URDF with options and SDF exports hold the window while they are written",
-   "pr": "SC:39406",
-   "wartet": "Offene PRs prüfen · SC:39744",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4515,7 +4481,7 @@
     "Woche": {
      "prozent": 68,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 13:13"
+     "stand": "2026-12-31 13:43"
     }
    }
   },
