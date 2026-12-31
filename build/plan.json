@@ -1,6 +1,15 @@
 {
- "stand": "31.12.2026, 15:46",
+ "stand": "31.12.2026, 16:16",
  "laeuft": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Rundung an der Kante eines kegeligen Tellers, letzte drei Punkte",
+   "pr": "SX:4087",
+   "issue": "SX:2399",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Schale eines Lofts ab Wand 1,5 abgelehnt",
@@ -27,6 +36,15 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 5
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Zapfenfuß über den Plattenrand neben einer zweiten Fase",
+   "pr": "SX:4086",
+   "issue": "SX:3981",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "scx, der neue Kernel",
@@ -290,6 +308,15 @@
    "prozent": 90
   },
   {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Export aus dem Browser: zwei Korrekturen",
+   "pr": "SC:45415",
+   "issue": "SC:45414",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 60
+  },
+  {
    "thema": "Späte Änderungen und Baugruppen",
    "text": "Assemblies: check if a hole can be machined with the surrounding parts fitted (#44143)",
    "pr": "SC:44147",
@@ -477,6 +504,15 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 93
+  },
+  {
+   "thema": "Übergreifend",
+   "text": "Recherche Render · Produktbilder bis Animation, Primärquellen, Fit-Gap und Issues. Nur Analyse, kein Code-Claim",
+   "pr": "SC:29681",
+   "issue": "",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
   }
  ],
  "warteschlange": [
@@ -786,14 +822,6 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "Vorrang · FreeCAD-Import: verborgene Skizzen bleiben verborgen",
-   "pr": "SC:45394",
-   "wartet": "nach Inspect, PMI und Toleranzrechnung",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "Vorrang · FreeCAD-Import: Historie je Körper statt alles oder nichts",
    "pr": "SC:45395",
    "wartet": "nach Inspect, PMI und Toleranzrechnung",
@@ -901,14 +929,6 @@
    "text": "Randrundungen mit der Naht direkt an der Kreuzung",
    "pr": "SX:3935",
    "wartet": "Freigabe im scx-Projekt",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Zapfenfuß breiter als die Platte neben zweiter Fase",
-   "pr": "SX:3981",
-   "wartet": "Entwurf 3984",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -1349,6 +1369,14 @@
    "text": "Schnitte und Vorschaubilder je Ansicht",
    "pr": "SC:36554",
    "wartet": "nach 38951 und 44987",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Chinesischer Text auf Zeichnungen mischt zwei Schriften",
+   "pr": "SC:45607",
+   "wartet": "vorherige Schritte",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -1938,14 +1966,6 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "FreeCAD: Wände eines Gebäudes kommen zwei- bis dreifach",
-   "pr": "SC:45427",
-   "wartet": "nach Inspect, PMI und Toleranzrechnung",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "FreeCAD: Nachbau der Historie beachtet Verborgenes nicht",
    "pr": "SC:45430",
    "wartet": "nach Inspect, PMI und Toleranzrechnung",
@@ -1978,19 +1998,19 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "FreeCAD: Kopien tragen interne Namen",
-   "pr": "SC:45433",
+   "text": "FreeCAD: Geschosse, Gruppen und Materialien gehen verloren",
+   "pr": "SC:45428",
    "wartet": "nach Inspect, PMI und Toleranzrechnung",
    "wer": "Claude",
    "wo": "Cloud"
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "FreeCAD: Geschosse, Gruppen und Materialien gehen verloren",
-   "pr": "SC:45428",
-   "wartet": "nach Inspect, PMI und Toleranzrechnung",
-   "wer": "Claude",
-   "wo": "Cloud"
+   "text": "FreeCAD import: linked copies are named \"fcstd:native:object#...\"",
+   "pr": "SC:45433",
+   "wartet": "Offene PRs prüfen · SC:45558",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -2002,9 +2022,9 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "Browser: Export… on the Bodies folder, on groups and on saved selections, and a mixed selection exported whole",
-   "pr": "SC:45414",
-   "wartet": "Offene PRs prüfen · SC:45415",
+   "text": "FreeCAD import: every wall of a building comes in two or three times, and hidden walls become visible",
+   "pr": "SC:45427",
+   "wartet": "Offene PRs prüfen · SC:45557",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2013,6 +2033,14 @@
    "text": "FreeCAD import: open a file the way FreeCAD shows it (overview)",
    "pr": "SC:45396",
    "wartet": "Teilaufgaben und Abschluss prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "FreeCAD import: sketches hidden in FreeCAD come in shown",
+   "pr": "SC:45394",
+   "wartet": "Offene PRs prüfen · SC:45559",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2826,19 +2854,19 @@
   },
   {
    "thema": "Kinematik und Gelenkgetriebe",
-   "text": "Helix und Offset Curve im verschobenen Bauteil bearbeiten",
-   "pr": "SC:45515",
-   "wartet": "Nach 44805",
-   "wer": "Claude",
-   "wo": "Cloud"
+   "text": "A linked curve on a second placement of a part: the assembly can't be pasted into another design, and the timeline misses the part",
+   "pr": "SC:45516",
+   "wartet": "Offene PRs prüfen · SC:45560",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Kinematik und Gelenkgetriebe",
-   "text": "Kurve auf der zweiten Lage eines Teils: Einfügen und Zeitachse",
-   "pr": "SC:45516",
-   "wartet": "Nach 44805",
-   "wer": "Claude",
-   "wo": "Cloud"
+   "text": "Edit Helix and Edit Offset Curve lose the picked face in a component that has been moved",
+   "pr": "SC:45515",
+   "wartet": "Offene PRs prüfen · SC:45551",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Kinematik und Gelenkgetriebe",
@@ -4449,7 +4477,7 @@
     "Woche": {
      "prozent": 70,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 15:43"
+     "stand": "2026-12-31 16:14"
     }
    }
   },
@@ -4457,9 +4485,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 83,
+     "prozent": 84,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-31 14:16"
+     "stand": "2026-12-31 16:01"
     }
    },
    "anbieter": "OpenAI"
