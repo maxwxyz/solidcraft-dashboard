@@ -18,9 +18,6 @@ ort = lambda z: datetime.datetime.fromisoformat(z.replace("Z", "+00:00")).astime
 heute = datetime.datetime.now().astimezone().date(); T = [heute - datetime.timedelta(days=i) for i in range(13, -1, -1)]
 n = collections.Counter(ort(g[0]).date() for g in G); h = max([n[t] for t in T] + [1])
 balken = "".join(f'<div class="zl-t" title="{t:%d.%m.}: {n[t]} gelandet"><b>{n[t] or ""}</b><i style="height:{round(84 * n[t] / h)}px"></i><span>{t:%d.%m.}</span></div>' for t in T)
-liste = "".join(f'<li><span class="sb-mut">{ort(z):%d.%m. %H:%M}</span> <a href="https://github.com/{r}/pull/{k}" target="_blank" rel="noopener">{r.split("/")[1]} {k}</a> {html.escape(t)}</li>' for z, r, k, t in G[:12])
-zuletzt = f'''<style>.zl{{display:grid;grid-template-columns:minmax(280px,2fr) 3fr;gap:var(--cds-gap-md)}}@media(max-width:900px){{.zl{{grid-template-columns:1fr}}}}.zl-b{{display:flex;align-items:flex-end;gap:4px;margin-top:var(--cds-gap-sm)}}.zl-t{{flex:1;text-align:center;font-size:11px;min-width:0}}.zl-t b{{display:block;font-weight:600}}.zl-t i{{display:block;background:var(--sb-hue);border-radius:4px 4px 0 0}}.zl-t span{{display:block;color:var(--color-fg-muted);border-top:1px solid var(--color-border-line);padding-top:3px;white-space:nowrap}}.zl-t:nth-child(even) span{{color:transparent}}.zl ul{{margin:0;padding:0;list-style:none;display:grid;gap:5px}}</style>
-  <section><h2 id="zuletzt">Zuletzt gelandet</h2><div class="zl"><div class="sb-card"><p class="sb-mut">PRs je Tag, letzte 14 Tage, zusammen {sum(n[t] for t in T)}</p><div class="zl-b">{balken}</div></div><div class="sb-card"><ul>{liste}</ul></div></div></section>'''
 K = {"SC": ("tangency-labs/solidcraft", ""), "SX": ("tangency-labs/scx", "scx "), "FC": ("tangency-labs/fieldcraft", "FieldCraft "), "CA": ("NeoTech/Camcraft", "Camcraft "), "PC": ("tangency-labs/pcbcraft", "PCBcraft "), "CM": ("cadmpeg/cadmpeg", "cadmpeg ")}
 E = {r["id"]: r for r in daten["eintraege"]}; e = html.escape
 def ln(s):
@@ -28,6 +25,13 @@ def ln(s):
     return ", ".join(B[:4]) + (f' <details><summary>und {len(B) - 4} weitere</summary>{", ".join(B[4:])}</details>' if len(B) > 4 else "")
 tab = lambda kopf, zeilen: '<div class="sb-card sb-scroll"><table><thead><tr>' + "".join(f"<th>{k}</th>" for k in kopf) + "</tr></thead><tbody>" + "".join("<tr>" + "".join(z) + "</tr>" for z in zeilen) + "</tbody></table></div>"
 td = lambda x, c="": f'<td class="{c}">{x}</td>'
+PL = {r["id"]: r for r in daten["prliste"]}; KURZ = {v[0]: k for k, v in K.items()}
+def zeile(z, r, k, t):
+    p = PL.get(f"{KURZ.get(r)}:{k}", {})
+    return [td(f"{ort(z):%d.%m.%Y %H:%M}", "sb-nw"), td(e(r.split("/")[1]), "sb-nw"), td(f'<a href="https://github.com/{r}/pull/{k}" target="_blank" rel="noopener">{k}</a>', "sb-nw"), td(e(t), "sb-w"), td(e(p.get("thema", ""))), td(ln(" ".join(filter(None, (p.get("loest"), p.get("teil"))))), "sb-refs")]
+zuletzt = f'''<style>.zl-b{{display:flex;align-items:flex-end;gap:4px;margin-top:var(--cds-gap-sm)}}.zl-t{{flex:1;text-align:center;font-size:11px;min-width:0}}.zl-t b{{display:block;font-weight:600}}.zl-t i{{display:block;background:var(--sb-hue);border-radius:4px 4px 0 0}}.zl-t span{{display:block;color:var(--color-fg-muted);border-top:1px solid var(--color-border-line);padding-top:3px;white-space:nowrap}}.zl-t:nth-child(even) span{{color:transparent}}#landed .sb-scroll{{max-height:520px;overflow:auto}}#landed tr[hidden]{{display:none}}</style>
+  <section id="landed"><h2 id="zuletzt">Zuletzt gelandet</h2><div class="sb-card"><p class="sb-mut">PRs je Tag, letzte 14 Tage, zusammen {sum(n[t] for t in T)}</p><div class="zl-b">{balken}</div></div>
+  <p><label>Suche <input type="search" id="landed-find" placeholder="Titel, Nummer, Thema oder Datum"></label> <output id="landed-total" aria-live="polite">{len(G)} PRs</output></p>{tab(["Gelandet", "Repo", "PR", "Titel", "Thema", "Issues"], [zeile(*g) for g in G])}</section>'''
 if os.path.exists("plan.json"):
     P = json.load(open("plan.json")); O = collections.Counter(x["wer"] for x in P["laeuft"])
     def kont():
@@ -63,7 +67,17 @@ s = s.replace("</body>", r'''<script id="refresh-plan">
     }
     document.getElementById("queue-total").textContent = count + " von " + rows.length + " Aufgaben";
   }
+  function filterLanded(query) {
+    const rows = document.querySelectorAll("#landed tbody tr"), wanted = query.trim().toLowerCase().replace(/^#/, "");
+    let count = 0;
+    for (const row of rows) {
+      row.hidden = !Array.from(row.cells, cell => cell.textContent).join(" ").toLowerCase().includes(wanted);
+      if (!row.hidden) count++;
+    }
+    document.getElementById("landed-total").textContent = wanted ? count + " von " + rows.length + " PRs" : rows.length + " PRs";
+  }
   document.addEventListener("input", e => {
+    if (e.target.id === "landed-find") filterLanded(e.target.value);
     if (e.target.id === "queue-find") filterQueue(e.target.value);
   });
   if (location.protocol !== "https:" || !document.getElementById("laeuft")) return;
