@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 18:02",
+ "stand": "31.12.2026, 18:18",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -44,7 +44,7 @@
    "issue": "SX:3975",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 97
+   "prozent": 98
   },
   {
    "thema": "scx, der neue Kernel",
@@ -255,15 +255,6 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "Platine einfügen: Rolle jeder Gerber-Datei wählen",
-   "pr": "SC:44775",
-   "issue": "SC:44733",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 98
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "STEP export: write each PMI annotation as data and as a drawing linked to it (#36564)",
    "pr": "SC:44985",
    "issue": "SC:36564",
@@ -413,7 +404,7 @@
    "issue": "SC:45374",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 80
+   "prozent": 90
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -422,7 +413,7 @@
    "issue": "SC:45375",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 65
+   "prozent": 95
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -431,7 +422,7 @@
    "issue": "SC:45376",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 80
+   "prozent": 90
   },
   {
    "thema": "Engineering Review und Maschinenelemente",
@@ -497,13 +488,13 @@
    "prozent": 10
   },
   {
-   "thema": "Skizze",
-   "text": "Skizze: Auto Constrain mit Vorschau und Grenzen",
-   "pr": "SC:44776",
-   "issue": "SC:44725",
-   "wer": "Codex",
+   "thema": "Render",
+   "text": "Oberfläche für alle Flächen eines früheren Features setzen",
+   "pr": "SC:45738",
+   "issue": "SC:45714",
+   "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 97
+   "prozent": 10
   }
  ],
  "warteschlange": [
@@ -749,9 +740,33 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
+   "text": "Vorrang · STEP als XML schreiben: .stpx, .stpxZ und .stpA",
+   "pr": "SC:37706",
+   "wartet": "nach 44957",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Vorrang · STEP-Import: Größen und davon abhängige Toleranzen übernehmen",
+   "pr": "SC:36561",
+   "wartet": "Nach den offenen Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
    "text": "Vorrang · STEP: gespeicherte Ansichten und Schnitte schreiben, gezeichnete PMI aus Dateien behalten",
    "pr": "SC:36564",
    "wartet": "nach 44985 und 44987",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Vorrang · STEP-Export: AP214 als Option",
+   "pr": "SC:29554",
+   "wartet": "nach den Entwürfen",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -791,22 +806,6 @@
    "thema": "Publications und benannte Schnittstellen",
    "text": "Vorrang · Insert Derived: ausgewählte Geometrie verknüpft übernehmen",
    "pr": "SC:44409",
-   "wartet": "nach Inspect, PMI und Toleranzrechnung",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Vorrang · FreeCAD-Import: Datei mit farbigen losen Kanten wird abgelehnt",
-   "pr": "SC:45393",
-   "wartet": "nach Inspect, PMI und Toleranzrechnung",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Vorrang · FreeCAD-Import: leere Farbliste kostet alle Farben und Sichtbarkeiten",
-   "pr": "SC:45392",
    "wartet": "nach Inspect, PMI und Toleranzrechnung",
    "wer": "Claude",
    "wo": "Cloud"
@@ -1130,6 +1129,22 @@
    "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Properties: highlight the principal axis that belongs to a moment of inertia",
+   "pr": "SC:45711",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Properties: copy one coordinate or size without dragging the window",
+   "pr": "SC:45709",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Inspect",
@@ -1853,14 +1868,6 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "Eigenständige STEP-XML-Datei",
-   "pr": "SC:37706",
-   "wartet": "Profil und Umfang für #42355 offen · vorhandene Frage abwarten",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "JT-Baugruppen lesen",
    "pr": "SC:36648",
    "wartet": "Lizenz, Abhängigkeit und Plugin-Entscheidung angefragt",
@@ -1933,14 +1940,6 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP-Import meldet eine verlorene Bedingung an „all around“",
-   "pr": "SC:36561",
-   "wartet": "Nach den offenen Entwürfen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "Meldung bei beschädigter STEP-Datei auch bei offenem Dialog",
    "pr": "SC:39295",
    "wartet": "nach den Entwürfen",
@@ -2005,6 +2004,14 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
+   "text": "Bildpaar prüfen und ergänzen · Insert PCB: choose the role of each Gerber file before import",
+   "pr": "SC:44775",
+   "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
    "text": "FreeCAD import: linked copies are named \"fcstd:native:object#...\"",
    "pr": "SC:45433",
    "wartet": "Offene PRs prüfen · SC:45558",
@@ -2053,6 +2060,22 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
+   "text": "FreeCAD import: a file whose loose edges have a line colour is refused as \"model is invalid\"",
+   "pr": "SC:45393",
+   "wartet": "Offene PRs prüfen · SC:45410",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "FreeCAD import: one empty colour list loses every colour in the file and shows all hidden objects",
+   "pr": "SC:45392",
+   "wartet": "Offene PRs prüfen · SC:45519",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
    "text": "FreeCAD import can put holes in the wrong place without saying so",
    "pr": "SC:44767",
    "wartet": "Offene PRs prüfen · SC:44769",
@@ -2064,6 +2087,14 @@
    "text": "FreeCAD import with the cadmpeg reader loses all colours without a warning",
    "pr": "SC:44766",
    "wartet": "Offene PRs prüfen · SC:44768",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Insert PCB: review Gerber layer assignments and correct unrecognized files before import",
+   "pr": "SC:44733",
+   "wartet": "Offene PRs prüfen · SC:44775",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3717,6 +3748,14 @@
   },
   {
    "thema": "Skizze",
+   "text": "Bildpaar prüfen und ergänzen · Sketch: preview Auto Constrain with distance and angle limits",
+   "pr": "SC:44776",
+   "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Skizze",
    "text": "Sketch: a dimension to the far side of an arc is refused when the arc's centre lies on or behind the line",
    "pr": "SC:45442",
    "wartet": "Offene PRs prüfen · SC:45465",
@@ -3744,6 +3783,14 @@
    "text": "Sketch: a circular pattern of four tangent slots loses the last rotation of the seed",
    "pr": "SC:44754",
    "wartet": "Offene PRs prüfen · SC:44831",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Skizze",
+   "text": "Sketch: choose Auto Constrain tolerances and preview which constraints will be added",
+   "pr": "SC:44725",
+   "wartet": "Offene PRs prüfen · SC:44776",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4652,7 +4699,7 @@
     "Woche": {
      "prozent": 71,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 17:43"
+     "stand": "2026-12-31 18:14"
     }
    }
   },
