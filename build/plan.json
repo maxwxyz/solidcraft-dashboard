@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 04:16",
+ "stand": "31.12.2026, 04:45",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -8,7 +8,7 @@
    "issue": "SX:2724",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 97
   },
   {
    "thema": "scx, der neue Kernel",
@@ -17,7 +17,7 @@
    "issue": "SX:3416",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 95
   },
   {
    "thema": "scx, der neue Kernel",
@@ -36,15 +36,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Schale an einem schrägen, gerundeten und gefasten Ende",
-   "pr": "SX:3643",
-   "issue": "SX:3630",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 95
   },
   {
    "thema": "scx, der neue Kernel",
@@ -299,15 +290,6 @@
    "prozent": 60
   },
   {
-   "thema": "3D-Kurven und Flächen",
-   "text": "Dünne Extrusion bleibt auf ihrem Profil",
-   "pr": "SC:44881",
-   "issue": "SC:44879",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
    "thema": "Rippen, Rundungen und Formteile",
    "text": "Rib und Web folgen Modellkanten",
    "pr": "SC:44404",
@@ -522,15 +504,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 60
-  },
-  {
-   "thema": "Skizze",
-   "text": "3D-Skizze: kürzester Abstand als treibendes Maß",
-   "pr": "SC:44747",
-   "issue": "SC:44708",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
   },
   {
    "thema": "Skizze",
@@ -790,6 +763,14 @@
    "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "A shell of a leaning, rounded and chamfered end is refused where a part of the chamfer has no room inside",
+   "pr": "SX:3630",
+   "wartet": "Offene PRs prüfen · SX:3643",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "scx, der neue Kernel",
@@ -2225,9 +2206,25 @@
   },
   {
    "thema": "3D-Kurven und Flächen",
+   "text": "Thin Extrude along a profile's outline moves to another profile when an earlier one is deleted",
+   "pr": "SC:44879",
+   "wartet": "Offene PRs prüfen · SC:44881",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
    "text": "Sketch: a distance at its shortest leaves the point up to 1e-4 mm off",
    "pr": "SC:44849",
    "wartet": "Offene PRs prüfen · SC:44886",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
+   "text": "3D sketch: a 20 mm distance is refused as redundant even though the point can still move",
+   "pr": "SC:44708",
+   "wartet": "Offene PRs prüfen · SC:44747",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2300,6 +2297,14 @@
    "text": "Project To Surface with whole sketches, profiles, edges or faces and multiple target faces",
    "pr": "SC:36473",
    "wartet": "Offene PRs prüfen · SC:36475",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
+   "text": "3D sketch: a distance at its smallest possible value can drive the sketch",
+   "pr": "SC:44747",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4400,7 +4405,7 @@
     "Woche": {
      "prozent": 61,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 04:14"
+     "stand": "2026-12-31 04:43"
     }
    }
   },
