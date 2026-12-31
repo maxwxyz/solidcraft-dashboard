@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 20:40",
+ "stand": "31.12.2026, 20:46",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -17,7 +17,7 @@
    "issue": "SX:3728",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -134,7 +134,7 @@
    "issue": "SC:36553",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 60
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -143,7 +143,7 @@
    "issue": "SC:36625",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 10
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -197,7 +197,7 @@
    "issue": "SC:36509",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 10
   },
   {
    "thema": "Reverse Engineering",
@@ -206,7 +206,7 @@
    "issue": "SC:37827",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 60
   },
   {
    "thema": "Reverse Engineering",
@@ -215,7 +215,7 @@
    "issue": "SC:37829",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 10
   },
   {
    "thema": "Reverse Engineering",
@@ -224,7 +224,7 @@
    "issue": "SC:39294",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 10
   },
   {
    "thema": "Reverse Engineering",
@@ -233,7 +233,7 @@
    "issue": "SC:39298",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 10
   },
   {
    "thema": "Transform, Move und Align",
@@ -247,7 +247,7 @@
   {
    "thema": "Transform, Move und Align",
    "text": "Move/Copy · Move from pivot übernimmt Position und Drehung des Ziels",
-   "pr": "SC:45832",
+   "pr": "SC:45831",
    "issue": "SC:45829",
    "wer": "Claude",
    "wo": "Cloud",
@@ -256,7 +256,7 @@
   {
    "thema": "Transform, Move und Align",
    "text": "Align · U-Kante und Pfeile gehen in der Vorschau mit dem Teil mit",
-   "pr": "SC:45831",
+   "pr": "SC:45832",
    "issue": "SC:45830",
    "wer": "Claude",
    "wo": "Cloud",
@@ -4666,9 +4666,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 74,
+     "prozent": 75,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 20:16"
+     "stand": "2026-12-31 20:44"
     }
    }
   },
