@@ -6,7 +6,7 @@ def r(s):
         a,_,b=p.partition('-'); o|=set(range(int(a),int(b or a)+1))
     return o
 T=collections.OrderedDict([
-('scx','scx, der neue Kernel'),('insp','Inspect'),('pmi','PMI und Zeichnungen'),('tol','Toleranzrechnung'),('step','STEP AP242 und Austausch'),('gsd','3D-Kurven und Flächen'),('konst','Konstruktionsgeometrie und Schwerpunkt'),('mod','Rippen, Rundungen und Formteile'),('late','Späte Änderungen und Baugruppen'),('kin','Kinematik und Gelenkgetriebe'),('pub','Publications und benannte Schnittstellen'),('ds','UI: Design System, Eingabefelder und Ziehgriffe'),('eng','Engineering Review und Maschinenelemente'),('norm','Standards'),('re','Reverse Engineering'),('move','Transform, Move und Align'),('sign','Richtige Zeichen'),('view','Ansicht, Navigation und Farben'),('skiz','Skizze'),('qual','Fehler aus der Code-Prüfung'),('fc','Fieldcraft · CAE und CAx'),('ca','Camcraft · CAM'),('pc','PCBcraft · Elektronik')])
+('scx','scx, der neue Kernel'),('insp','Inspect'),('pmi','PMI und Zeichnungen'),('tol','Toleranzrechnung'),('step','STEP AP242 und Austausch'),('gsd','3D-Kurven und Flächen'),('konst','Konstruktionsgeometrie und Schwerpunkt'),('mod','Rippen, Rundungen und Formteile'),('late','Späte Änderungen und Baugruppen'),('kin','Kinematik und Gelenkgetriebe'),('pub','Publications und benannte Schnittstellen'),('ds','UI: Design System, Eingabefelder und Ziehgriffe'),('eng','Engineering Review und Maschinenelemente'),('norm','Standards'),('re','Reverse Engineering'),('move','Transform, Move und Align'),('sign','Richtige Zeichen'),('view','Ansicht, Navigation und Farben'),('render','Render'),('skiz','Skizze'),('qual','Fehler aus der Code-Prüfung'),('fc','Fieldcraft · CAE und CAx'),('ca','Camcraft · CAM'),('pc','PCBcraft · Elektronik')])
 SC='tangency-labs/solidcraft'; SX='tangency-labs/scx'; FC='tangency-labs/fieldcraft'; CM='cadmpeg/cadmpeg'
 CA='NeoTech/Camcraft'; PC='tangency-labs/pcbcraft'
 ANALYSE={FC:'fc',CA:'ca',PC:'pc'}
@@ -19,12 +19,12 @@ IM={SC:{
  'insp':r('45318,45085,45043,45016,45010,44982,44972,44973,44920,44921,44841,44835,44809,44803,44748,44735,44734,44722,44717,33461,14555,42209,5912,10998,14145,36183,36614,36653,41997,41441,41443,41444,36392,36508,36510,36652,37678,37679,37691,37701,37717-37720,37731,37732,37734,37735,37739,37750,39276-39278,39280-39291,39150,39158,38920,40153,40154,40207,40895,40896,40930,44065'),
 'move':r('41665,36162,41464,41465,37728,37736-37738,39475,39481,40872'),
 're':r('45390,44724,36509,37754-37756,37825-37831,37833-37836,39293,39294,39296,39298'),
-'ds':r('45505,45374-45376,44977,44949,44905,44885,34966,33802,26605,41423,39149,39151,39153-39157,39159,39161,39314-39321,40242,40243,40625,36466,38913,41195,41259-41270,41358,41397,41421,41422,41428'),
+'ds':r('45505,45374-45376,44977,44949,44905,44885,34966,33802,26605,41423,39149,39151,39153-39156,39159,39161,39314-39321,40242,40243,40625,36466,38913,41195,41259-41270,41358,41397,41421,41422,41428'),
 'gsd':r('45142,44849,45220,44879,44880,44727,44708,35415,34997,36473,36768,39396,40197-40206,40208,44226,44263,44508'),
 'konst':r('41452,36615,36618-36623'),
 'mod':r('45143,45094,45002,44750,44749,44719,44720,41582,41634,36397,36419,36462,36490-36498,36512,36517,36518,36557,36666-36672,37693-37696,37699,37700,39109,39381,44490'),
 'view':r('45421,41450,36351,36375,36401,36854,36863,36879,37692,37715,37843-37846,37912,37935,38903-38905,40301,40987'),
-'kin':r('45268,45515,45516,44939,44942'),'pub':r('44937,45437'),'skiz':r('45442,45065,44754-44756,44725,44694,41399,41400'),'sign':r('36515,40330-40335'),'late':r('45338,45284,45064,45042,45000,44999,44983,44971,44791,44731,44730,44726,44723,43281,43290,41583,39267-39272,36919,37710,44138,44140,44141,44143,44183,44185,44231,44337'),
+'render':r('45621-45625,45633,39157,45060,45218,33454,20306,20307,3151,25789,30301,29428,5763,620,29681'),'kin':r('45268,45515,45516,44939,44942'),'pub':r('44937,45437'),'skiz':r('45442,45065,44754-44756,44725,44694,41399,41400'),'sign':r('36515,40330-40335'),'late':r('45338,45284,45064,45042,45000,44999,44983,44971,44791,44731,44730,44726,44723,43281,43290,41583,39267-39272,36919,37710,44138,44140,44141,44143,44183,44185,44231,44337'),
 'eng':r('41981,36650,36651,36655-36657,36659,36661-36663'),
 'qual':r('39367-39377,39383-39395,39397-39406,39409-39416,40535')},
 SX:{'scx':r('3841,3982,3981,3475,2383,2385-2387,2391-2392,2374-2376,1987,969,971,995-996,1004-1005,1021-1025,1034,1036-1038,929,931-933,935-941,175,506,788,798,805,825,845,876,889,35,287,417-436,521-526,560-562,610,635-658,669,694,698,700-705,718,721,722,738-744,753,762')},
@@ -43,7 +43,7 @@ PM={SC:{
 'view':r('42090,36352,36373,36379,36402,36893,36894,37711,37875,37910,37936,38907,40395,36892,37913'),
 'late':r('41585,43302,43305-43307'),'sign':r('36516,40339-40342,40366,45453-45455'),'qual':r('40537')},
 SX:{},FC:{'fc':r('1793-1799')},CM:{}}
-ROOT={'norm':[(SC,40773)],'scx':[(SX,436),(SX,526),(SX,635),(SX,704)],'step':[(SC,13736),(SC,45396)],'pmi':[(SC,18275)],'tol':[(SC,36583)],'insp':[(SC,39276)],'move':[],'re':[(SC,37825)],'ds':[(SC,39161),(SC,39314),(SC,41259)],'gsd':[(SC,40208)],'sign':[(SC,40330)],'late':[(SC,39267)],'eng':[(SC,36614)],'fc':[(FC,1792)]}
+ROOT={'render':[(SC,29681)],'norm':[(SC,40773)],'scx':[(SX,436),(SX,526),(SX,635),(SX,704)],'step':[(SC,13736),(SC,45396)],'pmi':[(SC,18275)],'tol':[(SC,36583)],'insp':[(SC,39276)],'move':[],'re':[(SC,37825)],'ds':[(SC,39161),(SC,39314),(SC,41259)],'gsd':[(SC,40208)],'sign':[(SC,40330)],'late':[(SC,39267)],'eng':[(SC,36614)],'fc':[(FC,1792)]}
 SAMMEL={key for group in ROOT.values() for key in group}
 def topic(M,repo,n,d=None):
     if repo in ANALYSE: return ANALYSE[repo]
