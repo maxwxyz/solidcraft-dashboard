@@ -1,15 +1,6 @@
 {
- "stand": "31.12.2026, 04:45",
+ "stand": "31.12.2026, 05:16",
  "laeuft": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Fase am Lochrand neben einer Rundung, seltene falsche Größe",
-   "pr": "SX:3156",
-   "issue": "SX:2724",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 97
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Lochrand neben verrundeter Kante, abgelehnter Größenbereich",
@@ -30,6 +21,15 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Zwei sich kreuzende Randrundungen neben einer Naht",
+   "pr": "",
+   "issue": "SX:3604",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Fasen an Bohrung und Loch: passende Größe statt 0",
    "pr": "SX:3641",
    "issue": "SX:3605",
@@ -45,6 +45,15 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 90
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Verlorene Maße beim Versetzen einer PMI-Ebene erhalten",
+   "pr": "SC:44987",
+   "issue": "SC:36554",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 60
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -80,7 +89,7 @@
    "issue": "SC:36554",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 60
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -260,7 +269,7 @@
    "issue": "SC:40205",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 92
   },
   {
    "thema": "3D-Kurven und Flächen",
@@ -423,15 +432,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 60
-  },
-  {
-   "thema": "Publications und benannte Schnittstellen",
-   "text": "Benannter Bezug durch eine Unterbaugruppe, geprüft beim Teiletausch",
-   "pr": "SC:45075",
-   "issue": "SC:44937",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -734,14 +734,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Zwei Rundungen neben der Bohrungsnaht werden abgelehnt",
-   "pr": "SX:3604",
-   "wartet": "Nach 649",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Rundung neben einer früheren Rundung, Ende an der Deckfläche",
    "pr": "SX:3696",
    "wartet": "3156",
@@ -955,14 +947,6 @@
    "wartet": "Maß- und Bezugssystem aus #36550 und #36551",
    "wer": "offen",
    "wo": "offen"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Schnitte und Vorschaubilder je Ansicht",
-   "pr": "SC:36554",
-   "wartet": "nach 38951 und 44987",
-   "wer": "Claude",
-   "wo": "Cloud"
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -2301,14 +2285,6 @@
    "wo": "offen"
   },
   {
-   "thema": "3D-Kurven und Flächen",
-   "text": "3D sketch: a distance at its smallest possible value can drive the sketch",
-   "pr": "SC:44747",
-   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
    "text": "Construction geometry at the centre of mass and along principal inertia axes",
    "pr": "SC:36623",
@@ -2566,11 +2542,11 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Feature zeigt nach neuem Parameterfehler den alten Grund",
+   "text": "Parameters: a feature keeps showing the old reason when its parameter fails again for another one",
    "pr": "SC:45284",
-   "wartet": "vorherige Schritte",
-   "wer": "Claude",
-   "wo": "Cloud"
+   "wartet": "Offene PRs prüfen · SC:45300",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -2731,6 +2707,14 @@
    "wartet": "vorherige Schritte",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Publications und benannte Schnittstellen",
+   "text": "Assemblies: pass a named reference through a subassembly and check it when a part is replaced",
+   "pr": "SC:44937",
+   "wartet": "Offene PRs prüfen · SC:45075",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -4403,9 +4387,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 61,
+     "prozent": 62,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 04:43"
+     "stand": "2026-12-31 05:13"
     }
    }
   },
