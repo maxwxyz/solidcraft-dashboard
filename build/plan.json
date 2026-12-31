@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 23:00",
+ "stand": "31.12.2026, 23:31",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -36,15 +36,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 60
-  },
-  {
-   "thema": "Inspect",
-   "text": "Stückliste: Korrektur ist drin, es fehlen nur noch die Bilder",
-   "pr": "SC:44801",
-   "issue": "SC:44726",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 95
   },
   {
    "thema": "Inspect",
@@ -237,12 +228,12 @@
   },
   {
    "thema": "Render",
-   "text": "Kennfarben: freie Farbe, mehrere Features und Körper, Unmarkiertes behält seine Oberfläche",
+   "text": "Kennfarben: Flächen behalten ihre Farbe (fertig), jetzt freie Farbe, Mehrfachauswahl und Rechtsklick",
    "pr": "SC:45759",
    "issue": "SC:45740",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 60
   },
   {
    "thema": "Skizze",
@@ -2649,6 +2640,14 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
+   "text": "Stückliste: zur gewählten Zeile scrollen",
+   "pr": "SC:44726",
+   "wartet": "nach 44801",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
    "text": "Vorher-/Nachher-Bilder ergänzen · Parameters: compare trial values before changing the design",
    "pr": "SC:44811",
    "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
@@ -4632,7 +4631,7 @@
     "Woche": {
      "prozent": 79,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 22:58"
+     "stand": "2026-12-31 23:28"
     }
    }
   },
