@@ -1,15 +1,6 @@
 {
- "stand": "31.12.2026, 13:55",
+ "stand": "31.12.2026, 14:17",
  "laeuft": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Lochrand neben verrundeter Kante, abgelehnter Größenbereich",
-   "pr": "SX:3711",
-   "issue": "SX:3416",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 95
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Fase am Stangenrand unter einem Zapfen auf Spline-Körpern",
@@ -36,15 +27,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 90
-  },
-  {
-   "thema": "Inspect",
-   "text": "Measure: keep measurements with the design and update them when it changes",
-   "pr": "",
-   "issue": "SC:39287",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 94
   },
   {
    "thema": "Inspect",
@@ -354,6 +336,15 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Auswahlfelder: gleicher Zweck, gleiche Auswahl, letzter Teil",
+   "pr": "SC:45505",
+   "issue": "SC:39314",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Review-Hinweise vorbereiten, Push erst auf Bitte",
    "pr": "SC:44046",
    "issue": "SC:41267",
@@ -440,7 +431,7 @@
    "issue": "SC:36919",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 80
   },
   {
    "thema": "Richtige Zeichen",
@@ -690,9 +681,25 @@
   },
   {
    "thema": "PMI und Zeichnungen",
+   "text": "Vorrang · PMI: Rest der Prüfungen und Hinweise zu Maßen und Bezügen",
+   "pr": "SC:36558",
+   "wartet": "Nach 44967",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Vorrang · PMI: Rest der Bezugssysteme mit Bezugsstellen",
+   "pr": "SC:36551",
+   "wartet": "Nach den Inspect-Issues",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
    "text": "Vorrang · PMI: Bezüge und Toleranzen aus der Funktion vorschlagen",
    "pr": "SC:36625",
-   "wartet": "Nach 42075 und 44967",
+   "wartet": "Nach 44967",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -797,6 +804,14 @@
    "text": "Drei weitere Fälle aus 704",
    "pr": "SX:704",
    "wartet": "Beginnt nach #3439",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Zu große Rundung neben einer Schräge schnell ablehnen",
+   "pr": "SX:4037",
+   "wartet": "Nach 3711",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -997,6 +1012,14 @@
    "text": "A shell of a leaning, rounded and chamfered end is refused where a part of the chamfer has no room inside",
    "pr": "SX:3439",
    "wartet": "Offene PRs prüfen · SX:3449",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "A hole's rim beside a rounded edge cannot be blended in a range of sizes",
+   "pr": "SX:3416",
+   "wartet": "Offene PRs prüfen · SX:3711",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1250,6 +1273,14 @@
   },
   {
    "thema": "Inspect",
+   "text": "Measure: keep measurements with the design and update them when it changes",
+   "pr": "SC:39287",
+   "wartet": "Offene PRs prüfen · SC:44828",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
    "text": "Check Contact on the Inspect tab shows no result, even when parts collide",
    "pr": "SC:39280",
    "wartet": "Offene PRs prüfen · SC:39300",
@@ -1325,14 +1356,6 @@
    "text": "Section Analysis: choose which bodies each plane cuts and keep that choice in saved sections",
    "pr": "SC:36392",
    "wartet": "Offene PRs prüfen · SC:36393",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Measure: keep readings visible on the model after closing Measure (#39287)",
-   "pr": "SC:44828",
-   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1522,25 +1545,9 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "PMI: Guide tolerance choices from selected geometry and check the whole specification",
-   "pr": "SC:36558",
-   "wartet": "Offene PRs prüfen · SC:44627, SC:44967",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
    "text": "PMI: Preview and repair broken 3D annotation references without recreating dimensions",
    "pr": "SC:36556",
    "wartet": "Offene PRs prüfen · SC:40677",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI: Define datum targets, common datums and reusable ordered datum systems on the model",
-   "pr": "SC:36551",
-   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3074,14 +3081,6 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Give every pick field a purpose, so the same purpose takes the same picks",
-   "pr": "SC:39314",
-   "wartet": "Offene PRs prüfen · SC:40150, SC:40162, SC:40220, SC:40221",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Interface review of 0.71.0: findings on consistency, contrast, readability and flow",
    "pr": "SC:39161",
    "wartet": "Teilaufgaben und Abschluss prüfen",
@@ -4479,9 +4478,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 68,
+     "prozent": 69,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 13:43"
+     "stand": "2026-12-31 14:14"
     }
    }
   },
@@ -4489,9 +4488,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 82,
+     "prozent": 83,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-31 12:53"
+     "stand": "2026-12-31 14:16"
     }
    },
    "anbieter": "OpenAI"
