@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 07:46",
+ "stand": "31.12.2026, 08:22",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -47,78 +47,6 @@
    "prozent": 90
   },
   {
-   "thema": "PMI und Zeichnungen",
-   "text": "Verlorene Maße beim Versetzen einer PMI-Ebene erhalten",
-   "pr": "SC:44987",
-   "issue": "SC:36554",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Drawings: say why a PMI tolerance does not fit the face picked, by the same rules as on the model (#36558)",
-   "pr": "SC:44627",
-   "issue": "SC:36566 SC:36558",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Annotate: selecting a tolerance frame, datum or dimension lights its faces, and a face lights its PMI",
-   "pr": "SC:44984",
-   "issue": "SC:44980",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Arrange Annotations: PMI on the model that doesn't overlap (#44981)",
-   "pr": "SC:44986",
-   "issue": "SC:44981 SC:18275",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI: choose item by item which named views show a dimension, frame or datum (#36554)",
-   "pr": "SC:44987",
-   "issue": "SC:36554",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP-Pakete: Hauptprodukt wählen und Verweise über Anker",
-   "pr": "SC:44957",
-   "issue": "SC:36646",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Platine einfügen: Rolle jeder Gerber-Datei wählen",
-   "pr": "SC:44775",
-   "issue": "SC:44733",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 93
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP export: write each PMI annotation as data and as a drawing linked to it (#36564)",
-   "pr": "SC:44985",
-   "issue": "SC:36564",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
    "thema": "Inspect",
    "text": "Codex: Klicks und Legende der Analysekarte, wartet auf Test am Intel-Mac",
    "pr": "SC:44834",
@@ -135,6 +63,15 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 87
+  },
+  {
+   "thema": "Inspect",
+   "text": "Kurve mit fester Entformschräge · Hinweise beheben",
+   "pr": "SC:44805",
+   "issue": "SC:40205",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 60
   },
   {
    "thema": "Inspect",
@@ -236,6 +173,60 @@
    "prozent": 10
   },
   {
+   "thema": "PMI und Zeichnungen",
+   "text": "Verlorene Maße beim Versetzen einer PMI-Ebene erhalten",
+   "pr": "SC:44987",
+   "issue": "SC:36554",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 60
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "STEP-Import und -Export: überall PMI statt GD&T",
+   "pr": "SC:44985",
+   "issue": "SC:36564",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 60
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Drawings: say why a PMI tolerance does not fit the face picked, by the same rules as on the model (#36558)",
+   "pr": "SC:44627",
+   "issue": "SC:36566 SC:36558",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 90
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Annotate: selecting a tolerance frame, datum or dimension lights its faces, and a face lights its PMI",
+   "pr": "SC:44984",
+   "issue": "SC:44980",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 90
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Arrange Annotations: PMI on the model that doesn't overlap (#44981)",
+   "pr": "SC:44986",
+   "issue": "SC:44981 SC:18275",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 90
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "PMI: choose item by item which named views show a dimension, frame or datum (#36554)",
+   "pr": "SC:44987",
+   "issue": "SC:36554",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 60
+  },
+  {
    "thema": "Toleranzrechnung",
    "text": "Tolerance Analysis: one window for 1D, 2D and 3D studies, with a place for each part of the plan",
    "pr": "",
@@ -243,6 +234,33 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 38
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP-Pakete: Hauptprodukt wählen und Verweise über Anker",
+   "pr": "SC:44957",
+   "issue": "SC:36646",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Platine einfügen: Rolle jeder Gerber-Datei wählen",
+   "pr": "SC:44775",
+   "issue": "SC:44733",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 93
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP export: write each PMI annotation as data and as a drawing linked to it (#36564)",
+   "pr": "SC:44985",
+   "issue": "SC:36564",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 60
   },
   {
    "thema": "3D-Kurven und Flächen",
@@ -477,6 +495,15 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 93
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Recherche · Analytische Vorabschätzung und Ergebnisprüfung",
+   "pr": "",
+   "issue": "FC:1792",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 5
   }
  ],
  "warteschlange": [
@@ -505,10 +532,154 @@
    "wo": "Cloud"
   },
   {
-   "thema": "Publications und benannte Schnittstellen",
-   "text": "Vorrang · Insert Derived: ausgewählte Geometrie verknüpft übernehmen",
-   "pr": "SC:44409",
-   "wartet": "Nach 44937",
+   "thema": "scx, der neue Kernel",
+   "text": "Vorrang · Stufen zwischen gekrümmten Ringstücken bauen",
+   "pr": "SX:3663",
+   "wartet": "nach den Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorrang · Gespeicherte Baugruppen vergleichen",
+   "pr": "SC:36510",
+   "wartet": "Freigabe des Strukturvergleichs und #37339 abwarten.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorrang · Mitte oder Rand je Messbezug wählen",
+   "pr": "SC:41443",
+   "wartet": "Freigabe der Wahl je Bezug separat von #43644",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorrang · Mehrere Abstände zur ersten Auswahl",
+   "pr": "SC:41444",
+   "wartet": "Freigabe und Abstimmung mit #40771",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorrang · Mit dem letzten Speicherstand vergleichen",
+   "pr": "SC:39283",
+   "wartet": "Entscheidung und #37339, #35710 integriert",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorrang · Hilfe ohne Netz: Vergleichsbeispiel, F1 und Starttest",
+   "pr": "SC:36653",
+   "wartet": "Nach den offenen Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorrang · Schnittfläche behalten und als Parameter verwenden",
+   "pr": "SC:45318",
+   "wartet": "Nach 44989",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorrang · Wand unter der Bohrspitze eines Sacklochs prüfen",
+   "pr": "SC:44835",
+   "wartet": "nach den Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorrang · Classify Points: Rand an einer Bohrspitze ohne Zusatzangabe",
+   "pr": "SC:44841",
+   "wartet": "nach den Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorrang · Öffnung eines Hohlraums für Pulver groß genug",
+   "pr": "SC:45016",
+   "wartet": "nach den Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorrang · Passt eine Drehplatte in die Nut einer Welle",
+   "pr": "SC:45010",
+   "wartet": "nach den Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorrang · Compare Bodies: Abweichungen nach dem Ausrichten zeigen",
+   "pr": "SC:39284",
+   "wartet": "nach 40235 und 40727",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorrang · Entscheidung zu einer Fertigungswarnung behalten",
+   "pr": "SC:45085",
+   "wartet": "Codex prüft den Rest",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorrang · Kollisionen: Entscheidungen behalten, Rest",
+   "pr": "SC:39281",
+   "wartet": "Codex prüft den Rest",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorrang · Abstand entlang einer Bewegung prüfen, Rest",
+   "pr": "SC:39282",
+   "wartet": "Codex prüft den Rest",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorrang · Check Body in einem Schritt, Rest",
+   "pr": "SC:39289",
+   "wartet": "Codex prüft den Rest",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorrang · Wert unter dem Zeiger, Rest",
+   "pr": "SC:39290",
+   "wartet": "Codex prüft den Rest",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorrang · Zeichnungsstände vergleichen, Rest",
+   "pr": "SC:39285",
+   "wartet": "Codex prüft den Rest",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Engineering Review und Maschinenelemente",
+   "text": "Vorrang · Prüfansichten: Kamera vor und zurück, Kameras koppeln",
+   "pr": "SC:36650",
+   "wartet": "Nach den Entwürfen",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -589,6 +760,22 @@
    "text": "Vorrang · PMI: Toleranz an Mittelebene und Kugelmittelpunkt",
    "pr": "SC:44968",
    "wartet": "Nach 44625 und 44826",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Vorrang · Toleranzkette mit main abgleichen und die Messwerte prüfen",
+   "pr": "SC:40292 SC:40297 SC:40359 SC:41536",
+   "wartet": "In Abhängigkeitsreihenfolge ab 40280",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Publications und benannte Schnittstellen",
+   "text": "Vorrang · Insert Derived: ausgewählte Geometrie verknüpft übernehmen",
+   "pr": "SC:44409",
+   "wartet": "nach Inspect, PMI und Toleranzrechnung",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -702,14 +889,6 @@
    "pr": "SX:3841",
    "wartet": "Nach 3605",
    "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Offset or move one piece of a cut ring alone: build a step between curved faces",
-   "pr": "SX:3663",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
    "wo": "Cloud"
   },
   {
@@ -869,6 +1048,294 @@
    "text": "Give PMI its own data crate and complete geometric tolerances",
    "pr": "SX:423",
    "wartet": "Offene PRs prüfen · SX:2351",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Schnittanalyse · Grafikpfad auf Radeon Pro",
+   "pr": "SC:43744",
+   "wartet": "Ready. Neun CPU-Prüfungen bestanden. Hardwarewirkung offen. Kein GPU-Test auf Intel.",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Drehpunkt der Schnittebene beim Zoomen behalten",
+   "pr": "SC:40895",
+   "wartet": "Abstimmung zum Standardverhalten",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Exakte Messung als schreibgeschützten Parameter nutzen",
+   "pr": "SC:14145",
+   "wartet": "Zustimmung und Integration von #40771",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Trägheit in einem gewählten Koordinatensystem integrieren",
+   "pr": "SC:10998",
+   "wartet": "Nach #31372 und #40231, Folgepatch vorbereitet",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Änderungslisten auf Zeichnungen prüfen",
+   "pr": "SC:40806",
+   "wartet": "Konflikt mit main und Entscheidung zu Plugin-Befehlen",
+   "wer": "Claude",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Moulded parts: find undercuts and parting edges for a pull direction",
+   "pr": "SC:39288",
+   "wartet": "usulrasolas ist zugeteilt und arbeitet an der Umsetzung.",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Engineering Review: save a portable review with measurements, decisions and illustrated reports",
+   "pr": "SC:36652",
+   "wartet": "#36554, #36555 und #36628 sind noch in Arbeit. Portabler Bericht mit #37724 abzustimmen.",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorher-/Nachher-Bilder ergänzen · Inspect: show the support polygon and tipping margin",
+   "pr": "SC:44790",
+   "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorher-/Nachher-Bilder ergänzen · Inspect: review machinability by setup and tool size",
+   "pr": "SC:44798",
+   "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Section Analysis: two cuts can both be called \"Section 1\" in the Browser",
+   "pr": "SC:45043",
+   "wartet": "Offene PRs prüfen · SC:45111",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Properties: keep the centre of mass, centre of volume and inertia as values that follow the model and can drive parameters",
+   "pr": "SC:44982",
+   "wartet": "Offene PRs prüfen · SC:44988",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Kept measurements: show a new one on the model at once, drawn as what it measures, with an eye in the Browser",
+   "pr": "SC:44973",
+   "wartet": "Offene PRs prüfen · SC:44975",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Measure: draw every reading on the model: length, angle, arc and area, not only distances",
+   "pr": "SC:44972",
+   "wartet": "Offene PRs prüfen · SC:44974",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Measure: give the offsets along a frame picked in the view or the Browser",
+   "pr": "SC:44921",
+   "wartet": "Offene PRs prüfen · SC:44923",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Measure: pointing at the distance hides the X, Y and Z offsets, and a switch in the tool turns them off",
+   "pr": "SC:44920",
+   "wartet": "Offene PRs prüfen · SC:44922",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Test: break_link_runs_off_thread compares a running total with the work of one step and fails",
+   "pr": "SC:44809",
+   "wartet": "Offene PRs prüfen · SC:44819",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Section Analysis: the view offers no picks after a click into Distance while there is no plane yet",
+   "pr": "SC:44803",
+   "wartet": "Offene PRs prüfen · SC:44804",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Interference and clearance checks refuse with \"not enough available memory\" in a container whose memory is only filled with file cache",
+   "pr": "SC:44748",
+   "wartet": "Offene PRs prüfen · SC:44793",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Browser: show each kept measurement as an item in the design tree",
+   "pr": "SC:42209",
+   "wartet": "Offene PRs prüfen · SC:42213",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Section Analysis: editing the plane by one slice thickness selects the opposite cut face",
+   "pr": "SC:41997",
+   "wartet": "Offene PRs prüfen · SC:42012",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Compare Bodies: show the distance between two surfaces as colours, with the largest value marked",
+   "pr": "SC:40207",
+   "wartet": "Offene PRs prüfen · SC:40235, SC:40421",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Section Analysis: show only the cut face, or only its outline on the whole model",
+   "pr": "SC:40154",
+   "wartet": "Offene PRs prüfen · SC:40166",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Zebra: add highlight lines and isophotes that stay in place when the view turns",
+   "pr": "SC:39291",
+   "wartet": "Offene PRs prüfen · SC:40885, SC:44568",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Check Contact on the Inspect tab shows no result, even when parts collide",
+   "pr": "SC:39280",
+   "wartet": "Offene PRs prüfen · SC:39300",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Interference: with one part selected the window says \"no interference\" although nothing was checked, and a group can't be checked against another",
+   "pr": "SC:39277",
+   "wartet": "Offene PRs prüfen · SC:44623",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Inspect: one plan for measuring, sections, clash checks, comparison and shape checks",
+   "pr": "SC:39276",
+   "wartet": "Offene PRs prüfen · SC:43734, SC:44922, SC:44923",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Show how to hold the current snap points while picking in Measure",
+   "pr": "SC:37739",
+   "wartet": "Offene PRs prüfen · SC:37752",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Calculate section properties from a custom frame profile sketch before building a member",
+   "pr": "SC:37735",
+   "wartet": "Offene PRs prüfen · SC:40282",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Section Analysis: the cut face changes colour as the camera orbits a single body",
+   "pr": "SC:37734",
+   "wartet": "Offene PRs prüfen · SC:37765",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Report diameter and radius when measuring a flat circular end face",
+   "pr": "SC:37720",
+   "wartet": "Offene PRs prüfen · SC:37730",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Choose which angle to read between two lines in Measure",
+   "pr": "SC:37718",
+   "wartet": "Offene PRs prüfen · SC:40811",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Offer arrowheads at the ends of a temporary distance measurement",
+   "pr": "SC:37701",
+   "wartet": "Offene PRs prüfen · SC:40810",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Engineering Review: track model review, inspection and machine design gaps across imported files",
+   "pr": "SC:36614",
+   "wartet": "Offene PRs prüfen · SC:43734",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Compare Bodies should show added and removed material in a temporary 3D view and report",
+   "pr": "SC:36508",
+   "wartet": "Offene PRs prüfen · SC:36514",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Section Analysis: choose which bodies each plane cuts and keep that choice in saved sections",
+   "pr": "SC:36392",
+   "wartet": "Offene PRs prüfen · SC:36393",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Measure: keep readings visible on the model after closing Measure (#39287)",
+   "pr": "SC:44828",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1085,6 +1552,166 @@
    "text": "PMI: Select a whole bore, axis, slot or pattern as the feature a 3D tolerance controls",
    "pr": "SC:36549",
    "wartet": "Offene PRs prüfen · SC:44625, SC:44826",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Erster Kontakt geprüft · vollständige Bewegungswiedergabe offen",
+   "pr": "SC:36612",
+   "wartet": "Review #43886 erledigt · für Wiedergabe fehlt #36603",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Machine Elements: turn a measured shaft and hub into a checked interference-fit design",
+   "pr": "SC:36658",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: derive a chain from closing features and carry a spatial study into 1D",
+   "pr": "SC:36611",
+   "wartet": "Offene PRs prüfen · SC:43889",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: solve required travel for an adjustable member or installed spring",
+   "pr": "SC:36610",
+   "wartet": "Offene PRs prüfen · SC:40292",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: compare bounded shifts, modified RSS and mixed worst-case inputs",
+   "pr": "SC:36609",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: compare tolerance budgets, shim choices and process changes before editing PMI",
+   "pr": "SC:36606",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: explain results, capability and contributor rankings in the model and reports",
+   "pr": "SC:36605",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: evaluate supported geometric tolerance zones, datum mobility and material conditions",
+   "pr": "SC:36604",
+   "wartet": "Offene PRs prüfen · SC:43890",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: simulate locating, fastener float and assembly order before measuring gaps",
+   "pr": "SC:36603",
+   "wartet": "Offene PRs prüfen · SC:43888",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: evaluate spatial chains at a functional point, axis or surface",
+   "pr": "SC:36601",
+   "wartet": "Offene PRs prüfen · SC:40297",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: solve planar vector chains with toleranced angles and sliding contacts",
+   "pr": "SC:36600",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: evaluate temperature ranges with material or manual expansion per part",
+   "pr": "SC:36599",
+   "wartet": "Offene PRs prüfen · SC:40359, SC:40292",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: show sampling confidence, convergence and failed assembly trials",
+   "pr": "SC:36593",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: account for shared process variation and correlated contributors",
+   "pr": "SC:36592",
+   "wartet": "Offene PRs prüfen · SC:44565",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: link contributors to PMI, drawing tolerances and fits with traceable overrides",
+   "pr": "SC:36591",
+   "wartet": "Offene PRs prüfen · SC:41536",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: walk a chain in the model or enter it by hand from Inspect",
+   "pr": "SC:36590",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: choose a distribution for each contributor and import measured variation",
+   "pr": "SC:36588",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: save named studies, scenarios and live dimension references with the design",
+   "pr": "SC:36587",
+   "wartet": "Offene PRs prüfen · SC:40357, SC:40358, SC:40292",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: define the closing dimension and check both limits of a signed 1D chain",
+   "pr": "SC:36586",
+   "wartet": "Offene PRs prüfen · SC:40280",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: plan 1D, 2D and 3D studies for functional gaps, fits and assembly variation",
+   "pr": "SC:36583",
+   "wartet": "Offene PRs prüfen · SC:43888, SC:43889, SC:43890",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1346,6 +1973,14 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
+   "text": "Meldung bei beschädigter STEP-Datei auch bei offenem Dialog",
+   "pr": "SC:39295",
+   "wartet": "nach den Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
    "text": "FreeCAD import can put holes in the wrong place without saying so",
    "pr": "SC:44767",
    "wartet": "Offene PRs prüfen · SC:44769",
@@ -1498,14 +2133,6 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP import: open the readable part of a cut-off or partly unreadable file and say what is missing",
-   "pr": "SC:39295",
-   "wartet": "Offene PRs prüfen · SC:44945",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "STEP: keep records SolidCraft can't use with the imported part and write them back",
    "pr": "SC:39239",
    "wartet": "Offene PRs prüfen · SC:40881",
@@ -1578,609 +2205,9 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "PMI: Exchange visible callouts, leaders and saved views alongside semantic STEP AP242 data",
-   "pr": "SC:36564",
-   "wartet": "Offene PRs prüfen · SC:40770, SC:41024, SC:44985",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "PMI: STEP AP242 export should target Edition 3 or 4 and report what survives a round trip",
    "pr": "SC:36562",
    "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Schnittanalyse · Grafikpfad auf Radeon Pro",
-   "pr": "SC:43744",
-   "wartet": "Ready. Neun CPU-Prüfungen bestanden. Hardwarewirkung offen. Kein GPU-Test auf Intel.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Gespeicherte Baugruppen vergleichen",
-   "pr": "SC:36510",
-   "wartet": "Freigabe des Strukturvergleichs und #37339 abwarten.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Drehpunkt der Schnittebene beim Zoomen behalten",
-   "pr": "SC:40895",
-   "wartet": "Abstimmung zum Standardverhalten",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Mitte oder Rand je Messbezug wählen",
-   "pr": "SC:41443",
-   "wartet": "Freigabe der Wahl je Bezug separat von #43644",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Mehrere Abstände zur ersten Auswahl",
-   "pr": "SC:41444",
-   "wartet": "Freigabe und Abstimmung mit #40771",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Exakte Messung als schreibgeschützten Parameter nutzen",
-   "pr": "SC:14145",
-   "wartet": "Zustimmung und Integration von #40771",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Mit dem letzten Speicherstand vergleichen",
-   "pr": "SC:39283",
-   "wartet": "Entscheidung und #37339, #35710 integriert",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Trägheit in einem gewählten Koordinatensystem integrieren",
-   "pr": "SC:10998",
-   "wartet": "Nach #31372 und #40231, Folgepatch vorbereitet",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Änderungslisten auf Zeichnungen prüfen",
-   "pr": "SC:40806",
-   "wartet": "Konflikt mit main und Entscheidung zu Plugin-Befehlen",
-   "wer": "Claude",
-   "wo": "Intel-MacBook"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Moulded parts: find undercuts and parting edges for a pull direction",
-   "pr": "SC:39288",
-   "wartet": "usulrasolas ist zugeteilt und arbeitet an der Umsetzung.",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Engineering Review: save a portable review with measurements, decisions and illustrated reports",
-   "pr": "SC:36652",
-   "wartet": "#36554, #36555 und #36628 sind noch in Arbeit. Portabler Bericht mit #37724 abzustimmen.",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Hilfe ohne Netz: Vergleichsbeispiel, F1 und Starttest",
-   "pr": "SC:36653",
-   "wartet": "Nach den offenen Entwürfen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Schnittfläche behalten und als Parameter verwenden",
-   "pr": "SC:45318",
-   "wartet": "Nach 44989",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Vorher-/Nachher-Bilder ergänzen · Inspect: show the support polygon and tipping margin",
-   "pr": "SC:44790",
-   "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Vorher-/Nachher-Bilder ergänzen · Inspect: review machinability by setup and tool size",
-   "pr": "SC:44798",
-   "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Inspect: keep a decision on one machining warning and flag it when the part or shop rule changes",
-   "pr": "SC:45085",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Section Analysis: two cuts can both be called \"Section 1\" in the Browser",
-   "pr": "SC:45043",
-   "wartet": "Offene PRs prüfen · SC:45111",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Inspect: check whether a print cavity has a large enough opening to remove powder",
-   "pr": "SC:45016",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Inspect: check whether a turning insert fits a shaft groove",
-   "pr": "SC:45010",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Properties: keep the centre of mass, centre of volume and inertia as values that follow the model and can drive parameters",
-   "pr": "SC:44982",
-   "wartet": "Offene PRs prüfen · SC:44988",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Kept measurements: show a new one on the model at once, drawn as what it measures, with an eye in the Browser",
-   "pr": "SC:44973",
-   "wartet": "Offene PRs prüfen · SC:44975",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Measure: draw every reading on the model: length, angle, arc and area, not only distances",
-   "pr": "SC:44972",
-   "wartet": "Offene PRs prüfen · SC:44974",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Measure: give the offsets along a frame picked in the view or the Browser",
-   "pr": "SC:44921",
-   "wartet": "Offene PRs prüfen · SC:44923",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Measure: pointing at the distance hides the X, Y and Z offsets, and a switch in the tool turns them off",
-   "pr": "SC:44920",
-   "wartet": "Offene PRs prüfen · SC:44922",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Inspect: let Classify Points report a boundary at a drill tip without requiring a normal",
-   "pr": "SC:44841",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Inspect: check the wall under the drill point of a blind hole",
-   "pr": "SC:44835",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Test: break_link_runs_off_thread compares a running total with the work of one step and fails",
-   "pr": "SC:44809",
-   "wartet": "Offene PRs prüfen · SC:44819",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Section Analysis: the view offers no picks after a click into Distance while there is no plane yet",
-   "pr": "SC:44803",
-   "wartet": "Offene PRs prüfen · SC:44804",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Interference and clearance checks refuse with \"not enough available memory\" in a container whose memory is only filled with file cache",
-   "pr": "SC:44748",
-   "wartet": "Offene PRs prüfen · SC:44793",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Browser: show each kept measurement as an item in the design tree",
-   "pr": "SC:42209",
-   "wartet": "Offene PRs prüfen · SC:42213",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Section Analysis: editing the plane by one slice thickness selects the opposite cut face",
-   "pr": "SC:41997",
-   "wartet": "Offene PRs prüfen · SC:42012",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Compare Bodies: show the distance between two surfaces as colours, with the largest value marked",
-   "pr": "SC:40207",
-   "wartet": "Offene PRs prüfen · SC:40235, SC:40421",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Section Analysis: show only the cut face, or only its outline on the whole model",
-   "pr": "SC:40154",
-   "wartet": "Offene PRs prüfen · SC:40166",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Zebra: add highlight lines and isophotes that stay in place when the view turns",
-   "pr": "SC:39291",
-   "wartet": "Offene PRs prüfen · SC:40885, SC:44568",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Show the value under the pointer in the Draft, Thickness, Curvature and Overhang colours",
-   "pr": "SC:39290",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Check a body in one step: geometry errors, open edges, tiny edges and faces, each shown in 3D",
-   "pr": "SC:39289",
-   "wartet": "Offene PRs prüfen · SC:40766, SC:41010, SC:44570",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Drawings: compare two revisions of a sheet and mark what changed",
-   "pr": "SC:39285",
-   "wartet": "Offene PRs prüfen · SC:40806",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Compare Bodies: line the two bodies up for the comparison without moving them",
-   "pr": "SC:39284",
-   "wartet": "Offene PRs prüfen · SC:40727",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Check the clearance along a movement and show where parts come closest",
-   "pr": "SC:39282",
-   "wartet": "Offene PRs prüfen · SC:39706",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Interference: keep decisions on clashes and show what changed since the last check",
-   "pr": "SC:39281",
-   "wartet": "Offene PRs prüfen · SC:40997, SC:44598",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Check Contact on the Inspect tab shows no result, even when parts collide",
-   "pr": "SC:39280",
-   "wartet": "Offene PRs prüfen · SC:39300",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Interference: with one part selected the window says \"no interference\" although nothing was checked, and a group can't be checked against another",
-   "pr": "SC:39277",
-   "wartet": "Offene PRs prüfen · SC:44623",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Inspect: one plan for measuring, sections, clash checks, comparison and shape checks",
-   "pr": "SC:39276",
-   "wartet": "Offene PRs prüfen · SC:43734, SC:44922, SC:44923",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Show how to hold the current snap points while picking in Measure",
-   "pr": "SC:37739",
-   "wartet": "Offene PRs prüfen · SC:37752",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Calculate section properties from a custom frame profile sketch before building a member",
-   "pr": "SC:37735",
-   "wartet": "Offene PRs prüfen · SC:40282",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Section Analysis: the cut face changes colour as the camera orbits a single body",
-   "pr": "SC:37734",
-   "wartet": "Offene PRs prüfen · SC:37765",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Report diameter and radius when measuring a flat circular end face",
-   "pr": "SC:37720",
-   "wartet": "Offene PRs prüfen · SC:37730",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Choose which angle to read between two lines in Measure",
-   "pr": "SC:37718",
-   "wartet": "Offene PRs prüfen · SC:40811",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Offer arrowheads at the ends of a temporary distance measurement",
-   "pr": "SC:37701",
-   "wartet": "Offene PRs prüfen · SC:40810",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Engineering Review: track model review, inspection and machine design gaps across imported files",
-   "pr": "SC:36614",
-   "wartet": "Offene PRs prüfen · SC:43734",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Compare Bodies should show added and removed material in a temporary 3D view and report",
-   "pr": "SC:36508",
-   "wartet": "Offene PRs prüfen · SC:36514",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Section Analysis: choose which bodies each plane cuts and keep that choice in saved sections",
-   "pr": "SC:36392",
-   "wartet": "Offene PRs prüfen · SC:36393",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Measure: keep readings visible on the model after closing Measure (#39287)",
-   "pr": "SC:44828",
-   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Toleranzkette mit main abgleichen und die Messwerte prüfen",
-   "pr": "SC:40292 SC:40297 SC:40359 SC:41536",
-   "wartet": "In Abhängigkeitsreihenfolge ab 40280",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Erster Kontakt geprüft · vollständige Bewegungswiedergabe offen",
-   "pr": "SC:36612",
-   "wartet": "Review #43886 erledigt · für Wiedergabe fehlt #36603",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Machine Elements: turn a measured shaft and hub into a checked interference-fit design",
-   "pr": "SC:36658",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Tolerance Analysis: derive a chain from closing features and carry a spatial study into 1D",
-   "pr": "SC:36611",
-   "wartet": "Offene PRs prüfen · SC:43889",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Tolerance Analysis: solve required travel for an adjustable member or installed spring",
-   "pr": "SC:36610",
-   "wartet": "Offene PRs prüfen · SC:40292",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Tolerance Analysis: compare bounded shifts, modified RSS and mixed worst-case inputs",
-   "pr": "SC:36609",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Tolerance Analysis: compare tolerance budgets, shim choices and process changes before editing PMI",
-   "pr": "SC:36606",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Tolerance Analysis: explain results, capability and contributor rankings in the model and reports",
-   "pr": "SC:36605",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Tolerance Analysis: evaluate supported geometric tolerance zones, datum mobility and material conditions",
-   "pr": "SC:36604",
-   "wartet": "Offene PRs prüfen · SC:43890",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Tolerance Analysis: simulate locating, fastener float and assembly order before measuring gaps",
-   "pr": "SC:36603",
-   "wartet": "Offene PRs prüfen · SC:43888",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Tolerance Analysis: evaluate spatial chains at a functional point, axis or surface",
-   "pr": "SC:36601",
-   "wartet": "Offene PRs prüfen · SC:40297",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Tolerance Analysis: solve planar vector chains with toleranced angles and sliding contacts",
-   "pr": "SC:36600",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Tolerance Analysis: evaluate temperature ranges with material or manual expansion per part",
-   "pr": "SC:36599",
-   "wartet": "Offene PRs prüfen · SC:40359, SC:40292",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Tolerance Analysis: show sampling confidence, convergence and failed assembly trials",
-   "pr": "SC:36593",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Tolerance Analysis: account for shared process variation and correlated contributors",
-   "pr": "SC:36592",
-   "wartet": "Offene PRs prüfen · SC:44565",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Tolerance Analysis: link contributors to PMI, drawing tolerances and fits with traceable overrides",
-   "pr": "SC:36591",
-   "wartet": "Offene PRs prüfen · SC:41536",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Tolerance Analysis: walk a chain in the model or enter it by hand from Inspect",
-   "pr": "SC:36590",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Tolerance Analysis: choose a distribution for each contributor and import measured variation",
-   "pr": "SC:36588",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Tolerance Analysis: save named studies, scenarios and live dimension references with the design",
-   "pr": "SC:36587",
-   "wartet": "Offene PRs prüfen · SC:40357, SC:40358, SC:40292",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Tolerance Analysis: define the closing dimension and check both limits of a signed 1D chain",
-   "pr": "SC:36586",
-   "wartet": "Offene PRs prüfen · SC:40280",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Tolerance Analysis: plan 1D, 2D and 3D studies for functional gaps, fits and assembly variation",
-   "pr": "SC:36583",
-   "wartet": "Offene PRs prüfen · SC:43888, SC:43889, SC:43890",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2253,14 +2280,6 @@
    "text": "Offset Surface: a distance that changes along the surface",
    "pr": "SC:40206",
    "wartet": "Offene PRs prüfen · SC:44059",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
-   "text": "3D sketch: a linked curve where a face reaches a given draft angle",
-   "pr": "SC:40205",
-   "wartet": "Offene PRs prüfen · SC:44805",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2578,19 +2597,19 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Erste Änderung berechnet bei automatischen Namen alles neu",
-   "pr": "SC:45338",
-   "wartet": "Nach den offenen Entwürfen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
    "text": "Vorher-/Nachher-Bilder ergänzen · Parameters: compare trial values before changing the design",
    "pr": "SC:44811",
    "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Timeline: the first change of a feature computes every later one again while bodies have automatic names",
+   "pr": "SC:45338",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -3050,14 +3069,6 @@
   },
   {
    "thema": "Engineering Review und Maschinenelemente",
-   "text": "Prüfansichten: Kamera vor und zurück, Kameras koppeln",
-   "pr": "SC:36650",
-   "wartet": "Nach den Entwürfen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Engineering Review und Maschinenelemente",
    "text": "Machine Elements: link shaft connections, fasteners, springs and flexible drives to shared load cases",
    "pr": "SC:36662",
    "wartet": "Freigabe und Belegung prüfen",
@@ -3460,7 +3471,7 @@
    "thema": "Skizze",
    "text": "Skizze: weit entfernten Schnittpunkt zeigen",
    "pr": "SC:44756",
-   "wartet": "Beginnt nach #44708",
+   "wartet": "Code fertig",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -4290,14 +4301,6 @@
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
-   "text": "From a solved model to a decision: what is missing for everyday strength checks, and a suggested order (tracking)",
-   "pr": "FC:1792",
-   "wartet": "Offene PRs prüfen · FC:2035, FC:2036, FC:2067, FC:2068",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
    "text": "interaction.connector: joints whose axes turn with the parts in large-displacement steps",
    "pr": "FC:1791",
    "wartet": "Nur nachhalten",
@@ -4417,7 +4420,7 @@
     "Woche": {
      "prozent": 63,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 07:44"
+     "stand": "2026-12-31 08:16"
     }
    }
   },

@@ -7,7 +7,24 @@ REPOS = {'SC': 'tangency-labs/solidcraft', 'SX': 'tangency-labs/scx',
          'PC': 'tangency-labs/pcbcraft'}
 
 # Thema | öffentlicher Inhalt | Sammelissues | eigene Einzelissues
-STUDIEN = """3D-Ansicht und Navigation|Licht, Drehpunkt, Rollbewegung, Look At und Skizzenschnitt||36351 37912 37935 38903-38905 40301 41450 41452
+STUDIEN = """PMI und MBE im Entwurf|Fokus, Teilauswahl, Reparatur und Revisionswechsel beim Export|18275|
+FreeCAD, STEP und BREP laden|Platzierung und Einheiten beim Öffnen, Text-BREP prüfen|4553|44646
+Direktmodellierung|Bohrungsachsen und Material nach Verschieben und Heilen im STEP-Rundlauf|37825|SX:3485
+Generative Konstruktion|36 Profilvarianten, zwei Lastfälle und editierbare Übernahme||44971
+Skizzendiagnose|Maßänderung, Drehung, räumlicher Abstand und Schnittvorschau||44694 44708 44754-44756
+Konstruktionsabsicht beim Neuaufbau|Sitzflächen und Bezug auf das richtige Dokument|39267|
+Große Baugruppen|Teilweise laden, messen und auswählen||
+Kinematik und Gelenkgetriebe|Vom Gerüst zum Mechanismus und zur Bahnvorgabe||44939 44942
+PDM und Änderungen|Freigabestand und Zuordnung bei neuer Geometrie||
+Publizierte Schnittstellen|Bezüge weitergeben und Bauteile tauschen||44937
+Top-down und Varianten|Regelziel, Grenzwerte und Stücklisten vergleichen||44983 44999-45000
+Fertigungsgerechte Konstruktion|Bohrspitze, Werkzeugzugang, Pulver und Ausnahmen||44835 44841 45010 45016 45085
+Fieldcraft · CAD-Änderungen|Kontaktpaare, Lastbezüge und Referenzwerte|FC:1792|FC:2283-2285
+Fieldcraft · Netzkonvergenz|Netzqualität und Vergleich von Verfeinerungsstufen|FC:1792|FC:2286-2288
+Fieldcraft · Vorspannung und Kontakt|Reibung, Schrauben und Gleitweg|FC:1792|FC:2291-2294
+Fieldcraft · Messdaten|Messdaten und Modellvalidierung|FC:1792|FC:2295-2298
+Fieldcraft · Lastfolgen|Gleichgewicht, Impuls, Wiederbelastung und Rainflow|FC:1792|FC:2299-2302
+3D-Ansicht und Navigation|Licht, Drehpunkt, Rollbewegung, Look At und Skizzenschnitt||36351 37912 37935 38903-38905 40301 41450 41452
 Auswahlfelder|Einheitliche Bezugstypen, Vorauswahl, Punkte und Kanten|39314|39315-39321 40242 40243
 Topologienamen · SolidCraft|Frühere Auswahl, Bezug nach einem Schnitt im STEP-Export und Ecken im Chat|39267 18275|43281 43288 43290
 SCX · Geometrische Grenztests|531 Prozesse mit Kontrollen und Wiederholungen zu Flächenkurven, Ringnut, Vernähen, Historie und Feldern|SX:704|SX:2383 SX:2385-2387 SX:2391-2392
