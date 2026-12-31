@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 09:48",
+ "stand": "31.12.2026, 10:16",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -16,15 +16,6 @@
    "pr": "",
    "issue": "SX:3572",
    "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 95
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Zwei sich kreuzende Randrundungen neben einer Naht",
-   "pr": "SX:3825",
-   "issue": "SX:3604",
-   "wer": "Claude",
    "wo": "Cloud",
    "prozent": 95
   },
@@ -183,15 +174,6 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "Verlorene Maße beim Versetzen einer PMI-Ebene erhalten",
-   "pr": "SC:44987",
-   "issue": "SC:36554",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "PMI und Zeichnungen",
    "text": "STEP-Import und -Export: überall PMI statt GD&T",
    "pr": "SC:44985",
    "issue": "SC:36564",
@@ -233,7 +215,7 @@
    "issue": "SC:36554",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 90
   },
   {
    "thema": "Toleranzrechnung",
@@ -285,15 +267,6 @@
    "text": "Continuity Analysis: Galerie der Bedienelemente nachziehen, kleine Hinweise",
    "pr": "SC:44799",
    "issue": "SC:44727",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Rippe folgt geteilten Kurven ganz, Flächennamen bleiben eindeutig",
-   "pr": "SC:44404",
-   "issue": "SC:36518",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 60
@@ -405,15 +378,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 93
-  },
-  {
-   "thema": "Publications und benannte Schnittstellen",
-   "text": "Teiletausch: nichts außerhalb des Bauteils still löschen",
-   "pr": "SC:45075",
-   "issue": "SC:44937",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 92
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -865,7 +829,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Versetzte Dichtnut · Leistung",
    "pr": "SX:2385",
-   "wartet": "#2460 integriert, wartet auf #2389 und Bretts Signal",
+   "wartet": "Restzeit bei 5 mm Kontakt, Abgrenzung zu #2582",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -935,18 +899,18 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Fase am Stangenrand unter einem Zapfen auf Spline-Körpern",
-   "pr": "SX:3841",
-   "wartet": "Nach 3605",
+   "text": "Randrundungen mit der Naht direkt an der Kreuzung",
+   "pr": "SX:3935",
+   "wartet": "Freigabe im scx-Projekt",
    "wer": "Claude",
    "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "scx-boolean: A rim's ring less the disc it runs out of is refused (`AfterFoot(Seeds)`) at some seams of the ring",
-   "pr": "SX:3935",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
+   "text": "Fase am Stangenrand unter einem Zapfen auf Spline-Körpern",
+   "pr": "SX:3841",
+   "wartet": "Nach 3605",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -978,6 +942,14 @@
    "text": "A straight tube whose walls are splines is refused on import, its volume's sign is left undecided",
    "pr": "SX:3629",
    "wartet": "Offene PRs prüfen · SX:3642",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "scx-blend: Two crossing rim rounds are refused where the bore's seam lies just past their crossing",
+   "pr": "SX:3604",
+   "wartet": "Offene PRs prüfen · SX:3825",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1295,14 +1267,6 @@
   },
   {
    "thema": "Inspect",
-   "text": "Report diameter and radius when measuring a flat circular end face",
-   "pr": "SC:37720",
-   "wartet": "Offene PRs prüfen · SC:37730",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
    "text": "Choose which angle to read between two lines in Measure",
    "pr": "SC:37718",
    "wartet": "Offene PRs prüfen · SC:40811",
@@ -1396,6 +1360,14 @@
    "wartet": "Maß- und Bezugssystem aus #36550 und #36551",
    "wer": "offen",
    "wo": "offen"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Schnitte und Vorschaubilder je Ansicht",
+   "pr": "SC:36554",
+   "wartet": "nach 38951 und 44987",
+   "wer": "Claude",
+   "wo": "Cloud"
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -1991,6 +1963,78 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
+   "text": "FreeCAD: Werkzeugkörper eines Boolean erscheinen zusätzlich",
+   "pr": "SC:45426",
+   "wartet": "nach Inspect, PMI und Toleranzrechnung",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "FreeCAD: Wände eines Gebäudes kommen zwei- bis dreifach",
+   "pr": "SC:45427",
+   "wartet": "nach Inspect, PMI und Toleranzrechnung",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "FreeCAD: Nachbau der Historie beachtet Verborgenes nicht",
+   "pr": "SC:45430",
+   "wartet": "nach Inspect, PMI und Toleranzrechnung",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "FreeCAD: Extrusion wird je nach Namen nachgebaut oder nicht",
+   "pr": "SC:45429",
+   "wartet": "nach Inspect, PMI und Toleranzrechnung",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "FreeCAD: Skizzenmaß zu einer Modellkante verliert den Bezug",
+   "pr": "SC:45431",
+   "wartet": "nach Inspect, PMI und Toleranzrechnung",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "FreeCAD: Namen und Formeln von Maßen gehen verloren",
+   "pr": "SC:45432",
+   "wartet": "nach Inspect, PMI und Toleranzrechnung",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "FreeCAD: gezeichnete Linien fehlen ohne Meldung",
+   "pr": "SC:45434",
+   "wartet": "nach Inspect, PMI und Toleranzrechnung",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "FreeCAD: Kopien tragen interne Namen",
+   "pr": "SC:45433",
+   "wartet": "nach Inspect, PMI und Toleranzrechnung",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "FreeCAD: Geschosse, Gruppen und Materialien gehen verloren",
+   "pr": "SC:45428",
+   "wartet": "nach Inspect, PMI und Toleranzrechnung",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
    "text": "STEP als XML: korrigierte Edition 1 und Edition 4 lesen",
    "pr": "SC:36646",
    "wartet": "nach Inspect, PMI und Toleranzrechnung",
@@ -2551,6 +2595,14 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rib and Web could follow model edges or wire curves directly",
+   "pr": "SC:36518",
+   "wartet": "Offene PRs prüfen · SC:44404",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
    "text": "Rib and Web could hold the specified thickness at the root of a drafted wall",
    "pr": "SC:36517",
    "wartet": "Offene PRs prüfen · SC:44053",
@@ -2814,12 +2866,20 @@
    "wo": "offen"
   },
   {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Englische Schreibregeln abgleichen",
-   "pr": "SC:41408",
-   "wartet": "Entscheidung der Maintainer",
+   "thema": "Publications und benannte Schnittstellen",
+   "text": "Paste New: kopierter Gelenkursprung bleibt an der Ebene des Originals",
+   "pr": "SC:45437",
+   "wartet": "45075 muss zuerst landen",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Publications und benannte Schnittstellen",
+   "text": "Assemblies: pass a named reference through a subassembly and check it when a part is replaced",
+   "pr": "SC:44937",
+   "wartet": "Offene PRs prüfen · SC:45075",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -2866,14 +2926,6 @@
    "text": "Docs: write down which signs texts show (− × ± ° ⌀ …) and which shared field pieces to use",
    "pr": "SC:41423",
    "wartet": "Offene PRs prüfen · SC:41424",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "UI text: clarify what an ellipsis means and how to word prompts, progress and errors",
-   "pr": "SC:41397",
-   "wartet": "Offene PRs prüfen · SC:41408",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3418,6 +3470,14 @@
    "text": "Look At · Zylindersegment, Vollzylinder und Bohrung dokumentieren",
    "pr": "SC:42090",
    "wartet": "Maintainer hat main integriert · Vergleichsbilder ergänzen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Ansicht, Navigation und Farben",
+   "text": "Benannte Ansichten: Änderung während des Neuaufbaus geht verloren",
+   "pr": "SC:45421",
+   "wartet": "nach Inspect, PMI und Toleranzrechnung",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -4460,9 +4520,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 65,
+     "prozent": 66,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 09:46"
+     "stand": "2026-12-31 10:14"
     }
    }
   },
@@ -4470,9 +4530,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 77,
+     "prozent": 78,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-31 09:30"
+     "stand": "2026-12-31 09:50"
     }
    },
    "anbieter": "OpenAI"
