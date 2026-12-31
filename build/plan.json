@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 06:38",
+ "stand": "31.12.2026, 06:45",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -126,6 +126,15 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
+  },
+  {
+   "thema": "Inspect",
+   "text": "Codex: Klicks und Legende der Analysekarte, wartet auf Test am Intel-Mac",
+   "pr": "SC:44834",
+   "issue": "SC:38920",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 82
   },
   {
    "thema": "Inspect",
@@ -272,22 +281,13 @@
    "prozent": 90
   },
   {
-   "thema": "3D-Kurven und Flächen",
-   "text": "Continuity Analysis: Grenzen für G3 und G4",
-   "pr": "SC:44799",
-   "issue": "SC:44727",
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rippe folgt geteilten Kurven ganz, Flächennamen bleiben eindeutig",
+   "pr": "SC:44404",
+   "issue": "SC:36518",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 60
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Codex: Mausklick, Legende und Vorschau bei der Entformungsprüfung",
-   "pr": "SC:44834",
-   "issue": "SC:38920",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 80
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -1590,7 +1590,7 @@
    "thema": "STEP AP242 und Austausch",
    "text": "PMI: STEP AP242 export should target Edition 3 or 4 and report what survives a round trip",
    "pr": "SC:36562",
-   "wartet": "Offene PRs prüfen · SC:39075",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2212,6 +2212,14 @@
   },
   {
    "thema": "3D-Kurven und Flächen",
+   "text": "Continuity Analysis: set G3 and G4 limits and locate the first failing station",
+   "pr": "SC:44727",
+   "wartet": "Offene PRs prüfen · SC:44799",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
    "text": "3D sketch: a 20 mm distance is refused as redundant even though the point can still move",
    "pr": "SC:44708",
    "wartet": "Offene PRs prüfen · SC:44747",
@@ -2356,11 +2364,19 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
-   "text": "Schweißnaht: falscher Hinweis auf ausgelassene Auswahl bei Kehlnaht an der Rückseite",
-   "pr": "SC:45143",
+   "text": "Square to Faces zusammen mit Start- oder Endabstand auf gekrümmten Flächen",
+   "pr": "SC:44055",
    "wartet": "Nach den offenen Entwürfen",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Welds: a bevel groove weld with a fillet at its back says that two picks were left out, although both sides are built",
+   "pr": "SC:45143",
+   "wartet": "Offene PRs prüfen · SC:45214",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -2468,14 +2484,6 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
-   "text": "Rib and Web could follow model edges or wire curves directly",
-   "pr": "SC:36518",
-   "wartet": "Offene PRs prüfen · SC:44404",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
    "text": "Rib and Web could hold the specified thickness at the root of a drafted wall",
    "pr": "SC:36517",
    "wartet": "Offene PRs prüfen · SC:44053",
@@ -2551,6 +2559,14 @@
    "text": "Paste New: keine doppelten Teile im Muster",
    "pr": "SC:45064",
    "wartet": "Nach den Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Erste Änderung berechnet bei automatischen Namen alles neu",
+   "pr": "SC:45338",
+   "wartet": "Nach den offenen Entwürfen",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -4393,9 +4409,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 62,
+     "prozent": 63,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 06:14"
+     "stand": "2026-12-31 06:43"
     }
    }
   },
