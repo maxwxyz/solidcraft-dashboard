@@ -1,5 +1,5 @@
 {
- "stand": "01.01.2027, 00:09",
+ "stand": "01.01.2027, 00:32",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -18,15 +18,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 5
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Zapfenfuß über den Plattenrand neben einer zweiten Fase",
-   "pr": "SX:4086",
-   "issue": "SX:3981",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -117,24 +108,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Kein Undo-Schritt ohne Änderung, vier Tests auf dem Intel-Mac",
-   "pr": "SC:44887",
-   "issue": "SC:44885",
-   "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 90
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Helix und Coil: Start im Modell drehen",
-   "pr": "SC:45378",
-   "issue": "SC:45374",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 90
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -686,6 +659,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "scx-blend: a boss's foot wider than its plate is refused beside a second blend, except at one seam",
+   "pr": "SX:3981",
+   "wartet": "Offene PRs prüfen · SX:4086",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Shell of a loft is refused with ContinuationUndefined from a wall of 1.5 on, though walls up to 2.425 fit",
    "pr": "SX:3728",
    "wartet": "Offene PRs prüfen · SX:4051",
@@ -776,7 +757,7 @@
    "thema": "scx, der neue Kernel",
    "text": "scx-blend: a round between two faces that share no edge, such as the walls of two bosses",
    "pr": "SX:610",
-   "wartet": "Offene PRs prüfen · SX:3592, SX:3593, SX:3594",
+   "wartet": "Offene PRs prüfen · SX:3593, SX:3594",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2894,9 +2875,33 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Holding an arrow in Extrude for a moment says \"Nothing to select here\"",
+   "pr": "SC:45946",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "An arrow pulled just past zero writes \"-0.00 mm\"",
+   "pr": "SC:45947",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Surface Extrude: drag the start offset separately from the length",
    "pr": "SC:45375",
    "wartet": "Offene PRs prüfen · SC:45379",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Helix and Coil: turn the start around the axis with a handle in the model",
+   "pr": "SC:45374",
+   "wartet": "Offene PRs prüfen · SC:45378",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2913,6 +2918,14 @@
    "text": "Exports and pictures are lost without a message when their background thread can't start",
    "pr": "SC:44949",
    "wartet": "Offene PRs prüfen · SC:44950",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Edit Feature: OK without a change adds an undo step that takes nothing back",
+   "pr": "SC:44885",
+   "wartet": "Offene PRs prüfen · SC:44887",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3824,7 +3837,7 @@
    "thema": "Fehler aus der Code-Prüfung",
    "text": "The licence list in the app is from 29 November, because the nightly job that updates it no longer finishes",
    "pr": "SC:39367",
-   "wartet": "Offene PRs prüfen · SC:39770, SC:39782, SC:45594",
+   "wartet": "Offene PRs prüfen · SC:39770, SC:39782",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4629,7 +4642,7 @@
     "Woche": {
      "prozent": 80,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 23:59"
+     "stand": "2027-01-01 00:30"
     }
    }
   },
