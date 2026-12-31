@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 02:51",
+ "stand": "31.12.2026, 03:15",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -66,12 +66,12 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "PMI: selecting an annotation lights its faces and datums, and selecting a face lights its annotations (#44980)",
+   "text": "Annotate: selecting a tolerance frame, datum or dimension lights its faces, and a face lights its PMI",
    "pr": "SC:44984",
    "issue": "SC:44980",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 90
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -296,7 +296,7 @@
    "issue": "SC:44879",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 60
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -2552,14 +2552,6 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Tests: zwei CLI-Tests in Containern überspringen",
-   "pr": "SC:44791",
-   "wartet": "Beginnt nach #44748",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
    "text": "Paste New: keine doppelten Teile im Muster",
    "pr": "SC:45064",
    "wartet": "Nach den Entwürfen",
@@ -2699,14 +2691,6 @@
    "text": "After an edit: list every lost face and edge, and replace one in all features at once",
    "pr": "SC:39270",
    "wartet": "Offene PRs prüfen · SC:43307",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Update Links on a linked STEP file moves a Shell or Fillet to another face, with no warning",
-   "pr": "SC:39268",
-   "wartet": "Offene PRs prüfen · SC:39506",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4415,7 +4399,7 @@
     "Woche": {
      "prozent": 60,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 02:43"
+     "stand": "2026-12-31 03:13"
     }
    }
   },
