@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 19:50",
+ "stand": "31.12.2026, 20:20",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -93,9 +93,27 @@
   },
   {
    "thema": "Inspect",
-   "text": "Properties: keep the centre of mass, centre of volume and inertia as values that follow the model (#44982)",
-   "pr": "SC:44988",
-   "issue": "SC:44982",
+   "text": "Stechplatte passt in die Wellennut",
+   "pr": "SC:45818",
+   "issue": "SC:45010",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "Inspect",
+   "text": "Öffnung eines Hohlraums groß genug für Pulver",
+   "pr": "SC:45817",
+   "issue": "SC:45016",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "Inspect",
+   "text": "Fläche eines Schnitts als Wert für spätere Features",
+   "pr": "SC:45816",
+   "issue": "SC:45318",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 60
@@ -123,15 +141,6 @@
    "text": "STEP-Export: Kennfarben auf Wunsch als Farben mitgeben",
    "pr": "SC:45760",
    "issue": "SC:45755",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Auswahlfelder: gleicher Zweck, gleiche Auswahl, letzter Teil",
-   "pr": "SC:45505",
-   "issue": "SC:39314",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
@@ -182,19 +191,19 @@
    "prozent": 80
   },
   {
-   "thema": "Richtige Zeichen",
-   "text": "Echtes Minus auf Zeichnungen",
-   "pr": "SC:45453",
-   "issue": "SC:40333",
+   "thema": "Transform, Move und Align",
+   "text": "Move/Copy · Move from pivot übernimmt Position und Drehung des Ziels",
+   "pr": "SC:45832",
+   "issue": "SC:45829",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
   },
   {
-   "thema": "Richtige Zeichen",
-   "text": "Richtige Zeichen in Texten im Code",
-   "pr": "SC:45454",
-   "issue": "SC:40334",
+   "thema": "Transform, Move und Align",
+   "text": "Align · U-Kante und Pfeile gehen in der Vorschau mit dem Teil mit",
+   "pr": "SC:45831",
+   "issue": "SC:45830",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
@@ -281,30 +290,6 @@
    "text": "Vorrang · Hilfe ohne Netz: Vergleichsbeispiel, F1 und Starttest",
    "pr": "SC:36653",
    "wartet": "Nach den offenen Entwürfen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Vorrang · Schnittfläche behalten und als Parameter verwenden",
-   "pr": "SC:45318",
-   "wartet": "Nach 44989",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Vorrang · Öffnung eines Hohlraums für Pulver groß genug",
-   "pr": "SC:45016",
-   "wartet": "nach den Entwürfen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Vorrang · Passt eine Drehplatte in die Nut einer Welle",
-   "pr": "SC:45010",
-   "wartet": "nach den Entwürfen",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -638,16 +623,16 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "The round of an upright edge is cut under a boss that stands over it",
-   "pr": "SX:4194",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
+   "text": "SX:4164",
+   "pr": "SX:4164",
+   "wartet": "scx pausiert",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "scx-offset: a turned half cone is hollowed or refused depending on where its seam lies",
-   "pr": "SX:4164",
+   "text": "The round of an upright edge is cut under a boss that stands over it",
+   "pr": "SX:4194",
    "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "Cloud"
@@ -2894,8 +2879,8 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "SC:39159 SC:28998",
-   "pr": "SC:39159 SC:28998",
+   "text": "SC:39159 SC:40334 SC:28998",
+   "pr": "SC:39159 SC:40334 SC:28998",
    "wartet": "Antwort der Maintainer",
    "wer": "Claude",
    "wo": "Intel-MacBook"
@@ -3057,6 +3042,14 @@
    "text": "Pick fields light up geometry that the command then refuses",
    "pr": "SC:39315",
    "wartet": "Offene PRs prüfen · SC:39784",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Give every pick field a purpose, so the same purpose takes the same picks",
+   "pr": "SC:39314",
+   "wartet": "Offene PRs prüfen · SC:40150, SC:40162, SC:40220, SC:40221",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3430,6 +3423,14 @@
   },
   {
    "thema": "Richtige Zeichen",
+   "text": "Drawing dimensions and tolerances mix a hyphen and a minus sign",
+   "pr": "SC:40333",
+   "wartet": "Offene PRs prüfen · SC:45453",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Richtige Zeichen",
    "text": "Negative numbers are shown with a hyphen instead of a minus sign",
    "pr": "SC:40332",
    "wartet": "Offene PRs prüfen · SC:40366, SC:45455",
@@ -3448,7 +3449,7 @@
    "thema": "Richtige Zeichen",
    "text": "Proper signs everywhere: a real minus, ×, ±, ° and … wherever people read numbers",
    "pr": "SC:40330",
-   "wartet": "Offene PRs prüfen · SC:40366, SC:45453, SC:45454, SC:45455",
+   "wartet": "Offene PRs prüfen · SC:40366, SC:45455",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4659,9 +4660,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 73,
+     "prozent": 74,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 19:48"
+     "stand": "2026-12-31 20:16"
     }
    }
   },
