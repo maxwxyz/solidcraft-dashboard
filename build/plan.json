@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 08:47",
+ "stand": "31.12.2026, 09:17",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -26,7 +26,7 @@
    "issue": "SX:3604",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 95
   },
   {
    "thema": "scx, der neue Kernel",
@@ -39,12 +39,21 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Offset or move one piece of a cut ring alone: build a step between curved faces",
-   "pr": "",
+   "text": "Stufen zwischen Torusflächen bei Offset",
+   "pr": "SX:3923",
    "issue": "SX:3663",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 55
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "QIF: Meldung bei ungültigem Planbezug",
+   "pr": "SX:3933",
+   "issue": "SX:3929",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -62,7 +71,7 @@
    "issue": "SC:38920",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 83
+   "prozent": 85
   },
   {
    "thema": "Inspect",
@@ -273,15 +282,6 @@
   },
   {
    "thema": "3D-Kurven und Flächen",
-   "text": "Review-Hinweise und main, vom Maintainer erbeten",
-   "pr": "SC:44050",
-   "issue": "SC:40202",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
    "text": "Offset Surface: a distance that changes along the surface (#40206)",
    "pr": "SC:44059",
    "issue": "SC:40206",
@@ -422,7 +422,7 @@
    "issue": "SC:44937",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 92
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -453,30 +453,30 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Helix and Coil: turn the start around the axis with a handle in the model",
-   "pr": "",
+   "text": "Helix und Coil: Start im Modell drehen",
+   "pr": "SC:45378",
    "issue": "SC:45374",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 60
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Surface Extrude: drag the start offset separately from the length",
-   "pr": "",
+   "text": "Surface Extrude: Startabstand ziehen, wartet auf Test am Intel-Mac",
+   "pr": "SC:45379",
    "issue": "SC:45375",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 65
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Extrude: pull the profile offset in the sketch plane to adjust clearance",
-   "pr": "",
+   "text": "Extrude: Profilversatz im Modell ziehen",
+   "pr": "SC:45381",
    "issue": "SC:45376",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 5
+   "prozent": 60
   },
   {
    "thema": "Engineering Review und Maschinenelemente",
@@ -703,6 +703,14 @@
    "wo": "Cloud"
   },
   {
+   "thema": "Reverse Engineering",
+   "text": "Vorrang · Editierbare Fase aus STEP und Netzen",
+   "pr": "SC:45390",
+   "wartet": "nach Zustimmung",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
    "thema": "Fieldcraft · CAE und CAx",
    "text": "Vorrang · Ergebnisse · Minuszeichen nur in der Anzeige",
    "pr": "FC:1916",
@@ -794,6 +802,38 @@
    "thema": "Publications und benannte Schnittstellen",
    "text": "Vorrang · Insert Derived: ausgewählte Geometrie verknüpft übernehmen",
    "pr": "SC:44409",
+   "wartet": "nach Inspect, PMI und Toleranzrechnung",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Vorrang · FreeCAD-Import: Datei mit farbigen losen Kanten wird abgelehnt",
+   "pr": "SC:45393",
+   "wartet": "nach Inspect, PMI und Toleranzrechnung",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Vorrang · FreeCAD-Import: leere Farbliste kostet alle Farben und Sichtbarkeiten",
+   "pr": "SC:45392",
+   "wartet": "nach Inspect, PMI und Toleranzrechnung",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Vorrang · FreeCAD-Import: verborgene Skizzen bleiben verborgen",
+   "pr": "SC:45394",
+   "wartet": "nach Inspect, PMI und Toleranzrechnung",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Vorrang · FreeCAD-Import: Historie je Körper statt alles oder nichts",
+   "pr": "SC:45395",
    "wartet": "nach Inspect, PMI und Toleranzrechnung",
    "wer": "Claude",
    "wo": "Cloud"
@@ -908,6 +948,14 @@
    "pr": "SX:3841",
    "wartet": "Nach 3605",
    "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "scx-boolean: A rim's ring less the disc it runs out of is refused (`AfterFoot(Seeds)`) at some seams of the ring",
+   "pr": "SX:3935",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
    "wo": "Cloud"
   },
   {
@@ -2000,6 +2048,14 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
+   "text": "FreeCAD import: open a file the way FreeCAD shows it (overview)",
+   "pr": "SC:45396",
+   "wartet": "Teilaufgaben und Abschluss prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
    "text": "FreeCAD import can put holes in the wrong place without saying so",
    "pr": "SC:44767",
    "wartet": "Offene PRs prüfen · SC:44769",
@@ -2307,6 +2363,14 @@
    "text": "Use a named selection of edges or faces as the input of a feature",
    "pr": "SC:40203",
    "wartet": "Offene PRs prüfen · SC:44070",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
+   "text": "Patch, Boundary and Match: let an edge continue smoothly across a mirror plane",
+   "pr": "SC:40202",
+   "wartet": "Offene PRs prüfen · SC:44050",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3083,30 +3147,6 @@
    "text": "Value fields: make the arrow buttons easy to find and let the mouse wheel scroll independently",
    "pr": "SC:38913",
    "wartet": "Offene PRs prüfen · SC:38914",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Extrude: pull an outline in its plane to set profile offset",
-   "pr": "SC:45381",
-   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Surface Extrude: pull the start offset along the sketch normal",
-   "pr": "SC:45379",
-   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Helix and Coil: turn the start around the axis in the model",
-   "pr": "SC:45378",
-   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4469,9 +4509,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 64,
+     "prozent": 65,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 08:41"
+     "stand": "2026-12-31 09:15"
     }
    }
   },
@@ -4479,9 +4519,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 72,
+     "prozent": 76,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-31 07:42"
+     "stand": "2026-12-31 09:10"
     }
    },
    "anbieter": "OpenAI"
