@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 23:56",
+ "stand": "01.01.2027, 00:01",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -42,15 +42,6 @@
    "text": "Wandstärke unter der Bohrspitze prüfen",
    "pr": "SC:45805",
    "issue": "SC:44835",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "Inspect",
-   "text": "Classify Points erkennt die Bohrspitze als Rand",
-   "pr": "SC:45804",
-   "issue": "SC:44841",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
@@ -209,15 +200,6 @@
    "prozent": 10
   },
   {
-   "thema": "Transform, Move und Align",
-   "text": "Align · U-Kante und Pfeile gehen in der Vorschau mit dem Teil mit",
-   "pr": "SC:45832",
-   "issue": "SC:45830",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
    "thema": "Render",
    "text": "Oberfläche für ein früheres Feature vom Ende der Historie aus setzen",
    "pr": "SC:45738",
@@ -299,6 +281,14 @@
    "text": "Vorrang · Hilfe ohne Netz: Vergleichsbeispiel, F1 und Starttest",
    "pr": "SC:36653",
    "wartet": "Nach den offenen Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorrang · Classify Points: Rand an einer Bohrspitze ohne Zusatzangabe",
+   "pr": "SC:44841",
+   "wartet": "nach den Entwürfen",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -3376,6 +3366,14 @@
   },
   {
    "thema": "Transform, Move und Align",
+   "text": "Align: with Match frames, the picked U edge and the From arrows stay behind while the preview moves the part",
+   "pr": "SC:45830",
+   "wartet": "Offene PRs prüfen · SC:45832, SC:45831",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Transform, Move und Align",
    "text": "Scale: bodies of two parts scaled together land in the wrong place when one part was moved",
    "pr": "SC:40872",
    "wartet": "Offene PRs prüfen · SC:40874",
@@ -4629,9 +4627,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 79,
+     "prozent": 80,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 23:28"
+     "stand": "2026-12-31 23:59"
     }
    }
   },
