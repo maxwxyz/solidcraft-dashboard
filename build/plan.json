@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 09:36",
+ "stand": "31.12.2026, 09:48",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -39,30 +39,21 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Stufen zwischen Torusflächen bei Offset",
-   "pr": "SX:3923",
-   "issue": "SX:3663",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 55
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "QIF: Meldung bei ungültigem Planbezug",
-   "pr": "SX:3933",
-   "issue": "SX:3929",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Grenzfälle · 26 von 30 Issues abgeschlossen",
    "pr": "",
    "issue": "SX:635",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 90
+  },
+  {
+   "thema": "Inspect",
+   "text": "Gehaltene Maße als Parameter auch bei Export und Bild",
+   "pr": "SC:44989",
+   "issue": "SC:14145",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 60
   },
   {
    "thema": "Inspect",
@@ -188,7 +179,7 @@
    "issue": "SC:14145",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 60
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -255,21 +246,12 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP-Pakete: Hauptprodukt wählen und Verweise über Anker",
-   "pr": "SC:44957",
-   "issue": "SC:36646",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "Platine einfügen: Rolle jeder Gerber-Datei wählen",
    "pr": "SC:44775",
    "issue": "SC:44733",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 93
+   "prozent": 94
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -279,6 +261,15 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 60
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Export auf allen Browser-Zeilen und bei gemischter Auswahl",
+   "pr": "SC:45415",
+   "issue": "SC:45414",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "3D-Kurven und Flächen",
@@ -458,7 +449,7 @@
    "issue": "SC:45374",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 80
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -476,7 +467,7 @@
    "issue": "SC:45376",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 80
   },
   {
    "thema": "Engineering Review und Maschinenelemente",
@@ -960,6 +951,22 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "QIF results: an unreadable plan ID hides later skipped children of the same reference",
+   "pr": "SX:3929",
+   "wartet": "Offene PRs prüfen · SX:3933",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Offset or move one piece of a cut ring alone: build a step between curved faces",
+   "pr": "SX:3663",
+   "wartet": "Offene PRs prüfen · SX:3923",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "A shell of a leaning, rounded and chamfered end is refused where a part of the chamfer has no room inside",
    "pr": "SX:3630",
    "wartet": "Offene PRs prüfen · SX:3643",
@@ -992,14 +999,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Chamfering an edge past a bore mixes up the names of the front faces, and the bore's wall loses its name",
-   "pr": "SX:3475",
-   "wartet": "Offene PRs prüfen · SX:3494",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "A shell of a leaning, rounded and chamfered end is refused where a part of the chamfer has no room inside",
    "pr": "SX:3439",
    "wartet": "Offene PRs prüfen · SX:3449",
@@ -1008,49 +1007,9 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "A pipe lofted round a corner along a rail on its top comes out up to 48 % too large",
-   "pr": "SX:3438",
-   "wartet": "Offene PRs prüfen · SX:2672",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "scx-blend: the round at the mouth of a hole in a closed spline wall is refused for some positions of the hole's own seam",
-   "pr": "SX:3391",
-   "wartet": "Offene PRs prüfen · SX:3495",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Chamfering an edge past a bore leaves an edge it doesn't touch with two names",
-   "pr": "SX:3373",
-   "wartet": "Offene PRs prüfen · SX:3420",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "A chamfer is refused in a band of sizes where its edge turns close to a curved end face",
-   "pr": "SX:3336",
-   "wartet": "Offene PRs prüfen · SX:3441",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "A chamfer beside a leaning cylinder leaves a bump outside the plate",
    "pr": "SX:3242",
    "wartet": "Offene PRs prüfen · SX:3469",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "A chamfer takes too much where its edge is split in two near a curved end face",
-   "pr": "SX:3241",
-   "wartet": "Offene PRs prüfen · SX:3248",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1131,14 +1090,6 @@
    "text": "Drehpunkt der Schnittebene beim Zoomen behalten",
    "pr": "SC:40895",
    "wartet": "Abstimmung zum Standardverhalten",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Exakte Messung als schreibgeschützten Parameter nutzen",
-   "pr": "SC:14145",
-   "wartet": "Zustimmung und Integration von #40771",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -1235,14 +1186,6 @@
    "text": "Measure: pointing at the distance hides the X, Y and Z offsets, and a switch in the tool turns them off",
    "pr": "SC:44920",
    "wartet": "Offene PRs prüfen · SC:44922",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Test: break_link_runs_off_thread compares a running total with the work of one step and fails",
-   "pr": "SC:44809",
-   "wartet": "Offene PRs prüfen · SC:44819",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2043,6 +1986,14 @@
    "text": "Meldung bei beschädigter STEP-Datei auch bei offenem Dialog",
    "pr": "SC:39295",
    "wartet": "nach den Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP als XML: korrigierte Edition 1 und Edition 4 lesen",
+   "pr": "SC:36646",
+   "wartet": "nach Inspect, PMI und Toleranzrechnung",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -4511,7 +4462,7 @@
     "Woche": {
      "prozent": 65,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 09:15"
+     "stand": "2026-12-31 09:46"
     }
    }
   },
