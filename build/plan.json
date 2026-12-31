@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 20:31",
+ "stand": "31.12.2026, 20:40",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -126,6 +126,24 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Allgemeine Toleranz am Teil, geltende Vorgabe je Fläche und Maß zeigen",
+   "pr": "SC:45841",
+   "issue": "SC:36553",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Bezüge und Toleranzen aus der Funktion der Flächen vorschlagen",
+   "pr": "SC:45842",
+   "issue": "SC:36625",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 5
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -462,14 +480,6 @@
    "text": "Vorrang · PMI: Rest der Bezugssysteme mit Bezugsstellen",
    "pr": "SC:36551",
    "wartet": "Nach den Inspect-Issues",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Vorrang · PMI: Bezüge und Toleranzen aus der Funktion vorschlagen",
-   "pr": "SC:36625",
-   "wartet": "Nach 44967",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -1232,14 +1242,6 @@
    "wartet": "Freigabe nach #40812 und Reihenfolge mit #42072 angefragt",
    "wer": "Claude",
    "wo": "Cloud"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI · allgemeine Spezifikationen am Modell auswerten",
-   "pr": "SC:36553",
-   "wartet": "Maß- und Bezugssystem aus #36550 und #36551",
-   "wer": "offen",
-   "wo": "offen"
   },
   {
    "thema": "PMI und Zeichnungen",
