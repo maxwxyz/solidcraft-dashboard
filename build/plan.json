@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026, 03:37",
+ "stand": "31.12.2026, 03:45",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -102,6 +102,15 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
+   "text": "Beschädigte STEP-Datei öffnen · Hinweise beheben",
+   "pr": "SC:44945",
+   "issue": "SC:39295",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 60
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
    "text": "Platine einfügen: Rolle jeder Gerber-Datei wählen",
    "pr": "SC:44775",
    "issue": "SC:44733",
@@ -201,15 +210,6 @@
   },
   {
    "thema": "Inspect",
-   "text": "Measure: Abstände in einem gewählten Bezug",
-   "pr": "SC:44923",
-   "issue": "SC:44921",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "Inspect",
    "text": "Measure: a click on any result draws it on the model (#44972)",
    "pr": "SC:44974",
    "issue": "SC:44972",
@@ -219,12 +219,12 @@
   },
   {
    "thema": "Inspect",
-   "text": "Kept measurements: shown on the model at once, drawn as what they measure, with an eye in the Browser (#44973)",
+   "text": "Kept measurements: Keep draws the value on the model, with an eye to hide it in the Browser (#44973)",
    "pr": "SC:44975",
    "issue": "SC:44973",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 90
   },
   {
    "thema": "Inspect",
@@ -432,6 +432,15 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 2
+  },
+  {
+   "thema": "Kinematik und Gelenkgetriebe",
+   "text": "Koppelgetriebe durch Punkte · Hinweise beheben",
+   "pr": "SC:45077",
+   "issue": "SC:44942",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 60
   },
   {
    "thema": "Publications und benannte Schnittstellen",
@@ -1544,14 +1553,6 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP import: open the readable part of a cut-off or partly unreadable file and say what is missing",
-   "pr": "SC:39295",
-   "wartet": "Offene PRs prüfen · SC:44945",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "STEP: keep records SolidCraft can't use with the imported part and write them back",
    "pr": "SC:39239",
    "wartet": "Offene PRs prüfen · SC:40881",
@@ -1800,6 +1801,14 @@
   },
   {
    "thema": "Inspect",
+   "text": "Measure: give the offsets along a frame picked in the view or the Browser",
+   "pr": "SC:44921",
+   "wartet": "Offene PRs prüfen · SC:44923",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
    "text": "Measure: pointing at the distance hides the X, Y and Z offsets, and a switch in the tool turns them off",
    "pr": "SC:44920",
    "wartet": "Offene PRs prüfen · SC:44922",
@@ -1954,7 +1963,7 @@
    "thema": "Inspect",
    "text": "Inspect: one plan for measuring, sections, clash checks, comparison and shape checks",
    "pr": "SC:39276",
-   "wartet": "Offene PRs prüfen · SC:43734, SC:44922",
+   "wartet": "Offene PRs prüfen · SC:43734, SC:44922, SC:44923",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2033,7 +2042,7 @@
   {
    "thema": "Toleranzrechnung",
    "text": "Toleranzkette mit main abgleichen und die Messwerte prüfen",
-   "pr": "SC:40281 SC:40292 SC:40297 SC:40295 SC:40296 SC:40359 SC:40360 SC:40361 SC:41536",
+   "pr": "SC:40292 SC:40297 SC:40359 SC:41536",
    "wartet": "In Abhängigkeitsreihenfolge ab 40280",
    "wer": "Claude",
    "wo": "Cloud"
@@ -2074,7 +2083,7 @@
    "thema": "Toleranzrechnung",
    "text": "Tolerance Analysis: compare bounded shifts, modified RSS and mixed worst-case inputs",
    "pr": "SC:36609",
-   "wartet": "Offene PRs prüfen · SC:40361",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2138,7 +2147,7 @@
    "thema": "Toleranzrechnung",
    "text": "Tolerance Analysis: show sampling confidence, convergence and failed assembly trials",
    "pr": "SC:36593",
-   "wartet": "Offene PRs prüfen · SC:40296",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2146,7 +2155,7 @@
    "thema": "Toleranzrechnung",
    "text": "Tolerance Analysis: account for shared process variation and correlated contributors",
    "pr": "SC:36592",
-   "wartet": "Offene PRs prüfen · SC:40360, SC:44565",
+   "wartet": "Offene PRs prüfen · SC:44565",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2170,7 +2179,7 @@
    "thema": "Toleranzrechnung",
    "text": "Tolerance Analysis: choose a distribution for each contributor and import measured variation",
    "pr": "SC:36588",
-   "wartet": "Offene PRs prüfen · SC:40295",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2186,7 +2195,7 @@
    "thema": "Toleranzrechnung",
    "text": "Tolerance Analysis: define the closing dimension and check both limits of a signed 1D chain",
    "pr": "SC:36586",
-   "wartet": "Offene PRs prüfen · SC:40280, SC:40281",
+   "wartet": "Offene PRs prüfen · SC:40280",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2251,14 +2260,6 @@
    "text": "Offset Surface: a distance that changes along the surface",
    "pr": "SC:40206",
    "wartet": "Offene PRs prüfen · SC:44059",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
-   "text": "Sweep: keep the profile at a fixed angle to a surface along the path",
-   "pr": "SC:40204",
-   "wartet": "Offene PRs prüfen · SC:44058",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2560,6 +2561,14 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
+   "text": "Feature zeigt nach neuem Parameterfehler den alten Grund",
+   "pr": "SC:45284",
+   "wartet": "vorherige Schritte",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
    "text": "Snapshot: a part whose faces are transparent is drawn solid",
    "pr": "SC:45042",
    "wartet": "Offene PRs prüfen · SC:45110",
@@ -2610,7 +2619,7 @@
    "thema": "Späte Änderungen und Baugruppen",
    "text": "Motion: check whether a motor and its supply can deliver the requested torque throughout a cycle",
    "pr": "SC:44185",
-   "wartet": "Offene PRs prüfen · SC:44306",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2717,14 +2726,6 @@
    "wartet": "vorherige Schritte",
    "wer": "Claude",
    "wo": "Cloud"
-  },
-  {
-   "thema": "Kinematik und Gelenkgetriebe",
-   "text": "Linkages: fit a four-bar to ordered target points and check the motion between them",
-   "pr": "SC:44942",
-   "wartet": "Offene PRs prüfen · SC:45077",
-   "wer": "offen",
-   "wo": "offen"
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -4397,9 +4398,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 60,
+     "prozent": 61,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 03:13"
+     "stand": "2026-12-31 03:43"
     }
    }
   },
