@@ -1,21 +1,21 @@
 {
- "stand": "31.12.2026, 10:16",
+ "stand": "31.12.2026, 10:46",
  "laeuft": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Profile the cost after cutting an eccentric seal groove at a 5 mm offset",
+   "pr": "",
+   "issue": "SX:2385",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 85
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Lochrand neben verrundeter Kante, abgelehnter Größenbereich",
    "pr": "SX:3711",
    "issue": "SX:3416",
    "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 95
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "A pipe lofted along a rail that goes round it past a small corner comes out up to 30 % too thin or 20 % too thick, with no warning",
-   "pr": "",
-   "issue": "SX:3572",
-   "wer": "Codex",
    "wo": "Cloud",
    "prozent": 95
   },
@@ -53,7 +53,7 @@
    "issue": "SC:38920",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 85
+   "prozent": 88
   },
   {
    "thema": "Inspect",
@@ -827,14 +827,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Versetzte Dichtnut · Leistung",
-   "pr": "SX:2385",
-   "wartet": "Restzeit bei 5 mm Kontakt, Abgrenzung zu #2582",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Read and write PRC, the model inside a 3D PDF",
    "pr": "SX:433",
    "wartet": "PRC durch Entscheidung in #436 zurückgestellt. Erst zulässige Formatquelle klären.",
@@ -893,7 +885,7 @@
    "thema": "scx, der neue Kernel",
    "text": "Schale eines Lofts ab Wand 1,5 abgelehnt",
    "pr": "SX:3728",
-   "wartet": "vorherige Schritte",
+   "wartet": "Entwürfe 3641 und 3711",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -910,6 +902,14 @@
    "text": "Fase am Stangenrand unter einem Zapfen auf Spline-Körpern",
    "pr": "SX:3841",
    "wartet": "Nach 3605",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Rohr entlang einer fast geraden Leitkurve",
+   "pr": "SX:3975",
+   "wartet": "CI von 3923",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -2891,14 +2891,6 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Vorzeichen und gemeinsame Eingabefelder im Leitfaden prüfen",
-   "pr": "SC:41424",
-   "wartet": "Entscheidung des Projekteigentümers zum Leitfaden",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "A dark spot shows on a surface where it touches Z = 0",
    "pr": "SC:44977",
    "wartet": "Offene PRs prüfen · SC:45021",
@@ -2918,14 +2910,6 @@
    "text": "In a small window the status pill covers the Browser panel's collapse button",
    "pr": "SC:44905",
    "wartet": "Offene PRs prüfen · SC:44938",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Docs: write down which signs texts show (− × ± ° ⌀ …) and which shared field pieces to use",
-   "pr": "SC:41423",
-   "wartet": "Offene PRs prüfen · SC:41424",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3419,14 +3403,6 @@
   },
   {
    "thema": "Transform, Move und Align",
-   "text": "User guide: explain when to use Move/Copy, Align or a joint",
-   "pr": "SC:39475",
-   "wartet": "Offene PRs prüfen · SC:39548, SC:39554",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Transform, Move und Align",
    "text": "Let Move/Copy stop a component at first contact or a chosen clearance",
    "pr": "SC:37737",
    "wartet": "Offene PRs prüfen · SC:40139",
@@ -3461,7 +3437,7 @@
    "thema": "Richtige Zeichen",
    "text": "Proper signs everywhere: a real minus, ×, ±, ° and … wherever people read numbers",
    "pr": "SC:40330",
-   "wartet": "Offene PRs prüfen · SC:40366, SC:41424",
+   "wartet": "Offene PRs prüfen · SC:40366",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3566,6 +3542,14 @@
    "text": "Skizze: weit entfernten Schnittpunkt zeigen",
    "pr": "SC:44756",
    "wartet": "Code fertig",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Skizze",
+   "text": "Maß zur fernen Seite eines Bogens",
+   "pr": "SC:45442",
+   "wartet": "Entwürfe zuerst",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -4522,7 +4506,7 @@
     "Woche": {
      "prozent": 66,
      "reset": "2027-01-05 18:00",
-     "stand": "2026-12-31 10:14"
+     "stand": "2026-12-31 10:44"
     }
    }
   },
@@ -4530,9 +4514,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 78,
+     "prozent": 79,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-31 09:50"
+     "stand": "2026-12-31 10:39"
     }
    },
    "anbieter": "OpenAI"
