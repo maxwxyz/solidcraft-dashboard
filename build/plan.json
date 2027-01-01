@@ -1,5 +1,5 @@
 {
- "stand": "01.01.2027, 00:32",
+ "stand": "01.01.2027, 01:00",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -9,15 +9,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Fase am Stangenrand unter einem Zapfen auf Spline-Körpern",
-   "pr": "SX:3984",
-   "issue": "SX:3841",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 5
   },
   {
    "thema": "scx, der neue Kernel",
@@ -110,15 +101,6 @@
    "prozent": 10
   },
   {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Extrude: Profilversatz im Modell ziehen",
-   "pr": "SC:45381",
-   "issue": "SC:45376",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
    "thema": "Reverse Engineering",
    "text": "Scan-Netz gegen CAD · Abweichung als Karte im Modell",
    "pr": "SC:45839",
@@ -189,15 +171,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 60
-  },
-  {
-   "thema": "Skizze",
-   "text": "Skizze: Punkt weit hinter seinen Linien zeigen, wird auf den neuesten Stand gebracht",
-   "pr": "SC:45803",
-   "issue": "SC:44756",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
   }
  ],
  "warteschlange": [
@@ -662,6 +635,14 @@
    "text": "scx-blend: a boss's foot wider than its plate is refused beside a second blend, except at one seam",
    "pr": "SX:3981",
    "wartet": "Offene PRs prüfen · SX:4086",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "scx-blend: a bar's rim chamfered under a boss is refused on nets, at one seam or beside a second chamfer",
+   "pr": "SX:3841",
+   "wartet": "Offene PRs prüfen · SX:3984",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1787,14 +1768,6 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "FreeCAD: Werkzeugkörper eines Boolean erscheinen zusätzlich",
-   "pr": "SC:45426",
-   "wartet": "nach Inspect, PMI und Toleranzrechnung",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "FreeCAD: Nachbau der Historie beachtet Verborgenes nicht",
    "pr": "SC:45430",
    "wartet": "nach Inspect, PMI und Toleranzrechnung",
@@ -2254,14 +2227,6 @@
    "text": "Continuity Analysis: measure the seam between two surface bodies before Stitch",
    "pr": "SC:40197",
    "wartet": "Offene PRs prüfen · SC:40234",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
-   "text": "IGES import: a spline curve or surface that uses only a part of its range is read in full",
-   "pr": "SC:39396",
-   "wartet": "Offene PRs prüfen · SC:39846",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2885,7 +2850,15 @@
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "An arrow pulled just past zero writes \"-0.00 mm\"",
    "pr": "SC:45947",
-   "wartet": "Freigabe und Belegung prüfen",
+   "wartet": "Offene PRs prüfen · SC:45381",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Extrude: pull the profile offset in the sketch plane to adjust clearance",
+   "pr": "SC:45376",
+   "wartet": "Offene PRs prüfen · SC:45381",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3686,6 +3659,14 @@
    "text": "Linie mit wählbarem nächsten Segment, letzte Ecke runden",
    "pr": "SC:41399",
    "wartet": "PR von Codex",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Skizze",
+   "text": "Skizze: weit entfernten Schnittpunkt zeigen",
+   "pr": "SC:44756",
+   "wartet": "Code fertig",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -4642,7 +4623,7 @@
     "Woche": {
      "prozent": 80,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 00:30"
+     "stand": "2027-01-01 00:58"
     }
    }
   },
@@ -4650,9 +4631,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 91,
+     "prozent": 92,
      "reset": "2027-01-06 02:47",
-     "stand": "2026-12-31 21:21"
+     "stand": "2027-01-01 00:38"
     }
    },
    "anbieter": "OpenAI"
