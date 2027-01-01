@@ -1,5 +1,5 @@
 {
- "stand": "01.01.2027, 09:45",
+ "stand": "01.01.2027, 10:10",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -8,16 +8,7 @@
    "issue": "SX:3604",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "A blend beside an earlier round has the wrong shape where the top cuts it off on that round",
-   "pr": "",
-   "issue": "SX:3696",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
+   "prozent": 30
   },
   {
    "thema": "scx, der neue Kernel",
@@ -26,7 +17,7 @@
    "issue": "SX:3935",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -44,7 +35,7 @@
    "issue": "SX:4164",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 55
   },
   {
    "thema": "scx, der neue Kernel",
@@ -53,7 +44,7 @@
    "issue": "SX:4365",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 70
   },
   {
    "thema": "scx, der neue Kernel",
@@ -62,7 +53,7 @@
    "issue": "SX:741",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 75
   },
   {
    "thema": "scx, der neue Kernel",
@@ -71,7 +62,7 @@
    "issue": "SX:935",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 75
   },
   {
    "thema": "Inspect",
@@ -80,7 +71,7 @@
    "issue": "SC:44723",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 90
+   "prozent": 75
   },
   {
    "thema": "Inspect",
@@ -137,13 +128,40 @@
    "prozent": 90
   },
   {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Aussehen je Schritt: Hinweise prüfen und beheben",
-   "pr": "SC:45738",
-   "issue": "SC:45714",
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP-Import: Teil aus Einzelflächen wird ein Körper",
+   "pr": "SC:46167",
+   "issue": "SC:46163",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 10
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP-Import: Kuppel bleibt erhalten, Gehäuse kommt geschlossen an",
+   "pr": "SC:46168",
+   "issue": "SC:46165",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "FreeCAD-Import: Kuppel bleibt erhalten",
+   "pr": "SC:46168",
+   "issue": "SC:46169",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "FreeCAD-Import: Teil aus Einzelflächen wird ein Körper",
+   "pr": "SC:46167",
+   "issue": "SC:46170",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "Reverse Engineering",
@@ -243,6 +261,15 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
+  },
+  {
+   "thema": "Render",
+   "text": "Aussehen früherer Schritte: Körper und Komponente zusammen einfügen",
+   "pr": "SC:45738",
+   "issue": "SC:45714",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 90
   }
  ],
  "warteschlange": [
@@ -260,22 +287,6 @@
    "pr": "SX:940",
    "wartet": "Entscheidung in scx zu Netzkörpern",
    "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Vorrang · STEP-Import: hohle Teile schließen oder klar melden",
-   "pr": "SC:46163",
-   "wartet": "nach den Entwürfen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Vorrang · STEP-Import: Kuppel geht verloren, Gehäuse kommt hohl an",
-   "pr": "SC:46165",
-   "wartet": "nach den Entwürfen",
-   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -891,6 +902,14 @@
    "text": "Intersecting two prisms is refused when one has two folds 0.00001 apart and one of them lies on the other prism's edge",
    "pr": "SX:2667",
    "wartet": "scx pausiert",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "A blend beside an earlier round has the wrong shape where the top cuts it off on that round",
+   "pr": "SX:3696",
+   "wartet": "Codex holt die gesicherte Rückgabe aus der Cloud, bis dahin keine zweite Bearbeitung",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -3464,14 +3483,6 @@
   },
   {
    "thema": "Reverse Engineering",
-   "text": "Scan to CAD: build an open mesh from point samples and show gaps in the scan",
-   "pr": "SC:37756",
-   "wartet": "Offene PRs prüfen · SC:44536",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Reverse Engineering",
    "text": "Cut a mesh body with a plane and keep either side or both as meshes",
    "pr": "SC:37755",
    "wartet": "Offene PRs prüfen · SC:44311",
@@ -3483,14 +3494,6 @@
    "text": "Rebuild a prismatic STL as a sketch and extrusion with a choice of driving dimensions",
    "pr": "SC:37754",
    "wartet": "Offene PRs prüfen · SC:44915",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Reverse Engineering",
-   "text": "Convert Mesh: show the triangles behind each face and correct the groups (#37829)",
-   "pr": "SC:45838",
-   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4645,9 +4648,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 88,
+     "prozent": 89,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 09:41"
+     "stand": "2027-01-01 10:06"
     }
    }
   },
@@ -4655,9 +4658,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 7,
+     "prozent": 10,
      "reset": "2027-01-08 02:13",
-     "stand": "2027-01-01 09:41"
+     "stand": "2027-01-01 10:03"
     }
    },
    "anbieter": "OpenAI"
