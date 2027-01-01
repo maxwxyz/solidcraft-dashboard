@@ -1,14 +1,14 @@
 {
- "stand": "01.01.2027, 01:32",
+ "stand": "01.01.2027, 02:02",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
-   "text": "Rundung an der Kante eines kegeligen Tellers, letzte drei Punkte",
+   "text": "Rundung an gewölbter Kante: drei letzte Fälle gelöst, CI läuft",
    "pr": "SX:4087",
    "issue": "SX:2399",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 60
   },
   {
    "thema": "scx, der neue Kernel",
@@ -106,7 +106,7 @@
    "pr": "SC:45378",
    "issue": "SC:45374",
    "wer": "Codex",
-   "wo": "Intel-MacBook",
+   "wo": "Cloud",
    "prozent": 90
   },
   {
@@ -115,7 +115,7 @@
    "pr": "SC:45381",
    "issue": "SC:45376",
    "wer": "Codex",
-   "wo": "Intel-MacBook",
+   "wo": "Cloud",
    "prozent": 90
   },
   {
@@ -155,13 +155,22 @@
    "prozent": 10
   },
   {
+   "thema": "Reverse Engineering",
+   "text": "Streupunkte in Scans: sieben kleine Nachbesserungen",
+   "pr": "SC:45837",
+   "issue": "SC:39298",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 90
+  },
+  {
    "thema": "Transform, Move und Align",
-   "text": "Move/Copy · Move from pivot übernimmt Position und Drehung des Ziels",
+   "text": "Move from pivot: Pivot neben der Flächenmitte landet genau am Ziel",
    "pr": "SC:45831",
    "issue": "SC:45829",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 90
   },
   {
    "thema": "Render",
@@ -601,6 +610,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "scx-check: The full check does not see two loops of a flat that touch on a narrow crest",
+   "pr": "SX:4365",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "The round of an upright edge is cut under a boss that stands over it",
    "pr": "SX:4194",
    "wartet": "Freigabe und Belegung prüfen",
@@ -627,7 +644,7 @@
    "thema": "scx, der neue Kernel",
    "text": "A round too large beside a rounded slope takes 8 s to be refused, and the refusal names no size",
    "pr": "SX:4037",
-   "wartet": "Offene PRs prüfen · SX:4052",
+   "wartet": "Offene PRs prüfen · SX:4052, SX:4087",
    "wer": "offen",
    "wo": "offen"
   },
@@ -675,7 +692,7 @@
    "thema": "scx, der neue Kernel",
    "text": "scx-blend: Two crossing rim rounds are refused where the bore's seam lies just past their crossing",
    "pr": "SX:3604",
-   "wartet": "Offene PRs prüfen · SX:3825",
+   "wartet": "Umsetzung und Abschluss prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -747,7 +764,7 @@
    "thema": "scx, der neue Kernel",
    "text": "scx-blend: a round between two faces that share no edge, such as the walls of two bosses",
    "pr": "SX:610",
-   "wartet": "Offene PRs prüfen · SX:3593, SX:3594",
+   "wartet": "Umsetzung und Abschluss prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -846,14 +863,6 @@
    "wartet": "#36554, #36555 und #36628 sind noch in Arbeit. Portabler Bericht mit #37724 abzustimmen.",
    "wer": "offen",
    "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Vorher-/Nachher-Bilder ergänzen · Inspect: show the support polygon and tipping margin",
-   "pr": "SC:44790",
-   "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
-   "wer": "Claude",
-   "wo": "Cloud"
   },
   {
    "thema": "Inspect",
@@ -1089,8 +1098,8 @@
   },
   {
    "thema": "Inspect",
-   "text": "Inspect: Standfläche und Kippreserve zeigen",
-   "pr": "",
+   "text": "Inspect: Standfläche und Kippreserve, Auflagepunkte und Bild",
+   "pr": "SC:44790",
    "wartet": "Bilder",
    "wer": "Codex",
    "wo": "Cloud"
@@ -3241,14 +3250,6 @@
   },
   {
    "thema": "Reverse Engineering",
-   "text": "Point clouds: find stray points and leave them out of fits and deviation",
-   "pr": "SC:39298",
-   "wartet": "Offene PRs prüfen · SC:45837",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Reverse Engineering",
    "text": "Canvas: straighten a photo taken at an angle, from four points of a known rectangle",
    "pr": "SC:39296",
    "wartet": "Offene PRs prüfen · SC:40634",
@@ -3353,9 +3354,17 @@
   },
   {
    "thema": "Transform, Move und Align",
+   "text": "Move/Copy: the picked axis edge of the part is not highlighted after a distance typed in Free Move",
+   "pr": "SC:45987",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Transform, Move und Align",
    "text": "Align: with Match frames, the picked U edge and the From arrows stay behind while the preview moves the part",
    "pr": "SC:45830",
-   "wartet": "Offene PRs prüfen · SC:45832, SC:45831",
+   "wartet": "Offene PRs prüfen · SC:45832",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4624,7 +4633,7 @@
     "Woche": {
      "prozent": 81,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 01:30"
+     "stand": "2027-01-01 01:59"
     }
    }
   },
