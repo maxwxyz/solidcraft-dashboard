@@ -1,6 +1,15 @@
 {
- "stand": "01.01.2027, 06:32",
+ "stand": "01.01.2027, 07:01",
  "laeuft": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Scheibe entlang freier Kurven: räumliche Schleife und Wandbefund",
+   "pr": "SX:3631",
+   "issue": "SX:1024",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 90
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Zwei Fasen, die sich in einem Punkt berühren",
@@ -9,15 +18,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 60
-  },
-  {
-   "thema": "Inspect",
-   "text": "Schnitt nur durch gewählte Körper: main hereinholen",
-   "pr": "SC:36393",
-   "issue": "SC:36392",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
   },
   {
    "thema": "Inspect",
@@ -30,30 +30,12 @@
   },
   {
    "thema": "Inspect",
-   "text": "Stückliste: Mengen in der Einheit des Designs, Push und neue Bilder",
-   "pr": "SC:44812",
-   "issue": "SC:44730",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 94
-  },
-  {
-   "thema": "Inspect",
    "text": "Fertigungsprüfung: Maße in der Einheit des Designs testen",
    "pr": "SC:44798",
    "issue": "SC:44735",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 94
-  },
-  {
-   "thema": "Inspect",
-   "text": "Wand unter der Bohrerspitze: zwei Hinweise beheben",
-   "pr": "SC:45805",
-   "issue": "SC:44835",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
   },
   {
    "thema": "Inspect",
@@ -162,15 +144,6 @@
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 93
-  },
-  {
-   "thema": "Richtige Zeichen",
-   "text": "Minuszeichen in Meldungen: zwei Hinweise beheben",
-   "pr": "SC:45455",
-   "issue": "SC:40332",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
   },
   {
    "thema": "Ansicht, Navigation und Farben",
@@ -737,14 +710,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "STEP import: sweep a disk along an elliptical or free-form directrix with a checked geometric bound",
-   "pr": "SX:1024",
-   "wartet": "Offene PRs prüfen · SX:3631",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "STEP export: keep free curves and construction items separate from part bodies and PMI",
    "pr": "SX:933",
    "wartet": "Offene PRs prüfen · SX:3306",
@@ -862,6 +827,14 @@
    "wartet": "#36554, #36555 und #36628 sind noch in Arbeit. Portabler Bericht mit #37724 abzustimmen.",
    "wer": "offen",
    "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Wand unter der Bohrerspitze am Modell zeigen",
+   "pr": "SC:44835",
+   "wartet": "45805, 44798",
+   "wer": "Claude",
+   "wo": "Cloud"
   },
   {
    "thema": "Inspect",
@@ -1081,6 +1054,14 @@
   },
   {
    "thema": "Inspect",
+   "text": "Section Analysis: choose which bodies each plane cuts and keep that choice in saved sections",
+   "pr": "SC:36392",
+   "wartet": "Offene PRs prüfen · SC:36393",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
    "text": "Section Analysis: drag the plane or the cut face to move the cut (#40896)",
    "pr": "SC:44542",
    "wartet": "Korrektur bereit, wartet auf Maintainer",
@@ -1182,6 +1163,14 @@
    "wartet": "vorherige Schritte",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Drawings: the parts list shows 0.30000000000000004 for a quantity of 0.1 + 0.2 pieces",
+   "pr": "SC:46072",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -2617,6 +2606,14 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
+   "text": "Components: create virtual items and show material quantity separately from placement count",
+   "pr": "SC:44730",
+   "wartet": "Offene PRs prüfen · SC:44812",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
    "text": "Motion: check whether a motor and its supply can deliver the requested torque throughout a cycle",
    "pr": "SC:44185",
    "wartet": "Freigabe und Belegung prüfen",
@@ -3324,6 +3321,14 @@
    "text": "Drawing dimensions and tolerances mix a hyphen and a minus sign",
    "pr": "SC:40333",
    "wartet": "Offene PRs prüfen · SC:45453",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Richtige Zeichen",
+   "text": "Negative numbers are shown with a hyphen instead of a minus sign",
+   "pr": "SC:40332",
+   "wartet": "Offene PRs prüfen · SC:40366, SC:45455",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4560,7 +4565,7 @@
     "Woche": {
      "prozent": 85,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 06:29"
+     "stand": "2027-01-01 06:58"
     }
    }
   },
@@ -4568,9 +4573,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 1,
+     "prozent": 2,
      "reset": "2027-01-08 02:13",
-     "stand": "2027-01-01 04:03"
+     "stand": "2027-01-01 06:41"
     }
    },
    "anbieter": "OpenAI"
