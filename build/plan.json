@@ -1,5 +1,5 @@
 {
- "stand": "01.01.2027, 12:00",
+ "stand": "01.01.2027, 12:30",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -12,12 +12,12 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Zwei Fasen, die sich in einem Punkt berühren",
-   "pr": "SX:4115",
-   "issue": "SX:4103",
-   "wer": "Claude",
+   "text": "Fase und Rundung: zwei rote Tests der CI klären",
+   "pr": "SX:4593",
+   "issue": "SX:3696",
+   "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 50
   },
   {
    "thema": "scx, der neue Kernel",
@@ -27,24 +27,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
-  },
-  {
-   "thema": "Inspect",
-   "text": "Varianten vergleichen: Korrektur wird in der Cloud getestet",
-   "pr": "SC:44811",
-   "issue": "SC:44723",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 83
-  },
-  {
-   "thema": "Inspect",
-   "text": "Stechplatte: ganzen Weg in der Nut prüfen",
-   "pr": "SC:45818",
-   "issue": "SC:45010",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
   },
   {
    "thema": "Inspect",
@@ -180,15 +162,6 @@
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 78
-  },
-  {
-   "thema": "Ansicht, Navigation und Farben",
-   "text": "Identifikationsfarben: Farbe bleibt auch bei gemusterten Combines",
-   "pr": "SC:45759",
-   "issue": "SC:45740",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
   },
   {
    "thema": "Ansicht, Navigation und Farben",
@@ -544,6 +517,14 @@
   },
   {
    "thema": "Inspect",
+   "text": "Vorrang · Passt eine Drehplatte in die Nut einer Welle",
+   "pr": "SC:45010",
+   "wartet": "nach den Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
    "text": "Vorrang · Compare Bodies: Abweichungen nach dem Ausrichten zeigen",
    "pr": "SC:39284",
    "wartet": "nach 40235 und 40727",
@@ -744,14 +725,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Rundung neben einer früheren Rundung, Ende an der Deckfläche",
-   "pr": "SX:3696",
-   "wartet": "3156",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Randrundungen mit der Naht direkt an der Kreuzung",
    "pr": "SX:3935",
    "wartet": "Freigabe im scx-Projekt",
@@ -808,6 +781,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "scx-blend: A rim's and a boss's blends that touch in one point of the flat between them give a body with a fault, unless a seam lies there",
+   "pr": "SX:4103",
+   "wartet": "Offene PRs prüfen · SX:4115",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "scx-blend: Both ends of a bar in one call are refused on planes where a boss stands over the first rim's chamfer",
    "pr": "SX:4102",
    "wartet": "Offene PRs prüfen · SX:4114",
@@ -827,14 +808,6 @@
    "text": "A round too large beside a rounded slope takes 8 s to be refused, and the refusal names no size",
    "pr": "SX:4037",
    "wartet": "Offene PRs prüfen · SX:4052, SX:4087",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "scx-blend: a boss's foot wider than its plate is refused beside a second blend, except at one seam",
-   "pr": "SX:3981",
-   "wartet": "Umsetzung und Abschluss prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2776,6 +2749,14 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
+   "text": "Bildpaar prüfen und ergänzen · Parameters: compare trial values before changing the design",
+   "pr": "SC:44811",
+   "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
    "text": "Bildpaar prüfen und ergänzen · Components: add virtual items and show quantities in the bill of materials",
    "pr": "SC:44812",
    "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
@@ -2843,6 +2824,14 @@
    "text": "Components: create virtual items and show material quantity separately from placement count",
    "pr": "SC:44730",
    "wartet": "Offene PRs prüfen · SC:44812",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Parameters: compare trial values and rebuild results without changing the model",
+   "pr": "SC:44723",
+   "wartet": "Offene PRs prüfen · SC:44811",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3552,11 +3541,11 @@
   },
   {
    "thema": "Richtige Zeichen",
-   "text": "Insert DXF: Gradzeichen und Umlaute richtig lesen",
+   "text": "Insert DXF: the degree sign and umlauts in a TEXT come in as codes",
    "pr": "SC:46151",
-   "wartet": "nach den Entwürfen",
-   "wer": "Claude",
-   "wo": "Cloud"
+   "wartet": "Offene PRs prüfen · SC:46204",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Richtige Zeichen",
@@ -3675,6 +3664,14 @@
    "text": "Navigation: View center follows the model or the last middle click after a pan",
    "pr": "SC:36351",
    "wartet": "Offene PRs prüfen · SC:36352",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Identification Color: choose a custom color for several features or bodies at once",
+   "pr": "SC:45740",
+   "wartet": "Offene PRs prüfen · SC:45759",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4661,9 +4658,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 90,
+     "prozent": 91,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 11:57"
+     "stand": "2027-01-01 12:28"
     }
    }
   },
@@ -4671,9 +4668,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 14,
+     "prozent": 15,
      "reset": "2027-01-08 02:13",
-     "stand": "2027-01-01 11:30"
+     "stand": "2027-01-01 12:20"
     }
    },
    "anbieter": "OpenAI"
