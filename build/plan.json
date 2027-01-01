@@ -1,5 +1,5 @@
 {
- "stand": "01.01.2027, 04:02",
+ "stand": "01.01.2027, 04:31",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -21,7 +21,7 @@
   },
   {
    "thema": "Inspect",
-   "text": "Bau für Bilder",
+   "text": "Lochstapel: Einheit des Designs und Gruppen je Stapel",
    "pr": "SC:44786",
    "issue": "SC:44722",
    "wer": "Codex",
@@ -670,14 +670,6 @@
    "text": "A round too large beside a rounded slope takes 8 s to be refused, and the refusal names no size",
    "pr": "SX:4037",
    "wartet": "Offene PRs prüfen · SX:4052, SX:4087",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Shell refuses a rotated half-ball at two translations but succeeds in between",
-   "pr": "SX:3982",
-   "wartet": "Offene PRs prüfen · SX:4050",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4610,7 +4602,7 @@
     "Woche": {
      "prozent": 83,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 04:00"
+     "stand": "2027-01-01 04:29"
     }
    }
   },
@@ -4618,9 +4610,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 0,
+     "prozent": 1,
      "reset": "2027-01-08 02:13",
-     "stand": "2027-01-01 02:13"
+     "stand": "2027-01-01 04:03"
     }
    },
    "anbieter": "OpenAI"
