@@ -1,5 +1,5 @@
 {
- "stand": "01.01.2027, 15:00",
+ "stand": "01.01.2027, 15:32",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -9,6 +9,15 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Rundung an der Fase eines breiter werdenden Blocks",
+   "pr": "SX:4716",
+   "issue": "SX:4426",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 30
   },
   {
    "thema": "scx, der neue Kernel",
@@ -33,15 +42,6 @@
    "text": "Export aus der Ansicht nimmt nur den angeklickten Körper",
    "pr": "SC:45415",
    "issue": "SC:45414",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP mit Identifikationsfarben: durchsichtige Flächen richtig schreiben",
-   "pr": "SC:45760",
-   "issue": "SC:45755",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 90
@@ -84,30 +84,12 @@
   },
   {
    "thema": "Reverse Engineering",
-   "text": "Aus einem importierten Körper eine bearbeitbare Timeline vorschlagen und prüfen",
-   "pr": "SC:45840",
-   "issue": "SC:37827",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
-   "thema": "Reverse Engineering",
    "text": "Convert Mesh mit Flächengruppen: Review-Hinweise",
    "pr": "SC:45838",
    "issue": "SC:37829",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 90
-  },
-  {
-   "thema": "Ansicht, Navigation und Farben",
-   "text": "Bodenschatten bleibt beim Ziehen auf einem Boden",
-   "pr": "SC:46161",
-   "issue": "SC:46160",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
   },
   {
    "thema": "Render",
@@ -694,6 +676,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Rohr entlang einer fast geraden Leitkurve",
+   "pr": "SX:3975",
+   "wartet": "CI von 3923",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "SX:4164",
    "pr": "SX:4164",
    "wartet": "scx pausiert",
@@ -753,22 +743,6 @@
    "text": "scx-blend: Both ends of a bar in one call are refused on planes where a boss stands over the first rim's chamfer",
    "pr": "SX:4102",
    "wartet": "Offene PRs prüfen · SX:4114",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "scx-blend: On nets a bore's rim blended just past a wall beside it gives a wrong body, without a refusal or a finding",
-   "pr": "SX:4101",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "A round too large beside a rounded slope takes 8 s to be refused, and the refusal names no size",
-   "pr": "SX:4037",
-   "wartet": "Offene PRs prüfen · SX:4052, SX:4087",
    "wer": "offen",
    "wo": "offen"
   },
@@ -857,22 +831,6 @@
    "text": "Intersecting two prisms is refused when one has two folds 0.00001 apart and one of them lies on the other prism's edge",
    "pr": "SX:2667",
    "wartet": "scx pausiert",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "A pipe lofted along a rail that runs almost straight past a corner is still up to 10 % too small, with no warning",
-   "pr": "SX:3975",
-   "wartet": "Review",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Rundung an der Fase eines breiter werdenden Blocks",
-   "pr": "SX:4716",
-   "wartet": "auf eine Änderung der Maintainer an der Stelle daneben",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -1518,6 +1476,30 @@
   },
   {
    "thema": "Toleranzrechnung",
+   "text": "Messdaten als Eingabe der Toleranzanalyse, zuerst als Vorschau",
+   "pr": "SC:36588",
+   "wartet": "Entwürfe zuerst",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Ausschuss je Versuch und je Messwert",
+   "pr": "SC:36593",
+   "wartet": "Entwürfe zuerst",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Toleranzanalyse: geprüfter nächster Schritt",
+   "pr": "SC:36609",
+   "wartet": "Entwürfe zuerst",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Toleranzrechnung",
    "text": "Machine Elements: turn a measured shaft and hub into a checked interference-fit design",
    "pr": "SC:36658",
    "wartet": "Freigabe und Belegung prüfen",
@@ -1537,14 +1519,6 @@
    "text": "Tolerance Analysis: solve required travel for an adjustable member or installed spring",
    "pr": "SC:36610",
    "wartet": "Offene PRs prüfen · SC:40292",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Tolerance Analysis: compare bounded shifts, modified RSS and mixed worst-case inputs",
-   "pr": "SC:36609",
-   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1606,14 +1580,6 @@
   },
   {
    "thema": "Toleranzrechnung",
-   "text": "Tolerance Analysis: show sampling confidence, convergence and failed assembly trials",
-   "pr": "SC:36593",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Toleranzrechnung",
    "text": "Tolerance Analysis: account for shared process variation and correlated contributors",
    "pr": "SC:36592",
    "wartet": "Offene PRs prüfen · SC:44565",
@@ -1632,14 +1598,6 @@
    "thema": "Toleranzrechnung",
    "text": "Tolerance Analysis: walk a chain in the model or enter it by hand from Inspect",
    "pr": "SC:36590",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Tolerance Analysis: choose a distribution for each contributor and import measured variation",
-   "pr": "SC:36588",
    "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
@@ -1985,6 +1943,14 @@
    "text": "file.export leaves out PMI and the chosen AP242 edition without a word",
    "pr": "SC:45856",
    "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP export: add an optional “Use identification colors” setting for manufacturing handoff",
+   "pr": "SC:45755",
+   "wartet": "Offene PRs prüfen · SC:45760",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2385,6 +2351,14 @@
    "text": "Offset Surface: a distance that changes along the surface (#40206)",
    "pr": "SC:44059",
    "wartet": "Korrektur bereit, wartet auf Maintainer",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Konstruktionsgeometrie und Schwerpunkt",
+   "text": "Sweep mit Square to Faces schneller rechnen",
+   "pr": "SC:46281",
+   "wartet": "Entwürfe zuerst",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -3446,6 +3420,14 @@
   },
   {
    "thema": "Reverse Engineering",
+   "text": "Generate and test an editable timeline from a whole imported solid in a separate design",
+   "pr": "SC:37827",
+   "wartet": "Offene PRs prüfen · SC:45840",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Reverse Engineering",
    "text": "Review recognized holes and rounds from a face or the Browser and edit the recovered Fillet",
    "pr": "SC:37826",
    "wartet": "Offene PRs prüfen · SC:37894",
@@ -3579,6 +3561,14 @@
    "wartet": "Maintainer hat main integriert · Vergleichsbilder ergänzen",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Ansicht, Navigation und Farben",
+   "text": "Ground shadow: it moves up and down and jumps while parts of an assembly are dragged",
+   "pr": "SC:46160",
+   "wartet": "Offene PRs prüfen · SC:46161",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Ansicht, Navigation und Farben",
@@ -4653,7 +4643,7 @@
     "Woche": {
      "prozent": 92,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 14:58"
+     "stand": "2027-01-01 15:27"
     }
    }
   },
