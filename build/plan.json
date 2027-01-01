@@ -1,5 +1,5 @@
 {
- "stand": "01.01.2027, 03:00",
+ "stand": "01.01.2027, 03:31",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -21,21 +21,21 @@
   },
   {
    "thema": "Inspect",
-   "text": "Versuchswerte vergleichen, Bau für Bilder",
-   "pr": "SC:44811",
-   "issue": "SC:44723",
+   "text": "Bau für Bilder",
+   "pr": "SC:44786",
+   "issue": "SC:44722",
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 93
   },
   {
    "thema": "Inspect",
-   "text": "Inspect: Standfläche und Kippreserve, Auflagepunkte und Bild",
-   "pr": "SC:44790",
-   "issue": "SC:44734",
+   "text": "Versuchswerte vergleichen, abgeschnittene Spalten",
+   "pr": "SC:44811",
+   "issue": "SC:44723",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 94
+   "prozent": 93
   },
   {
    "thema": "Inspect",
@@ -117,6 +117,15 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Montageschritte: nichts steht auf einem fallenden Teil",
+   "pr": "SC:44187",
+   "issue": "SC:44141",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 90
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -875,6 +884,14 @@
   },
   {
    "thema": "Inspect",
+   "text": "Bildpaar prüfen und ergänzen · Inspect: show the support polygon and tipping margin",
+   "pr": "SC:44790",
+   "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
    "text": "Bildpaar prüfen und ergänzen · Inspect: review machinability by setup and tool size",
    "pr": "SC:44798",
    "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
@@ -950,6 +967,14 @@
    "text": "Inspect: review machinability by setup, cutter size and wall thickness",
    "pr": "SC:44735",
    "wartet": "Offene PRs prüfen · SC:44798",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Inspect: show the support polygon and tipping margin for an assembly and payload",
+   "pr": "SC:44734",
+   "wartet": "Offene PRs prüfen · SC:44790",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1101,14 +1126,6 @@
    "thema": "Inspect",
    "text": "Measure: Querschnittswerte für Skizze und Rahmenprofil",
    "pr": "SC:44771",
-   "wartet": "Bilder",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Inspect: fluchtende und einzelne Bohrungen finden",
-   "pr": "SC:44786",
    "wartet": "Bilder",
    "wer": "Codex",
    "wo": "Cloud"
@@ -2646,14 +2663,6 @@
    "text": "Assemblies: check if a hole can be machined in place with the surrounding parts fitted",
    "pr": "SC:44143",
    "wartet": "Offene PRs prüfen · SC:44147",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Assemblies: show when an installation step needs a temporary support or a different grip",
-   "pr": "SC:44141",
-   "wartet": "Offene PRs prüfen · SC:44187",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4602,7 +4611,7 @@
     "Woche": {
      "prozent": 82,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 02:58"
+     "stand": "2027-01-01 03:28"
     }
    }
   },
