@@ -1,5 +1,5 @@
 {
- "stand": "01.01.2027, 10:30",
+ "stand": "01.01.2027, 10:59",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -8,16 +8,16 @@
    "issue": "SX:3604",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 45
+   "prozent": 65
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "scx-boolean: A rim's ring less the disc it runs out of is refused (`AfterFoot(Seeds)`) at some seams of the ring",
+   "text": "A blend beside an earlier round has the wrong shape where the top cuts it off on that round",
    "pr": "",
-   "issue": "SX:3935",
+   "issue": "SX:3696",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 75
+   "prozent": 20
   },
   {
    "thema": "scx, der neue Kernel",
@@ -29,39 +29,12 @@
    "prozent": 60
   },
   {
-   "thema": "scx, der neue Kernel",
-   "text": "scx-offset: a turned half cone is hollowed or refused depending on where its seam lies",
-   "pr": "",
-   "issue": "SX:4164",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 75
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Turning or drafting a face until it reaches the opposite edge is refused, while lowering it there works",
-   "pr": "",
-   "issue": "SX:741",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 75
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP AP242: keep a typed exchange graph through an edit and verify all four editions",
-   "pr": "",
-   "issue": "SX:935",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 75
-  },
-  {
    "thema": "Inspect",
-   "text": "Varianten vergleichen: neue Bilder in mm und Zoll",
+   "text": "Varianten vergleichen: Korrektur wird in der Cloud getestet",
    "pr": "SC:44811",
    "issue": "SC:44723",
    "wer": "Codex",
-   "wo": "Intel-MacBook",
+   "wo": "Cloud",
    "prozent": 75
   },
   {
@@ -200,6 +173,15 @@
    "prozent": 10
   },
   {
+   "thema": "Transform, Move und Align",
+   "text": "Move/Copy: Pivot-Achsen vor dem Klick, Bilder am Intel-Mac, Tests in der Cloud",
+   "pr": "SC:46135",
+   "issue": "SC:46134",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 60
+  },
+  {
    "thema": "Ansicht, Navigation und Farben",
    "text": "Identifikationsfarben: Farbe bleibt auch bei gemusterten Combines",
    "pr": "SC:45759",
@@ -261,15 +243,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
-  },
-  {
-   "thema": "Render",
-   "text": "Aussehen früherer Schritte: Körper und Komponente zusammen einfügen",
-   "pr": "SC:45738",
-   "issue": "SC:45714",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
   }
  ],
  "warteschlange": [
@@ -707,6 +680,22 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Auflösungsgrenze beim Neigen einer Fläche",
+   "pr": "SX:741",
+   "wartet": "Grenzfälle in #2550, zusammen mit der Korrektur der direkten Bearbeitung bei Brett.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP · Farbe einer Bohrung und Position gemeinsam prüfen",
+   "pr": "SX:935",
+   "wartet": "Freigegeben sobald #2420 und #2465 integriert sind",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Versetzte Dichtnut · Leistung",
    "pr": "SX:2385",
    "wartet": "Restzeit bei 5 mm Kontakt, Abgrenzung zu #2582",
@@ -758,6 +747,22 @@
    "text": "Dringend · Case Lab, Fälle mit gleichem Namen trennen",
    "pr": "SX:1482",
    "wartet": "Fremdes Issue, nach den eigenen scx-Issues. Erst claimen und Zuteilung abwarten",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Randrundungen mit der Naht direkt an der Kreuzung",
+   "pr": "SX:3935",
+   "wartet": "Freigabe im scx-Projekt",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "SX:4164",
+   "pr": "SX:4164",
+   "wartet": "scx pausiert",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -910,14 +915,6 @@
    "text": "Intersecting two prisms is refused when one has two folds 0.00001 apart and one of them lies on the other prism's edge",
    "pr": "SX:2667",
    "wartet": "scx pausiert",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "A blend beside an earlier round has the wrong shape where the top cuts it off on that round",
-   "pr": "SX:3696",
-   "wartet": "Codex holt die gesicherte Rückgabe aus der Cloud, bis dahin keine zweite Bearbeitung",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -2515,6 +2512,14 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
+   "text": "Ausschneiden und Einfügen zwischen Designs: Komponente geht verloren",
+   "pr": "SC:46195",
+   "wartet": "nach den Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
    "text": "Draft: Edit Feature and OK without a change turns the plane and the pull when the body has its own placement",
    "pr": "SC:46106",
    "wartet": "Freigabe und Belegung prüfen",
@@ -3507,19 +3512,11 @@
   },
   {
    "thema": "Transform, Move und Align",
-   "text": "Move/Copy: preview the pivot and its axes before clicking a face, edge or cylinder",
-   "pr": "SC:46134",
-   "wartet": "Offene PRs prüfen · SC:46135",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Transform, Move und Align",
-   "text": "Align: with Match frames, the picked U edge and the From arrows stay behind while the preview moves the part",
+   "text": "Align-Vorschau bei sehr vielen Körpern beschleunigen",
    "pr": "SC:45830",
-   "wartet": "Offene PRs prüfen · SC:45832",
-   "wer": "offen",
-   "wo": "offen"
+   "wartet": "nach 45832",
+   "wer": "Claude",
+   "wo": "Cloud"
   },
   {
    "thema": "Transform, Move und Align",
@@ -3670,6 +3667,14 @@
    "text": "Navigation: View center follows the model or the last middle click after a pan",
    "pr": "SC:36351",
    "wartet": "Offene PRs prüfen · SC:36352",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Appearance: assign a finish to an earlier feature from the end of the history",
+   "pr": "SC:45714",
+   "wartet": "Offene PRs prüfen · SC:45738",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4650,7 +4655,7 @@
     "Woche": {
      "prozent": 89,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 10:28"
+     "stand": "2027-01-01 10:57"
     }
    }
   },
@@ -4658,9 +4663,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 11,
+     "prozent": 12,
      "reset": "2027-01-08 02:13",
-     "stand": "2027-01-01 10:21"
+     "stand": "2027-01-01 10:51"
     }
    },
    "anbieter": "OpenAI"
