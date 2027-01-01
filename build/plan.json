@@ -1,5 +1,5 @@
 {
- "stand": "01.01.2027, 06:00",
+ "stand": "01.01.2027, 06:32",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -12,12 +12,12 @@
   },
   {
    "thema": "Inspect",
-   "text": "Lochstapel: Maße in der Einheit des Designs testen",
-   "pr": "SC:44786",
-   "issue": "SC:44722",
-   "wer": "Codex",
+   "text": "Schnitt nur durch gewählte Körper: main hereinholen",
+   "pr": "SC:36393",
+   "issue": "SC:36392",
+   "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 94
+   "prozent": 90
   },
   {
    "thema": "Inspect",
@@ -30,7 +30,7 @@
   },
   {
    "thema": "Inspect",
-   "text": "Stückliste: Mengen in der Einheit des Designs testen",
+   "text": "Stückliste: Mengen in der Einheit des Designs, Push und neue Bilder",
    "pr": "SC:44812",
    "issue": "SC:44730",
    "wer": "Codex",
@@ -57,30 +57,12 @@
   },
   {
    "thema": "Inspect",
-   "text": "Stechplatte passt in die Wellennut",
-   "pr": "SC:45818",
-   "issue": "SC:45010",
+   "text": "Hauptachsen: Hervorhebung bei mehreren Ansichten berichtigen",
+   "pr": "SC:45807",
+   "issue": "SC:45711",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "Inspect",
-   "text": "Öffnung eines Hohlraums groß genug für Pulver",
-   "pr": "SC:45817",
-   "issue": "SC:45016",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "Inspect",
-   "text": "Fläche eines Schnitts als Wert für spätere Features",
-   "pr": "SC:45816",
-   "issue": "SC:45318",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
+   "prozent": 90
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -101,15 +83,6 @@
    "prozent": 10
   },
   {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI-Abfrage: auf aktuellem main wieder zum Laufen bringen",
-   "pr": "SC:39068",
-   "issue": "SC:39068",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
    "thema": "STEP AP242 und Austausch",
    "text": "STEP-Export: Kennfarben auf Wunsch als Farben mitgeben",
    "pr": "SC:45760",
@@ -117,6 +90,15 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
+  },
+  {
+   "thema": "Konstruktionsgeometrie und Schwerpunkt",
+   "text": "Punkt auf Fläche projizieren: Hinweise beheben",
+   "pr": "SC:44319",
+   "issue": "SC:36619",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 90
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
@@ -180,6 +162,15 @@
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 93
+  },
+  {
+   "thema": "Richtige Zeichen",
+   "text": "Minuszeichen in Meldungen: zwei Hinweise beheben",
+   "pr": "SC:45455",
+   "issue": "SC:40332",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 90
   },
   {
    "thema": "Ansicht, Navigation und Farben",
@@ -250,8 +241,32 @@
   },
   {
    "thema": "Inspect",
+   "text": "Vorrang · Schnittfläche behalten und als Parameter verwenden",
+   "pr": "SC:45318",
+   "wartet": "Nach 44989",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
    "text": "Vorrang · Classify Points: Rand an einer Bohrspitze ohne Zusatzangabe",
    "pr": "SC:44841",
+   "wartet": "nach den Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorrang · Öffnung eines Hohlraums für Pulver groß genug",
+   "pr": "SC:45016",
+   "wartet": "nach den Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorrang · Passt eine Drehplatte in die Nut einer Welle",
+   "pr": "SC:45010",
    "wartet": "nach den Entwürfen",
    "wer": "Claude",
    "wo": "Cloud"
@@ -754,14 +769,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Rounding both rims of an off-centre hole near the wall is refused as soon as the two rounds overlap",
-   "pr": "SX:649",
-   "wartet": "Offene PRs prüfen · SX:3423",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Give PMI its own data crate and complete geometric tolerances",
    "pr": "SX:423",
    "wartet": "Umsetzung und Abschluss prüfen",
@@ -874,14 +881,6 @@
   },
   {
    "thema": "Inspect",
-   "text": "Properties: highlight the principal axis that belongs to a moment of inertia",
-   "pr": "SC:45711",
-   "wartet": "Offene PRs prüfen · SC:45807",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
    "text": "Properties: copy one coordinate or size without dragging the window",
    "pr": "SC:45709",
    "wartet": "Offene PRs prüfen · SC:45806",
@@ -957,6 +956,14 @@
    "text": "Inspect: show the support polygon and tipping margin for an assembly and payload",
    "pr": "SC:44734",
    "wartet": "Offene PRs prüfen · SC:44790",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Inspect: review individual holes and matching holes through an assembly in one table",
+   "pr": "SC:44722",
+   "wartet": "Offene PRs prüfen · SC:44786",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1069,14 +1076,6 @@
    "text": "Compare Bodies should show added and removed material in a temporary 3D view and report",
    "pr": "SC:36508",
    "wartet": "Offene PRs prüfen · SC:36514",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Section Analysis: choose which bodies each plane cuts and keep that choice in saved sections",
-   "pr": "SC:36392",
-   "wartet": "Offene PRs prüfen · SC:36393",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1197,14 +1196,6 @@
    "text": "PMI: selecting an annotation lights its faces and datums on the model, and selecting a face lights its annotations",
    "pr": "SC:44980",
    "wartet": "Offene PRs prüfen · SC:44984",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Test for Chinese drawing words fails where the computer's fallback font lacks some of the characters",
-   "pr": "SC:44848",
-   "wartet": "Offene PRs prüfen · SC:44855",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2290,14 +2281,6 @@
   },
   {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
-   "text": "Construction points and normal axes should follow a location on a curved face",
-   "pr": "SC:36619",
-   "wartet": "Offene PRs prüfen · SC:44319",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Konstruktionsgeometrie und Schwerpunkt",
    "text": "Construction geometry along curves should support a tangent axis and control how a section turns",
    "pr": "SC:36618",
    "wartet": "Offene PRs prüfen · SC:44069",
@@ -2743,14 +2726,6 @@
    "wartet": "vorherige Schritte",
    "wer": "Claude",
    "wo": "Cloud"
-  },
-  {
-   "thema": "Kinematik und Gelenkgetriebe",
-   "text": "Edit Helix and Edit Offset Curve lose the picked face in a component that has been moved",
-   "pr": "SC:45515",
-   "wartet": "Offene PRs prüfen · SC:45551",
-   "wer": "offen",
-   "wo": "offen"
   },
   {
    "thema": "Kinematik und Gelenkgetriebe",
@@ -3349,14 +3324,6 @@
    "text": "Drawing dimensions and tolerances mix a hyphen and a minus sign",
    "pr": "SC:40333",
    "wartet": "Offene PRs prüfen · SC:45453",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Richtige Zeichen",
-   "text": "Negative numbers are shown with a hyphen instead of a minus sign",
-   "pr": "SC:40332",
-   "wartet": "Offene PRs prüfen · SC:40366, SC:45455",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4593,7 +4560,7 @@
     "Woche": {
      "prozent": 85,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 05:58"
+     "stand": "2027-01-01 06:29"
     }
    }
   },
