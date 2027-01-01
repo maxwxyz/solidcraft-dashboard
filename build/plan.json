@@ -1,5 +1,5 @@
 {
- "stand": "01.01.2027, 13:32",
+ "stand": "01.01.2027, 14:00",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -36,6 +36,15 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Export aus der Ansicht nimmt nur den angeklickten Körper",
+   "pr": "SC:45415",
+   "issue": "SC:45414",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 90
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -116,7 +125,7 @@
    "issue": "SC:46134",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 80
+   "prozent": 85
   },
   {
    "thema": "Ansicht, Navigation und Farben",
@@ -688,6 +697,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Rundung neben einer früheren Rundung, Ende an der Deckfläche",
+   "pr": "SX:3696",
+   "wartet": "3156",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Randrundungen mit der Naht direkt an der Kreuzung",
    "pr": "SX:3935",
    "wartet": "Freigabe im scx-Projekt",
@@ -859,14 +876,6 @@
    "text": "Intersecting two prisms is refused when one has two folds 0.00001 apart and one of them lies on the other prism's edge",
    "pr": "SX:2667",
    "wartet": "scx pausiert",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Fase und Rundung: zwei rote Tests der CI klären",
-   "pr": "SX:4593",
-   "wartet": "Codex hat 4593 auf ddafe723 gebracht, die CI auf GitHub läuft. Danach auf Ready.",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -1242,7 +1251,7 @@
    "thema": "Inspect",
    "text": "Measure: Querschnittswerte für Skizze und Rahmenprofil",
    "pr": "SC:44771",
-   "wartet": "Bilder",
+   "wartet": "UI-Review",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -1312,14 +1321,6 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "Chinesischer Text auf Zeichnungen mischt zwei Schriften",
-   "pr": "SC:45607",
-   "wartet": "vorherige Schritte",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
    "text": "Passungstabelle in ATTRIBUTION nennen",
    "pr": "SC:36556",
    "wartet": "nach 40677",
@@ -1331,6 +1332,14 @@
    "text": "Drawings: the parts list shows 0.30000000000000004 for a quantity of 0.1 + 0.2 pieces",
    "pr": "SC:46072",
    "wartet": "Offene PRs prüfen · SC:46231",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Drawings: one Chinese sentence is set in a mix of a Chinese and a Japanese font",
+   "pr": "SC:45607",
+   "wartet": "Offene PRs prüfen · SC:46238",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2003,14 +2012,6 @@
    "text": "FreeCAD import: an extrusion from the Part workbench is rebuilt or not, depending on its name",
    "pr": "SC:45429",
    "wartet": "Offene PRs prüfen · SC:45462",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Browser: Export… on the Bodies folder, on groups and on saved selections, and a mixed selection exported whole",
-   "pr": "SC:45414",
-   "wartet": "Offene PRs prüfen · SC:45415",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4645,9 +4646,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 91,
+     "prozent": 92,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 13:27"
+     "stand": "2027-01-01 13:57"
     }
    }
   },
@@ -4655,9 +4656,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 16,
+     "prozent": 17,
      "reset": "2027-01-08 02:13",
-     "stand": "2027-01-01 12:52"
+     "stand": "2027-01-01 13:41"
     }
    },
    "anbieter": "OpenAI"
