@@ -1,5 +1,5 @@
 {
- "stand": "01.01.2027, 16:00",
+ "stand": "01.01.2027, 16:47",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -11,24 +11,6 @@
    "prozent": 10
   },
   {
-   "thema": "scx, der neue Kernel",
-   "text": "Rundung an der Fase eines breiter werdenden Blocks",
-   "pr": "SX:4716",
-   "issue": "SX:4426",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 30
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Hohle STEP-Teile: Kugelfläche beim Vernähen",
-   "pr": "SX:4638",
-   "issue": "SX:4631",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
-  {
    "thema": "PMI und Zeichnungen",
    "text": "Bezüge und Toleranzen aus der Funktion der Flächen vorschlagen",
    "pr": "SC:45842",
@@ -38,13 +20,40 @@
    "prozent": 10
   },
   {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Export aus der Ansicht nimmt nur den angeklickten Körper",
-   "pr": "SC:45415",
-   "issue": "SC:45414",
-   "wer": "Claude",
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: choose a distribution for each contributor and import measured variation",
+   "pr": "",
+   "issue": "SC:36588",
+   "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 55
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: show sampling confidence, convergence and failed assembly trials",
+   "pr": "",
+   "issue": "SC:36593",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 55
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: compare bounded shifts, modified RSS and mixed worst-case inputs",
+   "pr": "",
+   "issue": "SC:36609",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 55
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "PMI: STEP AP242 import should keep dimensions, every referenced face and unsupported requirements",
+   "pr": "",
+   "issue": "SC:36561",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 55
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -83,6 +92,15 @@
    "prozent": 10
   },
   {
+   "thema": "Konstruktionsgeometrie und Schwerpunkt",
+   "text": "Sweep: Square to Faces takes about ten times as long as Turn with Path",
+   "pr": "",
+   "issue": "SC:46281",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
    "thema": "Reverse Engineering",
    "text": "Convert Mesh mit Flächengruppen: Review-Hinweise",
    "pr": "SC:45838",
@@ -90,6 +108,24 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 90
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Zeitachse aus importierten Gehäusen: Formschräge, Shell und Rippen",
+   "pr": "SC:46297",
+   "issue": "SC:46294",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 60
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Rebuild as Timeline: read tapers and modelled threads of an imported turned part as Revolve and Thread",
+   "pr": "",
+   "issue": "SC:46295",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
   },
   {
    "thema": "Render",
@@ -111,10 +147,46 @@
   },
   {
    "thema": "Render",
+   "text": "Render: arrange parts for a product shot without moving the assembly",
+   "pr": "",
+   "issue": "SC:45624",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 55
+  },
+  {
+   "thema": "Render",
    "text": "Render: Textur direkt am Teil platzieren",
    "pr": "SC:46157",
    "issue": "SC:45633",
    "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "Render",
+   "text": "Render: animate appearance parameters and image textures on the timeline",
+   "pr": "",
+   "issue": "SC:45647",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 55
+  },
+  {
+   "thema": "Render",
+   "text": "Render: save image styles and compare several finishes of the same rendered frame",
+   "pr": "",
+   "issue": "SC:45651",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 55
+  },
+  {
+   "thema": "Render",
+   "text": "Render: apply optical finishes for glass, clear plastics and liquids from the library",
+   "pr": "",
+   "issue": "SC:45656",
+   "wer": "Codex",
    "wo": "Cloud",
    "prozent": 10
   },
@@ -129,12 +201,30 @@
   },
   {
    "thema": "Render",
-   "text": "Render: sich kreuzende durchsichtige Flächen",
-   "pr": "SC:46155",
-   "issue": "SC:45682",
-   "wer": "Claude",
+   "text": "Render: import a texture set together and check how each channel is used",
+   "pr": "",
+   "issue": "SC:45679",
+   "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 55
+  },
+  {
+   "thema": "Render",
+   "text": "Render: control fine surface relief in millimeters using a height map",
+   "pr": "",
+   "issue": "SC:45680",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "Render",
+   "text": "Render: show which product finishes actually work with the selected renderer",
+   "pr": "",
+   "issue": "SC:45681",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 55
   }
  ],
  "warteschlange": [
@@ -152,22 +242,6 @@
    "pr": "SX:940",
    "wartet": "Entscheidung in scx zu Netzkörpern",
    "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Render",
-   "text": "Vorrang · Render: Zusammengehörige Texturdateien auf einmal laden",
-   "pr": "SC:45679",
-   "wartet": "nach 45633",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Render",
-   "text": "Vorrang · Render: Oberflächenrelief aus einer Höhenkarte",
-   "pr": "SC:45680",
-   "wartet": "nach 45633",
-   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -204,41 +278,9 @@
   },
   {
    "thema": "Render",
-   "text": "Vorrang · Render: Teile nur für eine Aufnahme umstellen",
-   "pr": "SC:45624",
-   "wartet": "nach der ersten Gruppe",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Render",
-   "text": "Vorrang · Render: Zeigen, welche Oberfläche welches Verfahren kann",
-   "pr": "SC:45681",
-   "wartet": "nach der ersten Gruppe",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Render",
-   "text": "Vorrang · Render: Optische Oberflächen wie Glas und Folie",
-   "pr": "SC:45656",
-   "wartet": "nach der ersten Gruppe",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Render",
    "text": "Vorrang · Render: Oberflächenvarianten je Aufnahme vergleichen",
    "pr": "SC:45646",
-   "wartet": "nach der ersten Gruppe",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Render",
-   "text": "Vorrang · Render: Bildstile für fertige Bilder",
-   "pr": "SC:45651",
-   "wartet": "nach der ersten Gruppe",
+   "wartet": "nächster freier Platz",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -254,15 +296,7 @@
    "thema": "Render",
    "text": "Vorrang · Render: Gemessene Oberflächendaten",
    "pr": "SC:45653",
-   "wartet": "nach der ersten Gruppe",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Render",
-   "text": "Vorrang · Render: Aussehen in Animationen ändern",
-   "pr": "SC:45647",
-   "wartet": "nach der ersten Gruppe",
+   "wartet": "nächster freier Platz",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -326,7 +360,7 @@
    "thema": "PMI und Zeichnungen",
    "text": "Vorrang · PMI: Toleranzzonen an Bohrungen, Kugeln, Profilen und Freiformflächen zeigen",
    "pr": "SC:36626",
-   "wartet": "Nach den bisherigen Aufträgen",
+   "wartet": "startbereit",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -359,14 +393,6 @@
    "text": "Vorrang · STEP als XML schreiben: .stpx, .stpxZ und .stpA",
    "pr": "SC:37706",
    "wartet": "nach 44957",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Vorrang · STEP-Import: Größen und davon abhängige Toleranzen übernehmen",
-   "pr": "SC:36561",
-   "wartet": "Nach den offenen Entwürfen",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -430,7 +456,7 @@
    "thema": "Inspect",
    "text": "Vorrang · Hilfe ohne Netz: Vergleichsbeispiel, F1 und Starttest",
    "pr": "SC:36653",
-   "wartet": "Nach den offenen Entwürfen",
+   "wartet": "nächster freier Platz",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -518,7 +544,7 @@
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
    "text": "Vorrang · Koordinatensystem im Schwerpunkt mit Hauptachsen",
    "pr": "SC:36623",
-   "wartet": "nach den Entwürfen",
+   "wartet": "nächster freier Platz",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -526,7 +552,7 @@
    "thema": "Engineering Review und Maschinenelemente",
    "text": "Vorrang · Prüfansichten: Kamera vor und zurück, Kameras koppeln",
    "pr": "SC:36650",
-   "wartet": "Nach den Entwürfen",
+   "wartet": "nächster freier Platz",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -550,7 +576,7 @@
    "thema": "Reverse Engineering",
    "text": "Vorrang · Editierbare Fase aus STEP und Netzen",
    "pr": "SC:45390",
-   "wartet": "nach Zustimmung",
+   "wartet": "startbereit",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -705,6 +731,14 @@
    "wartet": "nach den Entwürfen",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP import with closing_gaps() refuses a ball face: the pole's edge \"has no curve yet\"",
+   "pr": "SX:4631",
+   "wartet": "Offene PRs prüfen · SX:4638",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "scx, der neue Kernel",
@@ -1476,30 +1510,6 @@
   },
   {
    "thema": "Toleranzrechnung",
-   "text": "Messdaten als Eingabe der Toleranzanalyse, zuerst als Vorschau",
-   "pr": "SC:36588",
-   "wartet": "Entwürfe zuerst",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Ausschuss je Versuch und je Messwert",
-   "pr": "SC:36593",
-   "wartet": "Entwürfe zuerst",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Toleranzanalyse: geprüfter nächster Schritt",
-   "pr": "SC:36609",
-   "wartet": "Entwürfe zuerst",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Toleranzrechnung",
    "text": "Machine Elements: turn a measured shaft and hub into a checked interference-fit design",
    "pr": "SC:36658",
    "wartet": "Freigabe und Belegung prüfen",
@@ -1633,6 +1643,30 @@
    "wartet": "Freigabe",
    "wer": "Codex",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance studies: show how much each shift and the remaining spread move a gap (#36609)",
+   "pr": "SC:46327",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance studies: preview measured sizes for one contributor (#36588)",
+   "pr": "SC:46309",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance studies: show how many trials each simulation rate uses (#36593)",
+   "pr": "SC:46304",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -1972,6 +2006,14 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
+   "text": "Browser: Export… on the Bodies folder, on groups and on saved selections, and a mixed selection exported whole",
+   "pr": "SC:45414",
+   "wartet": "Offene PRs prüfen · SC:45415",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
    "text": "FreeCAD import: open a file the way FreeCAD shows it (overview)",
    "pr": "SC:45396",
    "wartet": "Teilaufgaben und Abschluss prüfen",
@@ -2235,6 +2277,14 @@
    "wo": "Cloud"
   },
   {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP import: keep a diameter dimension on a cylindrical face (#36561)",
+   "pr": "SC:46310",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
    "thema": "3D-Kurven und Flächen",
    "text": "Surface Match: angepasste Fläche in eine andere Komponente verschieben",
    "pr": "SC:45142",
@@ -2356,14 +2406,6 @@
   },
   {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
-   "text": "Sweep mit Square to Faces schneller rechnen",
-   "pr": "SC:46281",
-   "wartet": "Entwürfe zuerst",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Konstruktionsgeometrie und Schwerpunkt",
    "text": "Construction plane through a planar curve or model edge",
    "pr": "SC:36622",
    "wartet": "Offene PRs prüfen · SC:38800",
@@ -2403,6 +2445,14 @@
    "wo": "offen"
   },
   {
+   "thema": "Konstruktionsgeometrie und Schwerpunkt",
+   "text": "Sweep: spend less time finding the supporting faces for Square to Faces (#46281)",
+   "pr": "SC:46330",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
    "thema": "Rippen, Rundungen und Formteile",
    "text": "Verrundungen mit weicherem Übergang weiterführen",
    "pr": "SC:36580 SC:36770",
@@ -2436,11 +2486,11 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
-   "text": "Ausschneiden und Einfügen zwischen Designs: Komponente geht verloren",
+   "text": "Paste into another design: a component that was cut together with a body is lost, without a message",
    "pr": "SC:46195",
-   "wartet": "nach den Entwürfen",
-   "wer": "Claude",
-   "wo": "Cloud"
+   "wartet": "Offene PRs prüfen · SC:46326",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -3348,6 +3398,14 @@
   },
   {
    "thema": "Reverse Engineering",
+   "text": "Zeitachse aus Rohren: Pipe, Sweep, Coil, Loft",
+   "pr": "SC:46296",
+   "wartet": "46294 zuerst",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Reverse Engineering",
    "text": "Insert Point Cloud: choose the point limit and show how much of the scan was kept",
    "pr": "SC:44724",
    "wartet": "Offene PRs prüfen · SC:44773",
@@ -3438,7 +3496,7 @@
    "thema": "Reverse Engineering",
    "text": "Reverse engineering roadmap: edit imported STEP features, rebuild timelines and turn meshes and scans into CAD",
    "pr": "SC:37825",
-   "wartet": "Teilaufgaben und Abschluss prüfen",
+   "wartet": "Offene PRs prüfen · SC:46297",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3668,9 +3726,65 @@
   },
   {
    "thema": "Render",
+   "text": "Render: composite crossing transparent surfaces in depth order in CPU raster images",
+   "pr": "SC:45682",
+   "wartet": "Offene PRs prüfen · SC:46155",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
    "text": "Render workspace: three Render buttons, two panels called Scene, and settings that touch the panel edge",
    "pr": "SC:39157",
    "wartet": "Offene PRs prüfen · SC:44574",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Render: explain incompatible glass settings before saving a shot (#45656)",
+   "pr": "SC:46336",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Animation export: refresh surface colors when a study reapplies a configuration (#45647)",
+   "pr": "SC:46328",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Render: keep the displayed assembly pose when preparing a still (#45624)",
+   "pr": "SC:46314",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Render: show which surface finishes the selected renderer can use (#45681)",
+   "pr": "SC:46311",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Render: reuse a saved shot’s image adjustments on another shot (#45651)",
+   "pr": "SC:46307",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Render: choose all four texture maps in the surface import dialog (#45679)",
+   "pr": "SC:46306",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4641,9 +4755,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 92,
+     "prozent": 93,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 15:27"
+     "stand": "2027-01-01 16:43"
     }
    }
   },
@@ -4651,9 +4765,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 21,
+     "prozent": 26,
      "reset": "2027-01-08 02:13",
-     "stand": "2027-01-01 15:59"
+     "stand": "2027-01-01 16:39"
     }
    },
    "anbieter": "OpenAI"
