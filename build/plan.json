@@ -1,15 +1,6 @@
 {
- "stand": "01.01.2027, 04:31",
+ "stand": "01.01.2027, 05:01",
  "laeuft": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Rundung an gewölbter Kante: drei letzte Fälle gelöst, CI läuft",
-   "pr": "SX:4087",
-   "issue": "SX:2399",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Zwei Fasen, die sich in einem Punkt berühren",
@@ -26,7 +17,7 @@
    "issue": "SC:44722",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 93
+   "prozent": 94
   },
   {
    "thema": "Inspect",
@@ -39,12 +30,12 @@
   },
   {
    "thema": "Inspect",
-   "text": "Wandstärke unter der Bohrspitze prüfen",
+   "text": "Wand unter der Bohrerspitze: zwei Hinweise beheben",
    "pr": "SC:45805",
    "issue": "SC:44835",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 90
   },
   {
    "thema": "Inspect",
@@ -110,6 +101,15 @@
    "prozent": 10
   },
   {
+   "thema": "PMI und Zeichnungen",
+   "text": "PMI-Abfrage: auf aktuellem main wieder zum Laufen bringen",
+   "pr": "SC:39068",
+   "issue": "SC:39068",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 90
+  },
+  {
    "thema": "STEP AP242 und Austausch",
    "text": "STEP-Export: Kennfarben auf Wunsch als Farben mitgeben",
    "pr": "SC:45760",
@@ -138,12 +138,12 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Extrude: Pfeil meidet das Menüband, Nachprüfung",
-   "pr": "SC:45381",
-   "issue": "SC:45376",
-   "wer": "Codex",
+   "text": "Aussehen je Schritt: Hinweise prüfen und beheben",
+   "pr": "SC:45738",
+   "issue": "SC:45714",
+   "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 92
+   "prozent": 90
   },
   {
    "thema": "Reverse Engineering",
@@ -168,15 +168,6 @@
    "text": "Convert Mesh · Dreiecke hinter jeder Fläche zeigen, Gruppen teilen und verbinden",
    "pr": "SC:45838",
    "issue": "SC:37829",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "Reverse Engineering",
-   "text": "Repair Part · lose Flächen weglassen und nennen",
-   "pr": "SC:45836",
-   "issue": "SC:39294",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
@@ -947,14 +938,6 @@
   },
   {
    "thema": "Inspect",
-   "text": "Inspect: review machinability by setup, cutter size and wall thickness",
-   "pr": "SC:44735",
-   "wartet": "Offene PRs prüfen · SC:44798",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
    "text": "Inspect: show the support polygon and tipping margin for an assembly and payload",
    "pr": "SC:44734",
    "wartet": "Offene PRs prüfen · SC:44790",
@@ -1115,6 +1098,14 @@
   },
   {
    "thema": "Inspect",
+   "text": "Inspect: review machinability by setup, cutter size and wall thickness",
+   "pr": "SC:44735",
+   "wartet": "Maintainer sehen die Oberfläche an",
+   "wer": "Codex",
+   "wo": "Intel-MacBook"
+  },
+  {
+   "thema": "Inspect",
    "text": "Measure: a click on any result draws it on the model (#44972)",
    "pr": "SC:44974",
    "wartet": "Korrektur bereit, wartet auf Maintainer",
@@ -1269,7 +1260,7 @@
    "thema": "PMI und Zeichnungen",
    "text": "Add drawing symbols for folded, pressed and adhesive joints",
    "pr": "SC:37704",
-   "wartet": "Offene PRs prüfen · SC:42933",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2787,14 +2778,6 @@
   },
   {
    "thema": "Publications und benannte Schnittstellen",
-   "text": "Paste New: a copied component's joint origin on a construction plane stays on the original's plane",
-   "pr": "SC:45437",
-   "wartet": "Offene PRs prüfen · SC:45440",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Publications und benannte Schnittstellen",
    "text": "Assemblies: pass a named reference through a subassembly and check it when a part is replaced",
    "pr": "SC:44937",
    "wartet": "Offene PRs prüfen · SC:45075",
@@ -2822,6 +2805,14 @@
    "text": "Holding an arrow in Extrude for a moment says \"Nothing to select here\"",
    "pr": "SC:45946",
    "wartet": "Offene PRs prüfen · SC:46012",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Extrude: pull the profile offset in the sketch plane to adjust clearance",
+   "pr": "SC:45376",
+   "wartet": "Offene PRs prüfen · SC:45381",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3045,7 +3036,7 @@
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Drawings: Base View, Break View, Dimension and Note have a different panel and different buttons than the other drawing tools",
    "pr": "SC:39153",
-   "wartet": "Offene PRs prüfen · SC:41405",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3206,6 +3197,14 @@
    "text": "Canvas: straighten a photo taken at an angle, from four points of a known rectangle",
    "pr": "SC:39296",
    "wartet": "Offene PRs prüfen · SC:40634",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Repair Part with Patch holes calls a part closed although its loose lid was only covered from both sides",
+   "pr": "SC:39294",
+   "wartet": "Offene PRs prüfen · SC:45836",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3462,14 +3461,6 @@
    "text": "Navigation: View center follows the model or the last middle click after a pan",
    "pr": "SC:36351",
    "wartet": "Offene PRs prüfen · SC:36352",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Render",
-   "text": "Appearance: assign a finish to an earlier feature from the end of the history",
-   "pr": "SC:45714",
-   "wartet": "Offene PRs prüfen · SC:45738",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4600,9 +4591,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 83,
+     "prozent": 84,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 04:29"
+     "stand": "2027-01-01 04:58"
     }
    }
   },
