@@ -1,5 +1,5 @@
 {
- "stand": "01.01.2027, 08:26",
+ "stand": "01.01.2027, 08:30",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -9,15 +9,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 60
-  },
-  {
-   "thema": "Inspect",
-   "text": "Varianten vergleichen: neue Bilder in mm und Zoll",
-   "pr": "SC:44811",
-   "issue": "SC:44723",
-   "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 90
   },
   {
    "thema": "Inspect",
@@ -42,15 +33,6 @@
    "text": "Schnittfläche: Parameter beim Herauslösen behalten",
    "pr": "SC:45816",
    "issue": "SC:45318",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "Inspect",
-   "text": "Hauptachsen: Hervorhebung bei mehreren Ansichten berichtigen",
-   "pr": "SC:45807",
-   "issue": "SC:45711",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 90
@@ -110,13 +92,13 @@
    "prozent": 90
   },
   {
-   "thema": "Ansicht, Navigation und Farben",
-   "text": "Identifikationsfarben: Hinweise prüfen und beheben",
-   "pr": "SC:45759",
-   "issue": "SC:45740",
-   "wer": "Claude",
+   "thema": "Transform, Move und Align",
+   "text": "Move/Copy: Pivot-Achsen vor dem Klick zeigen",
+   "pr": "SC:46135",
+   "issue": "SC:46134",
+   "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 10
   }
  ],
  "warteschlange": [
@@ -813,6 +795,14 @@
    "text": "Properties: First moments shows a long row of zeros when a value is only rounding noise",
    "pr": "SC:46060",
    "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Properties: highlight the principal axis that belongs to a moment of inertia",
+   "pr": "SC:45711",
+   "wartet": "Offene PRs prüfen · SC:45807",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2546,9 +2536,25 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
+   "text": "Vorher-/Nachher-Bilder ergänzen · Parameters: compare trial values before changing the design",
+   "pr": "SC:44811",
+   "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Bildpaar prüfen und ergänzen · Components: add virtual items and show quantities in the bill of materials",
+   "pr": "SC:44812",
+   "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
    "text": "Timeline: the first change of a feature computes every later one again while bodies have automatic names",
    "pr": "SC:45338",
-   "wartet": "Freigabe und Belegung prüfen",
+   "wartet": "Offene PRs prüfen · SC:46113",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2605,6 +2611,14 @@
    "text": "Components: create virtual items and show material quantity separately from placement count",
    "pr": "SC:44730",
    "wartet": "Offene PRs prüfen · SC:44812",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Parameters: compare trial values and rebuild results without changing the model",
+   "pr": "SC:44723",
+   "wartet": "Offene PRs prüfen · SC:44811",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3378,17 +3392,17 @@
   },
   {
    "thema": "Ansicht, Navigation und Farben",
-   "text": "Named views saved, renamed or deleted while a design is still being rebuilt are lost",
-   "pr": "SC:45421",
-   "wartet": "Offene PRs prüfen · SC:45443",
+   "text": "Custom Opacity opens nothing in a view window of its own",
+   "pr": "SC:46114",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
   {
    "thema": "Ansicht, Navigation und Farben",
-   "text": "3D view: a flat face seen from the top shows a point with light rays in the middle of the view",
-   "pr": "SC:40301",
-   "wartet": "Offene PRs prüfen · SC:40395",
+   "text": "Named views saved, renamed or deleted while a design is still being rebuilt are lost",
+   "pr": "SC:45421",
+   "wartet": "Offene PRs prüfen · SC:45443",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3453,6 +3467,14 @@
    "text": "Navigation: View center follows the model or the last middle click after a pan",
    "pr": "SC:36351",
    "wartet": "Offene PRs prüfen · SC:36352",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Identification Color: choose a custom color for several features or bodies at once",
+   "pr": "SC:45740",
+   "wartet": "Offene PRs prüfen · SC:45759",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4585,7 +4607,7 @@
     "Woche": {
      "prozent": 86,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 07:58"
+     "stand": "2027-01-01 08:28"
     }
    }
   },
