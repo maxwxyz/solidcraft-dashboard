@@ -1,6 +1,15 @@
 {
- "stand": "01.01.2027, 10:59",
+ "stand": "01.01.2027, 11:30",
  "laeuft": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Hohle STEP-Teile: mehrere offene Schalen werden ein Körper",
+   "pr": "SX:4639",
+   "issue": "SX:1433",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "scx-blend: Two crossing rim rounds are refused where the bore's seam lies just past their crossing",
@@ -8,7 +17,7 @@
    "issue": "SX:3604",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 65
+   "prozent": 85
   },
   {
    "thema": "scx, der neue Kernel",
@@ -17,7 +26,7 @@
    "issue": "SX:3696",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 20
+   "prozent": 70
   },
   {
    "thema": "scx, der neue Kernel",
@@ -27,6 +36,15 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 60
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Hohle STEP-Teile: Kugelfläche beim Vernähen",
+   "pr": "SX:4638",
+   "issue": "SX:4631",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "Inspect",
@@ -174,12 +192,12 @@
   },
   {
    "thema": "Transform, Move und Align",
-   "text": "Move/Copy: Pivot-Achsen vor dem Klick, Bilder am Intel-Mac, Tests in der Cloud",
+   "text": "Move/Copy: Pivot-Achsen vor dem Klick, Tests in der Cloud, Bilder am Intel-Mac",
    "pr": "SC:46135",
    "issue": "SC:46134",
    "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 60
+   "wo": "Cloud",
+   "prozent": 65
   },
   {
    "thema": "Ansicht, Navigation und Farben",
@@ -1618,7 +1636,7 @@
    "thema": "Toleranzrechnung",
    "text": "Tolerance Analysis: simulate locating, fastener float and assembly order before measuring gaps",
    "pr": "SC:36603",
-   "wartet": "Offene PRs prüfen · SC:43888",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1706,7 +1724,7 @@
    "thema": "Toleranzrechnung",
    "text": "Tolerance Analysis: plan 1D, 2D and 3D studies for functional gaps, fits and assembly variation",
    "pr": "SC:36583",
-   "wartet": "Offene PRs prüfen · SC:43888, SC:43889, SC:43890",
+   "wartet": "Offene PRs prüfen · SC:43889, SC:43890",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4653,9 +4671,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 89,
+     "prozent": 90,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 10:57"
+     "stand": "2027-01-01 11:28"
     }
    }
   },
@@ -4663,9 +4681,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 12,
+     "prozent": 13,
      "reset": "2027-01-08 02:13",
-     "stand": "2027-01-01 10:51"
+     "stand": "2027-01-01 11:07"
     }
    },
    "anbieter": "OpenAI"
