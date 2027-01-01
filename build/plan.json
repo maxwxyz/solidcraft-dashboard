@@ -1,5 +1,5 @@
 {
- "stand": "01.01.2027, 03:31",
+ "stand": "01.01.2027, 04:02",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -35,7 +35,7 @@
    "issue": "SC:44723",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 93
+   "prozent": 94
   },
   {
    "thema": "Inspect",
@@ -134,7 +134,7 @@
    "issue": "SC:45374",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 94
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -191,22 +191,13 @@
    "prozent": 90
   },
   {
-   "thema": "Render",
-   "text": "Oberfläche für ein früheres Feature vom Ende der Historie aus setzen",
-   "pr": "SC:45738",
-   "issue": "SC:45714",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "Render",
-   "text": "Kennfarben: Flächen behalten ihre Farbe (fertig), jetzt freie Farbe, Mehrfachauswahl und Rechtsklick",
+   "thema": "Ansicht, Navigation und Farben",
+   "text": "Identifikationsfarben: Hinweise prüfen und beheben",
    "pr": "SC:45759",
    "issue": "SC:45740",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 90
   }
  ],
  "warteschlange": [
@@ -3484,6 +3475,14 @@
   },
   {
    "thema": "Render",
+   "text": "Appearance: assign a finish to an earlier feature from the end of the history",
+   "pr": "SC:45714",
+   "wartet": "Offene PRs prüfen · SC:45738",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
    "text": "Render: composite crossing transparent surfaces in depth order in CPU raster images",
    "pr": "SC:45682",
    "wartet": "Freigabe und Belegung prüfen",
@@ -4609,9 +4608,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 82,
+     "prozent": 83,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 03:28"
+     "stand": "2027-01-01 04:00"
     }
    }
   },
