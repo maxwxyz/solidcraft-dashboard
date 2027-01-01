@@ -1,6 +1,33 @@
 {
- "stand": "01.01.2027, 09:13",
+ "stand": "01.01.2027, 09:45",
  "laeuft": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "scx-blend: Two crossing rim rounds are refused where the bore's seam lies just past their crossing",
+   "pr": "",
+   "issue": "SX:3604",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "A blend beside an earlier round has the wrong shape where the top cuts it off on that round",
+   "pr": "",
+   "issue": "SX:3696",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "scx-boolean: A rim's ring less the disc it runs out of is refused (`AfterFoot(Seeds)`) at some seams of the ring",
+   "pr": "",
+   "issue": "SX:3935",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Zwei Fasen, die sich in einem Punkt berühren",
@@ -9,6 +36,51 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 60
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "scx-offset: a turned half cone is hollowed or refused depending on where its seam lies",
+   "pr": "",
+   "issue": "SX:4164",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "scx-check: The full check does not see two loops of a flat that touch on a narrow crest",
+   "pr": "",
+   "issue": "SX:4365",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Turning or drafting a face until it reaches the opposite edge is refused, while lowering it there works",
+   "pr": "",
+   "issue": "SX:741",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "STEP AP242: keep a typed exchange graph through an edit and verify all four editions",
+   "pr": "",
+   "issue": "SX:935",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "Inspect",
+   "text": "Varianten vergleichen: neue Bilder in mm und Zoll",
+   "pr": "SC:44811",
+   "issue": "SC:44723",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 90
   },
   {
    "thema": "Inspect",
@@ -93,21 +165,21 @@
   },
   {
    "thema": "Reverse Engineering",
-   "text": "Convert Mesh · Dreiecke hinter jeder Fläche zeigen, Gruppen teilen und verbinden",
-   "pr": "SC:45838",
-   "issue": "SC:37829",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "Reverse Engineering",
    "text": "Repair Part: unklare Hohlräume melden, Entwürfe aus 0.79.0 prüfen",
    "pr": "SC:45836",
    "issue": "SC:39294",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 90
+  },
+  {
+   "thema": "Transform, Move und Align",
+   "text": "Move/Copy: Drehachse und Kante richtig hervorheben",
+   "pr": "SC:46153",
+   "issue": "SC:45987",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "Ansicht, Navigation und Farben",
@@ -117,6 +189,60 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 90
+  },
+  {
+   "thema": "Ansicht, Navigation und Farben",
+   "text": "Bodenschatten bleibt beim Ziehen auf einem Boden",
+   "pr": "SC:46161",
+   "issue": "SC:46160",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "Render",
+   "text": "Render: Licht über seinen Reflex platzieren",
+   "pr": "SC:46158",
+   "issue": "SC:45621",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "Render",
+   "text": "Render: Aufnahme an Fläche und Kante ausrichten",
+   "pr": "SC:46159",
+   "issue": "SC:45622",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "Render",
+   "text": "Render: Textur direkt am Teil platzieren",
+   "pr": "SC:46157",
+   "issue": "SC:45633",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "Render",
+   "text": "Render: Studiolicht als HDR-Umgebung exportieren",
+   "pr": "SC:46156",
+   "issue": "SC:45677",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "Render",
+   "text": "Render: sich kreuzende durchsichtige Flächen",
+   "pr": "SC:46155",
+   "issue": "SC:45682",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
   }
  ],
  "warteschlange": [
@@ -134,6 +260,262 @@
    "pr": "SX:940",
    "wartet": "Entscheidung in scx zu Netzkörpern",
    "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Vorrang · STEP-Import: hohle Teile schließen oder klar melden",
+   "pr": "SC:46163",
+   "wartet": "nach den Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Vorrang · STEP-Import: Kuppel geht verloren, Gehäuse kommt hohl an",
+   "pr": "SC:46165",
+   "wartet": "nach den Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Render",
+   "text": "Vorrang · Render: Zusammengehörige Texturdateien auf einmal laden",
+   "pr": "SC:45679",
+   "wartet": "nach 45633",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Render",
+   "text": "Vorrang · Render: Oberflächenrelief aus einer Höhenkarte",
+   "pr": "SC:45680",
+   "wartet": "nach 45633",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Render",
+   "text": "Vorrang · Render: Bildmaske mit Ausschnitten",
+   "pr": "SC:45648",
+   "wartet": "nach 45633",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Render",
+   "text": "Vorrang · Render: Stoff und Samt",
+   "pr": "SC:45650",
+   "wartet": "nach 45633",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Render",
+   "text": "Vorrang · Render: HDR-Licht am Modell ausrichten, Verläufe",
+   "pr": "SC:45623",
+   "wartet": "nach 45621",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Render",
+   "text": "Vorrang · Render: Form der Lichtfläche, Licht je Teil",
+   "pr": "SC:45625",
+   "wartet": "nach 45621",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Render",
+   "text": "Vorrang · Render: Teile nur für eine Aufnahme umstellen",
+   "pr": "SC:45624",
+   "wartet": "nach der ersten Gruppe",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Render",
+   "text": "Vorrang · Render: Zeigen, welche Oberfläche welches Verfahren kann",
+   "pr": "SC:45681",
+   "wartet": "nach der ersten Gruppe",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Render",
+   "text": "Vorrang · Render: Optische Oberflächen wie Glas und Folie",
+   "pr": "SC:45656",
+   "wartet": "nach der ersten Gruppe",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Render",
+   "text": "Vorrang · Render: Oberflächenvarianten je Aufnahme vergleichen",
+   "pr": "SC:45646",
+   "wartet": "nach der ersten Gruppe",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Render",
+   "text": "Vorrang · Render: Bildstile für fertige Bilder",
+   "pr": "SC:45651",
+   "wartet": "nach der ersten Gruppe",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Render",
+   "text": "Vorrang · Render: Hintergrundfoto und Kamera abgleichen",
+   "pr": "SC:45649",
+   "wartet": "nach 45622",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Render",
+   "text": "Vorrang · Render: Gemessene Oberflächendaten",
+   "pr": "SC:45653",
+   "wartet": "nach der ersten Gruppe",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Render",
+   "text": "Vorrang · Render: Aussehen in Animationen ändern",
+   "pr": "SC:45647",
+   "wartet": "nach der ersten Gruppe",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Vorrang · Ergebnisse · Minuszeichen nur in der Anzeige",
+   "pr": "FC:1916",
+   "wartet": "Zuweisung angefragt. Vorprüfung abgeschlossen.",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Vorrang · UI-Texte · Leitfaden für Beiträge und Agenten",
+   "pr": "FC:1915",
+   "wartet": "Zuweisung angefragt. Vorprüfung abgeschlossen.",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Vorrang · Feature Graph · Durchmesserzeichen und Fallback",
+   "pr": "FC:1921",
+   "wartet": "Zuweisung angefragt. Vorprüfung abgeschlossen.",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Vorrang · PMI: Angaben stapeln, Hinweislinien knicken",
+   "pr": "SC:36559",
+   "wartet": "Nach 44981",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Vorrang · PMI: Rest der Prüfungen und Hinweise zu Maßen und Bezügen",
+   "pr": "SC:36558",
+   "wartet": "Nach 44967",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Vorrang · PMI: Rest der Bezugssysteme mit Bezugsstellen",
+   "pr": "SC:36551",
+   "wartet": "Nach den Inspect-Issues",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Vorrang · PMI: Prüftabelle für jede Angabe",
+   "pr": "SC:36555",
+   "wartet": "Nach 44980",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Vorrang · PMI: Toleranzzonen an Bohrungen, Kugeln, Profilen und Freiformflächen zeigen",
+   "pr": "SC:36626",
+   "wartet": "Nach den bisherigen Aufträgen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Vorrang · Regelliste je Norm und JIS als Auswahl",
+   "pr": "SC:36548",
+   "wartet": "44626, 44979",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Vorrang · PMI: Lochmuster, gemeinsame Zonen und mehrzeilige Rahmen",
+   "pr": "SC:36552",
+   "wartet": "Nach 36626, Bezugssysteme aus 42913",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Vorrang · PMI: Toleranz an Mittelebene und Kugelmittelpunkt",
+   "pr": "SC:44968",
+   "wartet": "Nach 44625 und 44826",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Vorrang · STEP als XML schreiben: .stpx, .stpxZ und .stpA",
+   "pr": "SC:37706",
+   "wartet": "nach 44957",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Vorrang · STEP-Import: Größen und davon abhängige Toleranzen übernehmen",
+   "pr": "SC:36561",
+   "wartet": "Nach den offenen Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Vorrang · STEP: gespeicherte Ansichten und Schnitte schreiben, gezeichnete PMI aus Dateien behalten",
+   "pr": "SC:36564",
+   "wartet": "nach 44985 und 44987",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "Vorrang · STEP-Export: AP214 als Option",
+   "pr": "SC:29554",
+   "wartet": "nach den Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Vorrang · Toleranzkette mit main abgleichen und die Messwerte prüfen",
+   "pr": "SC:40292 SC:40297 SC:40359 SC:41536",
+   "wartet": "In Abhängigkeitsreihenfolge ab 40280",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -281,134 +663,6 @@
    "wo": "Cloud"
   },
   {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "Vorrang · Ergebnisse · Minuszeichen nur in der Anzeige",
-   "pr": "FC:1916",
-   "wartet": "Zuweisung angefragt. Vorprüfung abgeschlossen.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "Vorrang · UI-Texte · Leitfaden für Beiträge und Agenten",
-   "pr": "FC:1915",
-   "wartet": "Zuweisung angefragt. Vorprüfung abgeschlossen.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Fieldcraft · CAE und CAx",
-   "text": "Vorrang · Feature Graph · Durchmesserzeichen und Fallback",
-   "pr": "FC:1921",
-   "wartet": "Zuweisung angefragt. Vorprüfung abgeschlossen.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Vorrang · PMI: Angaben stapeln, Hinweislinien knicken",
-   "pr": "SC:36559",
-   "wartet": "Nach 44981",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Vorrang · PMI: Rest der Prüfungen und Hinweise zu Maßen und Bezügen",
-   "pr": "SC:36558",
-   "wartet": "Nach 44967",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Vorrang · PMI: Rest der Bezugssysteme mit Bezugsstellen",
-   "pr": "SC:36551",
-   "wartet": "Nach den Inspect-Issues",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Vorrang · PMI: Prüftabelle für jede Angabe",
-   "pr": "SC:36555",
-   "wartet": "Nach 44980",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Vorrang · Regelliste je Norm und JIS als Auswahl",
-   "pr": "SC:36548",
-   "wartet": "44626, 44979",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Vorrang · STEP als XML schreiben: .stpx, .stpxZ und .stpA",
-   "pr": "SC:37706",
-   "wartet": "nach 44957",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Vorrang · STEP-Import: Größen und davon abhängige Toleranzen übernehmen",
-   "pr": "SC:36561",
-   "wartet": "Nach den offenen Entwürfen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Vorrang · STEP: gespeicherte Ansichten und Schnitte schreiben, gezeichnete PMI aus Dateien behalten",
-   "pr": "SC:36564",
-   "wartet": "nach 44985 und 44987",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Vorrang · STEP-Export: AP214 als Option",
-   "pr": "SC:29554",
-   "wartet": "nach den Entwürfen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Vorrang · PMI: Toleranzzonen an Bohrungen, Kugeln, Profilen und Freiformflächen zeigen",
-   "pr": "SC:36626",
-   "wartet": "Nach den bisherigen Aufträgen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Vorrang · PMI: Lochmuster, gemeinsame Zonen und mehrzeilige Rahmen",
-   "pr": "SC:36552",
-   "wartet": "Nach 36626, Bezugssysteme aus 42913",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Vorrang · PMI: Toleranz an Mittelebene und Kugelmittelpunkt",
-   "pr": "SC:44968",
-   "wartet": "Nach 44625 und 44826",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Vorrang · Toleranzkette mit main abgleichen und die Messwerte prüfen",
-   "pr": "SC:40292 SC:40297 SC:40359 SC:41536",
-   "wartet": "In Abhängigkeitsreihenfolge ab 40280",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
    "thema": "Publications und benannte Schnittstellen",
    "text": "Vorrang · Insert Derived: ausgewählte Geometrie verknüpft übernehmen",
    "pr": "SC:44409",
@@ -437,22 +691,6 @@
    "text": "QIF · Pläne, Messmittel und Auswertung",
    "pr": "SX:941",
    "wartet": "Nächster eigenständiger Schritt ist #2549",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Auflösungsgrenze beim Neigen einer Fläche",
-   "pr": "SX:741",
-   "wartet": "Grenzfälle in #2550, zusammen mit der Korrektur der direkten Bearbeitung bei Brett.",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP · Farbe einer Bohrung und Position gemeinsam prüfen",
-   "pr": "SX:935",
-   "wartet": "Freigegeben sobald #2420 und #2465 integriert sind",
    "wer": "Codex",
    "wo": "Cloud"
   },
@@ -514,30 +752,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Rundung neben einer früheren Rundung, Ende an der Deckfläche",
-   "pr": "SX:3696",
-   "wartet": "3156",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Randrundungen mit der Naht direkt an der Kreuzung",
-   "pr": "SX:3935",
-   "wartet": "Freigabe im scx-Projekt",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "SX:4164",
-   "pr": "SX:4164",
-   "wartet": "scx pausiert",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Rundung auf breitere Spline-Fläche",
    "pr": "SX:4227",
    "wartet": "scx pausiert",
@@ -550,22 +764,6 @@
    "pr": "SX:1497",
    "wartet": "nach den Entwürfen",
    "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Zwei sich kreuzende Rundungen: wenige Stellen nahe der Kreuzung",
-   "pr": "SX:3604",
-   "wartet": "nach den Entwürfen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "scx-check: The full check does not see two loops of a flat that touch on a narrow crest",
-   "pr": "SX:4365",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
    "wo": "Cloud"
   },
   {
@@ -685,14 +883,6 @@
    "text": "scx-blend: proposal for a round between three faces that replaces the middle one",
    "pr": "SX:669",
    "wartet": "Offene PRs prüfen · SX:3234",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Give PMI its own data crate and complete geometric tolerances",
-   "pr": "SX:423",
-   "wartet": "Umsetzung und Abschluss prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2546,14 +2736,6 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Vorher-/Nachher-Bilder ergänzen · Parameters: compare trial values before changing the design",
-   "pr": "SC:44811",
-   "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
    "text": "Bildpaar prüfen und ergänzen · Components: add virtual items and show quantities in the bill of materials",
    "pr": "SC:44812",
    "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
@@ -2621,14 +2803,6 @@
    "text": "Components: create virtual items and show material quantity separately from placement count",
    "pr": "SC:44730",
    "wartet": "Offene PRs prüfen · SC:44812",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Parameters: compare trial values and rebuild results without changing the model",
-   "pr": "SC:44723",
-   "wartet": "Offene PRs prüfen · SC:44811",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3258,6 +3432,14 @@
   },
   {
    "thema": "Reverse Engineering",
+   "text": "Select source triangles and split or merge fitted face groups in Convert Mesh",
+   "pr": "SC:37829",
+   "wartet": "Offene PRs prüfen · SC:45838",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Reverse Engineering",
    "text": "Rebuild a turned STEP or mesh as a dimensioned axial sketch and Revolve",
    "pr": "SC:37828",
    "wartet": "Offene PRs prüfen · SC:44443",
@@ -3305,6 +3487,14 @@
    "wo": "offen"
   },
   {
+   "thema": "Reverse Engineering",
+   "text": "Convert Mesh: show the triangles behind each face and correct the groups (#37829)",
+   "pr": "SC:45838",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
    "thema": "Transform, Move und Align",
    "text": "Align · Platten mit der Maus ausrichten",
    "pr": "SC:39559",
@@ -3317,14 +3507,6 @@
    "text": "Move/Copy: preview the pivot and its axes before clicking a face, edge or cylinder",
    "pr": "SC:46134",
    "wartet": "Offene PRs prüfen · SC:46135",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Transform, Move und Align",
-   "text": "Move/Copy: the picked axis edge of the part is not highlighted after a distance typed in Free Move",
-   "pr": "SC:45987",
-   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3359,6 +3541,14 @@
    "wartet": "Offene PRs prüfen · SC:39559",
    "wer": "offen",
    "wo": "offen"
+  },
+  {
+   "thema": "Richtige Zeichen",
+   "text": "Insert DXF: Gradzeichen und Umlaute richtig lesen",
+   "pr": "SC:46151",
+   "wartet": "nach den Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
   },
   {
    "thema": "Richtige Zeichen",
@@ -3477,158 +3667,6 @@
    "text": "Navigation: View center follows the model or the last middle click after a pan",
    "pr": "SC:36351",
    "wartet": "Offene PRs prüfen · SC:36352",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Render",
-   "text": "Render: composite crossing transparent surfaces in depth order in CPU raster images",
-   "pr": "SC:45682",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Render",
-   "text": "Render: show which product finishes actually work with the selected renderer",
-   "pr": "SC:45681",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Render",
-   "text": "Render: control fine surface relief in millimeters using a height map",
-   "pr": "SC:45680",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Render",
-   "text": "Render: import a texture set together and check how each channel is used",
-   "pr": "SC:45679",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Render",
-   "text": "Render: export the studio lights as an HDR environment map",
-   "pr": "SC:45677",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Render",
-   "text": "Render: apply optical finishes for glass, clear plastics and liquids from the library",
-   "pr": "SC:45656",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Render",
-   "text": "Render: keep measured surface data and show the limits of an approximate finish",
-   "pr": "SC:45653",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Render",
-   "text": "Render: save image styles and compare several finishes of the same rendered frame",
-   "pr": "SC:45651",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Render",
-   "text": "Render: make woven fabric, velvet and soft trim usable as native finishes",
-   "pr": "SC:45650",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Render",
-   "text": "Render: match a product to a background photo and keep the lighting independent",
-   "pr": "SC:45649",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Render",
-   "text": "Render: use an image mask for perforations and cutouts without turning the part into glass",
-   "pr": "SC:45648",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Render",
-   "text": "Render: animate appearance parameters and image textures on the timeline",
-   "pr": "SC:45647",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Render",
-   "text": "Render: start from the design material and compare finish variants in saved shots",
-   "pr": "SC:45646",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Render",
-   "text": "Render: position, rotate and scale a texture directly on a part",
-   "pr": "SC:45633",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Render",
-   "text": "Render: shape a softbox reflection and control which parts a light affects",
-   "pr": "SC:45625",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Render",
-   "text": "Render: arrange parts for a product shot without moving the assembly",
-   "pr": "SC:45624",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Render",
-   "text": "Render: aim an HDR environment from a reflection and draw light gradients in the shot",
-   "pr": "SC:45623",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Render",
-   "text": "Render: line up a shot with a face and an edge and keep verticals straight",
-   "pr": "SC:45622",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Render",
-   "text": "Render: place a light by dragging its reflection on the model",
-   "pr": "SC:45621",
-   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4607,9 +4645,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 87,
+     "prozent": 88,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 08:58"
+     "stand": "2027-01-01 09:41"
     }
    }
   },
@@ -4617,9 +4655,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 5,
+     "prozent": 7,
      "reset": "2027-01-08 02:13",
-     "stand": "2027-01-01 09:07"
+     "stand": "2027-01-01 09:41"
     }
    },
    "anbieter": "OpenAI"
