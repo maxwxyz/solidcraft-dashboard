@@ -1,5 +1,5 @@
 {
- "stand": "01.01.2027, 11:30",
+ "stand": "01.01.2027, 12:00",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -9,24 +9,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "scx-blend: Two crossing rim rounds are refused where the bore's seam lies just past their crossing",
-   "pr": "",
-   "issue": "SX:3604",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 85
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "A blend beside an earlier round has the wrong shape where the top cuts it off on that round",
-   "pr": "",
-   "issue": "SX:3696",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 70
   },
   {
    "thema": "scx, der neue Kernel",
@@ -53,7 +35,7 @@
    "issue": "SC:44723",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 75
+   "prozent": 83
   },
   {
    "thema": "Inspect",
@@ -197,7 +179,7 @@
    "issue": "SC:46134",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 65
+   "prozent": 78
   },
   {
    "thema": "Ansicht, Navigation und Farben",
@@ -562,14 +544,6 @@
   },
   {
    "thema": "Inspect",
-   "text": "Vorrang · Classify Points: Rand an einer Bohrspitze ohne Zusatzangabe",
-   "pr": "SC:44841",
-   "wartet": "nach den Entwürfen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
    "text": "Vorrang · Compare Bodies: Abweichungen nach dem Ausrichten zeigen",
    "pr": "SC:39284",
    "wartet": "nach 40235 und 40727",
@@ -770,6 +744,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Rundung neben einer früheren Rundung, Ende an der Deckfläche",
+   "pr": "SX:3696",
+   "wartet": "3156",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Randrundungen mit der Naht direkt an der Kreuzung",
    "pr": "SX:3935",
    "wartet": "Freigabe im scx-Projekt",
@@ -788,6 +770,14 @@
    "thema": "scx, der neue Kernel",
    "text": "Loft: Startpunkt eines ganzen Kreises ändert den Körper",
    "pr": "SX:1497",
+   "wartet": "nach den Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Zwei sich kreuzende Rundungen: wenige Stellen nahe der Kreuzung",
+   "pr": "SX:3604",
    "wartet": "nach den Entwürfen",
    "wer": "Claude",
    "wo": "Cloud"
@@ -844,7 +834,7 @@
    "thema": "scx, der neue Kernel",
    "text": "scx-blend: a boss's foot wider than its plate is refused beside a second blend, except at one seam",
    "pr": "SX:3981",
-   "wartet": "Offene PRs prüfen · SX:4086",
+   "wartet": "Umsetzung und Abschluss prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1026,6 +1016,14 @@
   },
   {
    "thema": "Inspect",
+   "text": "Erste Momente: kleine Werte richtig anzeigen",
+   "pr": "SC:46060",
+   "wartet": "nach den Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
    "text": "Bildpaar prüfen und ergänzen · Inspect: show the support polygon and tipping margin",
    "pr": "SC:44790",
    "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
@@ -1045,14 +1043,6 @@
    "text": "Section Analysis: Save is refused after deleting the saved section the window was opened on",
    "pr": "SC:46082",
    "wartet": "Offene PRs prüfen · SC:46179",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Properties: First moments shows a long row of zeros when a value is only rounding noise",
-   "pr": "SC:46060",
-   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1588,7 +1578,7 @@
    "thema": "Toleranzrechnung",
    "text": "Tolerance Analysis: derive a chain from closing features and carry a spatial study into 1D",
    "pr": "SC:36611",
-   "wartet": "Offene PRs prüfen · SC:43889",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1724,7 +1714,7 @@
    "thema": "Toleranzrechnung",
    "text": "Tolerance Analysis: plan 1D, 2D and 3D studies for functional gaps, fits and assembly variation",
    "pr": "SC:36583",
-   "wartet": "Offene PRs prüfen · SC:43889, SC:43890",
+   "wartet": "Offene PRs prüfen · SC:43890",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2308,7 +2298,7 @@
    "thema": "STEP AP242 und Austausch",
    "text": "STEP AP242: preserve stable identities across exports, revisions and inspection records",
    "pr": "SC:36632",
-   "wartet": "Offene PRs prüfen · SC:40763, SC:41224",
+   "wartet": "Offene PRs prüfen · SC:41224",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4673,7 +4663,7 @@
     "Woche": {
      "prozent": 90,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 11:28"
+     "stand": "2027-01-01 11:57"
     }
    }
   },
@@ -4681,9 +4671,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 13,
+     "prozent": 14,
      "reset": "2027-01-08 02:13",
-     "stand": "2027-01-01 11:07"
+     "stand": "2027-01-01 11:30"
     }
    },
    "anbieter": "OpenAI"
