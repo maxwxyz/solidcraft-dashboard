@@ -1,5 +1,5 @@
 {
- "stand": "01.01.2027, 12:30",
+ "stand": "01.01.2027, 13:01",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -17,7 +17,7 @@
    "issue": "SX:3696",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 50
+   "prozent": 85
   },
   {
    "thema": "scx, der neue Kernel",
@@ -33,15 +33,6 @@
    "text": "Hohlräume: unklare Fälle melden, Suche blockiert keinen Klick",
    "pr": "SC:45817",
    "issue": "SC:45016",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "Inspect",
-   "text": "Schnittfläche: Parameter beim Herauslösen behalten",
-   "pr": "SC:45816",
-   "issue": "SC:45318",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 90
@@ -137,31 +128,13 @@
    "prozent": 90
   },
   {
-   "thema": "Reverse Engineering",
-   "text": "Repair Part: unklare Hohlräume melden, Entwürfe aus 0.79.0 prüfen",
-   "pr": "SC:45836",
-   "issue": "SC:39294",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "Transform, Move und Align",
-   "text": "Move/Copy: Drehachse und Kante richtig hervorheben",
-   "pr": "SC:46153",
-   "issue": "SC:45987",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
    "thema": "Transform, Move und Align",
    "text": "Move/Copy: Pivot-Achsen vor dem Klick, Tests in der Cloud, Bilder am Intel-Mac",
    "pr": "SC:46135",
    "issue": "SC:46134",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 78
+   "prozent": 80
   },
   {
    "thema": "Ansicht, Navigation und Farben",
@@ -512,6 +485,14 @@
    "text": "Vorrang · Hilfe ohne Netz: Vergleichsbeispiel, F1 und Starttest",
    "pr": "SC:36653",
    "wartet": "Nach den offenen Entwürfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorrang · Schnittfläche behalten und als Parameter verwenden",
+   "pr": "SC:45318",
+   "wartet": "Nach 44989",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -1351,7 +1332,7 @@
    "thema": "PMI und Zeichnungen",
    "text": "Drawings: the parts list shows 0.30000000000000004 for a quantity of 0.1 + 0.2 pieces",
    "pr": "SC:46072",
-   "wartet": "Freigabe und Belegung prüfen",
+   "wartet": "Offene PRs prüfen · SC:46231",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3429,6 +3410,14 @@
   },
   {
    "thema": "Reverse Engineering",
+   "text": "Repair Part with Patch holes calls a part closed although its loose lid was only covered from both sides",
+   "pr": "SC:39294",
+   "wartet": "Offene PRs prüfen · SC:45836",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Reverse Engineering",
    "text": "Combine several aligned scans with overlap, drift and duplicate checks",
    "pr": "SC:37834",
    "wartet": "Offene PRs prüfen · SC:41215",
@@ -3509,11 +3498,11 @@
   },
   {
    "thema": "Transform, Move und Align",
-   "text": "Align-Vorschau bei sehr vielen Körpern beschleunigen",
-   "pr": "SC:45830",
-   "wartet": "nach 45832",
-   "wer": "Claude",
-   "wo": "Cloud"
+   "text": "Move/Copy: the picked axis edge of the part is not highlighted after a distance typed in Free Move",
+   "pr": "SC:45987",
+   "wartet": "Offene PRs prüfen · SC:46153",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Transform, Move und Align",
@@ -3591,7 +3580,7 @@
    "thema": "Ansicht, Navigation und Farben",
    "text": "Custom Opacity opens nothing in a view window of its own",
    "pr": "SC:46114",
-   "wartet": "Freigabe und Belegung prüfen",
+   "wartet": "Offene PRs prüfen · SC:46233",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4660,7 +4649,7 @@
     "Woche": {
      "prozent": 91,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 12:28"
+     "stand": "2027-01-01 12:57"
     }
    }
   },
@@ -4668,9 +4657,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 15,
+     "prozent": 16,
      "reset": "2027-01-08 02:13",
-     "stand": "2027-01-01 12:20"
+     "stand": "2027-01-01 12:52"
     }
    },
    "anbieter": "OpenAI"
