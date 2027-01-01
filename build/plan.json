@@ -1,5 +1,5 @@
 {
- "stand": "01.01.2027, 13:01",
+ "stand": "01.01.2027, 13:32",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -12,36 +12,18 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Fase und Rundung: zwei rote Tests der CI klären",
-   "pr": "SX:4593",
-   "issue": "SX:3696",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 85
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Hohle STEP-Teile: Kugelfläche beim Vernähen",
    "pr": "SX:4638",
    "issue": "SX:4631",
    "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 60
   },
   {
    "thema": "Inspect",
    "text": "Hohlräume: unklare Fälle melden, Suche blockiert keinen Klick",
    "pr": "SC:45817",
    "issue": "SC:45016",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Allgemeine Toleranz am Teil: Hinweise beheben",
-   "pr": "SC:45841",
-   "issue": "SC:36553",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 90
@@ -882,6 +864,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Fase und Rundung: zwei rote Tests der CI klären",
+   "pr": "SX:4593",
+   "wartet": "Codex hat 4593 auf ddafe723 gebracht, die CI auf GitHub läuft. Danach auf Ready.",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "A pipe lofted along a rail that runs almost straight past a corner is still up to 10 % too small, with no warning",
    "pr": "SX:3975",
    "wartet": "Review",
@@ -970,14 +960,6 @@
   },
   {
    "thema": "Inspect",
-   "text": "Erste Momente: kleine Werte richtig anzeigen",
-   "pr": "SC:46060",
-   "wartet": "nach den Entwürfen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
    "text": "Bildpaar prüfen und ergänzen · Inspect: show the support polygon and tipping margin",
    "pr": "SC:44790",
    "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
@@ -997,6 +979,14 @@
    "text": "Section Analysis: Save is refused after deleting the saved section the window was opened on",
    "pr": "SC:46082",
    "wartet": "Offene PRs prüfen · SC:46179",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Properties: First moments shows a long row of zeros when a value is only rounding noise",
+   "pr": "SC:46060",
+   "wartet": "Offene PRs prüfen · SC:46232",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1330,6 +1320,14 @@
   },
   {
    "thema": "PMI und Zeichnungen",
+   "text": "Passungstabelle in ATTRIBUTION nennen",
+   "pr": "SC:36556",
+   "wartet": "nach 40677",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
    "text": "Drawings: the parts list shows 0.30000000000000004 for a quantity of 0.1 + 0.2 pieces",
    "pr": "SC:46072",
    "wartet": "Offene PRs prüfen · SC:46231",
@@ -1466,9 +1464,9 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "PMI: Preview and repair broken 3D annotation references without recreating dimensions",
-   "pr": "SC:36556",
-   "wartet": "Offene PRs prüfen · SC:40677",
+   "text": "PMI: Resolve general specifications on the 3D part and explain which features they cover",
+   "pr": "SC:36553",
+   "wartet": "Offene PRs prüfen · SC:45841",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2978,6 +2976,14 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Save All meldet, wenn es nicht starten kann",
+   "pr": "SC:44949",
+   "wartet": "nach 44950",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "An arrow pulled just past zero writes \"-0.00 mm\"",
    "pr": "SC:45947",
    "wartet": "Offene PRs prüfen · SC:45381",
@@ -3021,14 +3027,6 @@
    "text": "A dark spot shows on a surface where it touches Z = 0",
    "pr": "SC:44977",
    "wartet": "Offene PRs prüfen · SC:45021",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Exports and pictures are lost without a message when their background thread can't start",
-   "pr": "SC:44949",
-   "wartet": "Offene PRs prüfen · SC:44950",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3780,7 +3778,7 @@
    "thema": "Fehler aus der Code-Prüfung",
    "text": "Renaming a parameter breaks sketches on drawing sheets that use it, and the parameter counts as unused",
    "pr": "SC:39397",
-   "wartet": "Offene PRs prüfen · SC:39479",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4649,7 +4647,7 @@
     "Woche": {
      "prozent": 91,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 12:57"
+     "stand": "2027-01-01 13:27"
     }
    }
   },
