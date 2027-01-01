@@ -1,5 +1,5 @@
 {
- "stand": "01.01.2027, 14:00",
+ "stand": "01.01.2027, 14:30",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -12,6 +12,15 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "Abrundung beider Fasenkanten am nach oben breiter werdenden Block in beiden Nachweismodi",
+   "pr": "SX:4426",
+   "issue": "",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "Hohle STEP-Teile: Kugelfläche beim Vernähen",
    "pr": "SX:4638",
    "issue": "SX:4631",
@@ -20,20 +29,20 @@
    "prozent": 60
   },
   {
-   "thema": "Inspect",
-   "text": "Hohlräume: unklare Fälle melden, Suche blockiert keinen Klick",
-   "pr": "SC:45817",
-   "issue": "SC:45016",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
    "thema": "PMI und Zeichnungen",
    "text": "Bezüge und Toleranzen aus der Funktion der Flächen vorschlagen",
    "pr": "SC:45842",
    "issue": "SC:36625",
    "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: compare bounded shifts, modified RSS and mixed worst-case inputs",
+   "pr": "",
+   "issue": "SC:36609",
+   "wer": "Codex",
    "wo": "Cloud",
    "prozent": 10
   },
@@ -117,15 +126,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 90
-  },
-  {
-   "thema": "Transform, Move und Align",
-   "text": "Move/Copy: Pivot-Achsen vor dem Klick, Tests in der Cloud, Bilder am Intel-Mac",
-   "pr": "SC:46135",
-   "issue": "SC:46134",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 85
   },
   {
    "thema": "Ansicht, Navigation und Farben",
@@ -484,6 +484,14 @@
    "text": "Vorrang · Schnittfläche behalten und als Parameter verwenden",
    "pr": "SC:45318",
    "wartet": "Nach 44989",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Vorrang · Öffnung eines Hohlraums für Pulver groß genug",
+   "pr": "SC:45016",
+   "wartet": "nach den Entwürfen",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -1548,14 +1556,6 @@
    "text": "Tolerance Analysis: solve required travel for an adjustable member or installed spring",
    "pr": "SC:36610",
    "wartet": "Offene PRs prüfen · SC:40292",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Tolerance Analysis: compare bounded shifts, modified RSS and mixed worst-case inputs",
-   "pr": "SC:36609",
-   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2939,7 +2939,7 @@
    "thema": "Kinematik und Gelenkgetriebe",
    "text": "A linked curve on a second placement of a part: the assembly can't be pasted into another design, and the timeline misses the part",
    "pr": "SC:45516",
-   "wartet": "Offene PRs prüfen · SC:45560",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3494,6 +3494,14 @@
    "wartet": "Linux-Testpaket für den aktuellen Stand fehlt",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Transform, Move und Align",
+   "text": "Move/Copy: preview the pivot and its axes before clicking a face, edge or cylinder",
+   "pr": "SC:46134",
+   "wartet": "Offene PRs prüfen · SC:46135",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Transform, Move und Align",
@@ -4648,7 +4656,7 @@
     "Woche": {
      "prozent": 92,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 13:57"
+     "stand": "2027-01-01 14:27"
     }
    }
   },
