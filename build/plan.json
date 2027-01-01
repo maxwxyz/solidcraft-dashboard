@@ -1,5 +1,5 @@
 {
- "stand": "01.01.2027, 05:01",
+ "stand": "01.01.2027, 05:30",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -12,11 +12,11 @@
   },
   {
    "thema": "Inspect",
-   "text": "Lochstapel: Einheit des Designs und Gruppen je Stapel",
+   "text": "Lochstapel: Maße in der Einheit des Designs testen",
    "pr": "SC:44786",
    "issue": "SC:44722",
    "wer": "Codex",
-   "wo": "Intel-MacBook",
+   "wo": "Cloud",
    "prozent": 94
   },
   {
@@ -24,6 +24,24 @@
    "text": "Versuchswerte vergleichen, abgeschnittene Spalten",
    "pr": "SC:44811",
    "issue": "SC:44723",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 94
+  },
+  {
+   "thema": "Inspect",
+   "text": "Stückliste: Mengen in der Einheit des Designs testen",
+   "pr": "SC:44812",
+   "issue": "SC:44730",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 94
+  },
+  {
+   "thema": "Inspect",
+   "text": "Fertigungsprüfung: Maße in der Einheit des Designs testen",
+   "pr": "SC:44798",
+   "issue": "SC:44735",
    "wer": "Codex",
    "wo": "Cloud",
    "prozent": 94
@@ -171,24 +189,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
-  },
-  {
-   "thema": "Reverse Engineering",
-   "text": "Streupunkte in Scans: sieben kleine Nachbesserungen",
-   "pr": "SC:45837",
-   "issue": "SC:39298",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "Ansicht, Navigation und Farben",
-   "text": "Identifikationsfarben: Hinweise prüfen und beheben",
-   "pr": "SC:45759",
-   "issue": "SC:45740",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
   }
  ],
  "warteschlange": [
@@ -866,14 +866,6 @@
   },
   {
    "thema": "Inspect",
-   "text": "Bildpaar prüfen und ergänzen · Inspect: review machinability by setup and tool size",
-   "pr": "SC:44798",
-   "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
    "text": "Section Analysis: two cuts can both be called \"Section 1\" in the Browser",
    "pr": "SC:45043",
    "wartet": "Offene PRs prüfen · SC:45111",
@@ -1095,14 +1087,6 @@
    "wartet": "Bilder",
    "wer": "Codex",
    "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Inspect: review machinability by setup, cutter size and wall thickness",
-   "pr": "SC:44735",
-   "wartet": "Maintainer sehen die Oberfläche an",
-   "wer": "Codex",
-   "wo": "Intel-MacBook"
   },
   {
    "thema": "Inspect",
@@ -2729,14 +2713,6 @@
    "wo": "Cloud"
   },
   {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Components: create virtual items and show material quantity separately from placement count",
-   "pr": "SC:44730",
-   "wartet": "Test und Bilder",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
    "thema": "Kinematik und Gelenkgetriebe",
    "text": "Klick auf den Lochrand trifft manchmal nicht die Mitte",
    "pr": "SC:45268",
@@ -3194,6 +3170,14 @@
   },
   {
    "thema": "Reverse Engineering",
+   "text": "Point clouds: find stray points and leave them out of fits and deviation",
+   "pr": "SC:39298",
+   "wartet": "Offene PRs prüfen · SC:45837",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Reverse Engineering",
    "text": "Canvas: straighten a photo taken at an angle, from four points of a known rectangle",
    "pr": "SC:39296",
    "wartet": "Offene PRs prüfen · SC:40634",
@@ -3461,6 +3445,14 @@
    "text": "Navigation: View center follows the model or the last middle click after a pan",
    "pr": "SC:36351",
    "wartet": "Offene PRs prüfen · SC:36352",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Identification Color: choose a custom color for several features or bodies at once",
+   "pr": "SC:45740",
+   "wartet": "Offene PRs prüfen · SC:45759",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4593,7 +4585,7 @@
     "Woche": {
      "prozent": 84,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 04:58"
+     "stand": "2027-01-01 05:28"
     }
    }
   },
