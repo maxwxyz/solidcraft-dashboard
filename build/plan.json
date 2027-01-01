@@ -1,5 +1,5 @@
 {
- "stand": "01.01.2027, 02:02",
+ "stand": "01.01.2027, 02:31",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -18,6 +18,33 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 60
+  },
+  {
+   "thema": "Inspect",
+   "text": "Stückliste: zwei korrigierte Tests laufen lassen",
+   "pr": "SC:44801",
+   "issue": "SC:44726",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 90
+  },
+  {
+   "thema": "Inspect",
+   "text": "Inspect: Standfläche und Kippreserve, Auflagepunkte und Bild",
+   "pr": "SC:44790",
+   "issue": "SC:44734",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 94
+  },
+  {
+   "thema": "Inspect",
+   "text": "Inspect: Bearbeitbarkeit prüfen, Bau für Bilder",
+   "pr": "SC:44798",
+   "issue": "SC:44735",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 93
   },
   {
    "thema": "Inspect",
@@ -111,7 +138,7 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Extrude: Parametername nach Thin testen",
+   "text": "Extrude: Parametername nach Thin, Test wird korrigiert",
    "pr": "SC:45381",
    "issue": "SC:45376",
    "wer": "Codex",
@@ -866,14 +893,6 @@
   },
   {
    "thema": "Inspect",
-   "text": "Vorher-/Nachher-Bilder ergänzen · Inspect: review machinability by setup and tool size",
-   "pr": "SC:44798",
-   "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
    "text": "Section Analysis: two cuts can both be called \"Section 1\" in the Browser",
    "pr": "SC:45043",
    "wartet": "Offene PRs prüfen · SC:45111",
@@ -1092,22 +1111,6 @@
    "thema": "Inspect",
    "text": "Inspect: fluchtende und einzelne Bohrungen finden",
    "pr": "SC:44786",
-   "wartet": "Bilder",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Inspect: Standfläche und Kippreserve, Auflagepunkte und Bild",
-   "pr": "SC:44790",
-   "wartet": "Bilder",
-   "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Inspect: review machinability by setup, cutter size and wall thickness",
-   "pr": "SC:44735",
    "wartet": "Bilder",
    "wer": "Codex",
    "wo": "Cloud"
@@ -1906,14 +1909,6 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "FreeCAD import with the cadmpeg reader loses all colours without a warning",
-   "pr": "SC:44766",
-   "wartet": "Offene PRs prüfen · SC:44768",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "Insert PCB: review Gerber layer assignments and correct unrecognized files before import",
    "pr": "SC:44733",
    "wartet": "Offene PRs prüfen · SC:44775",
@@ -2226,14 +2221,6 @@
   },
   {
    "thema": "3D-Kurven und Flächen",
-   "text": "Patch, Boundary and Match: let an edge continue smoothly across a mirror plane",
-   "pr": "SC:40202",
-   "wartet": "Offene PRs prüfen · SC:44050",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
    "text": "3D sketch: get one curve from a top view and a side view, also when they have several segments",
    "pr": "SC:40198",
    "wartet": "Offene PRs prüfen · SC:41509",
@@ -2389,14 +2376,6 @@
    "text": "Edit Feature of a rib with a root fillet shows an error instead of the preview",
    "pr": "SC:44720",
    "wartet": "Offene PRs prüfen · SC:44357",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Edit Web: OK can end the app with a stack overflow on Linux",
-   "pr": "SC:44490",
-   "wartet": "Offene PRs prüfen · SC:44491",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2589,14 +2568,6 @@
    "text": "Paste New: keine doppelten Teile im Muster",
    "pr": "SC:45064",
    "wartet": "Nach den Entwürfen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Stückliste: zur gewählten Zeile scrollen",
-   "pr": "SC:44726",
-   "wartet": "nach 44801",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -2858,17 +2829,17 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Holding an arrow in Extrude for a moment says \"Nothing to select here\"",
-   "pr": "SC:45946",
-   "wartet": "Freigabe und Belegung prüfen",
+   "text": "An arrow pulled just past zero writes \"-0.00 mm\"",
+   "pr": "SC:45947",
+   "wartet": "Offene PRs prüfen · SC:45381",
    "wer": "offen",
    "wo": "offen"
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "An arrow pulled just past zero writes \"-0.00 mm\"",
-   "pr": "SC:45947",
-   "wartet": "Offene PRs prüfen · SC:45381",
+   "text": "Holding an arrow in Extrude for a moment says \"Nothing to select here\"",
+   "pr": "SC:45946",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4631,9 +4602,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 81,
+     "prozent": 82,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 01:59"
+     "stand": "2027-01-01 02:29"
     }
    }
   },
@@ -4641,9 +4612,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 92,
-     "reset": "2027-01-06 02:47",
-     "stand": "2027-01-01 00:38"
+     "prozent": 0,
+     "reset": "2027-01-08 02:13",
+     "stand": "2027-01-01 02:13"
     }
    },
    "anbieter": "OpenAI"
