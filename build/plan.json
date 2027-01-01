@@ -1,5 +1,5 @@
 {
- "stand": "01.01.2027, 07:11",
+ "stand": "01.01.2027, 07:37",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -8,7 +8,7 @@
    "issue": "SX:1024",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 94
   },
   {
    "thema": "scx, der neue Kernel",
@@ -21,15 +21,6 @@
   },
   {
    "thema": "Inspect",
-   "text": "Variantenvergleich: feste Spalten nachtesten",
-   "pr": "SC:44811",
-   "issue": "SC:44723",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 95
-  },
-  {
-   "thema": "Inspect",
    "text": "Fertigungsprüfung: Maße in der Einheit des Designs testen",
    "pr": "SC:44798",
    "issue": "SC:44735",
@@ -39,21 +30,39 @@
   },
   {
    "thema": "Inspect",
+   "text": "Stechplatte: ganzen Weg in der Nut prüfen",
+   "pr": "SC:45818",
+   "issue": "SC:45010",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 90
+  },
+  {
+   "thema": "Inspect",
+   "text": "Hohlräume: unklare Fälle melden, Suche blockiert keinen Klick",
+   "pr": "SC:45817",
+   "issue": "SC:45016",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 90
+  },
+  {
+   "thema": "Inspect",
+   "text": "Schnittfläche: Parameter beim Herauslösen behalten",
+   "pr": "SC:45816",
+   "issue": "SC:45318",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 90
+  },
+  {
+   "thema": "Inspect",
    "text": "Hauptachsen: Hervorhebung bei mehreren Ansichten berichtigen",
    "pr": "SC:45807",
    "issue": "SC:45711",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 90
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Allgemeine Toleranz am Teil, geltende Vorgabe je Fläche und Maß zeigen",
-   "pr": "SC:45841",
-   "issue": "SC:36553",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 60
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -78,15 +87,6 @@
    "text": "Punkt auf Fläche projizieren: Hinweise beheben",
    "pr": "SC:44319",
    "issue": "SC:36619",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Montageschritte: nichts steht auf einem fallenden Teil",
-   "pr": "SC:44187",
-   "issue": "SC:44141",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 90
@@ -129,7 +129,7 @@
   },
   {
    "thema": "Reverse Engineering",
-   "text": "Repair Part: Hohlraum nie still als Vollmaterial zählen",
+   "text": "Repair Part: unklare Hohlräume melden, Entwürfe aus 0.79.0 prüfen",
    "pr": "SC:45836",
    "issue": "SC:39294",
    "wer": "Claude",
@@ -138,12 +138,12 @@
   },
   {
    "thema": "Reverse Engineering",
-   "text": "Neue App bauen und Bilder aufnehmen",
-   "pr": "SC:44773",
+   "text": "Insert Point Cloud: choose the point limit and show how much of the scan was kept",
+   "pr": "",
    "issue": "SC:44724",
    "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 93
+   "wo": "Cloud",
+   "prozent": 98
   },
   {
    "thema": "Ansicht, Navigation und Farben",
@@ -214,32 +214,8 @@
   },
   {
    "thema": "Inspect",
-   "text": "Vorrang · Schnittfläche behalten und als Parameter verwenden",
-   "pr": "SC:45318",
-   "wartet": "Nach 44989",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
    "text": "Vorrang · Classify Points: Rand an einer Bohrspitze ohne Zusatzangabe",
    "pr": "SC:44841",
-   "wartet": "nach den Entwürfen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Vorrang · Öffnung eines Hohlraums für Pulver groß genug",
-   "pr": "SC:45016",
-   "wartet": "nach den Entwürfen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Vorrang · Passt eine Drehplatte in die Nut einer Welle",
-   "pr": "SC:45010",
    "wartet": "nach den Entwürfen",
    "wer": "Claude",
    "wo": "Cloud"
@@ -846,6 +822,14 @@
   },
   {
    "thema": "Inspect",
+   "text": "Section Analysis: Save is refused after deleting the saved section the window was opened on",
+   "pr": "SC:46082",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
    "text": "Properties: First moments shows a long row of zeros when a value is only rounding noise",
    "pr": "SC:46060",
    "wartet": "Freigabe und Belegung prüfen",
@@ -1305,6 +1289,14 @@
    "text": "PMI: Preview and repair broken 3D annotation references without recreating dimensions",
    "pr": "SC:36556",
    "wartet": "Offene PRs prüfen · SC:40677",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "PMI: Resolve general specifications on the 3D part and explain which features they cover",
+   "pr": "SC:36553",
+   "wartet": "Offene PRs prüfen · SC:45841",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2550,6 +2542,14 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
+   "text": "Vorher-/Nachher-Bilder ergänzen · Parameters: compare trial values before changing the design",
+   "pr": "SC:44811",
+   "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
    "text": "Timeline: the first change of a feature computes every later one again while bodies have automatic names",
    "pr": "SC:45338",
    "wartet": "Freigabe und Belegung prüfen",
@@ -2614,6 +2614,14 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
+   "text": "Parameters: compare trial values and rebuild results without changing the model",
+   "pr": "SC:44723",
+   "wartet": "Offene PRs prüfen · SC:44811",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
    "text": "Motion: check whether a motor and its supply can deliver the requested torque throughout a cycle",
    "pr": "SC:44185",
    "wartet": "Freigabe und Belegung prüfen",
@@ -2625,6 +2633,14 @@
    "text": "Assemblies: check if a hole can be machined in place with the surrounding parts fitted",
    "pr": "SC:44143",
    "wartet": "Offene PRs prüfen · SC:44147",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Späte Änderungen und Baugruppen",
+   "text": "Assemblies: show when an installation step needs a temporary support or a different grip",
+   "pr": "SC:44141",
+   "wartet": "Offene PRs prüfen · SC:44187",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4563,9 +4579,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 85,
+     "prozent": 86,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 06:58"
+     "stand": "2027-01-01 07:30"
     }
    }
   },
