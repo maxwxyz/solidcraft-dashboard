@@ -1,5 +1,5 @@
 {
- "stand": "01.01.2027, 14:30",
+ "stand": "01.01.2027, 15:00",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -9,15 +9,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Abrundung beider Fasenkanten am nach oben breiter werdenden Block in beiden Nachweismodi",
-   "pr": "SX:4426",
-   "issue": "",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 5
   },
   {
    "thema": "scx, der neue Kernel",
@@ -34,15 +25,6 @@
    "pr": "SC:45842",
    "issue": "SC:36625",
    "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Tolerance Analysis: compare bounded shifts, modified RSS and mixed worst-case inputs",
-   "pr": "",
-   "issue": "SC:36609",
-   "wer": "Codex",
    "wo": "Cloud",
    "prozent": 10
   },
@@ -99,15 +81,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
-  },
-  {
-   "thema": "Reverse Engineering",
-   "text": "Scan-Abweichung: dünne Teile nicht fälschlich als gescannt zählen",
-   "pr": "SC:45839",
-   "issue": "SC:36509",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
   },
   {
    "thema": "Reverse Engineering",
@@ -897,8 +870,16 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Grenzfälle · 26 von 30 Issues abgeschlossen",
-   "pr": "",
+   "text": "Rundung an der Fase eines breiter werdenden Blocks",
+   "pr": "SX:4716",
+   "wartet": "auf eine Änderung der Maintainer an der Stelle daneben",
+   "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Edge cases found by building small bodies with known results",
+   "pr": "SX:635",
    "wartet": "Unteraufgaben",
    "wer": "Codex",
    "wo": "Cloud"
@@ -1556,6 +1537,14 @@
    "text": "Tolerance Analysis: solve required travel for an adjustable member or installed spring",
    "pr": "SC:36610",
    "wartet": "Offene PRs prüfen · SC:40292",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: compare bounded shifts, modified RSS and mixed worst-case inputs",
+   "pr": "SC:36609",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3488,6 +3477,14 @@
    "wo": "offen"
   },
   {
+   "thema": "Reverse Engineering",
+   "text": "Inspect a partial scan mesh against CAD with signed distances and a deviation map",
+   "pr": "SC:36509",
+   "wartet": "Offene PRs prüfen · SC:45839",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
    "thema": "Transform, Move und Align",
    "text": "Align · Platten mit der Maus ausrichten",
    "pr": "SC:39559",
@@ -4656,7 +4653,7 @@
     "Woche": {
      "prozent": 92,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 14:27"
+     "stand": "2027-01-01 14:58"
     }
    }
   },
@@ -4664,9 +4661,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 17,
+     "prozent": 19,
      "reset": "2027-01-08 02:13",
-     "stand": "2027-01-01 13:41"
+     "stand": "2027-01-01 14:57"
     }
    },
    "anbieter": "OpenAI"
