@@ -1,5 +1,5 @@
 {
- "stand": "01.01.2027, 22:43",
+ "stand": "02.01.2027, 00:45",
  "laeuft": [
   {
    "thema": "PMI und Zeichnungen",
@@ -7,8 +7,8 @@
    "pr": "SC:46310",
    "issue": "SC:36561",
    "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 78
+   "wo": "Intel-MacBook",
+   "prozent": 83
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -21,30 +21,12 @@
   },
   {
    "thema": "Toleranzrechnung",
-   "text": "Verteilung je Beitrag, Messreihen laden (Code fertig, wartet auf Test)",
-   "pr": "SC:46309",
-   "issue": "SC:36588",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 76
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Simulation: Sicherheit und Konvergenz",
-   "pr": "SC:46304",
-   "issue": "SC:36593",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 80
-  },
-  {
-   "thema": "Toleranzrechnung",
    "text": "Begrenzte Verschiebungen und gemischte Rechnung (Code fertig, wartet auf Test)",
    "pr": "SC:46327",
    "issue": "SC:36609",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 77
+   "prozent": 81
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -54,15 +36,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "Kuppel beim Import: Hinweise beheben",
-   "pr": "SC:46168",
-   "issue": "SC:46165",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -80,25 +53,16 @@
    "issue": "SC:46281",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 66
+   "prozent": 84
   },
   {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
-   "text": "Loft mit Mittellinie und eigener Zuordnung der Profile (Code fertig, wartet auf Test)",
+   "text": "Loft mit Mittellinie und eigener Zuordnung der Profile",
    "pr": "SC:46433",
    "issue": "SC:46432",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 92
-  },
-  {
-   "thema": "Reverse Engineering",
-   "text": "Rebuild as Timeline: 26 Review-Hinweise",
-   "pr": "SC:45840",
-   "issue": "SC:37827",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
+   "prozent": 93
   },
   {
    "thema": "Reverse Engineering",
@@ -111,30 +75,12 @@
   },
   {
    "thema": "Render",
-   "text": "Render: Licht über seinen Reflex platzieren",
-   "pr": "SC:46158",
-   "issue": "SC:45621",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "Render",
    "text": "Aufnahme ausrichten: Hinweise beheben",
    "pr": "SC:46159",
    "issue": "SC:45622",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 90
-  },
-  {
-   "thema": "Render",
-   "text": "Teile nur für eine Aufnahme umstellen",
-   "pr": "SC:46314",
-   "issue": "SC:45624",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 85
   },
   {
    "thema": "Render",
@@ -147,39 +93,39 @@
   },
   {
    "thema": "Render",
-   "text": "Aussehen in Animationen ändern (Code fertig, wartet auf Test)",
-   "pr": "SC:46328",
-   "issue": "SC:45647",
+   "text": "Oberflächenvarianten vergleichen (Hinweise beheben)",
+   "pr": "SC:46343",
+   "issue": "SC:45646",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 77
+   "prozent": 95
   },
   {
    "thema": "Render",
-   "text": "Bildstile für fertige Bilder",
+   "text": "Bildstile für fertige Bilder (Hinweise beheben)",
    "pr": "SC:46307",
    "issue": "SC:45651",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 90
+   "prozent": 95
   },
   {
    "thema": "Render",
-   "text": "Gemessene Oberflächendaten",
+   "text": "Gemessene Oberflächendaten (Code fertig, wartet auf Test)",
    "pr": "SC:46345",
    "issue": "SC:45653",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 86
+   "prozent": 88
   },
   {
    "thema": "Render",
-   "text": "Optische Oberflächen wie Glas und Folie",
+   "text": "Optische Oberflächen wie Glas und Folie (Code fertig, wartet auf Test)",
    "pr": "SC:46336",
    "issue": "SC:45656",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 81
+   "prozent": 86
   },
   {
    "thema": "Render",
@@ -189,24 +135,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 90
-  },
-  {
-   "thema": "Render",
-   "text": "Zusammengehörige Texturdateien auf einmal laden",
-   "pr": "SC:46306",
-   "issue": "SC:45679",
-   "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 83
-  },
-  {
-   "thema": "Render",
-   "text": "Zeigen, welche Oberfläche welches Verfahren kann",
-   "pr": "SC:46311",
-   "issue": "SC:45681",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 77
   }
  ],
  "warteschlange": [
@@ -660,14 +588,6 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "Randrundungen mit der Naht direkt an der Kreuzung",
-   "pr": "SX:3935",
-   "wartet": "Freigabe im scx-Projekt",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Rohr entlang einer fast geraden Leitkurve",
    "pr": "SX:3975",
    "wartet": "CI von 3923",
@@ -676,24 +596,8 @@
   },
   {
    "thema": "scx, der neue Kernel",
-   "text": "SX:4164",
-   "pr": "SX:4164",
-   "wartet": "scx pausiert",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
    "text": "Loft: Startpunkt eines ganzen Kreises ändert den Körper",
    "pr": "SX:1497",
-   "wartet": "nach den Entwürfen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Zwei sich kreuzende Rundungen: wenige Stellen nahe der Kreuzung",
-   "pr": "SX:3604",
    "wartet": "nach den Entwürfen",
    "wer": "Claude",
    "wo": "Cloud"
@@ -767,14 +671,6 @@
    "text": "A standing strip lofted along a rail on its edge tips over in the turn",
    "pr": "SX:3217",
    "wartet": "Offene PRs prüfen · SX:3247",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "STEP import: sweep a disk along an elliptical or free-form directrix with a checked geometric bound",
-   "pr": "SX:1024",
-   "wartet": "Offene PRs prüfen · SX:3631",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1540,6 +1436,14 @@
   },
   {
    "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: show sampling confidence, convergence and failed assembly trials",
+   "pr": "SC:36593",
+   "wartet": "Offene PRs prüfen · SC:46304",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
    "text": "Tolerance Analysis: account for shared process variation and correlated contributors",
    "pr": "SC:36592",
    "wartet": "Offene PRs prüfen · SC:44565",
@@ -1559,6 +1463,14 @@
    "text": "Tolerance Analysis: walk a chain in the model or enter it by hand from Inspect",
    "pr": "SC:36590",
    "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: choose a distribution for each contributor and import measured variation",
+   "pr": "SC:36588",
+   "wartet": "Offene PRs prüfen · SC:46309",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1902,6 +1814,14 @@
    "thema": "STEP AP242 und Austausch",
    "text": "FreeCAD import: a housing comes in hollow because its dome is left out when its points are 0.001 mm off",
    "pr": "SC:46169",
+   "wartet": "Offene PRs prüfen · SC:46168",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP import: a housing comes in hollow because its dome is left out when one point is 0.002 mm off",
+   "pr": "SC:46165",
    "wartet": "Offene PRs prüfen · SC:46168",
    "wer": "offen",
    "wo": "offen"
@@ -2940,14 +2860,6 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "A dark spot shows on a surface where it touches Z = 0",
-   "pr": "SC:44977",
-   "wartet": "Offene PRs prüfen · SC:45021",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Edit Feature: OK without a change adds an undo step that takes nothing back",
    "pr": "SC:44885",
    "wartet": "Offene PRs prüfen · SC:44887",
@@ -3388,6 +3300,14 @@
   },
   {
    "thema": "Reverse Engineering",
+   "text": "Generate and test an editable timeline from a whole imported solid in a separate design",
+   "pr": "SC:37827",
+   "wartet": "Offene PRs prüfen · SC:45840",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Reverse Engineering",
    "text": "Review recognized holes and rounds from a face or the Browser and edit the recovered Fillet",
    "pr": "SC:37826",
    "wartet": "Offene PRs prüfen · SC:37894",
@@ -3604,17 +3524,17 @@
   },
   {
    "thema": "Render",
-   "text": "HDR-Umgebung seitenverkehrt",
-   "pr": "SC:46404",
-   "wartet": "nach Render-Entwürfen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Render",
    "text": "Render: length fields are always in mm, and typing over a light's position can keep old digits",
    "pr": "SC:46405",
    "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Render: an HDR environment is shown mirrored left to right",
+   "pr": "SC:46404",
+   "wartet": "Offene PRs prüfen · SC:46468",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3644,9 +3564,41 @@
   },
   {
    "thema": "Render",
-   "text": "Render: start from the design material and compare finish variants in saved shots",
-   "pr": "SC:45646",
-   "wartet": "Offene PRs prüfen · SC:46343",
+   "text": "Render: show which product finishes actually work with the selected renderer",
+   "pr": "SC:45681",
+   "wartet": "Offene PRs prüfen · SC:46311",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Render: import a texture set together and check how each channel is used",
+   "pr": "SC:45679",
+   "wartet": "Offene PRs prüfen · SC:46306",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Render: animate appearance parameters and image textures on the timeline",
+   "pr": "SC:45647",
+   "wartet": "Offene PRs prüfen · SC:46328",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Render: arrange parts for a product shot without moving the assembly",
+   "pr": "SC:45624",
+   "wartet": "Offene PRs prüfen · SC:46314",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Render: place a light by dragging its reflection on the model",
+   "pr": "SC:45621",
+   "wartet": "Offene PRs prüfen · SC:46158",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4619,7 +4571,7 @@
     "Woche": {
      "prozent": 95,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 22:41"
+     "stand": "2027-01-02 00:42"
     }
    }
   },
@@ -4627,9 +4579,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 48,
+     "prozent": 52,
      "reset": "2027-01-08 02:13",
-     "stand": "2027-01-01 22:43"
+     "stand": "2027-01-02 00:18"
     }
    },
    "anbieter": "OpenAI"
