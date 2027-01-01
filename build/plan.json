@@ -1,5 +1,5 @@
 {
- "stand": "01.01.2027, 01:00",
+ "stand": "01.01.2027, 01:32",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -101,6 +101,24 @@
    "prozent": 10
   },
   {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Helix und Coil: Korrektur der Winkelgriffe testen",
+   "pr": "SC:45378",
+   "issue": "SC:45374",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 90
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Extrude: Parametername nach Thin testen",
+   "pr": "SC:45381",
+   "issue": "SC:45376",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 90
+  },
+  {
    "thema": "Reverse Engineering",
    "text": "Scan-Netz gegen CAD · Abweichung als Karte im Modell",
    "pr": "SC:45839",
@@ -132,15 +150,6 @@
    "text": "Repair Part · lose Flächen weglassen und nennen",
    "pr": "SC:45836",
    "issue": "SC:39294",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "Reverse Engineering",
-   "text": "Punktwolken · Streupunkte finden und weglassen",
-   "pr": "SC:45837",
-   "issue": "SC:39298",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
@@ -2856,25 +2865,9 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Extrude: pull the profile offset in the sketch plane to adjust clearance",
-   "pr": "SC:45376",
-   "wartet": "Offene PRs prüfen · SC:45381",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Surface Extrude: drag the start offset separately from the length",
    "pr": "SC:45375",
    "wartet": "Offene PRs prüfen · SC:45379",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Helix and Coil: turn the start around the axis with a handle in the model",
-   "pr": "SC:45374",
-   "wartet": "Offene PRs prüfen · SC:45378",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3245,6 +3238,14 @@
    "wartet": "Korrektur bereit, wartet auf Maintainer",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Point clouds: find stray points and leave them out of fits and deviation",
+   "pr": "SC:39298",
+   "wartet": "Offene PRs prüfen · SC:45837",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Reverse Engineering",
@@ -4621,9 +4622,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 80,
+     "prozent": 81,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 00:58"
+     "stand": "2027-01-01 01:30"
     }
    }
   },
