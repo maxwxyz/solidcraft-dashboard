@@ -1,5 +1,5 @@
 {
- "stand": "01.01.2027, 05:30",
+ "stand": "01.01.2027, 06:00",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -21,12 +21,12 @@
   },
   {
    "thema": "Inspect",
-   "text": "Versuchswerte vergleichen, abgeschnittene Spalten",
+   "text": "Variantenvergleich: feste Spalten nachtesten",
    "pr": "SC:44811",
    "issue": "SC:44723",
    "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 94
+   "prozent": 95
   },
   {
    "thema": "Inspect",
@@ -83,24 +83,6 @@
    "prozent": 60
   },
   {
-   "thema": "Inspect",
-   "text": "Properties: einzelnen Wert kopieren",
-   "pr": "SC:45806",
-   "issue": "SC:45709",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "Inspect",
-   "text": "Properties: Hauptachse zum Trägheitsmoment zeigen",
-   "pr": "SC:45807",
-   "issue": "SC:45711",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
    "thema": "PMI und Zeichnungen",
    "text": "Allgemeine Toleranz am Teil, geltende Vorgabe je Fläche und Maß zeigen",
    "pr": "SC:45841",
@@ -147,15 +129,6 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Helix und Coil: Korrektur der Winkelgriffe testen",
-   "pr": "SC:45378",
-   "issue": "SC:45374",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 94
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Aussehen je Schritt: Hinweise prüfen und beheben",
    "pr": "SC:45738",
    "issue": "SC:45714",
@@ -189,6 +162,33 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Repair Part: Hohlraum nie still als Vollmaterial zählen",
+   "pr": "SC:45836",
+   "issue": "SC:39294",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 90
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Neue App bauen und Bilder aufnehmen",
+   "pr": "SC:44773",
+   "issue": "SC:44724",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 93
+  },
+  {
+   "thema": "Ansicht, Navigation und Farben",
+   "text": "Identifikationsfarben: Hinweise prüfen und beheben",
+   "pr": "SC:45759",
+   "issue": "SC:45740",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 90
   }
  ],
  "warteschlange": [
@@ -863,6 +863,30 @@
    "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Properties: First moments shows a long row of zeros when a value is only rounding noise",
+   "pr": "SC:46060",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Properties: highlight the principal axis that belongs to a moment of inertia",
+   "pr": "SC:45711",
+   "wartet": "Offene PRs prüfen · SC:45807",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Properties: copy one coordinate or size without dragging the window",
+   "pr": "SC:45709",
+   "wartet": "Offene PRs prüfen · SC:45806",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Inspect",
@@ -2314,6 +2338,14 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
+   "text": "Sheet Metal: messages about a bead give lengths without a unit, in an inch design they read wrong",
+   "pr": "SC:46062",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
    "text": "Welds: a bevel groove weld with a fillet at its back says that two picks were left out, although both sides are built",
    "pr": "SC:45143",
    "wartet": "Offene PRs prüfen · SC:45214",
@@ -2349,6 +2381,14 @@
    "text": "Edit Feature of a rib with a root fillet shows an error instead of the preview",
    "pr": "SC:44720",
    "wartet": "Offene PRs prüfen · SC:44357",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Sheet Metal: form a stiffening bead along sketch lines from the window",
+   "pr": "SC:44719",
+   "wartet": "Offene PRs prüfen · SC:44788",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2421,14 +2461,6 @@
    "text": "Rib and Web could follow model edges or wire curves directly",
    "pr": "SC:36518",
    "wartet": "Offene PRs prüfen · SC:44404",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Rib and Web could hold the specified thickness at the root of a drafted wall",
-   "pr": "SC:36517",
-   "wartet": "Offene PRs prüfen · SC:44053",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2518,14 +2550,6 @@
    "pr": "SC:44442",
    "wartet": "Korrektur bereit, wartet auf Maintainer",
    "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Sheet Metal: form a stiffening bead along sketch lines from the window",
-   "pr": "SC:44719",
-   "wartet": "Bilder",
-   "wer": "Codex",
    "wo": "Cloud"
   },
   {
@@ -2797,6 +2821,14 @@
    "text": "Surface Extrude: drag the start offset separately from the length",
    "pr": "SC:45375",
    "wartet": "Offene PRs prüfen · SC:45379",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Helix and Coil: turn the start around the axis with a handle in the model",
+   "pr": "SC:45374",
+   "wartet": "Offene PRs prüfen · SC:45378",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3186,14 +3218,6 @@
   },
   {
    "thema": "Reverse Engineering",
-   "text": "Repair Part with Patch holes calls a part closed although its loose lid was only covered from both sides",
-   "pr": "SC:39294",
-   "wartet": "Offene PRs prüfen · SC:45836",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Reverse Engineering",
    "text": "Combine several aligned scans with overlap, drift and duplicate checks",
    "pr": "SC:37834",
    "wartet": "Offene PRs prüfen · SC:41215",
@@ -3271,14 +3295,6 @@
    "wartet": "Offene PRs prüfen · SC:44915",
    "wer": "offen",
    "wo": "offen"
-  },
-  {
-   "thema": "Reverse Engineering",
-   "text": "Punktwolke: Punktgrenze vor dem Einfügen wählen",
-   "pr": "SC:44773",
-   "wartet": "Bilder",
-   "wer": "Codex",
-   "wo": "Cloud"
   },
   {
    "thema": "Transform, Move und Align",
@@ -3445,14 +3461,6 @@
    "text": "Navigation: View center follows the model or the last middle click after a pan",
    "pr": "SC:36351",
    "wartet": "Offene PRs prüfen · SC:36352",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Render",
-   "text": "Identification Color: choose a custom color for several features or bodies at once",
-   "pr": "SC:45740",
-   "wartet": "Offene PRs prüfen · SC:45759",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4583,9 +4591,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 84,
+     "prozent": 85,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 05:28"
+     "stand": "2027-01-01 05:58"
     }
    }
   },
