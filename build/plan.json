@@ -1,5 +1,5 @@
 {
- "stand": "01.01.2027, 08:30",
+ "stand": "01.01.2027, 09:00",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -56,10 +56,28 @@
    "prozent": 10
   },
   {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP mit Identifikationsfarben: durchsichtige Flächen richtig schreiben",
+   "pr": "SC:45760",
+   "issue": "SC:45755",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 90
+  },
+  {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Aussehen je Schritt: Hinweise prüfen und beheben",
    "pr": "SC:45738",
    "issue": "SC:45714",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 90
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Scan-Abweichung: dünne Teile nicht fälschlich als gescannt zählen",
+   "pr": "SC:45839",
+   "issue": "SC:36509",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 90
@@ -92,13 +110,13 @@
    "prozent": 90
   },
   {
-   "thema": "Transform, Move und Align",
-   "text": "Move/Copy: Pivot-Achsen vor dem Klick zeigen",
-   "pr": "SC:46135",
-   "issue": "SC:46134",
-   "wer": "Codex",
+   "thema": "Ansicht, Navigation und Farben",
+   "text": "Identifikationsfarben: Farbe bleibt auch bei gemusterten Combines",
+   "pr": "SC:45759",
+   "issue": "SC:45740",
+   "wer": "Claude",
    "wo": "Cloud",
-   "prozent": 10
+   "prozent": 90
   }
  ],
  "warteschlange": [
@@ -220,6 +238,14 @@
    "pr": "SC:39285",
    "wartet": "Codex prüft den Rest",
    "wer": "Codex",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Konstruktionsgeometrie und Schwerpunkt",
+   "text": "Vorrang · Koordinatensystem im Schwerpunkt mit Hauptachsen",
+   "pr": "SC:36623",
+   "wartet": "nach den Entwürfen",
+   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -1792,14 +1818,6 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP export: add an optional “Use identification colors” setting for manufacturing handoff",
-   "pr": "SC:45755",
-   "wartet": "Offene PRs prüfen · SC:45760",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "FreeCAD import: linked copies are named \"fcstd:native:object#...\"",
    "pr": "SC:45433",
    "wartet": "Offene PRs prüfen · SC:45558",
@@ -2208,14 +2226,6 @@
   },
   {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
-   "text": "Construction geometry at the centre of mass and along principal inertia axes",
-   "pr": "SC:36623",
-   "wartet": "Offene PRs prüfen · SC:40308, SC:40309, SC:40310",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Konstruktionsgeometrie und Schwerpunkt",
    "text": "Construction plane through a planar curve or model edge",
    "pr": "SC:36622",
    "wartet": "Offene PRs prüfen · SC:38800",
@@ -2298,7 +2308,7 @@
    "thema": "Rippen, Rundungen und Formteile",
    "text": "Sheet Metal: messages about a bead give lengths without a unit, in an inch design they read wrong",
    "pr": "SC:46062",
-   "wartet": "Freigabe und Belegung prüfen",
+   "wartet": "Offene PRs prüfen · SC:46141",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3295,20 +3305,20 @@
    "wo": "offen"
   },
   {
-   "thema": "Reverse Engineering",
-   "text": "Inspect a partial scan mesh against CAD with signed distances and a deviation map",
-   "pr": "SC:36509",
-   "wartet": "Offene PRs prüfen · SC:45839",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
    "thema": "Transform, Move und Align",
    "text": "Align · Platten mit der Maus ausrichten",
    "pr": "SC:39559",
    "wartet": "Linux-Testpaket für den aktuellen Stand fehlt",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Transform, Move und Align",
+   "text": "Move/Copy: preview the pivot and its axes before clicking a face, edge or cylinder",
+   "pr": "SC:46134",
+   "wartet": "Offene PRs prüfen · SC:46135",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Transform, Move und Align",
@@ -3467,14 +3477,6 @@
    "text": "Navigation: View center follows the model or the last middle click after a pan",
    "pr": "SC:36351",
    "wartet": "Offene PRs prüfen · SC:36352",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Render",
-   "text": "Identification Color: choose a custom color for several features or bodies at once",
-   "pr": "SC:45740",
-   "wartet": "Offene PRs prüfen · SC:45759",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4605,9 +4607,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 86,
+     "prozent": 87,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 08:28"
+     "stand": "2027-01-01 08:58"
     }
    }
   },
@@ -4615,9 +4617,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 3,
+     "prozent": 4,
      "reset": "2027-01-08 02:13",
-     "stand": "2027-01-01 07:10"
+     "stand": "2027-01-01 08:47"
     }
    },
    "anbieter": "OpenAI"
