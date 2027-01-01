@@ -1,15 +1,6 @@
 {
- "stand": "01.01.2027, 07:52",
+ "stand": "01.01.2027, 08:00",
  "laeuft": [
-  {
-   "thema": "scx, der neue Kernel",
-   "text": "Scheibe entlang freier Kurven: räumliche Schleife und Wandbefund",
-   "pr": "SX:3631",
-   "issue": "SX:1024",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 94
-  },
   {
    "thema": "scx, der neue Kernel",
    "text": "Zwei Fasen, die sich in einem Punkt berühren",
@@ -21,12 +12,12 @@
   },
   {
    "thema": "Inspect",
-   "text": "Fertigungsprüfung: Maße in der Einheit des Designs testen",
-   "pr": "SC:44798",
-   "issue": "SC:44735",
+   "text": "Varianten vergleichen: neue Bilder in mm und Zoll",
+   "pr": "SC:44811",
+   "issue": "SC:44723",
    "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 94
+   "wo": "Intel-MacBook",
+   "prozent": 90
   },
   {
    "thema": "Inspect",
@@ -66,30 +57,21 @@
   },
   {
    "thema": "PMI und Zeichnungen",
+   "text": "Allgemeine Toleranz am Teil: Hinweise beheben",
+   "pr": "SC:45841",
+   "issue": "SC:36553",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 90
+  },
+  {
+   "thema": "PMI und Zeichnungen",
    "text": "Bezüge und Toleranzen aus der Funktion der Flächen vorschlagen",
    "pr": "SC:45842",
    "issue": "SC:36625",
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 10
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP-Export: Kennfarben auf Wunsch als Farben mitgeben",
-   "pr": "SC:45760",
-   "issue": "SC:45755",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "Konstruktionsgeometrie und Schwerpunkt",
-   "text": "Punkt auf Fläche projizieren: Hinweise beheben",
-   "pr": "SC:44319",
-   "issue": "SC:36619",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -99,15 +81,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 90
-  },
-  {
-   "thema": "Reverse Engineering",
-   "text": "Scan-Netz gegen CAD · Abweichung als Karte im Modell",
-   "pr": "SC:45839",
-   "issue": "SC:36509",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
   },
   {
    "thema": "Reverse Engineering",
@@ -135,15 +108,6 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 90
-  },
-  {
-   "thema": "Reverse Engineering",
-   "text": "Insert Point Cloud: choose the point limit and show how much of the scan was kept",
-   "pr": "",
-   "issue": "SC:44724",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 98
   },
   {
    "thema": "Ansicht, Navigation und Farben",
@@ -686,6 +650,14 @@
   },
   {
    "thema": "scx, der neue Kernel",
+   "text": "STEP import: sweep a disk along an elliptical or free-form directrix with a checked geometric bound",
+   "pr": "SX:1024",
+   "wartet": "Offene PRs prüfen · SX:3631",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "scx, der neue Kernel",
    "text": "STEP export: keep free curves and construction items separate from part bodies and PMI",
    "pr": "SX:933",
    "wartet": "Offene PRs prüfen · SX:3306",
@@ -822,6 +794,14 @@
   },
   {
    "thema": "Inspect",
+   "text": "Bildpaar prüfen und ergänzen · Inspect: review machinability by setup and tool size",
+   "pr": "SC:44798",
+   "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
    "text": "Section Analysis: Save is refused after deleting the saved section the window was opened on",
    "pr": "SC:46082",
    "wartet": "Freigabe und Belegung prüfen",
@@ -905,6 +885,14 @@
    "text": "Interference and clearance checks refuse with \"not enough available memory\" in a container whose memory is only filled with file cache",
    "pr": "SC:44748",
    "wartet": "Offene PRs prüfen · SC:44793",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Inspect",
+   "text": "Inspect: review machinability by setup, cutter size and wall thickness",
+   "pr": "SC:44735",
+   "wartet": "Offene PRs prüfen · SC:44798, SC:45805",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1289,14 +1277,6 @@
    "text": "PMI: Preview and repair broken 3D annotation references without recreating dimensions",
    "pr": "SC:36556",
    "wartet": "Offene PRs prüfen · SC:40677",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI: Resolve general specifications on the 3D part and explain which features they cover",
-   "pr": "SC:36553",
-   "wartet": "Offene PRs prüfen · SC:45841",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1822,6 +1802,14 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
+   "text": "STEP export: add an optional “Use identification colors” setting for manufacturing handoff",
+   "pr": "SC:45755",
+   "wartet": "Offene PRs prüfen · SC:45760",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
    "text": "FreeCAD import: linked copies are named \"fcstd:native:object#...\"",
    "pr": "SC:45433",
    "wartet": "Offene PRs prüfen · SC:45558",
@@ -2262,6 +2250,14 @@
   },
   {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
+   "text": "Construction points and normal axes should follow a location on a curved face",
+   "pr": "SC:36619",
+   "wartet": "Offene PRs prüfen · SC:44319",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Konstruktionsgeometrie und Schwerpunkt",
    "text": "Construction geometry along curves should support a tangent axis and control how a section turns",
    "pr": "SC:36618",
    "wartet": "Offene PRs prüfen · SC:44069",
@@ -2299,6 +2295,14 @@
    "wartet": "vorherige Schritte",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Draft: Edit Feature and OK without a change turns the plane and the pull when the body has its own placement",
+   "pr": "SC:46106",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -2542,14 +2546,6 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Vorher-/Nachher-Bilder ergänzen · Parameters: compare trial values before changing the design",
-   "pr": "SC:44811",
-   "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
    "text": "Timeline: the first change of a feature computes every later one again while bodies have automatic names",
    "pr": "SC:45338",
    "wartet": "Freigabe und Belegung prüfen",
@@ -2609,14 +2605,6 @@
    "text": "Components: create virtual items and show material quantity separately from placement count",
    "pr": "SC:44730",
    "wartet": "Offene PRs prüfen · SC:44812",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
-   "text": "Parameters: compare trial values and rebuild results without changing the model",
-   "pr": "SC:44723",
-   "wartet": "Offene PRs prüfen · SC:44811",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3190,6 +3178,14 @@
   },
   {
    "thema": "Reverse Engineering",
+   "text": "Insert Point Cloud: choose the point limit and show how much of the scan was kept",
+   "pr": "SC:44724",
+   "wartet": "Offene PRs prüfen · SC:44773",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Reverse Engineering",
    "text": "Point clouds: find stray points and leave them out of fits and deviation",
    "pr": "SC:39298",
    "wartet": "Offene PRs prüfen · SC:45837",
@@ -3281,6 +3277,14 @@
    "text": "Rebuild a prismatic STL as a sketch and extrusion with a choice of driving dimensions",
    "pr": "SC:37754",
    "wartet": "Offene PRs prüfen · SC:44915",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Inspect a partial scan mesh against CAD with signed distances and a deviation map",
+   "pr": "SC:36509",
+   "wartet": "Offene PRs prüfen · SC:45839",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4581,7 +4585,7 @@
     "Woche": {
      "prozent": 86,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-01 07:30"
+     "stand": "2027-01-01 07:58"
     }
    }
   },
