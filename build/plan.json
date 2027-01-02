@@ -1,5 +1,5 @@
 {
- "stand": "02.01.2027, 14:44",
+ "stand": "02.01.2027, 16:44",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -143,7 +143,7 @@
    "issue": "SC:46770",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 75
+   "prozent": 78
   },
   {
    "thema": "Render",
@@ -162,15 +162,6 @@
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 86
-  },
-  {
-   "thema": "Render",
-   "text": "Zeigen, welche Oberfläche welches Verfahren kann (Testfehler beheben)",
-   "pr": "SC:46311",
-   "issue": "SC:45681",
-   "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 82
   },
   {
    "thema": "Übergreifend",
@@ -1172,14 +1163,6 @@
    "text": "PMI: a tolerance frame on the model is typed and shown in mm in a design in inches",
    "pr": "SC:46383",
    "wartet": "Offene PRs prüfen · SC:46850",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Drawings: one Chinese sentence is set in a mix of a Chinese and a Japanese font",
-   "pr": "SC:45607",
-   "wartet": "Offene PRs prüfen · SC:46238",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2305,6 +2288,14 @@
   },
   {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
+   "text": "A picked snap point is saved on another part when points of two parts lie at the same place",
+   "pr": "SC:46961",
+   "wartet": "Offene PRs prüfen · SC:46962",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Konstruktionsgeometrie und Schwerpunkt",
    "text": "Loft and Surface Loft: match profile points while following a centerline",
    "pr": "SC:46432",
    "wartet": "Offene PRs prüfen · SC:46433",
@@ -2382,14 +2373,6 @@
    "wartet": "vorherige Schritte",
    "wer": "Claude",
    "wo": "Cloud"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Paste into another design: a component that was cut together with a body is lost, without a message",
-   "pr": "SC:46195",
-   "wartet": "Offene PRs prüfen · SC:46326",
-   "wer": "offen",
-   "wo": "offen"
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -3529,6 +3512,14 @@
   },
   {
    "thema": "Render",
+   "text": "Vorher-/Nachher-Bilder ergänzen · Render: show which finishes work and check the inputs for each part",
+   "pr": "SC:46311",
+   "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Render",
    "text": "Render: length fields are always in mm, and typing over a light's position can keep old digits",
    "pr": "SC:46405",
    "wartet": "Offene PRs prüfen · SC:46853",
@@ -3564,6 +3555,14 @@
    "text": "Render: composite crossing transparent surfaces in depth order in CPU raster images",
    "pr": "SC:45682",
    "wartet": "Offene PRs prüfen · SC:46155",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Render: show which product finishes actually work with the selected renderer",
+   "pr": "SC:45681",
+   "wartet": "Offene PRs prüfen · SC:46311",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4720,7 +4719,7 @@
     "Woche": {
      "prozent": 98,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-02 14:42"
+     "stand": "2027-01-02 16:42"
     }
    }
   },
