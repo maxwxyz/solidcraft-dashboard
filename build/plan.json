@@ -1,5 +1,5 @@
 {
- "stand": "02.01.2027, 16:44",
+ "stand": "02.01.2027, 18:44",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -56,6 +56,15 @@
    "prozent": 90
   },
   {
+   "thema": "Konstruktionsgeometrie und Schwerpunkt",
+   "text": "Skizzenebene neu wählen: Versatz mit Vorschau ziehen",
+   "pr": "SC:47035",
+   "issue": "SC:47034",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 65
+  },
+  {
    "thema": "Rippen, Rundungen und Formteile",
    "text": "Save All: geänderte Tabs auch ohne Hintergrund-Thread sichern",
    "pr": "SC:46858",
@@ -90,6 +99,24 @@
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 45
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rippe zwischen zwei schrägen Wänden einpassen",
+   "pr": "SC:47038",
+   "issue": "SC:47036",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 65
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Rippe: Fußradius und Entformung ab null einstellen",
+   "pr": "SC:47039",
+   "issue": "SC:47037",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 65
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
@@ -724,14 +751,6 @@
    "pr": "SX:635",
    "wartet": "Unteraufgaben",
    "wer": "Codex",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Schnittanalyse · Grafikpfad auf Radeon Pro",
-   "pr": "SC:43744",
-   "wartet": "Ready. Neun CPU-Prüfungen bestanden. Hardwarewirkung offen. Kein GPU-Test auf Intel.",
-   "wer": "Claude",
    "wo": "Cloud"
   },
   {
@@ -4719,7 +4738,7 @@
     "Woche": {
      "prozent": 98,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-02 16:42"
+     "stand": "2027-01-02 18:42"
     }
    }
   },
@@ -4727,9 +4746,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 74,
+     "prozent": 75,
      "reset": "2027-01-08 02:13",
-     "stand": "2027-01-02 14:41"
+     "stand": "2027-01-02 16:58"
     }
    },
    "anbieter": "OpenAI"
