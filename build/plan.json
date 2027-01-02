@@ -1,6 +1,24 @@
 {
- "stand": "02.01.2027, 08:44",
+ "stand": "02.01.2027, 10:46",
  "laeuft": [
+  {
+   "thema": "scx, der neue Kernel",
+   "text": "Kernelwechsel: Measure entscheidet an der exakten Geometrie statt am Anzeigenetz",
+   "pr": "SC:46793",
+   "issue": "SC:42580",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 50
+  },
+  {
+   "thema": "Inspect",
+   "text": "Inspect: pick and reverse a direction from model geometry in Draft, Accessibility and Overhang",
+   "pr": "",
+   "issue": "SC:38920",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 15
+  },
   {
    "thema": "PMI und Zeichnungen",
    "text": "STEP-Import: Größen übernehmen (Code fertig, wartet auf Test)",
@@ -21,6 +39,15 @@
   },
   {
    "thema": "Toleranzrechnung",
+   "text": "Simulation fortsetzen und abbrechen, erbetene Korrektur",
+   "pr": "SC:46304",
+   "issue": "SC:36593",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 65
+  },
+  {
+   "thema": "Toleranzrechnung",
    "text": "Begrenzte Verschiebungen und gemischte Rechnung (Code fertig, wartet auf Test)",
    "pr": "SC:46327",
    "issue": "SC:36609",
@@ -30,21 +57,21 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP-Flächen aus mehr als 1024 Teilstücken (Code fertig, wartet auf Test)",
-   "pr": "SC:46647",
-   "issue": "SC:46589",
-   "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 90
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "FreeCAD-Import: falsche Warnung zu Kurven (Code fertig, wartet auf Test)",
+   "text": "FreeCAD-Import: gemischte Dateien, Korrektur bleibt privat",
    "pr": "SC:46648",
    "issue": "SC:46590",
    "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 82
+   "wo": "Cloud",
+   "prozent": 10
+  },
+  {
+   "thema": "3D-Kurven und Flächen",
+   "text": "Auswahlfelder nehmen nur, was der Befehl verwenden kann",
+   "pr": "SC:46814",
+   "issue": "SC:39315",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
@@ -71,7 +98,25 @@
    "issue": "SC:46731",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 50
+   "prozent": 55
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Loft: Griff bis auf die nächste Ecke ziehen",
+   "pr": "SC:46796",
+   "issue": "SC:46794",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 45
+  },
+  {
+   "thema": "Standards",
+   "text": "Schweißsymbol-Norm in den Dokumenteinstellungen wählen",
+   "pr": "SC:46784",
+   "issue": "SC:46783",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 60
   },
   {
    "thema": "Reverse Engineering",
@@ -80,16 +125,25 @@
    "issue": "SC:46294",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 45
+   "prozent": 55
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Gehäuse neu aufbauen: gebogene Rohre und Lofts",
+   "pr": "SC:46801",
+   "issue": "SC:46296",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 35
   },
   {
    "thema": "Ansicht, Navigation und Farben",
-   "text": "Animationsexport mit eigener Vorderansicht (Code fertig, wartet auf Test)",
-   "pr": "SC:46646",
-   "issue": "SC:46569",
+   "text": "Look At: Ansicht mit der kleinsten Drehung ausrichten",
+   "pr": "",
+   "issue": "SC:46770",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 85
+   "prozent": 75
   },
   {
    "thema": "Render",
@@ -682,14 +736,6 @@
   },
   {
    "thema": "Inspect",
-   "text": "Richtungspfeil und Auswahl in der Analysekarte",
-   "pr": "SC:38920",
-   "wartet": "Restumfang und Toleranz bei #38920 angefragt.",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Inspect",
    "text": "Drehpunkt der Schnittebene beim Zoomen behalten",
    "pr": "SC:40895",
    "wartet": "Abstimmung zum Standardverhalten",
@@ -1074,6 +1120,38 @@
   },
   {
    "thema": "PMI und Zeichnungen",
+   "text": "Annotate: show what I can edit and which PMI layout will survive STEP exchange",
+   "pr": "SC:46782",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "PMI: close the corners of datum and tolerance boxes and make their lettering easier to read",
+   "pr": "SC:46780",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "PMI: keep datum boxes, tolerance frames and text aligned with the plane they were drawn on",
+   "pr": "SC:46779",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "PMI on a face: keep the full base of the datum triangle on the outline when the label moves",
+   "pr": "SC:46778",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
    "text": "PMI: a tolerance frame on the model is typed and shown in mm in a design in inches",
    "pr": "SC:46383",
    "wartet": "Freigabe und Belegung prüfen",
@@ -1373,14 +1451,6 @@
    "text": "Tolerance Analysis: evaluate temperature ranges with material or manual expansion per part",
    "pr": "SC:36599",
    "wartet": "Offene PRs prüfen · SC:40359, SC:40292",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Toleranzrechnung",
-   "text": "Tolerance Analysis: show sampling confidence, convergence and failed assembly trials",
-   "pr": "SC:36593",
-   "wartet": "Offene PRs prüfen · SC:46304",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1751,6 +1821,14 @@
    "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP import: a surface written as more than 1024 shells is refused, even when its faces share their edges",
+   "pr": "SC:46589",
+   "wartet": "Offene PRs prüfen · SC:46647",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -2954,17 +3032,9 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Pick fields light up geometry that the command then refuses",
-   "pr": "SC:39315",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Give every pick field a purpose, so the same purpose takes the same picks",
    "pr": "SC:39314",
-   "wartet": "Offene PRs prüfen · SC:40150, SC:40162, SC:40220, SC:40221",
+   "wartet": "Offene PRs prüfen · SC:40150, SC:40162, SC:40221, SC:40498",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3146,14 +3216,6 @@
   },
   {
    "thema": "Reverse Engineering",
-   "text": "Zeitachse aus Rohren: Pipe, Sweep, Coil, Loft",
-   "pr": "SC:46296",
-   "wartet": "46294 zuerst",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "Reverse Engineering",
    "text": "Rebuild as Timeline: read tapers and modelled threads of an imported turned part as Revolve and Thread",
    "pr": "SC:46295",
    "wartet": "Offene PRs prüfen · SC:46337",
@@ -3252,7 +3314,7 @@
    "thema": "Reverse Engineering",
    "text": "Reverse engineering roadmap: edit imported STEP features, rebuild timelines and turn meshes and scans into CAD",
    "pr": "SC:37825",
-   "wartet": "Offene PRs prüfen · SC:46297",
+   "wartet": "Offene PRs prüfen · SC:46297, SC:46801",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3378,6 +3440,14 @@
   },
   {
    "thema": "Ansicht, Navigation und Farben",
+   "text": "Motion animation: the export refuses the camera of a design with its own front view",
+   "pr": "SC:46569",
+   "wartet": "Offene PRs prüfen · SC:46646",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Ansicht, Navigation und Farben",
    "text": "Ground shadow: it moves up and down and jumps while parts of an assembly are dragged",
    "pr": "SC:46160",
    "wartet": "Offene PRs prüfen · SC:46161",
@@ -3453,6 +3523,14 @@
    "text": "Navigation: View center follows the model or the last middle click after a pan",
    "pr": "SC:36351",
    "wartet": "Offene PRs prüfen · SC:36352",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Ansicht, Navigation und Farben",
+   "text": "Look At keeps a flat face close to its current orientation",
+   "pr": "SC:46772",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4657,7 +4735,7 @@
     "Woche": {
      "prozent": 97,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-02 08:42"
+     "stand": "2027-01-02 10:43"
     }
    }
   },
@@ -4665,9 +4743,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 65,
+     "prozent": 70,
      "reset": "2027-01-08 02:13",
-     "stand": "2027-01-02 08:19"
+     "stand": "2027-01-02 10:42"
     }
    },
    "anbieter": "OpenAI"
