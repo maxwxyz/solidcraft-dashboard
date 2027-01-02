@@ -1,5 +1,5 @@
 {
- "stand": "02.01.2027, 04:44",
+ "stand": "02.01.2027, 06:46",
  "laeuft": [
   {
    "thema": "PMI und Zeichnungen",
@@ -9,6 +9,15 @@
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 83
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Toleranzzone der Achse von Bohrung und Zapfen zeigen",
+   "pr": "SC:46718",
+   "issue": "SC:36626",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 5
   },
   {
    "thema": "Toleranzrechnung",
@@ -21,12 +30,21 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
+   "text": "STEP · Ordnerwechsel, Sichtbarkeit und Update Links beim Export korrigieren",
+   "pr": "SC:42883",
+   "issue": "SC:42359",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 25
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
    "text": "STEP-Flächen aus mehr als 1024 Teilstücken (Code fertig, wartet auf Test)",
    "pr": "SC:46647",
    "issue": "SC:46589",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 74
+   "prozent": 88
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -35,7 +53,7 @@
    "issue": "SC:46590",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 74
+   "prozent": 77
   },
   {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
@@ -47,22 +65,13 @@
    "prozent": 90
   },
   {
-   "thema": "Konstruktionsgeometrie und Schwerpunkt",
-   "text": "Loft mit Mittellinie und eigener Zuordnung der Profile",
-   "pr": "SC:46433",
-   "issue": "SC:46432",
-   "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 96
-  },
-  {
    "thema": "Reverse Engineering",
-   "text": "Zeitachse aus importierten Gehäusen: Formschräge, Shell und Rippen",
-   "pr": "SC:46297",
-   "issue": "SC:46294",
-   "wer": "Claude",
+   "text": "Fit several scan regions together against common datums and preview nominal dimensions",
+   "pr": "",
+   "issue": "SC:37833",
+   "wer": "Codex",
    "wo": "Cloud",
-   "prozent": 60
+   "prozent": 25
   },
   {
    "thema": "Ansicht, Navigation und Farben",
@@ -71,7 +80,7 @@
    "issue": "SC:46569",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 74
+   "prozent": 80
   },
   {
    "thema": "Render",
@@ -219,14 +228,6 @@
    "text": "Vorrang · PMI: Prüftabelle für jede Angabe",
    "pr": "SC:36555",
    "wartet": "Nach 44980",
-   "wer": "Claude",
-   "wo": "Cloud"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Vorrang · PMI: Toleranzzonen an Bohrungen, Kugeln, Profilen und Freiformflächen zeigen",
-   "pr": "SC:36626",
-   "wartet": "startbereit",
    "wer": "Claude",
    "wo": "Cloud"
   },
@@ -1258,7 +1259,7 @@
    "thema": "PMI und Zeichnungen",
    "text": "PMI: Select a whole bore, axis, slot or pattern as the feature a 3D tolerance controls",
    "pr": "SC:36549",
-   "wartet": "Offene PRs prüfen · SC:44625, SC:44826",
+   "wartet": "Offene PRs prüfen · SC:44625, SC:44826, SC:46718",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1858,7 +1859,7 @@
    "thema": "STEP AP242 und Austausch",
    "text": "FreeCAD import: one empty colour list loses every colour in the file and shows all hidden objects",
    "pr": "SC:45392",
-   "wartet": "Offene PRs prüfen · SC:45519",
+   "wartet": "Freigabe und Belegung prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1915,14 +1916,6 @@
    "text": "STEP: exchange a supplied 2D sheet with its own scale, revision and model links",
    "pr": "SC:42360",
    "wartet": "Offene PRs prüfen · SC:43632",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP: keep overlapping groups, classification and layer memberships through an edit",
-   "pr": "SC:42359",
-   "wartet": "Offene PRs prüfen · SC:42883",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2213,6 +2206,14 @@
    "wartet": "Korrektur bereit, wartet auf Maintainer",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Konstruktionsgeometrie und Schwerpunkt",
+   "text": "Loft and Surface Loft: match profile points while following a centerline",
+   "pr": "SC:46432",
+   "wartet": "Offene PRs prüfen · SC:46433",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
@@ -3184,6 +3185,14 @@
   },
   {
    "thema": "Reverse Engineering",
+   "text": "Rebuild as Timeline: read draft, wall thickness and ribs of an imported housing as Draft, Shell and Rib",
+   "pr": "SC:46294",
+   "wartet": "Offene PRs prüfen · SC:46297",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Reverse Engineering",
    "text": "Insert Point Cloud: choose the point limit and show how much of the scan was kept",
    "pr": "SC:44724",
    "wartet": "Offene PRs prüfen · SC:44773",
@@ -3211,14 +3220,6 @@
    "text": "Combine several aligned scans with overlap, drift and duplicate checks",
    "pr": "SC:37834",
    "wartet": "Offene PRs prüfen · SC:41215",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Reverse Engineering",
-   "text": "Fit several scan regions together against common datums and preview nominal dimensions",
-   "pr": "SC:37833",
-   "wartet": "Offene PRs prüfen · SC:44530",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4559,7 +4560,7 @@
     "Woche": {
      "prozent": 96,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-02 04:42"
+     "stand": "2027-01-02 06:44"
     }
    }
   },
@@ -4567,9 +4568,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 60,
+     "prozent": 62,
      "reset": "2027-01-08 02:13",
-     "stand": "2027-01-02 03:58"
+     "stand": "2027-01-02 06:38"
     }
    },
    "anbieter": "OpenAI"
