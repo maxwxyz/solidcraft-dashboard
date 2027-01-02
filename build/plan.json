@@ -1,5 +1,5 @@
 {
- "stand": "02.01.2027, 12:33",
+ "stand": "02.01.2027, 13:36",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -26,16 +26,16 @@
    "issue": "SC:36626",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 50
+   "prozent": 60
   },
   {
-   "thema": "Toleranzrechnung",
-   "text": "Simulation fortsetzen und abbrechen, erbetene Korrektur",
-   "pr": "SC:46304",
-   "issue": "SC:36593",
-   "wer": "Codex",
-   "wo": "Intel-MacBook",
-   "prozent": 65
+   "thema": "PMI und Zeichnungen",
+   "text": "Bezugsdreieck steht mit der ganzen Grundlinie auf der Fläche",
+   "pr": "SC:46898",
+   "issue": "SC:46778",
+   "wer": "Claude",
+   "wo": "Cloud",
+   "prozent": 10
   },
   {
    "thema": "Toleranzrechnung",
@@ -45,24 +45,6 @@
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 91
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
-   "text": "Auswahlfelder nehmen nur, was der Befehl verwenden kann",
-   "pr": "SC:46814",
-   "issue": "SC:39315",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
-   "thema": "3D-Kurven und Flächen",
-   "text": "Punktfelder: in allen Werkzeugen dieselben Punkte",
-   "pr": "",
-   "issue": "SC:39319",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 15
   },
   {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
@@ -75,12 +57,12 @@
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
-   "text": "End Plate: das gewählte Ende hervorheben, Fall suchen",
-   "pr": "",
-   "issue": "SC:44239",
+   "text": "Save All: geänderte Tabs auch ohne Hintergrund-Thread sichern",
+   "pr": "SC:46858",
+   "issue": "SC:44950",
    "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 15
+   "wo": "Intel-MacBook",
+   "prozent": 50
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -111,12 +93,12 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Exports and pictures whose background thread can't start are reported or tried again (#44949)",
-   "pr": "SC:44950",
-   "issue": "SC:44949",
+   "text": "Plane at Angle: angeklickter Kreisrand als Drehpunkt",
+   "pr": "SC:46886",
+   "issue": "SC:39319",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 50
+   "prozent": 55
   },
   {
    "thema": "Standards",
@@ -143,7 +125,7 @@
    "issue": "SC:46295",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 50
+   "prozent": 55
   },
   {
    "thema": "Reverse Engineering",
@@ -189,6 +171,15 @@
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 80
+  },
+  {
+   "thema": "Übergreifend",
+   "text": "scx: changes on our fork that others can pick up",
+   "pr": "",
+   "issue": "SC:44239",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 15
   }
  ],
  "warteschlange": [
@@ -1170,25 +1161,9 @@
   },
   {
    "thema": "PMI und Zeichnungen",
-   "text": "PMI on a face: keep the full base of the datum triangle on the outline when the label moves",
-   "pr": "SC:46778",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
    "text": "PMI: a tolerance frame on the model is typed and shown in mm in a design in inches",
    "pr": "SC:46383",
    "wartet": "Offene PRs prüfen · SC:46850",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "PMI und Zeichnungen",
-   "text": "Drawings: the parts list shows 0.30000000000000004 for a quantity of 0.1 + 0.2 pieces",
-   "pr": "SC:46072",
-   "wartet": "Offene PRs prüfen · SC:46231",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1477,6 +1452,14 @@
    "text": "Tolerance Analysis: evaluate temperature ranges with material or manual expansion per part",
    "pr": "SC:36599",
    "wartet": "Offene PRs prüfen · SC:40359, SC:40292",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Toleranzrechnung",
+   "text": "Tolerance Analysis: show sampling confidence, convergence and failed assembly trials",
+   "pr": "SC:36593",
+   "wartet": "Offene PRs prüfen · SC:46304",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2674,14 +2657,6 @@
   },
   {
    "thema": "Späte Änderungen und Baugruppen",
-   "text": "Snapshot: a part whose faces are transparent is drawn solid",
-   "pr": "SC:45042",
-   "wartet": "Offene PRs prüfen · SC:45110",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Späte Änderungen und Baugruppen",
    "text": "Bill of Materials: compare quantities and mass across two saved configurations",
    "pr": "SC:45000",
    "wartet": "Freigabe und Belegung prüfen",
@@ -3058,6 +3033,14 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Pick fields light up geometry that the command then refuses",
+   "pr": "SC:39315",
+   "wartet": "Offene PRs prüfen · SC:46814",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Give every pick field a purpose, so the same purpose takes the same picks",
    "pr": "SC:39314",
    "wartet": "Offene PRs prüfen · SC:40150, SC:40162, SC:40221, SC:40498",
@@ -3405,14 +3388,6 @@
    "text": "Align: move, turn or flip the part along what the kept matches leave free",
    "pr": "SC:39481",
    "wartet": "Offene PRs prüfen · SC:39559",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Richtige Zeichen",
-   "text": "Insert DXF: the degree sign and umlauts in a TEXT come in as codes",
-   "pr": "SC:46151",
-   "wartet": "Offene PRs prüfen · SC:46204",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3829,14 +3804,6 @@
    "text": "The licence list in the app is from 29 November, because the nightly job that updates it no longer finishes",
    "pr": "SC:39367",
    "wartet": "Offene PRs prüfen · SC:39770, SC:39782",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Fehler aus der Code-Prüfung",
-   "text": "Save All: save changed tabs even when a background thread cannot start",
-   "pr": "SC:46858",
-   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4753,7 +4720,7 @@
     "Woche": {
      "prozent": 97,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-02 12:30"
+     "stand": "2027-01-02 13:34"
     }
    }
   },
@@ -4761,9 +4728,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 72,
+     "prozent": 73,
      "reset": "2027-01-08 02:13",
-     "stand": "2027-01-02 11:30"
+     "stand": "2027-01-02 12:51"
     }
    },
    "anbieter": "OpenAI"
