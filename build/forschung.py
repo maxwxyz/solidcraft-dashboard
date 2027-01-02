@@ -63,6 +63,7 @@ PMI · Abdeckung der Normregeln|Fehlende Prüfungen schon vor dem ersten Version
 PMI · Darstellung|Ansichten, Anmerkungen, Hinweislinien und Zeichnungsableitung|18275|36554 36559 36560 36566 39544 39568
 PMI · Benennung|PMI als Oberbegriff für Modellanmerkungen|18275|38801
 MBE und OMI · Zuordnung von Messwerten|25 Arbeitspakete zu Prüfplanung, Messläufen und Einbaupfaden. Die Quote zählt die beiden neuen SCX-Issues.|SX:436|SX:876 SX:889
+FieldCraft · Simulationsdisziplinen und gekoppelte Studien|Mechanische und mechatronische Disziplinen, Kopplungen und Fit-Gap|FC:2431|FC:2432-2444
 MBD · Normregeln, Merkmalsmodell, Bedienung und Konformitätsprüfungen|30 Regelkarten, 23 Prüffälle und 11 Kommentarziele. Die Quote rechts zählt das neu angelegte Issue.|18275 SX:436 FC:1792|42237
 PMI · Prüfabläufe|Einzelstudien zu Prüfmerkmalen, Maßketten und Auswertung|18275|36627-36630 36649
 PMI · Regeln und Beratung|Toleranzzonen, Bezüge, Normprofile und Rückmeldungen|18275|36548-36553 36555 36556 36558 36625 36626

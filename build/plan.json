@@ -1,5 +1,5 @@
 {
- "stand": "02.01.2027, 06:46",
+ "stand": "02.01.2027, 08:44",
  "laeuft": [
   {
    "thema": "PMI und Zeichnungen",
@@ -16,8 +16,8 @@
    "pr": "SC:46718",
    "issue": "SC:36626",
    "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 5
+   "wo": "Intel-MacBook",
+   "prozent": 50
   },
   {
    "thema": "Toleranzrechnung",
@@ -30,21 +30,12 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "STEP · Ordnerwechsel, Sichtbarkeit und Update Links beim Export korrigieren",
-   "pr": "SC:42883",
-   "issue": "SC:42359",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 25
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "STEP-Flächen aus mehr als 1024 Teilstücken (Code fertig, wartet auf Test)",
    "pr": "SC:46647",
    "issue": "SC:46589",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 88
+   "prozent": 90
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -53,7 +44,7 @@
    "issue": "SC:46590",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 77
+   "prozent": 82
   },
   {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
@@ -65,13 +56,31 @@
    "prozent": 90
   },
   {
-   "thema": "Reverse Engineering",
-   "text": "Fit several scan regions together against common datums and preview nominal dimensions",
-   "pr": "",
-   "issue": "SC:37833",
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Delete Face: Gitter aus drei Stegen (Code fertig, wartet auf Test)",
+   "pr": "SC:46732",
+   "issue": "SC:46730",
    "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 25
+   "wo": "Intel-MacBook",
+   "prozent": 50
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "Delete Face: gekreuzte Stege nach STEP-Import (Code fertig, wartet auf Test)",
+   "pr": "SC:46733",
+   "issue": "SC:46731",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 50
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Gehäuse neu aufbauen: 18 Hinweise beheben, bleibt privat",
+   "pr": "SC:46297",
+   "issue": "SC:46294",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 45
   },
   {
    "thema": "Ansicht, Navigation und Farben",
@@ -80,7 +89,7 @@
    "issue": "SC:46569",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 80
+   "prozent": 85
   },
   {
    "thema": "Render",
@@ -769,14 +778,6 @@
   },
   {
    "thema": "Inspect",
-   "text": "Section Analysis: two cuts can both be called \"Section 1\" in the Browser",
-   "pr": "SC:45043",
-   "wartet": "Offene PRs prüfen · SC:45111",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
    "text": "Properties: keep the centre of mass, centre of volume and inertia as values that follow the model and can drive parameters",
    "pr": "SC:44982",
    "wartet": "Offene PRs prüfen · SC:44988",
@@ -924,14 +925,6 @@
    "text": "Calculate section properties from a custom frame profile sketch before building a member",
    "pr": "SC:37735",
    "wartet": "Offene PRs prüfen · SC:40282",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Inspect",
-   "text": "Section Analysis: the cut face changes colour as the camera orbits a single body",
-   "pr": "SC:37734",
-   "wartet": "Offene PRs prüfen · SC:37765",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1841,14 +1834,6 @@
   },
   {
    "thema": "STEP AP242 und Austausch",
-   "text": "FreeCAD import: sketches hidden in FreeCAD come in shown",
-   "pr": "SC:45394",
-   "wartet": "Offene PRs prüfen · SC:45559",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
    "text": "FreeCAD import: a file whose loose edges have a line colour is refused as \"model is invalid\"",
    "pr": "SC:45393",
    "wartet": "Offene PRs prüfen · SC:45410",
@@ -1916,6 +1901,14 @@
    "text": "STEP: exchange a supplied 2D sheet with its own scale, revision and model links",
    "pr": "SC:42360",
    "wartet": "Offene PRs prüfen · SC:43632",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP: keep overlapping groups, classification and layer memberships through an edit",
+   "pr": "SC:42359",
+   "wartet": "Offene PRs prüfen · SC:42883",
    "wer": "offen",
    "wo": "offen"
   },
@@ -2292,14 +2285,6 @@
    "text": "Paste into another design: a component that was cut together with a body is lost, without a message",
    "pr": "SC:46195",
    "wartet": "Offene PRs prüfen · SC:46326",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Rippen, Rundungen und Formteile",
-   "text": "Draft: Edit Feature and OK without a change turns the plane and the pull when the body has its own placement",
-   "pr": "SC:46106",
-   "wartet": "Offene PRs prüfen · SC:46462",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3073,14 +3058,6 @@
   },
   {
    "thema": "Engineering Review und Maschinenelemente",
-   "text": "Engineering Review: keep large supplier files responsive during import, analysis and review",
-   "pr": "SC:36651",
-   "wartet": "Offene PRs prüfen · SC:44711",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Engineering Review und Maschinenelemente",
    "text": "The shaft check takes several loads and shoulders, and works out deflection, warm clearance, oil film and bearing life (#36659)",
    "pr": "SC:44594",
    "wartet": "Korrektur bereit, wartet auf Maintainer",
@@ -3185,14 +3162,6 @@
   },
   {
    "thema": "Reverse Engineering",
-   "text": "Rebuild as Timeline: read draft, wall thickness and ribs of an imported housing as Draft, Shell and Rib",
-   "pr": "SC:46294",
-   "wartet": "Offene PRs prüfen · SC:46297",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Reverse Engineering",
    "text": "Insert Point Cloud: choose the point limit and show how much of the scan was kept",
    "pr": "SC:44724",
    "wartet": "Offene PRs prüfen · SC:44773",
@@ -3220,6 +3189,14 @@
    "text": "Combine several aligned scans with overlap, drift and duplicate checks",
    "pr": "SC:37834",
    "wartet": "Offene PRs prüfen · SC:41215",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Reverse Engineering",
+   "text": "Fit several scan regions together against common datums and preview nominal dimensions",
+   "pr": "SC:37833",
+   "wartet": "Offene PRs prüfen · SC:44530",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3478,6 +3455,14 @@
    "wartet": "Offene PRs prüfen · SC:36352",
    "wer": "offen",
    "wo": "offen"
+  },
+  {
+   "thema": "Render",
+   "text": "Vorher-/Nachher-Bilder ergänzen · Render: choose channels when importing texture sets and packed maps",
+   "pr": "SC:46306",
+   "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
+   "wer": "Claude",
+   "wo": "Cloud"
   },
   {
    "thema": "Render",
@@ -3790,6 +3775,118 @@
    "wartet": "Freigabe in #1916 angefragt, dann Claim und Draft",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Electrothermal feedback: distinguish a fixed-current winding from a fixed-voltage winding",
+   "pr": "FC:2444",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Casting: track isolated liquid regions during solidification before predicting shrinkage",
+   "pr": "FC:2443",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "EMC: compare enclosure shielding at a named field probe over frequency",
+   "pr": "FC:2442",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Process history: predict distortion after unclamping or removing material",
+   "pr": "FC:2441",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Multiphase flow: verify surface tension and pressure on both sides of an interface",
+   "pr": "FC:2440",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Magnetostatics: check a saturating B–H curve and its stored energy",
+   "pr": "FC:2439",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Thermo-optics: trace a ray through a heated and deformed window",
+   "pr": "FC:2438",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Gearbox lubrication: measure oil delivery and resisting torque on a rotating wall",
+   "pr": "FC:2437",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Granular loads: separate colliding particles from passive flow traces",
+   "pr": "FC:2436",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Exchange mechanical power histories with a 0D/1D drive or controller model",
+   "pr": "FC:2435",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Electric machines: resolve torque ripple and distributed magnetic loads over rotor angle",
+   "pr": "FC:2434",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "M13: check two-way fluid–structure coupling on a flexible flap",
+   "pr": "FC:2433",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Recover a local stress spectrum from base excitation for a fatigue assessment",
+   "pr": "FC:2432",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fieldcraft · CAE und CAx",
+   "text": "Coupled studies: check what passes from one simulation to the next (tracking)",
+   "pr": "FC:2431",
+   "wartet": "Nur nachhalten",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "Fieldcraft · CAE und CAx",
@@ -4558,9 +4655,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 96,
+     "prozent": 97,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-02 06:44"
+     "stand": "2027-01-02 08:42"
     }
    }
   },
@@ -4568,9 +4665,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 62,
+     "prozent": 65,
      "reset": "2027-01-08 02:13",
-     "stand": "2027-01-02 06:38"
+     "stand": "2027-01-02 08:19"
     }
    },
    "anbieter": "OpenAI"
