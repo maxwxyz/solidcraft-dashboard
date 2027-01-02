@@ -1,5 +1,5 @@
 {
- "stand": "02.01.2027, 13:36",
+ "stand": "02.01.2027, 14:44",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -125,7 +125,7 @@
    "issue": "SC:46295",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 55
+   "prozent": 65
   },
   {
    "thema": "Reverse Engineering",
@@ -170,7 +170,7 @@
    "issue": "SC:45681",
    "wer": "Codex",
    "wo": "Intel-MacBook",
-   "prozent": 80
+   "prozent": 82
   },
   {
    "thema": "Übergreifend",
@@ -1134,6 +1134,14 @@
    "wartet": "nach 40677",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
+   "text": "Decision: how the leaders of PMI run on the model (RFC 0025 §5.3)",
+   "pr": "SC:46917",
+   "wartet": "Freigabe und Belegung prüfen",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -3043,7 +3051,7 @@
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "Give every pick field a purpose, so the same purpose takes the same picks",
    "pr": "SC:39314",
-   "wartet": "Offene PRs prüfen · SC:40150, SC:40162, SC:40221, SC:40498",
+   "wartet": "Offene PRs prüfen · SC:40150, SC:40162, SC:40498, SC:40499",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3356,14 +3364,6 @@
    "text": "Move/Copy: preview the pivot and its axes before clicking a face, edge or cylinder",
    "pr": "SC:46134",
    "wartet": "Offene PRs prüfen · SC:46135",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Transform, Move und Align",
-   "text": "Move/Copy: the picked axis edge of the part is not highlighted after a distance typed in Free Move",
-   "pr": "SC:45987",
-   "wartet": "Offene PRs prüfen · SC:46153",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4718,9 +4718,9 @@
    "anbieter": "Anthropic",
    "fenster": {
     "Woche": {
-     "prozent": 97,
+     "prozent": 98,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-02 13:34"
+     "stand": "2027-01-02 14:42"
     }
    }
   },
@@ -4728,9 +4728,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 73,
+     "prozent": 74,
      "reset": "2027-01-08 02:13",
-     "stand": "2027-01-02 12:51"
+     "stand": "2027-01-02 14:41"
     }
    },
    "anbieter": "OpenAI"
