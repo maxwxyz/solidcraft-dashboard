@@ -1,5 +1,5 @@
 {
- "stand": "02.01.2027, 10:46",
+ "stand": "02.01.2027, 12:33",
  "laeuft": [
   {
    "thema": "scx, der neue Kernel",
@@ -7,17 +7,8 @@
    "pr": "SC:46793",
    "issue": "SC:42580",
    "wer": "Codex",
-   "wo": "Cloud",
+   "wo": "Intel-MacBook",
    "prozent": 50
-  },
-  {
-   "thema": "Inspect",
-   "text": "Inspect: pick and reverse a direction from model geometry in Draft, Accessibility and Overhang",
-   "pr": "",
-   "issue": "SC:38920",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 15
   },
   {
    "thema": "PMI und Zeichnungen",
@@ -56,15 +47,6 @@
    "prozent": 91
   },
   {
-   "thema": "STEP AP242 und Austausch",
-   "text": "FreeCAD-Import: gemischte Dateien, Korrektur bleibt privat",
-   "pr": "SC:46648",
-   "issue": "SC:46590",
-   "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 10
-  },
-  {
    "thema": "3D-Kurven und Flächen",
    "text": "Auswahlfelder nehmen nur, was der Befehl verwenden kann",
    "pr": "SC:46814",
@@ -74,6 +56,15 @@
    "prozent": 10
   },
   {
+   "thema": "3D-Kurven und Flächen",
+   "text": "Punktfelder: in allen Werkzeugen dieselben Punkte",
+   "pr": "",
+   "issue": "SC:39319",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 15
+  },
+  {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
    "text": "Sweep mit Square to Faces schneller rechnen (Code fertig, wartet auf Test)",
    "pr": "SC:46330",
@@ -81,6 +72,15 @@
    "wer": "Codex",
    "wo": "Intel-MacBook",
    "prozent": 90
+  },
+  {
+   "thema": "Rippen, Rundungen und Formteile",
+   "text": "End Plate: das gewählte Ende hervorheben, Fall suchen",
+   "pr": "",
+   "issue": "SC:44239",
+   "wer": "Codex",
+   "wo": "Cloud",
+   "prozent": 15
   },
   {
    "thema": "Rippen, Rundungen und Formteile",
@@ -110,6 +110,15 @@
    "prozent": 45
   },
   {
+   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
+   "text": "Exports and pictures whose background thread can't start are reported or tried again (#44949)",
+   "pr": "SC:44950",
+   "issue": "SC:44949",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 50
+  },
+  {
    "thema": "Standards",
    "text": "Schweißsymbol-Norm in den Dokumenteinstellungen wählen",
    "pr": "SC:46784",
@@ -129,6 +138,15 @@
   },
   {
    "thema": "Reverse Engineering",
+   "text": "Gewinde und Konus: erbetener Kerneltest",
+   "pr": "SC:46337",
+   "issue": "SC:46295",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 50
+  },
+  {
+   "thema": "Reverse Engineering",
    "text": "Gehäuse neu aufbauen: gebogene Rohre und Lofts",
    "pr": "SC:46801",
    "issue": "SC:46296",
@@ -139,7 +157,7 @@
   {
    "thema": "Ansicht, Navigation und Farben",
    "text": "Look At: Ansicht mit der kleinsten Drehung ausrichten",
-   "pr": "",
+   "pr": "SC:46772",
    "issue": "SC:46770",
    "wer": "Codex",
    "wo": "Intel-MacBook",
@@ -736,6 +754,14 @@
   },
   {
    "thema": "Inspect",
+   "text": "Richtungspfeil und Auswahl in der Analysekarte",
+   "pr": "SC:38920",
+   "wartet": "Restumfang und Toleranz bei #38920 angefragt.",
+   "wer": "Claude",
+   "wo": "Cloud"
+  },
+  {
+   "thema": "Inspect",
    "text": "Drehpunkt der Schnittebene beim Zoomen behalten",
    "pr": "SC:40895",
    "wartet": "Abstimmung zum Standardverhalten",
@@ -1154,7 +1180,7 @@
    "thema": "PMI und Zeichnungen",
    "text": "PMI: a tolerance frame on the model is typed and shown in mm in a design in inches",
    "pr": "SC:46383",
-   "wartet": "Freigabe und Belegung prüfen",
+   "wartet": "Offene PRs prüfen · SC:46850",
    "wer": "offen",
    "wo": "offen"
   },
@@ -1821,6 +1847,14 @@
    "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
    "wer": "Claude",
    "wo": "Cloud"
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "FreeCAD import: a moved face in a compound warns about free curves that the file does not have",
+   "pr": "SC:46590",
+   "wartet": "Offene PRs prüfen · SC:46648",
+   "wer": "offen",
+   "wo": "offen"
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -3008,14 +3042,6 @@
   },
   {
    "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
-   "text": "Point fields take different points in different tools",
-   "pr": "SC:39319",
-   "wartet": "Offene PRs prüfen · SC:40135, SC:40162, SC:40475, SC:40476",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "UI: Design System, Eingabefelder und Ziehgriffe",
    "text": "A refused click in a pick field gives no reason",
    "pr": "SC:39317",
    "wartet": "Offene PRs prüfen · SC:39886",
@@ -3213,14 +3239,6 @@
    "wartet": "Korrektur bereit, wartet auf Maintainer",
    "wer": "Claude",
    "wo": "Cloud"
-  },
-  {
-   "thema": "Reverse Engineering",
-   "text": "Rebuild as Timeline: read tapers and modelled threads of an imported turned part as Revolve and Thread",
-   "pr": "SC:46295",
-   "wartet": "Offene PRs prüfen · SC:46337",
-   "wer": "offen",
-   "wo": "offen"
   },
   {
    "thema": "Reverse Engineering",
@@ -3527,14 +3545,6 @@
    "wo": "offen"
   },
   {
-   "thema": "Ansicht, Navigation und Farben",
-   "text": "Look At keeps a flat face close to its current orientation",
-   "pr": "SC:46772",
-   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
    "thema": "Render",
    "text": "Vorher-/Nachher-Bilder ergänzen · Render: choose channels when importing texture sets and packed maps",
    "pr": "SC:46306",
@@ -3546,7 +3556,7 @@
    "thema": "Render",
    "text": "Render: length fields are always in mm, and typing over a light's position can keep old digits",
    "pr": "SC:46405",
-   "wartet": "Freigabe und Belegung prüfen",
+   "wartet": "Offene PRs prüfen · SC:46853",
    "wer": "offen",
    "wo": "offen"
   },
@@ -3819,6 +3829,14 @@
    "text": "The licence list in the app is from 29 November, because the nightly job that updates it no longer finishes",
    "pr": "SC:39367",
    "wartet": "Offene PRs prüfen · SC:39770, SC:39782",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "Fehler aus der Code-Prüfung",
+   "text": "Save All: save changed tabs even when a background thread cannot start",
+   "pr": "SC:46858",
+   "wartet": "Zuständigkeit und nächsten Schritt prüfen",
    "wer": "offen",
    "wo": "offen"
   },
@@ -4735,7 +4753,7 @@
     "Woche": {
      "prozent": 97,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-02 10:43"
+     "stand": "2027-01-02 12:30"
     }
    }
   },
@@ -4743,9 +4761,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 70,
+     "prozent": 72,
      "reset": "2027-01-08 02:13",
-     "stand": "2027-01-02 10:42"
+     "stand": "2027-01-02 11:30"
     }
    },
    "anbieter": "OpenAI"
