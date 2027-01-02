@@ -1,5 +1,5 @@
 {
- "stand": "02.01.2027, 02:45",
+ "stand": "02.01.2027, 04:44",
  "laeuft": [
   {
    "thema": "PMI und Zeichnungen",
@@ -11,15 +11,6 @@
    "prozent": 83
   },
   {
-   "thema": "PMI und Zeichnungen",
-   "text": "PMI aus Flächen: Hinweise beheben",
-   "pr": "SC:45842",
-   "issue": "SC:36625",
-   "wer": "Claude",
-   "wo": "Cloud",
-   "prozent": 90
-  },
-  {
    "thema": "Toleranzrechnung",
    "text": "Begrenzte Verschiebungen und gemischte Rechnung (Code fertig, wartet auf Test)",
    "pr": "SC:46327",
@@ -29,13 +20,31 @@
    "prozent": 91
   },
   {
+   "thema": "STEP AP242 und Austausch",
+   "text": "STEP-Flächen aus mehr als 1024 Teilstücken (Code fertig, wartet auf Test)",
+   "pr": "SC:46647",
+   "issue": "SC:46589",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 74
+  },
+  {
+   "thema": "STEP AP242 und Austausch",
+   "text": "FreeCAD-Import: falsche Warnung zu Kurven (Code fertig, wartet auf Test)",
+   "pr": "SC:46648",
+   "issue": "SC:46590",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 74
+  },
+  {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
-   "text": "Sweep mit Square to Faces schneller rechnen",
+   "text": "Sweep mit Square to Faces schneller rechnen (Code fertig, wartet auf Test)",
    "pr": "SC:46330",
    "issue": "SC:46281",
    "wer": "Codex",
-   "wo": "Cloud",
-   "prozent": 88
+   "wo": "Intel-MacBook",
+   "prozent": 90
   },
   {
    "thema": "Konstruktionsgeometrie und Schwerpunkt",
@@ -54,6 +63,15 @@
    "wer": "Claude",
    "wo": "Cloud",
    "prozent": 60
+  },
+  {
+   "thema": "Ansicht, Navigation und Farben",
+   "text": "Animationsexport mit eigener Vorderansicht (Code fertig, wartet auf Test)",
+   "pr": "SC:46646",
+   "issue": "SC:46569",
+   "wer": "Codex",
+   "wo": "Intel-MacBook",
+   "prozent": 74
   },
   {
    "thema": "Render",
@@ -1206,6 +1224,14 @@
   },
   {
    "thema": "PMI und Zeichnungen",
+   "text": "PMI: propose a datum system, fits and controls from the function of selected faces",
+   "pr": "SC:36625",
+   "wartet": "Offene PRs prüfen · SC:45842",
+   "wer": "offen",
+   "wo": "offen"
+  },
+  {
+   "thema": "PMI und Zeichnungen",
    "text": "PMI: Attach surface texture and edge requirements to model faces and boundaries",
    "pr": "SC:36560",
    "wartet": "Offene PRs prüfen · SC:40681, SC:40943",
@@ -1731,22 +1757,6 @@
    "wartet": "In die PR-Beschreibung einbetten und beide Bilder gerendert prüfen",
    "wer": "Claude",
    "wo": "Cloud"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "FreeCAD import: a moved face in a compound warns about free curves that the file does not have",
-   "pr": "SC:46590",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "STEP AP242 und Austausch",
-   "text": "STEP import: a surface written as more than 1024 shells is refused, even when its faces share their edges",
-   "pr": "SC:46589",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
   },
   {
    "thema": "STEP AP242 und Austausch",
@@ -3390,14 +3400,6 @@
   },
   {
    "thema": "Ansicht, Navigation und Farben",
-   "text": "Motion animation: the export refuses the camera of a design with its own front view",
-   "pr": "SC:46569",
-   "wartet": "Freigabe und Belegung prüfen",
-   "wer": "offen",
-   "wo": "offen"
-  },
-  {
-   "thema": "Ansicht, Navigation und Farben",
    "text": "Ground shadow: it moves up and down and jumps while parts of an assembly are dragged",
    "pr": "SC:46160",
    "wartet": "Offene PRs prüfen · SC:46161",
@@ -4557,7 +4559,7 @@
     "Woche": {
      "prozent": 96,
      "reset": "2027-01-05 18:00",
-     "stand": "2027-01-02 02:41"
+     "stand": "2027-01-02 04:42"
     }
    }
   },
@@ -4565,9 +4567,9 @@
    "agent": "Codex",
    "fenster": {
     "Woche": {
-     "prozent": 57,
+     "prozent": 60,
      "reset": "2027-01-08 02:13",
-     "stand": "2027-01-02 02:38"
+     "stand": "2027-01-02 03:58"
     }
    },
    "anbieter": "OpenAI"
